@@ -19,7 +19,7 @@
                         com.sun.appserv.server; \
                         com.astra.enterprise.api; \
                         com.astra.enterprise.api.admin; \
-                        org.glassfish.api.admin.cli; \
+                        com.astra.enterprise.api.admin.cli; \
                         com.astra.enterprise.api.admin.config; \
                         com.astra.enterprise.api.admin.progress; \
                         com.astra.enterprise.api.admingui; \
@@ -32,8 +32,8 @@
                         com.astra.enterprise.api.invocation; \
                         com.astra.enterprise.api.jdbc; \
                         com.astra.enterprise.api.logging; \
-                        org.glassfish.api.interceptor; \
-                        org.glassfish.api.managedbean; \
+                        com.astra.enterprise.api.interceptor; \
+                        com.astra.enterprise.api.managedbean; \
                         com.astra.enterprise.api.monitoring; \
                         com.astra.enterprise.api.naming; \
                         com.astra.enterprise.api.virtualization; \

@@ -17,7 +17,7 @@ import junit.framework.Assert;
 import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.admin.ParameterMap;
 import com.astra.enterprise.internal.api.Globals;
-import org.glassfish.paas.orchestrator.provisioning.util.JSONUtil;
+import com.astra.enterprise.paas.orchestrator.provisioning.util.JSONUtil;
 import org.junit.Test;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.embeddable.CommandResult;

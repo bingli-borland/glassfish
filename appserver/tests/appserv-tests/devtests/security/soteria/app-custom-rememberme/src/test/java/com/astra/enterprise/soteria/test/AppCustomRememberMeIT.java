@@ -11,11 +11,11 @@
  */
 
 
-package com.astra.enterprise.soteria.test;
+package org.glassfish.soteria.test;
 
 import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.assertFalse;
-import com.astra.enterprise.soteria.test.ArquillianBase;
+import org.glassfish.soteria.test.ArquillianBase;
 import org.jboss.arquillian.container.test.api.Deployment;
 import org.jboss.arquillian.junit.Arquillian;
 import org.jboss.shrinkwrap.api.Archive;
@@ -28,9 +28,9 @@ import org.junit.rules.TestWatcher;
 
 import com.gargoylesoftware.htmlunit.util.Cookie;
 
-import static com.astra.enterprise.soteria.test.Assert.assertDefaultAuthenticated;
-import static com.astra.enterprise.soteria.test.Assert.assertDefaultNotAuthenticated;
-import static com.astra.enterprise.soteria.test.ShrinkWrap.mavenWar;
+import static org.glassfish.soteria.test.Assert.assertDefaultAuthenticated;
+import static org.glassfish.soteria.test.Assert.assertDefaultNotAuthenticated;
+import static org.glassfish.soteria.test.ShrinkWrap.mavenWar;
 
 @RunWith(Arquillian.class)
 public class AppCustomRememberMeIT extends ArquillianBase {

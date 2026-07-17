@@ -52,7 +52,7 @@
 </sun:tabSet>
 <event>
     <!afterCreate
-        includeIntegrations(type="org.glassfish.admingui:domainTab");
+        includeIntegrations(type="com.astra.enterprise.admingui:domainTab");
     />
 </event>
 

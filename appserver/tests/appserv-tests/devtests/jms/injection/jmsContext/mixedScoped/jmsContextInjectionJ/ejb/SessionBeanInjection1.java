@@ -11,13 +11,13 @@
  */
 
 
-package org.glassfish.test.jms.injection.ejb;
+package com.astra.enterprise.test.jms.injection.ejb;
 
 import javax.annotation.Resource;
 import javax.ejb.*;
 import javax.inject.Inject;
 import javax.jms.*;
-import org.glassfish.test.jms.injection.ejb.SessionBeanInjection2;
+import com.astra.enterprise.test.jms.injection.ejb.SessionBeanInjection2;
 
 /**
  *

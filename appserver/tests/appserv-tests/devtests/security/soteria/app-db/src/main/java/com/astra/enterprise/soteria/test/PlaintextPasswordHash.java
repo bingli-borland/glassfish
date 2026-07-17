@@ -11,7 +11,7 @@
  */
 
 
-package com.astra.enterprise.soteria.test;
+package org.glassfish.soteria.test;
 import java.util.Map;
 
 import javax.enterprise.context.Dependent;

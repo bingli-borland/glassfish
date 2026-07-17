@@ -7,7 +7,7 @@ Steps to run the tests:
 cp $APS_HOME/devtests/embedded/config/common.xml $APS_HOME/config
 cp $APS_HOME/devtests/embedded/config/run.xml $APS_HOME/config
 
-3. Download ant-tasks.jar from http://maven.glassfish.org/content/groups/glassfish/org/glassfish/ant-tasks/3.1/ant-tasks-3.1.jar and keep it under /tmp/ant-tasks-3.1.jar
+3. Download ant-tasks.jar from http://maven.glassfish.org/content/groups/glassfish/com/astra/enterprise/ant-tasks/3.1/ant-tasks-3.1.jar and keep it under /tmp/ant-tasks-3.1.jar
 
 4. Set CLASSPATH environment variable:
 

@@ -13,7 +13,7 @@
 
 package com.acme;
 
-import org.glassfish.tests.ejb.sample.SimpleEjb;
+import com.astra.enterprise.tests.ejb.sample.SimpleEjb;
 import embedded.util.ZipUtil;
 
 import java.util.Map;

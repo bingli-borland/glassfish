@@ -27,4 +27,4 @@ ant init  servlet taglib finish-report
 
 ant init security comet el http-connector jsp finish-report
 
-[1] http://maven.glassfish.org/content/groups/glassfish/org/glassfish/ant-tasks/3.1.1-SNAPSHOT/ant-tasks-3.1.1-SNAPSHOT.jar
+[1] http://maven.glassfish.org/content/groups/glassfish/com/astra/enterprise/ant-tasks/3.1.1-SNAPSHOT/ant-tasks-3.1.1-SNAPSHOT.jar

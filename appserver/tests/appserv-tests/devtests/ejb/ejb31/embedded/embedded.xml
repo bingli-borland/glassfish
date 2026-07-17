@@ -25,7 +25,7 @@
   </or>
 </condition>
 
-<condition property="uber.jar" value="${uber.jar.repo}/repository/org/glassfish/extras/glassfish-embedded-all/3.1-SNAPSHOT/glassfish-embedded-all-3.1-SNAPSHOT.jar">
+<condition property="uber.jar" value="${uber.jar.repo}/repository/com/astra/enterprise/extras/glassfish-embedded-all/3.1-SNAPSHOT/glassfish-embedded-all-3.1-SNAPSHOT.jar">
     <and>
   	<isset property="uber.mode"/>
         <not>

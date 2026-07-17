@@ -17,7 +17,7 @@
  * @author Marina Vatkina
  */
 
-package org.glassfish.tests.ejb.sample;
+package com.astra.enterprise.tests.ejb.sample;
 
 import javax.persistence.*;
 import static javax.persistence.FetchType.*;

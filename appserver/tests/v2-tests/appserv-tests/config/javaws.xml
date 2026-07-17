@@ -153,7 +153,7 @@
         <!--
             Compose the URL to use for launching the app client via Java Web Start.
         -->
-        <java classname="org.glassfish.ant.extras.JavaWSURLBuilder"
+        <java classname="com.astra.enterprise.ant.extras.JavaWSURLBuilder"
               classpath="${ant-extras.lib.jar}"
               outputproperty="jnlp.url"
               logError="true"

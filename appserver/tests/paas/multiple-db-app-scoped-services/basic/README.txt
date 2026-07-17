@@ -10,6 +10,6 @@ Prerequisities :
 - Make sure both paas.javadbplugin.jar as well as paas.mysqldbplugin.jar are present in the S1AS_HOME/modules directory.
 - Execute the command to make one as the default, say 
 
-asadmin register-service-provisioning-engine --type Database --defaultservice=true org.glassfish.paas.javadbplugin.DerbyPlugin
+asadmin register-service-provisioning-engine --type Database --defaultservice=true com.astra.enterprise.paas.javadbplugin.DerbyPlugin
 
 Please refer ../../README.txt for more generic guidelines.

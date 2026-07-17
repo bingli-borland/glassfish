@@ -29,7 +29,7 @@
             <!afterCreate
                 getClientId(component="$this{component}" clientId=>$attribute{bodyId})
                 getUIComponent(clientId="#{bodyId}"  component=>$attribute{component})
-                includeFirstIntegrationPoint(type="org.glassfish.admingui:versioninfo" root="#{component}");
+                includeFirstIntegrationPoint(type="com.astra.enterprise.admingui:versioninfo" root="#{component}");
             />
         </sun:body>
     </sun:html>

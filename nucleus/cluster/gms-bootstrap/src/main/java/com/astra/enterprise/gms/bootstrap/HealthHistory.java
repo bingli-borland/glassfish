@@ -51,7 +51,7 @@ public final class HealthHistory implements ConfigListener {
 
 
     @LogMessagesResourceBundle
-    private static final String LOG_MESSAGES_RB = "org.glassfish.cluster.gms.bootstrap.LogMessages";
+    private static final String LOG_MESSAGES_RB = "com.astra.enterprise.cluster.gms.bootstrap.LogMessages";
 
     static final Logger GMSBS_LOGGER = Logger.getLogger(GMSBS_LOGGER_NAME, LOG_MESSAGES_RB);
 

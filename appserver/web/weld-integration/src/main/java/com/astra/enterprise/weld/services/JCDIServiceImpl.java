@@ -157,7 +157,7 @@ public class JCDIServiceImpl implements JCDIService {
             context.lookup("java:comp/BeanManager");
         if (beanManager != null) {
             servletContext.setAttribute(
-                "org.glassfish.jsp.beanManagerELResolver",
+                "com.astra.enterprise.jsp.beanManagerELResolver",
                 beanManager.getELResolver());
         }
     }

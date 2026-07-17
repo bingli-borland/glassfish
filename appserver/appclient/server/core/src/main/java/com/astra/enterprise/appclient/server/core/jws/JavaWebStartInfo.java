@@ -104,7 +104,7 @@ public class JavaWebStartInfo implements ConfigListener {
     private TokenHelper tHelper;
 
     @LogMessagesResourceBundle
-    public static final String APPCLIENT_SERVER_LOGMESSAGE_RESOURCE = "org.glassfish.appclient.server.LogMessages";
+    public static final String APPCLIENT_SERVER_LOGMESSAGE_RESOURCE = "com.astra.enterprise.appclient.server.LogMessages";
     
     @LoggerInfo(subsystem="SERVER", description="Appclient Server-side Logger", publish=true)
     public static final String APPCLIENT_SERVER_MAIN_LOGGER = "javax.enterprise.system.container.appclient";

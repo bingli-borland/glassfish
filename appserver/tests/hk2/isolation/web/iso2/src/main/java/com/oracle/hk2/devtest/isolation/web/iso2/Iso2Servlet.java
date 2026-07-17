@@ -38,7 +38,7 @@ public class Iso2Servlet extends HttpServlet {
      */
     private static final long serialVersionUID = -9177540431267005946L;
     
-    private static final String HABITAT_ATTRIBUTE = "org.glassfish.servlet.habitat";
+    private static final String HABITAT_ATTRIBUTE = "com.astra.enterprise.servlet.habitat";
     private static final String JNDI_APP_LOOKUP = "java:app/hk2/ServiceLocator";
     
     private static final String SERVLET_CONTEXT_LOCATOR = "ServletContextLocator=";

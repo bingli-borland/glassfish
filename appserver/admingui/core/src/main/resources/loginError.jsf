@@ -45,7 +45,7 @@
                 <!afterCreate
                     getClientId(component="$this{component}" clientId=>$attribute{loginId})
                     getUIComponent(clientId="#{loginId}"  component=>$attribute{component})
-                    includeFirstIntegrationPoint(type="org.glassfish.admingui:loginform" root="#{component}");
+                    includeFirstIntegrationPoint(type="com.astra.enterprise.admingui:loginform" root="#{component}");
                 />
             </event>
 <f:verbatim>

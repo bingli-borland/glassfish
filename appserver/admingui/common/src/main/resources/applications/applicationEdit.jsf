@@ -48,7 +48,7 @@
             setAttribute(key="snifferMap" value="#{requestScope.result.data.extraProperties.childResources}");
             gf.getApplicationType(snifferMap="#{requestScope.result.data.extraProperties.childResources}", appType="#{pageSession.appType}");
         }
-        getAppEditIntegrationPoint(type="org.glassfish.admingui:editAppPage"  appEditPageMap="#{requestScope.editMap}")
+        getAppEditIntegrationPoint(type="com.astra.enterprise.admingui:editAppPage"  appEditPageMap="#{requestScope.editMap}")
         mapGet(Map="#{requestScope.editMap}"  Key="#{pageSession.appType}"  Value="#{requestScope.dPage}")
         if (! #{requestScope.dPage}){
             mapGet(Map="#{requestScope.editMap}"  Key="other"  Value="#{requestScope.dPage}")

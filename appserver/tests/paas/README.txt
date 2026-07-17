@@ -15,11 +15,11 @@ Remove $S1AS_HOME/modules/paas.javadbplugin.jar if a Database other than JavaDB 
 
 When multiple database plugins are present in the modules directory, to register a particular database plugin as the default service provisioning engine, use the register-service-provisioning-engine command. For example,
 
-asadmin register-service-provisioning-engine --type Database --defaultservice=true org.glassfish.paas.mysqldbplugin.MySQLDBPlugin
+asadmin register-service-provisioning-engine --type Database --defaultservice=true com.astra.enterprise.paas.mysqldbplugin.MySQLDBPlugin
 
 or
 
-asadmin register-service-provisioning-engine --type Database --defaultservice=true org.glassfish.paas.javadbplugin.DerbyPlugin
+asadmin register-service-provisioning-engine --type Database --defaultservice=true com.astra.enterprise.paas.javadbplugin.DerbyPlugin
 
 4. [Only for Oracle DB] Copy Oracle jdbc driver (ojdbc14.jar) into $S1AS_HOME/domains/domain1/lib. Ref: http://download.oracle.com/otn/utilities_drivers/jdbc/10205/ojdbc14.jar
 

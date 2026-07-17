@@ -67,7 +67,7 @@ public class DomainXmlTransformer {
     private static final String DYNAMIC_RELOAD_ENABLED = "dynamic-reload-enabled";
     private static final String JAVA_CONFIG = "java-config";
     private static final String JVM_OPTIONS = "jvm-options";
-    private static final String INITIALIZE_ON_DEMAND = "-Dorg.glassfish.jms.InitializeOnDemand=true";
+    private static final String INITIALIZE_ON_DEMAND = "-Dcom.astra.enterprise.jms.InitializeOnDemand=true";
     private static final String ENABLED = "enabled";
     private static final String FALSE = "false";
     private static final String TRUE = "true";

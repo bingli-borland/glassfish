@@ -42,7 +42,7 @@
         <user>admin</user>
         <password>admin</password>
         <property>
-            <name>org.glassfish.connector-connection-pool.transaction-support</name>
+            <name>com.astra.enterprise.connector-connection-pool.transaction-support</name>
             <value>LocalTransaction</value>
         </property>
         <min-pool-size>0</min-pool-size>
@@ -56,7 +56,7 @@
         <user>admin</user>
         <password>admin</password>
         <property>
-            <name>org.glassfish.connector-connection-pool.transaction-support</name>
+            <name>com.astra.enterprise.connector-connection-pool.transaction-support</name>
             <value>XATransaction</value>
         </property>
         <min-pool-size>0</min-pool-size>
@@ -70,7 +70,7 @@
         <user>admin</user>
         <password>admin</password>
         <property>
-            <name>org.glassfish.connector-connection-pool.transaction-support</name>
+            <name>com.astra.enterprise.connector-connection-pool.transaction-support</name>
             <value>XATransaction</value>
         </property>
         <min-pool-size>0</min-pool-size>
@@ -84,7 +84,7 @@
         <user>admin</user>
         <password>admin</password>
         <property>
-            <name>org.glassfish.connector-connection-pool.transaction-support</name>
+            <name>com.astra.enterprise.connector-connection-pool.transaction-support</name>
             <value>XATransaction</value>
         </property>
         <min-pool-size>0</min-pool-size>
@@ -98,7 +98,7 @@
         <user>admin</user>
         <password>admin</password>
         <property>
-            <name>org.glassfish.connector-connection-pool.transaction-support</name>
+            <name>com.astra.enterprise.connector-connection-pool.transaction-support</name>
             <value>XATransaction</value>
         </property>
         <min-pool-size>0</min-pool-size>

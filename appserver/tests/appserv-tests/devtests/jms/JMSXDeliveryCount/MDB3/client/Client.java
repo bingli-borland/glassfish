@@ -11,11 +11,11 @@
  */
 
 
-package org.glassfish.test.jms.jmsxdeliverycount.client;
+package com.astra.enterprise.test.jms.jmsxdeliverycount.client;
 
 import javax.naming.*;
 import javax.jms.*;
-import org.glassfish.test.jms.jmsxdeliverycount.ejb.*;
+import com.astra.enterprise.test.jms.jmsxdeliverycount.ejb.*;
 import com.sun.ejte.ccl.reporter.SimpleReporterAdapter;
 
 public class Client {

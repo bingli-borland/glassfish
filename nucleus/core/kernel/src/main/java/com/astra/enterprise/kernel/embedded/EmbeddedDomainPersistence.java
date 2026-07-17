@@ -49,7 +49,7 @@ public class EmbeddedDomainPersistence extends DomainXmlPersistence {
     @Override
     protected File getDestination() throws IOException {
         String configFileReadOnly = startupContext.getArguments().getProperty(
-                "org.glassfish.embeddable.configFileReadOnly");
+                "com.astra.enterprise.embeddable.configFileReadOnly");
         if (configFileReadOnly != null &&
                 !Boolean.valueOf(configFileReadOnly).booleanValue()) {
             try {

@@ -18,4 +18,4 @@ Bundle-Activator: com.astra.enterprise.uberjar.builder.instanceroot.InstanceRoot
 
 -exportcontents: !*
 
-Bundle-SymbolicName: org.glassfish.uberjar.instanceroot-builder
+Bundle-SymbolicName: com.astra.enterprise.uberjar.instanceroot-builder

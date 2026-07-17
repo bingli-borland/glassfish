@@ -11,7 +11,7 @@
  */
 
 
-package com.astra.enterprise.soteria.test;
+package org.glassfish.soteria.test;
 
 import javax.enterprise.context.ApplicationScoped;
 import javax.inject.Inject;

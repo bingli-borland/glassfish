@@ -11,12 +11,12 @@
  */
 
 
-package com.astra.enterprise.soteria.test;
+package org.glassfish.soteria.test;
 
-import static com.astra.enterprise.soteria.test.Assert.*;
-import static com.astra.enterprise.soteria.test.ShrinkWrap.mavenWar;
+import static org.glassfish.soteria.test.Assert.*;
+import static org.glassfish.soteria.test.ShrinkWrap.mavenWar;
 import static org.junit.Assert.assertTrue;
-import com.astra.enterprise.soteria.test.ArquillianBase;
+import org.glassfish.soteria.test.ArquillianBase;
 import org.jboss.arquillian.container.test.api.Deployment;
 import org.jboss.arquillian.junit.Arquillian;
 import org.jboss.shrinkwrap.api.Archive;

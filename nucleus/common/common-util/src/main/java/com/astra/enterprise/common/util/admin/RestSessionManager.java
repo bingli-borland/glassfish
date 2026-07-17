@@ -105,7 +105,7 @@ public class RestSessionManager {
         private String clientAddress;
         private long lastAccessedTime = System.currentTimeMillis();
         private final long inactiveSessionLifeTime;
-        private final static String DISABLE_REMOTE_ADDRESS_VALIDATION_PROPERTY_NAME = "org.glassfish.admin.rest.disable.remote.address.validation";
+        private final static String DISABLE_REMOTE_ADDRESS_VALIDATION_PROPERTY_NAME = "com.astra.enterprise.admin.rest.disable.remote.address.validation";
         private final boolean disableRemoteAddressValidation = Boolean.getBoolean(DISABLE_REMOTE_ADDRESS_VALIDATION_PROPERTY_NAME);
         private final Subject subject;
 

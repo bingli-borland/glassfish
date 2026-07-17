@@ -49,7 +49,7 @@
                     <event>
                         <!afterCreate
                             getUIComponent(clientId="#{sheetId}"  component=>$attribute{component})
-                            includeIntegrations(type="org.glassfish.admingui:resources" root="#{component}");
+                            includeIntegrations(type="com.astra.enterprise.admingui:resources" root="#{component}");
                         />
                     </event>
                 </sun:propertySheet>

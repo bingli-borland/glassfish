@@ -24,7 +24,7 @@ import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.admin.ParameterMap;
 import com.astra.enterprise.internal.api.Globals;
 import org.glassfish.hk2.api.ServiceLocator;
-import org.glassfish.paas.orchestrator.PaaSDeploymentException;
+import com.astra.enterprise.paas.orchestrator.PaaSDeploymentException;
 import org.junit.Test;
 
 import java.io.BufferedReader;

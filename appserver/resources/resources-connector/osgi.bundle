@@ -15,11 +15,11 @@
 #
 
 -exportcontents: \
-                 org.glassfish.resources.admin; \
+                 com.astra.enterprise.resources.admin; \
                  com.astra.enterprise.resources.admin.cli; \
                  com.astra.enterprise.resources.api; \
                  com.astra.enterprise.resources.config; \
-                 org.glassfish.resources.custom; \
+                 com.astra.enterprise.resources.custom; \
                  com.astra.enterprise.resources.custom.factory; \
                  com.astra.enterprise.resources.listener; \
                  com.astra.enterprise.resources.naming; \

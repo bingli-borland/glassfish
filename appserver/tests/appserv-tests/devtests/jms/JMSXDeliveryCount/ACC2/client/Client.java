@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.jms.jmsxdeliverycount.client;
+package com.astra.enterprise.test.jms.jmsxdeliverycount.client;
 
 import javax.naming.*;
 import javax.jms.*;

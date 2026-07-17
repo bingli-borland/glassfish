@@ -62,7 +62,7 @@
             <!afterCreate
                 getClientId(component="$this{component}" clientId=>$attribute{loginId})
                 getUIComponent(clientId="#{loginId}"  component=>$attribute{component})
-                includeFirstIntegrationPoint(type="org.glassfish.admingui:shutdownform" root="#{component}");
+                includeFirstIntegrationPoint(type="com.astra.enterprise.admingui:shutdownform" root="#{component}");
             />
         </event>
 <f:verbatim>

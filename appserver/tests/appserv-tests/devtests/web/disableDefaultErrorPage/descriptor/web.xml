@@ -23,7 +23,7 @@
     <servlet-name>TestServlet</servlet-name>
     <servlet-class>TestServlet</servlet-class>
     <init-param>
-      <param-name>org.glassfish.web.isDefaultErrorPageEnabled</param-name>
+      <param-name>com.astra.enterprise.web.isDefaultErrorPageEnabled</param-name>
       <param-value>false</param-value>
     </init-param>
   </servlet>

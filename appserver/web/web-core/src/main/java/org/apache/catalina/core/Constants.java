@@ -27,5 +27,5 @@ public class Constants {
 
     public static final String DEFAULT_SERVLET_NAME = "default";
 
-    public static final String IS_DEFAULT_ERROR_PAGE_ENABLED_INIT_PARAM = "org.glassfish.web.isDefaultErrorPageEnabled";
+    public static final String IS_DEFAULT_ERROR_PAGE_ENABLED_INIT_PARAM = "com.astra.enterprise.web.isDefaultErrorPageEnabled";
 }

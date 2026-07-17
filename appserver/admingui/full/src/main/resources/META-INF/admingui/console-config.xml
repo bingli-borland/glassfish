@@ -20,7 +20,7 @@
 <console-config id="full">
     <integration-point
         id="full_jmailNodes"
-        type="org.glassfish.admingui:navNode"
+        type="com.astra.enterprise.admingui:navNode"
         priority="600"
         parentId="resources"
         content="jmailTreeNode.jsf"
@@ -28,7 +28,7 @@
 
     <integration-point
         id="full_jndiNodes"
-        type="org.glassfish.admingui:navNode"
+        type="com.astra.enterprise.admingui:navNode"
         priority="500"
         parentId="resources"
         content="jndiTreeNode.jsf"
@@ -37,7 +37,7 @@
     <integration-point
                 id="fullResourceLink"
                 parentId="propSheetSection"
-                type="org.glassfish.admingui:resources"
+                type="com.astra.enterprise.admingui:resources"
                 priority="400"
                 content="fullResourceLink.jsf"
     />
@@ -45,14 +45,14 @@
     <!-- add the property sheet for deployment page, specific for ear app -->
     <integration-point
         id="full_deploy_ear"
-        type="org.glassfish.admingui:uploadPropertySheet"
+        type="com.astra.enterprise.admingui:uploadPropertySheet"
         priority="100"
         parentId="form"
         content="apps/deploymentEar.jsf"
     />
     <integration-point
         id="full_deploy_type-ear"
-        type="org.glassfish.admingui:appTypeDropdown"
+        type="com.astra.enterprise.admingui:appTypeDropdown"
         priority="200"
         parentId="form"
         content="ear|com.astra.enterprise.admingui.core.Strings|deploy.type.ear"
@@ -60,21 +60,21 @@
     />
     <integration-point
         id="full_edit_ear"
-        type="org.glassfish.admingui:editAppPage"
+        type="com.astra.enterprise.admingui:editAppPage"
         content="ear:full/apps/editEar.jsf"
     />
 
     <!-- add the property sheet for deployment page, specific for app client app -->
     <integration-point
         id="full_deploy_appClient"
-        type="org.glassfish.admingui:uploadPropertySheet"
+        type="com.astra.enterprise.admingui:uploadPropertySheet"
         priority="100"
         parentId="form"
         content="apps/deploymentAppClient.jsf"
     />
     <integration-point
         id="full_deploy_type_appClient"
-        type="org.glassfish.admingui:appTypeDropdown"
+        type="com.astra.enterprise.admingui:appTypeDropdown"
         priority="300"
         parentId="form"
         content="appClient|com.astra.enterprise.admingui.core.Strings|deploy.type.appClient"
@@ -82,65 +82,65 @@
     />
      <integration-point
         id="full_edit_appClient"
-        type="org.glassfish.admingui:editAppPage"
+        type="com.astra.enterprise.admingui:editAppPage"
         content="appclient:full/apps/editAppClient.jsf"
     />
 
     <!-- add the property sheet for deployment page, specific for EJB Jar -->
     <integration-point
         id="full_deploy_ejbJar"
-        type="org.glassfish.admingui:uploadPropertySheet"
+        type="com.astra.enterprise.admingui:uploadPropertySheet"
         priority="100"
         parentId="form"
         content="apps/deploymentEjb.jsf"
     />
     <integration-point
         id="full_deploy_type_ejbJar"
-        type="org.glassfish.admingui:appTypeDropdown"
+        type="com.astra.enterprise.admingui:appTypeDropdown"
         priority="400"
         parentId="form"
         content="jar|com.astra.enterprise.admingui.core.Strings|deploy.type.ejb"
     />
      <integration-point
         id="full_edit_ejb"
-        type="org.glassfish.admingui:editAppPage"
+        type="com.astra.enterprise.admingui:editAppPage"
         content="ejb:full/apps/editEjb.jsf"
     />
     <!-- add dropdown option for the resource dropdown of cluster/standalone instance resource table. -->
     <integration-point
             id="jmailResourceDropDown"
-            type="org.glassfish.admingui:resourceTypeDropdown"
+            type="com.astra.enterprise.admingui:resourceTypeDropdown"
             priority="500"
             content="full/mailResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.javaMailSessions"
     />
     <integration-point
             id="customResourceDropDown"
-            type="org.glassfish.admingui:resourceTypeDropdown"
+            type="com.astra.enterprise.admingui:resourceTypeDropdown"
             priority="300"
             content="full/customResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.customResources"
     />
     <integration-point
             id="externalResourceDropDown"
-            type="org.glassfish.admingui:resourceTypeDropdown"
+            type="com.astra.enterprise.admingui:resourceTypeDropdown"
             priority="400"
             content="full/externalResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.externalResources"
     />
 
     <integration-point
             id="jmailFilter"
-            type="org.glassfish.admingui:resFilterDropdown"
+            type="com.astra.enterprise.admingui:resFilterDropdown"
             priority="500"
             content="mail-resource|com.astra.enterprise.admingui.core.Strings|tree.javaMailSessions"
     />
     <integration-point
             id="customFilter"
-            type="org.glassfish.admingui:resFilterDropdown"
+            type="com.astra.enterprise.admingui:resFilterDropdown"
             priority="300"
             content="custom-resource|com.astra.enterprise.admingui.core.Strings|tree.customResources"
     />
     <integration-point
             id="externalFilter"
-            type="org.glassfish.admingui:resFilterDropdown"
+            type="com.astra.enterprise.admingui:resFilterDropdown"
             priority="400"
             content="external-jndi-resource|com.astra.enterprise.admingui.core.Strings|tree.externalResources"
     />
@@ -148,14 +148,14 @@
 
     <integration-point
             id="serverBatch"
-            type="org.glassfish.admingui:serverInstTab"
+            type="com.astra.enterprise.admingui:serverInstTab"
             priority="30"
             parentId="serverInstTabs"
             content="batch/batchTabs.jsf"
             />
     <integration-point
             id="clusterBatch"
-            type="org.glassfish.admingui:clusterTab"
+            type="com.astra.enterprise.admingui:clusterTab"
             priority="200"
             parentId="clusterTabs"
             content="batch/batchTabsCluster.jsf"
@@ -163,7 +163,7 @@
 
     <integration-point
             id="standaloneBatch"
-            type="org.glassfish.admingui:standaloneInstTab"
+            type="com.astra.enterprise.admingui:standaloneInstTab"
             priority="40"
             parentId="standaloneInstanceTabs"
             content="batch/batchTabsStandalone.jsf"

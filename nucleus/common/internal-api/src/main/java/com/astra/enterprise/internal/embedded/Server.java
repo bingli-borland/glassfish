@@ -180,7 +180,7 @@ public class Server {
 
     private void setGlassFishProperties(GlassFishProperties props, EmbeddedFileSystem fs) {
         props.setProperty("-type", "EMBEDDED");
-        props.setProperty("org.glassfish.persistence.embedded.weaving.enabled", "false");
+        props.setProperty("com.astra.enterprise.persistence.embedded.weaving.enabled", "false");
         if (fs != null) {
             String instanceRoot = fs.instanceRoot != null ? fs.instanceRoot.getAbsolutePath() : null;
             if (instanceRoot != null) {
@@ -190,7 +190,7 @@ public class Server {
                 props.setConfigFileURI(fs.configFile.toURI().toString());
             }
             if (fs.autoDelete) {
-                props.setProperty("org.glassfish.embeddable.autoDelete", "true");
+                props.setProperty("com.astra.enterprise.embeddable.autoDelete", "true");
             }
         }
         // TODO :: Support modification of jmxPort

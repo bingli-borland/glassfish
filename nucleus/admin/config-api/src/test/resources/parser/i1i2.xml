@@ -152,7 +152,7 @@
         <jvm-options>-Dfelix.fileinstall.poll=5000</jvm-options>
         <jvm-options>-Dfelix.fileinstall.log.level=3</jvm-options>
         <jvm-options>-Dfelix.fileinstall.bundles.new.start=true</jvm-options>
-        <jvm-options>-Dorg.glassfish.web.rfc2109_cookie_names_enforced=false</jvm-options>
+        <jvm-options>-Dcom.astra.enterprise.web.rfc2109_cookie_names_enforced=false</jvm-options>
         <jvm-options>-XX:NewRatio=2</jvm-options>
       </java-config>
       <network-config>

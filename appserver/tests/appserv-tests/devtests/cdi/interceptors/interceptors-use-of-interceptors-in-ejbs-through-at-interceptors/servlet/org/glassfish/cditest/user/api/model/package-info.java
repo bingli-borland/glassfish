@@ -14,4 +14,4 @@
 /**
  * The user service transfer object model interfaces
  */
-package org.glassfish.cditest.user.api.model;
+package com.astra.enterprise.cditest.user.api.model;

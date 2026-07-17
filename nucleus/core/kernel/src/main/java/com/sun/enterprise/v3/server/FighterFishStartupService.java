@@ -38,7 +38,7 @@ import org.jvnet.hk2.annotations.Service;
 @Service
 @RunLevel(value=StartupRunLevel.VAL, mode=RunLevel.RUNLEVEL_MODE_NON_VALIDATING)
 public class FighterFishStartupService {
-    private final static String FIGHTERFISH_START_SERVICE = "org.glassfish.osgijpa.extension.JPAStartupService";
+    private final static String FIGHTERFISH_START_SERVICE = "com.astra.enterprise.osgijpa.extension.JPAStartupService";
     
     @Inject
     private ServiceLocator locator;

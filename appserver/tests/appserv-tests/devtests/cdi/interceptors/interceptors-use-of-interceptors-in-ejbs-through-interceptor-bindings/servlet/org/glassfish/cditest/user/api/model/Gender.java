@@ -16,7 +16,7 @@
  * and open the template in the editor.
  */
 
-package org.glassfish.cditest.user.api.model;
+package com.astra.enterprise.cditest.user.api.model;
 
 /**
  * <p>All available genders</p>

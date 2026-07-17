@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.authpropagation;
+package com.astra.enterprise.test.authpropagation;
 
 import javax.annotation.*;
 import javax.annotation.sql.DataSourceDefinition;

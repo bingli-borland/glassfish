@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.tests.ejbwar;
+package com.astra.enterprise.tests.ejbwar;
 
 import org.junit.Assert;
 import org.junit.BeforeClass;

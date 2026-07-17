@@ -102,7 +102,7 @@ SLF4J:
 MemberId: eein
 Method init defined on class
 Dgosh.args=--nointeractive
-Dorg.glassfish.additionalOSGiBundlesToStart
+Dcom.astra.enterprise.additionalOSGiBundlesToStart
 Multiple JSF Applications found on same
 Method destroy defined on
 Initiating Jersey application

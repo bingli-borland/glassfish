@@ -52,7 +52,7 @@ public class JMSConnectionFactoryDefinitionDeployer implements ResourceDeployer 
     private Provider<ResourceManagerFactory> resourceManagerFactoryProvider;
 
     private static Logger _logger = LogDomains.getLogger(JMSConnectionFactoryDefinitionDeployer.class, LogDomains.RSR_LOGGER);
-    final static String PROPERTY_PREFIX = "org.glassfish.connector-connection-pool.";
+    final static String PROPERTY_PREFIX = "com.astra.enterprise.connector-connection-pool.";
 
     public void deployResource(Object resource, String applicationName, String moduleName) throws Exception {
         //TODO ASR

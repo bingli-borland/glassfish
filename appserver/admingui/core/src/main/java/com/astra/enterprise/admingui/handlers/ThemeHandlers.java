@@ -71,7 +71,7 @@ public class ThemeHandlers {
     })
     public static void getThemeFromIntegrationPoints(HandlerContext handlerCtx) {
         FacesContext ctx = handlerCtx.getFacesContext();
-        String type = "org.glassfish.admingui:customtheme";
+        String type = "com.astra.enterprise.admingui:customtheme";
         List<IntegrationPoint> ipList = PluginHandlers.getIntegrationPoints(ctx, type);
         if (ipList != null) {
             //if more than one integration point is provided then we

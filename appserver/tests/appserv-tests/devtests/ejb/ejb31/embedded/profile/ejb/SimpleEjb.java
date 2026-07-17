@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.tests.ejb.profile;
+package com.astra.enterprise.tests.ejb.profile;
 
 import javax.ejb.Stateless;
 

@@ -78,7 +78,7 @@ public final class AMXConfigConstants
     is created.
      */
     public static final String CONFIG_CREATED_NOTIFICATION_TYPE =
-            "org.glassfish.admin.amx.intf.ConfigCreated";
+            "com.astra.enterprise.admin.amx.intf.ConfigCreated";
 
     /**
     The type of the Notification emitted when a config element

@@ -62,7 +62,7 @@ public class TextClassWriter implements ClassWriter {
     }
 
     private void writePackageHeader() throws IOException {
-        writer.write("package org.glassfish.admin.rest.resources.generated;\n");
+        writer.write("package com.astra.enterprise.admin.rest.resources.generated;\n");
     }
 
     private void writeCopyRightHeader() throws IOException {

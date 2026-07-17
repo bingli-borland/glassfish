@@ -35,8 +35,8 @@ import org.objectweb.asm.Type;
  */
 public class ASMClassWriter implements ClassWriter, Opcodes {
     private final static String INJECTOR_FIELD = "serviceLocator";
-    private final static String FORNAME_INJECTOR_TYPE = "Lorg/glassfish/hk2/api/ServiceLocator;";
-    private final static String INTERFACE_INJECTOR_TYPE = "org/glassfish/hk2/api/ServiceLocator";
+    private final static String FORNAME_INJECTOR_TYPE = "Lcom/astra/enterprise/hk2/api/ServiceLocator;";
+    private final static String INTERFACE_INJECTOR_TYPE = "com/astra/enterprise/hk2/api/ServiceLocator";
     private final static String CREATE_AND_INITIALIZE = "createAndInitialize";
     private final static String CREATE_AND_INITIALIZE_SIG = "(Ljava/lang/Class;)Ljava/lang/Object;";
 
@@ -418,7 +418,7 @@ public class ASMClassWriter implements ClassWriter, Opcodes {
 
     public String defineClass(Class similarClass, byte[] classBytes) throws Exception {
 
-        String generatedClassName = "org.glassfish.admin.rest.resources.generatedASM.";
+        String generatedClassName = "com.astra.enterprise.admin.rest.resources.generatedASM.";
         generatedClassName =  generatedClassName + className;
 
         byte[] byteContent = getByteClass();

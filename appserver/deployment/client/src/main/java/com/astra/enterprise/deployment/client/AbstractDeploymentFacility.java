@@ -72,7 +72,7 @@ public abstract class AbstractDeploymentFacility implements DeploymentFacility, 
         new HashMap<String, String>();
 
     @LogMessagesResourceBundle
-    private static final String SHARED_LOGMESSAGE_RESOURCE = "org.glassfish.deployment.LogMessages";
+    private static final String SHARED_LOGMESSAGE_RESOURCE = "com.astra.enterprise.deployment.LogMessages";
 
     // Reserve this range [AS-DEPLOYMENT-04001, AS-DEPLOYMENT-06000]
     // for message ids used in this deployment dol module

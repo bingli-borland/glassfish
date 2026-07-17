@@ -57,7 +57,7 @@ public class GlassFishInjectionProvider extends DiscoverableInjectionProvider im
 
     private static final Logger LOGGER = FacesLogger.APPLICATION.getLogger();
     private static final String HABITAT_ATTRIBUTE =
-            "org.glassfish.servlet.habitat";
+            "com.astra.enterprise.servlet.habitat";
     private ComponentEnvManager compEnvManager;
     private InjectionManager injectionManager;
     private InvocationManager invokeMgr;

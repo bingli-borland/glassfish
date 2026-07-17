@@ -50,7 +50,7 @@ import com.astra.enterprise.api.admin.ServerEnvironment;
 @Service
 @RunLevel(value=PostStartupRunLevel.VAL, mode=RunLevel.RUNLEVEL_MODE_NON_VALIDATING)
 public class JmsProviderLifecycle implements PostConstruct{
-    private static final String JMS_INITIALIZE_ON_DEMAND = "org.glassfish.jms.InitializeOnDemand";
+    private static final String JMS_INITIALIZE_ON_DEMAND = "com.astra.enterprise.jms.InitializeOnDemand";
     //Lifecycle properties
     public static final String EMBEDDED="EMBEDDED";
     public static final String LOCAL="LOCAL";

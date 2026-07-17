@@ -106,7 +106,7 @@
     <event>
         <!afterCreate
             getUIComponent(clientId="#{sheetId}"  component=>$attribute{component})
-            includeIntegrations(type="org.glassfish.admingui:ejbTimerButtons" root="#{component}");
+            includeIntegrations(type="com.astra.enterprise.admingui:ejbTimerButtons" root="#{component}");
         />
     </event>
 

@@ -67,7 +67,7 @@ public class PersistenceUnitLoader {
     /** Name of property used to specify validator factory */
     private static final String VALIDATOR_FACTORY = "javax.persistence.validation.factory";
 
-    private static final String DISABLE_UPGRADE_FROM_TOPLINK_ESSENTIALS = "org.glassfish.persistence.jpa.disable.upgrade.from.toplink.essentials";
+    private static final String DISABLE_UPGRADE_FROM_TOPLINK_ESSENTIALS = "com.astra.enterprise.persistence.jpa.disable.upgrade.from.toplink.essentials";
 
     public PersistenceUnitLoader(PersistenceUnitDescriptor puToInstatntiate, ProviderContainerContractInfo providerContainerContractInfo) {
        this.providerContainerContractInfo = providerContainerContractInfo;

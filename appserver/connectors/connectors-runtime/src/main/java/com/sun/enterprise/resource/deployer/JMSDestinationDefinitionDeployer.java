@@ -47,7 +47,7 @@ public class JMSDestinationDefinitionDeployer implements ResourceDeployer {
     private Provider<com.astra.enterprise.resourcebase.resources.util.ResourceManagerFactory> resourceManagerFactoryProvider;
 
     private static Logger _logger = LogDomains.getLogger(JMSDestinationDefinitionDeployer.class, LogDomains.RSR_LOGGER);
-    final static String PROPERTY_PREFIX = "org.glassfish.jms-destination.";
+    final static String PROPERTY_PREFIX = "com.astra.enterprise.jms-destination.";
 
     public void deployResource(Object resource, String applicationName, String moduleName) throws Exception {
         //TODO ASR

@@ -250,13 +250,13 @@ public class ProviderImplGenerator {
  *
  * Example of generated file
  *
- * package org.glassfish.kernel.admin.monitor.ThreadPoolProbeProvider_core_Flashlight_threadpool_Probe_org.glassfish.kernel.admin.monitor;
+ * package com.astra.enterprise.kernel.admin.monitor.ThreadPoolProbeProvider_core_Flashlight_threadpool_Probe_com.astra.enterprise.kernel.admin.monitor;
 
 import com.astra.enterprise.flashlight.provider.FlashlightProbe;
 import com.astra.enterprise.flashlight.provider.ProbeRegistry;
 
 public final class ThreadPoolProbeProvider
-implements org.glassfish.kernel.admin.monitor.ThreadPoolProbeProvider
+implements com.astra.enterprise.kernel.admin.monitor.ThreadPoolProbeProvider
 {
 public FlashlightProbe _flashlight_threadReturnedToPoolEvent;
 public FlashlightProbe _flashlight_threadDispatchedFromPoolEvent;

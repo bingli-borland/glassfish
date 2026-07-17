@@ -41,7 +41,7 @@ public class EmbeddedDomainXml extends GFDomainXml {
 
     static URL getDomainXml(StartupContext startupContext) throws IOException {
         String configFileURI = startupContext.getArguments().getProperty(
-                "org.glassfish.embeddable.configFileURI");
+                "com.astra.enterprise.embeddable.configFileURI");
         if (configFileURI != null) { // user specified domain.xml
             return URI.create(configFileURI).toURL();
         }

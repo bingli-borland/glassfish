@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.jms.jmsxdeliverycount.ejb;
+package com.astra.enterprise.test.jms.jmsxdeliverycount.ejb;
 
 import java.util.logging.Logger;
 import javax.annotation.Resource;

@@ -61,7 +61,7 @@ public class WebContainerConfig {
 
     /**
      * Gets the default web xml
-     * (default: <i>org/glassfish/web/embed/default-web.xml</i>).
+     * (default: <i>com/astra/enterprise/web/embed/default-web.xml</i>).
      */
     public URL getDefaultWebXml() {
         if (defaultWebXml == null) {

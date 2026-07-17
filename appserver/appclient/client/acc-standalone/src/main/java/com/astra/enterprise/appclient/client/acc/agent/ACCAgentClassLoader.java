@@ -109,7 +109,7 @@ public class ACCAgentClassLoader extends URLClassLoader {
 
     private boolean isStillActive() {
         if (isActive) {
-            final String propValue = System.getProperty("org.glassfish.appclient.acc.agentLoaderDone");
+            final String propValue = System.getProperty("com.astra.enterprise.appclient.acc.agentLoaderDone");
             isActive = (propValue != null);
         }
         return isActive;

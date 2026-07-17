@@ -468,7 +468,7 @@
                             <specVersion>${jakarta.security.enterprise-api.version}</specVersion>
                             <specImplVersion>${jakarta.security.enterprise.version}</specImplVersion>
                             <apiPackage>javax.security.enterprise</apiPackage>
-                            <implNamespace>com.astra.enterprise.soteria</implNamespace>
+                            <implNamespace>org.glassfish.soteria</implNamespace>
                         </spec>
                     </specs>
                 </configuration>

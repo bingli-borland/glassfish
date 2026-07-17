@@ -50,7 +50,7 @@ public class StaticGlassFishRuntime extends GlassFishRuntime {
     private Main main;
     private HashMap gfMap = new HashMap<String, GlassFish>();
     private static Logger logger = Util.getLogger();
-    private static final String autoDelete = "org.glassfish.embeddable.autoDelete";
+    private static final String autoDelete = "com.astra.enterprise.embeddable.autoDelete";
 
     public StaticGlassFishRuntime(Main main) {
         this.main = main;
@@ -154,7 +154,7 @@ public class StaticGlassFishRuntime extends GlassFishRuntime {
         System.setProperty(Constants.INSTANCE_ROOT_PROP_NAME, instanceRoot.getAbsolutePath());
         System.setProperty(Constants.INSTANCE_ROOT_URI_PROP_NAME, instanceRoot.toURI().toString());
 
-        String installRootValue = System.getProperty("org.glassfish.embeddable.installRoot");
+        String installRootValue = System.getProperty("com.astra.enterprise.embeddable.installRoot");
         if (installRootValue == null) {
             installRootValue = instanceRoot.getAbsolutePath();
             JarUtil.extractRars(installRootValue);

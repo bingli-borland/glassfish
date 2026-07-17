@@ -20,7 +20,7 @@
     		 #com.astra.enterprise.jdbc.config; \
     		 #com.astra.enterprise.jdbc.config.validators; \
                  com.astra.enterprise.jdbc.util;\
-                 org.glassfish.jdbc; version=${project.osgi.version}
+                 com.astra.enterprise.jdbc; version=${project.osgi.version}
 
 # This module uses classes from this pkg using reflection, so
 # we need to add it to the import list explicitly, as bnd can't

@@ -32,7 +32,7 @@ import java.util.Set;
 public final class CustomMBeanConfigTest
         extends AMXTestBase {
     // built-into server already; use the name; we can't rely on the server jars
-    private static final String IMPL_CLASSNAME = "org.glassfish.admin.amx.mbean.TestDummy";
+    private static final String IMPL_CLASSNAME = "com.astra.enterprise.admin.amx.mbean.TestDummy";
 
     private static final String TEST_NAME_BASE = "custom";
     private static final String TEST_TYPE = "CustomMBeanConfigTest";

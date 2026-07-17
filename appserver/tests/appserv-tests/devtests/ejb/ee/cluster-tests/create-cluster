@@ -30,7 +30,7 @@ GF_CLUSTER_NAME=`uname -n`-cluster
 $GF_HOME/bin/asadmin create-cluster --multicastport 2231 --multicastaddress 228.9.1.3 ${GF_CLUSTER_NAME}
 
 # how to turn on ShoalLogger to FINE logging using CLI.  The names below are subject to change in future but what will work now.
-#$GF_HOME/bin/asadmin set-log-level ShoalLogger=FINE:javax.org.glassfish.gms.org.glassfish.gms=FINE:
+#$GF_HOME/bin/asadmin set-log-level ShoalLogger=FINE:javax.com.astra.enterprise.gms.com.astra.enterprise.gms=FINE:
 
 # need to set unique GMS_LISTENER_PORT when running multiple instances on same machine.
 # no need to set GMS_LISTENER_PORT when running one instance on each machine (includes DAS running on its own machine)

@@ -35,7 +35,7 @@ import java.net.URL;
 import java.net.URLConnection;
 import java.util.ArrayList;
 import java.util.regex.*;
-import org.glassfish.tests.paas.basetest.BaseTest;
+import com.astra.enterprise.tests.paas.basetest.BaseTest;
 
 /**
  * @author Shyamant Hegde

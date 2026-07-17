@@ -129,7 +129,7 @@ final class WebModuleListener
 
         ServletContext servletContext = webModule.getServletContext();
         servletContext.setAttribute(
-            "org.glassfish.jsp.isStandaloneWebapp",
+            "com.astra.enterprise.jsp.isStandaloneWebapp",
             Boolean.valueOf(webModule.isStandalone()));
 
         // Find tld URI and set it to ServletContext attribute
@@ -261,7 +261,7 @@ final class WebModuleListener
 
         // Configure JSP monitoring
         servletContext.setAttribute(
-            "org.glassfish.jsp.monitor.probeEmitter",
+            "com.astra.enterprise.jsp.monitor.probeEmitter",
             new JspProbeEmitterImpl(webModule));
 
         // Pass BeanManager's ELResolver as ServletContext attribute

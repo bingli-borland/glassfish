@@ -15,7 +15,7 @@ package com.astra.enterprise.flashlight.impl.client;
 
 /*
  * BOOBY TRAP SITTING RIGHT HERE!!! There is a ProbeListener in
- * org.glassfish.flashlight.client -- don't use that one or everything will
+ * com.astra.enterprise.flashlight.client -- don't use that one or everything will
  * fail! Do not use this import --> import com.astra.enterprise.flashlight.client.* -->
  * import individually instead!!
  */

@@ -54,7 +54,7 @@ public final class ObjectNameBuilder {
 
     private static void debug(final Object o) {
         System.out.println("" + o);
-        //AMXDebug.getInstance().getOutput( "org.glassfish.admin.amx.support.ObjectNameBuilder" ).println( o );
+        //AMXDebug.getInstance().getOutput( "com.astra.enterprise.admin.amx.support.ObjectNameBuilder" ).println( o );
     }
 
     public String getJMXDomain() {

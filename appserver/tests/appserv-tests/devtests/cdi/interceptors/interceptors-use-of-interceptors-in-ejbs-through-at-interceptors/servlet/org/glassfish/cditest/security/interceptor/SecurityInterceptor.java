@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.cditest.security.interceptor;
+package com.astra.enterprise.cditest.security.interceptor;
 
 import java.lang.reflect.Method;
 import java.security.Principal;
@@ -25,7 +25,7 @@ import javax.interceptor.Interceptor;
 import javax.interceptor.InvocationContext;
 
 import java.io.Serializable;
-import org.glassfish.cditest.security.api.Secure;
+import com.astra.enterprise.cditest.security.api.Secure;
 
 /**
  * Realizes security for EJBs.

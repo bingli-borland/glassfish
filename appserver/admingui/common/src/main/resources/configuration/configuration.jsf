@@ -47,7 +47,7 @@
         <event>
             <!afterCreate
                 getUIComponent(clientId="#{sheetId}"  component=>$attribute{component})
-                includeIntegrations(type="org.glassfish.admingui:configuration" root="#{component}");
+                includeIntegrations(type="com.astra.enterprise.admingui:configuration" root="#{component}");
             />
         </event>
         <sun:hidden id="helpKey" value="$resource{help_common.configuration}" />

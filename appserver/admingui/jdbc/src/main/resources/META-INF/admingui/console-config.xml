@@ -20,14 +20,14 @@
 <console-config id="jdbc">
         <integration-point 
                 id="jdbcNodes" 
-                type="org.glassfish.admingui:navNode" 
+                type="com.astra.enterprise.admingui:navNode" 
                 priority="300"
                 parentId="resources" 
                 content="jdbcTreeNode.jsf" 
         />
         <integration-point 
                 id="jdbcCommonTask" 
-                type="org.glassfish.admingui:commonTask" 
+                type="com.astra.enterprise.admingui:commonTask" 
                 priority="500"
                 parentId="commonTasksSection"
                 content="jdbcCommonTask.jsf"
@@ -35,7 +35,7 @@
         <integration-point 
                 id="jdbcResourceLink"
                 parentId="propSheetSection"
-                type="org.glassfish.admingui:resources" 
+                type="com.astra.enterprise.admingui:resources" 
                 priority="100" 
                 content="jdbcResourceLink.jsf"
         />
@@ -43,14 +43,14 @@
         <!-- add dropdown option for the resource dropdown of cluster/standalone instance resource table. -->
         <integration-point
                 id="jdbcResourceDropDown"
-                type="org.glassfish.admingui:resourceTypeDropdown"
+                type="com.astra.enterprise.admingui:resourceTypeDropdown"
                 priority="450"
                 content="jdbc/jdbcResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.jdbcResources"
         />
         
         <integration-point
                 id="jdbcResourceFilter"
-                type="org.glassfish.admingui:resFilterDropdown"
+                type="com.astra.enterprise.admingui:resFilterDropdown"
                 priority="450"
                 content="jdbc-resource|com.astra.enterprise.admingui.core.Strings|tree.jdbcResources"
         />

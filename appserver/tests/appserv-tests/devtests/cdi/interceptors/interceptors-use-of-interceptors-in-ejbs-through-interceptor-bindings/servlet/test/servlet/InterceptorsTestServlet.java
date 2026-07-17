@@ -23,8 +23,8 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-import org.glassfish.cditest.security.interceptor.SecurityInterceptor;
-import org.glassfish.cditest.user.api.UserService;
+import com.astra.enterprise.cditest.security.interceptor.SecurityInterceptor;
+import com.astra.enterprise.cditest.user.api.UserService;
 
 @WebServlet(name = "mytest", urlPatterns = { "/myurl" })
 public class InterceptorsTestServlet extends HttpServlet {

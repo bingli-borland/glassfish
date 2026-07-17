@@ -23,7 +23,7 @@ copyright_run(){
 
   mvn -e -q \
     -Dcopyright.normalize=true \
-    org.glassfish.copyright:glassfish-copyright-maven-plugin:copyright \
+    com.astra.enterprise.copyright:glassfish-copyright-maven-plugin:copyright \
     > ${WORKSPACE}/copyright-files-temp-open.txt
   cat ${WORKSPACE}/copyright-files-temp-open.txt
   cat ${WORKSPACE}/copyright-files-temp-open.txt | sed s@${PWD}/@@g > copyright-files.txt

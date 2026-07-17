@@ -49,7 +49,7 @@ import javax.transaction.UserTransaction;
                         resourceAdapter = "jmsra",
                         user = "admin",
                         password = "admin",
-                        properties = {"org.glassfish.connector-connection-pool.transaction-support=NoTransaction"},
+                        properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=NoTransaction"},
                         minPoolSize = 0
                 ),
 
@@ -60,7 +60,7 @@ import javax.transaction.UserTransaction;
                         resourceAdapter = "jmsra",
                         user = "admin",
                         password = "admin",
-                        properties = {"org.glassfish.connector-connection-pool.transaction-support=XATransaction"},
+                        properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=XATransaction"},
                         minPoolSize = 0
                 ),
 
@@ -71,7 +71,7 @@ import javax.transaction.UserTransaction;
 //                        resourceAdapter = "jmsra",
                         user = "admin",
                         password = "admin",
-                        properties = {"org.glassfish.connector-connection-pool.transaction-support=XATransaction"},
+                        properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=XATransaction"},
                         minPoolSize = 0
                 ),
 
@@ -82,7 +82,7 @@ import javax.transaction.UserTransaction;
                         resourceAdapter = "jmsra",
                         user = "admin",
                         password = "admin",
-                        properties = {"org.glassfish.connector-connection-pool.transaction-support=XATransaction"},
+                        properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=XATransaction"},
                         minPoolSize = 0
                 ),
 
@@ -93,7 +93,7 @@ import javax.transaction.UserTransaction;
 //                        resourceAdapter = "jmsra",
                         user = "admin",
                         password = "admin",
-                        properties = {"org.glassfish.connector-connection-pool.transaction-support=XATransaction"},
+                        properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=XATransaction"},
                         minPoolSize = 0
                 )
 

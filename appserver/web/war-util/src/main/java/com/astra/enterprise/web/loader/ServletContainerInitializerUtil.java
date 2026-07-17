@@ -234,7 +234,7 @@ public class ServletContainerInitializerUtil {
              * the information for every class in this app
              *
              */
-            if (types==null || Boolean.getBoolean("org.glassfish.web.parsing")) {
+            if (types==null || Boolean.getBoolean("com.astra.enterprise.web.parsing")) {
                 ClassDependencyBuilder classInfo = new ClassDependencyBuilder();
                 if (cl instanceof URLClassLoader) {
                     URLClassLoader ucl = (URLClassLoader) cl;

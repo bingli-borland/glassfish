@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.jms.annotation.ejb;
+package com.astra.enterprise.test.jms.annotation.ejb;
 
 import javax.ejb.Remote;
 

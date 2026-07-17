@@ -46,8 +46,8 @@ import org.glassfish.grizzly.http.server.Session;
  */
 public class AppClientHTTPAdapter extends RestrictedContentAdapter {
 
-    public final static String GF_JWS_SESSION_CACHED_JNLP_NAME = "org.glassfish.jws.mainJNLP";
-    public final static String GF_JWS_SESSION_IS_MAIN_PROCESSED_NAME = "org.glassfish.jws.isMainProcessed";
+    public final static String GF_JWS_SESSION_CACHED_JNLP_NAME = "com.astra.enterprise.jws.mainJNLP";
+    public final static String GF_JWS_SESSION_IS_MAIN_PROCESSED_NAME = "com.astra.enterprise.jws.isMainProcessed";
         
     private final static String IF_UNMODIFIED_SINCE = "If-Unmodified-Since";
 

@@ -16,7 +16,7 @@ import javax.naming.*;
 import javax.jms.*;
 import com.sun.ejte.ccl.reporter.*;
 import test.*;
-import org.glassfish.test.jms.injection.ejb.*;
+import com.astra.enterprise.test.jms.injection.ejb.*;
 
 /*
  * Unit test for resource injection into servlet filter.

@@ -37,7 +37,7 @@
         <class-name>connector.MyAdminObject</class-name>
         <resource-adapter>aod-ra</resource-adapter>
         <property>
-          <name>org.glassfish.admin-object.resType</name>
+          <name>com.astra.enterprise.admin-object.resType</name>
           <value>connector.MyAdminObject</value>
         </property>
       </administered-object>
@@ -49,7 +49,7 @@
         <class-name>connector.MyAdminObject</class-name>
         <resource-adapter>aod-ra</resource-adapter>
         <property>
-          <name>org.glassfish.admin-object.resType</name>
+          <name>com.astra.enterprise.admin-object.resType</name>
           <value>connector.MyAdminObject</value>
         </property>
       </administered-object>
@@ -61,7 +61,7 @@
         <class-name>connector.MyAdminObject</class-name>
         <resource-adapter>aod-ra</resource-adapter>
         <property>
-          <name>org.glassfish.admin-object.resType</name>
+          <name>com.astra.enterprise.admin-object.resType</name>
           <value>connector.MyAdminObject</value>
         </property>
       </administered-object>

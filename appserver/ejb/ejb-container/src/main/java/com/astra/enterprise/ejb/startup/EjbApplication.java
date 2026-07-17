@@ -78,7 +78,7 @@ public class EjbApplication
 
     private static final String EJB_APP_MARKED_AS_STARTED_STATUS = "com.astra.enterprise.ejb.startup.EjbApplicationMarkedAsStarted";
 
-    static final String KEEP_STATE = "org.glassfish.ejb.startup.keepstate";
+    static final String KEEP_STATE = "com.astra.enterprise.ejb.startup.keepstate";
     private static final LocalStringManagerImpl localStrings =
             new LocalStringManagerImpl(EjbApplication.class);
 

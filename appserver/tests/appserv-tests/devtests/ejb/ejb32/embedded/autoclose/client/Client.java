@@ -13,7 +13,7 @@
 
 package com.acme;
 
-import org.glassfish.tests.ejb.autoclose.SimpleEjb;
+import com.astra.enterprise.tests.ejb.autoclose.SimpleEjb;
 
 import java.util.Map;
 import java.util.HashMap;

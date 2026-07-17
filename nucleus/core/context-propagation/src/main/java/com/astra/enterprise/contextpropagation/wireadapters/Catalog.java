@@ -31,8 +31,8 @@ import com.astra.enterprise.contextpropagation.bootstrap.LoggerAdapter.MessageID
  */
 @SuppressWarnings("serial")
 public class Catalog implements Serializable {
-  public static final String CATALOG_KEY = "org.glassfish.contextpropagation.catalog";
-  public static final String CATALOG_META_KEY = "org.glassfish.contextpropagation.catalog_meta";
+  public static final String CATALOG_KEY = "com.astra.enterprise.contextpropagation.catalog";
+  public static final String CATALOG_META_KEY = "com.astra.enterprise.contextpropagation.catalog_meta";
   public Catalog() {};
   transient List<Short> positions = new LinkedList<Short>();
   transient int itemNumber;

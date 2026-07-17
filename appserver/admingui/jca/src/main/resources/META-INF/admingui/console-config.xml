@@ -20,14 +20,14 @@
 <console-config id="jca">
     <integration-point
             id="jcaNodes"
-            type="org.glassfish.admingui:navNode"
+            type="com.astra.enterprise.admingui:navNode"
             priority="200"
             parentId="resources"
             content="jcaTreeNode.jsf"
     />
     <integration-point
             id="raconfigNode"
-            type="org.glassfish.admingui:navNode"
+            type="com.astra.enterprise.admingui:navNode"
             priority="700"
             parentId="resources"
             content="raconfigTreeNode.jsf"
@@ -35,7 +35,7 @@
 
     <integration-point
             id="jca_connectorService"
-            type="org.glassfish.admingui:navNode"
+            type="com.astra.enterprise.admingui:navNode"
             priority="200"
             parentId="#{configNameId}"
             content="pluginTreeNodeConnectorService.jsf"
@@ -43,7 +43,7 @@
 
     <integration-point
             id="jca_connectorServiceLink"
-            type="org.glassfish.admingui:configuration"
+            type="com.astra.enterprise.admingui:configuration"
             priority="200"
             parentId="propSheetSection"
             content="connectorServiceConfigLink.jsf"
@@ -52,21 +52,21 @@
     <integration-point
                 id="jcaResourceLink"
                 parentId="propSheetSection"
-                type="org.glassfish.admingui:resources"
+                type="com.astra.enterprise.admingui:resources"
                 priority="200"
                 content="jcaResourceLink.jsf"
     />
         <!-- add the property sheet for deployment page, specific for app client app -->
     <integration-point
         id="jca_deploy"
-        type="org.glassfish.admingui:uploadPropertySheet"
+        type="com.astra.enterprise.admingui:uploadPropertySheet"
         priority="100"
         parentId="form"
         content="apps/deploymentRar.jsf"
     />
     <integration-point
         id="jca_edit_app"
-        type="org.glassfish.admingui:editAppPage"
+        type="com.astra.enterprise.admingui:editAppPage"
         content="rar:jca/apps/editRar.jsf"
     />
 
@@ -75,7 +75,7 @@
      -->
     <integration-point
         id="jca_deploy_type"
-        type="org.glassfish.admingui:appTypeDropdown"
+        type="com.astra.enterprise.admingui:appTypeDropdown"
         priority="300"
         parentId="form"
         content="rar|com.astra.enterprise.admingui.core.Strings|deploy.type.rar"
@@ -84,25 +84,25 @@
     <!-- add dropdown option for the resource dropdown of cluster/standalone instance resource table. -->
     <integration-point
             id="jcaResourceDropDown"
-            type="org.glassfish.admingui:resourceTypeDropdown"
+            type="com.astra.enterprise.admingui:resourceTypeDropdown"
             priority="200"
             content="jca/connectorResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.connectorResources"
     />
     <integration-point
             id="adminObjResourceDropDown"
-            type="org.glassfish.admingui:resourceTypeDropdown"
+            type="com.astra.enterprise.admingui:resourceTypeDropdown"
             priority="100"
             content="jca/adminObjectNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.adminObjectResources"
     />
     <integration-point
             id="jcaResourceFilter"
-            type="org.glassfish.admingui:resFilterDropdown"
+            type="com.astra.enterprise.admingui:resFilterDropdown"
             priority="200"
             content="connector-resource|com.astra.enterprise.admingui.core.Strings|tree.connectorResources"
     />
     <integration-point
             id="adminObjResourceFilter"
-            type="org.glassfish.admingui:resFilterDropdown"
+            type="com.astra.enterprise.admingui:resFilterDropdown"
             priority="100"
             content="admin-object-resource|com.astra.enterprise.admingui.core.Strings|tree.adminObjectResources"
     />

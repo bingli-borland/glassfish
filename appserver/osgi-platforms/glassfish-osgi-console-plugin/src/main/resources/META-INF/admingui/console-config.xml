@@ -20,21 +20,21 @@
 <console-config id="osgi-console">
     <integration-point
                 id="osgiConsole"
-                type="org.glassfish.admingui:serverInstTab"
+                type="com.astra.enterprise.admingui:serverInstTab"
                 priority="20"
                 parentId="serverInstTabs"
                 content="osgiConsoleTab.jsf" />
     <integration-point
                 id="consoleStandaloneInst"
                 parentId="standaloneInstanceTabs"
-                type="org.glassfish.admingui:standaloneInstTab"
+                type="com.astra.enterprise.admingui:standaloneInstTab"
                 priority="30"
                 content="consoleStandaloneInstTab.jsf"
     />
     <integration-point
                 id="consoleClusterInst"
                 parentId="clusterInstanceTabs"
-                type="org.glassfish.admingui:clusterInstTab"
+                type="com.astra.enterprise.admingui:clusterInstTab"
                 priority="30"
                 content="consoleClusterInstTab.jsf"
     />

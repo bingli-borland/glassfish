@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.cditest.user.impl;
+package com.astra.enterprise.cditest.user.impl;
 
 import java.util.logging.Level;
 import java.util.logging.Logger;
@@ -20,11 +20,11 @@ import javax.ejb.EJBException;
 import javax.ejb.Local;
 import javax.ejb.Stateless;
 
-import org.glassfish.cditest.security.api.Secure;
-import org.glassfish.cditest.user.api.UserService;
-import org.glassfish.cditest.user.api.model.Gender;
-import org.glassfish.cditest.user.api.model.User;
-import org.glassfish.cditest.user.model.UserImpl;
+import com.astra.enterprise.cditest.security.api.Secure;
+import com.astra.enterprise.cditest.user.api.UserService;
+import com.astra.enterprise.cditest.user.api.model.Gender;
+import com.astra.enterprise.cditest.user.api.model.User;
+import com.astra.enterprise.cditest.user.model.UserImpl;
 /**
  * <p>
  * Implementation of the UserService.
@@ -34,7 +34,7 @@ import org.glassfish.cditest.user.model.UserImpl;
  */
 @Stateless
 @Local
-@javax.interceptor.Interceptors(org.glassfish.cditest.security.interceptor.SecurityInterceptor.class)
+@javax.interceptor.Interceptors(com.astra.enterprise.cditest.security.interceptor.SecurityInterceptor.class)
 public class UserServiceImpl implements UserService {
     private static final Logger LOG = Logger.getLogger(UserService.class.getName());
 

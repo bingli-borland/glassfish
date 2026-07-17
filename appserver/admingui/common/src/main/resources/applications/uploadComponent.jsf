@@ -27,7 +27,7 @@
             <sun:dropDown id="appType" selected="#{pageSession.appType}" required="#{true}" value="" labels="$attribute{labels}" values="$attribute{values}"
                 onChange="javascript:admingui.deploy.showPropertySheet(this.value, window, '#{appNameId}', '#{contextRootId}', '#{sessionScope.appTypeString}' )" >
                 <!beforeCreate
-                    getContentOfIntegrationPoints(type="org.glassfish.admingui:appTypeDropdown" labels="#{requestScope.labels}" values="#{requestScope.values}" );
+                    getContentOfIntegrationPoints(type="com.astra.enterprise.admingui:appTypeDropdown" labels="#{requestScope.labels}" values="#{requestScope.values}" );
                     listAdd(list="#{requestScope.labels}" value="",  index="0");
                     listAdd(list="#{requestScope.values}" value=""  index="0" );
                     convertListToCommaString(list="#{requestScope.values}" commaString="#{sessionScope.appTypeString}");
@@ -45,8 +45,8 @@
 <event>
     <!afterCreate
         getUIComponent(clientId="#{formId}"  component=>$attribute{component})
-        includeIntegrations(type="org.glassfish.admingui:uploadPropertySheet" );
+        includeIntegrations(type="com.astra.enterprise.admingui:uploadPropertySheet" );
         setPageSessionAttribute(key="setDefaultTarget" value="true");
-        includeIntegrations(type="org.glassfish.admingui:uploadPropertySheetTargetSection" );
+        includeIntegrations(type="com.astra.enterprise.admingui:uploadPropertySheetTargetSection" );
     />
 </event>

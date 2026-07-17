@@ -13,7 +13,7 @@
 
 package com.acme;
 
-import org.glassfish.tests.ejb.sample.SimpleEjb;
+import com.astra.enterprise.tests.ejb.sample.SimpleEjb;
 
 import java.util.Map;
 import java.util.HashMap;
@@ -46,7 +46,7 @@ public class Client {
     private void test() {
 
         Map<String, Object> p = new HashMap<String, Object>();
-        p.put("org.glassfish.ejb.embedded.skip-client-modules", "true");
+        p.put("com.astra.enterprise.ejb.embedded.skip-client-modules", "true");
 
         EJBContainer c = EJBContainer.createEJBContainer(p);
         // ok now let's look up the EJB...

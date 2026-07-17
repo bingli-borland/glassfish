@@ -43,7 +43,7 @@
 
 
     In the sample configuration below, 
-    JavaBean org.glassfish.resource.custom.test.Customer
+    JavaBean com.astra.enterprise.resource.custom.test.Customer
     has attributes (along with getters and setters)
 
     To initialize the JavaBean with values, set the property name and the value.
@@ -59,7 +59,7 @@
 
 
     <resources>
-        <custom-resource res-type="org.glassfish.resource.custom.test.Customer" jndi-name="custom/my-java-bean" 
+        <custom-resource res-type="com.astra.enterprise.resource.custom.test.Customer" jndi-name="custom/my-java-bean" 
          factory-class="com.astra.enterprise.resources.custom.factory.JavaBeanFactory">
           <property name="customerId" value="cu-101" />
           <property name="customerLocation" value="San Francisco" />

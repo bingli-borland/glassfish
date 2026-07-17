@@ -20,7 +20,7 @@ import java.util.logging.Logger;
 
 public class LogFacade {
     @LoggerInfo(subsystem = "glassfish-naming", description = "logger for GlassFish appserver naming", publish = true)
-    public static final String NAMING_LOGGER_NAME = "org.glassfish.naming";
+    public static final String NAMING_LOGGER_NAME = "com.astra.enterprise.naming";
 
     @LogMessagesResourceBundle
     public static final String NAMING_LOGGER_RB = NAMING_LOGGER_NAME + ".LogMessages";

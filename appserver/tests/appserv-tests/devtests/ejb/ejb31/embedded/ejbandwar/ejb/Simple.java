@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.tests.ejb.sample;
+package com.astra.enterprise.tests.ejb.sample;
 
 /**
  * @author Jerome Dochez

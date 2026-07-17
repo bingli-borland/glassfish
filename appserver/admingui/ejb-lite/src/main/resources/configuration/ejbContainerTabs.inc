@@ -28,6 +28,6 @@
 </sun:tabSet>
 <event>
     <!afterCreate
-	includeIntegrations(type="org.glassfish.ejb.admingui:ejbContainerTabs");
+	includeIntegrations(type="com.astra.enterprise.ejb.admingui:ejbContainerTabs");
     />
 </event>

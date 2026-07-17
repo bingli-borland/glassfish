@@ -22,7 +22,7 @@ A J2EE WebModule. Extends the J2EE management model with
 additional product-specific Attributes and operations.
 <br>
 The monitoring peer as returned from getMonitoringPeer() is
-{@link org.glassfish.admin.amx.monitor.WebModuleVirtualServerMonitor}
+{@link com.astra.enterprise.admin.amx.monitor.WebModuleVirtualServerMonitor}
  */
 
 @AMXMBeanMetadata(type = J2EETypes.WEB_MODULE, leaf = true)

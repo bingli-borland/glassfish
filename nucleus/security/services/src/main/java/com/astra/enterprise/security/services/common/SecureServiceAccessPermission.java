@@ -40,7 +40,7 @@ public class SecureServiceAccessPermission extends BasicPermission {
     public static final String WRITE_ACTION = "write";
 
     private static final Logger _log =
-            Logger.getLogger("org.glassfish.security.services");
+            Logger.getLogger("com.astra.enterprise.security.services");
     private static LocalStringManagerImpl localStrings =
             new LocalStringManagerImpl(SecureServiceAccessPermission.class);
 

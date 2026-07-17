@@ -46,7 +46,7 @@
 <event>
     <!afterCreate
         setPageSessionAttribute(key="setDefaultTarget" value="true");
-        includeIntegrations(type="org.glassfish.admingui:uploadPropertySheetTargetSection" );
+        includeIntegrations(type="com.astra.enterprise.admingui:uploadPropertySheetTargetSection" );
     />
 </event>
 	<sun:hidden id="helpKey" value="$resource{help_common.lifecycleNew}" />

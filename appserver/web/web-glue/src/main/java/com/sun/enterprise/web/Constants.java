@@ -91,7 +91,7 @@ public final class Constants {
     public static final String ERROR_REPORT_VALVE = "errorReportValve";
 
     // services attribute in ServletContext
-    public static final String HABITAT_ATTRIBUTE = "org.glassfish.servlet.habitat";
+    public static final String HABITAT_ATTRIBUTE = "com.astra.enterprise.servlet.habitat";
 
     // WebModule attributes in ServletContext
     // available only during ServletContextListener.contextInitialized

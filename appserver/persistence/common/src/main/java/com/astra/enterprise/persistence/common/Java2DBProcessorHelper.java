@@ -70,18 +70,18 @@ public class Java2DBProcessorHelper {
     /**
      * Key for storing and retrieving corresponding values.
      */
-    private final static String APPLICATION_NAME = "org.glassfish.persistence.app_name_property"; // NOI18N
+    private final static String APPLICATION_NAME = "com.astra.enterprise.persistence.app_name_property"; // NOI18N
 
     /**
      * Key prefixes for storing and retrieving corresponding values.
      */
-    private final static String PROCESSOR_TYPE = "org.glassfish.persistence.processor_type."; // NOI18N
-    private final static String RESOURCE_JNDI_NAME = "org.glassfish.persistence.resource_jndi_name_property."; // NOI18N
-    private final static String JDBC_FILE_LOCATION = "org.glassfish.persistence.jdbc_file_location_property."; // NOI18N
-    private final static String CREATE_JDBC_FILE_NAME = "org.glassfish.persistence.create_jdbc_file_name_property."; // NOI18N
-    private final static String DROP_JDBC_FILE_NAME = "org.glassfish.persistence.drop_jdbc_file_name_property."; // NOI18N
-    private final static String CREATE_TABLE_VALUE = "org.glassfish.persistence.create_table_value_property."; // NOI18N
-    private final static String DROP_TABLE_VALUE = "org.glassfish.persistence.drop_table_value_property."; // NOI18N
+    private final static String PROCESSOR_TYPE = "com.astra.enterprise.persistence.processor_type."; // NOI18N
+    private final static String RESOURCE_JNDI_NAME = "com.astra.enterprise.persistence.resource_jndi_name_property."; // NOI18N
+    private final static String JDBC_FILE_LOCATION = "com.astra.enterprise.persistence.jdbc_file_location_property."; // NOI18N
+    private final static String CREATE_JDBC_FILE_NAME = "com.astra.enterprise.persistence.create_jdbc_file_name_property."; // NOI18N
+    private final static String DROP_JDBC_FILE_NAME = "com.astra.enterprise.persistence.drop_jdbc_file_name_property."; // NOI18N
+    private final static String CREATE_TABLE_VALUE = "com.astra.enterprise.persistence.create_table_value_property."; // NOI18N
+    private final static String DROP_TABLE_VALUE = "com.astra.enterprise.persistence.drop_table_value_property."; // NOI18N
     
     private DeploymentContext ctx;
     private Properties deploymentContextProps;

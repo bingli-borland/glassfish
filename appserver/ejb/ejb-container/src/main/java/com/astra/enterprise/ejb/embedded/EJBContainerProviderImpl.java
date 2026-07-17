@@ -53,7 +53,7 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
 
     private static final String GF_PROVIDER_NAME = EJBContainerProviderImpl.class.getName();
 
-    private static final String GF_EJB_EMBEDDED_PROPERTY_START = "org.glassfish.ejb.embedded.";
+    private static final String GF_EJB_EMBEDDED_PROPERTY_START = "com.astra.enterprise.ejb.embedded.";
 
     protected static final String KEEP_TEMPORARY_FILES = GF_EJB_EMBEDDED_PROPERTY_START + "keep-temporary-files";
 
@@ -64,11 +64,11 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
     private static final String GF_INSTANCE_REUSE = GF_EJB_EMBEDDED_PROPERTY_START + "glassfish.instance.reuse";
     private static final String GF_WEB_HTTP_PORT = GF_EJB_EMBEDDED_PROPERTY_START + "glassfish.web.http.port";
 
-    private static final String WEAVING = "org.glassfish.persistence.embedded.weaving.enabled";
+    private static final String WEAVING = "com.astra.enterprise.persistence.embedded.weaving.enabled";
 
     private static final Attributes.Name ATTRIBUTE_NAME_SKIP = new Attributes.Name("Bundle-SymbolicName");
     private static final String[] KNOWN_PACKAGES = 
-            {"org.glassfish.", "com.sun.enterprise.", "org.eclipse.", "org.jboss.weld."};
+            {"com.astra.enterprise.", "com.sun.enterprise.", "org.eclipse.", "org.jboss.weld."};
     private static final String[] ATTRIBUTE_VALUES_OK = {"sample", "test"};
 
 
@@ -152,7 +152,7 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
 
                 GlassFishProperties glassFishProperties = new GlassFishProperties(newProps);
                 if (Boolean.getBoolean(KEEP_TEMPORARY_FILES)) {
-                    glassFishProperties.setProperty("org.glassfish.embeddable.autoDelete", "false"); // set autodelete to false.
+                    glassFishProperties.setProperty("com.astra.enterprise.embeddable.autoDelete", "false"); // set autodelete to false.
                     glassFishProperties.setConfigFileReadOnly(false); // make sure the domain.xml is written back. 
                 }
 

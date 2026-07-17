@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.jms.mdbdest.ejb;
+package com.astra.enterprise.test.jms.mdbdest.ejb;
 
 import java.util.logging.*;
 import javax.annotation.Resource;

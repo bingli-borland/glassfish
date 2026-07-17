@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.tests.ejb.remote;
+package com.astra.enterprise.tests.ejb.remote;
 
 /**
  * @author Marina Vatkina

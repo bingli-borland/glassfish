@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.jacc.test.uncoveredmethods;
+package com.astra.enterprise.jacc.test.uncoveredmethods;
 
 import javax.servlet.annotation.ServletSecurity;
 import javax.servlet.annotation.WebServlet;

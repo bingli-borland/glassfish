@@ -11,7 +11,7 @@
  */
 
 
-package com.astra.enterprise.soteria.test;
+package org.glassfish.soteria.test;
 
 import org.junit.rules.TestWatcher;
 import org.junit.runner.Description;

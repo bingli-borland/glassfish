@@ -56,7 +56,7 @@ import org.glassfish.logging.annotation.LogMessagesResourceBundle;
 public class DeploymentContextImpl implements ExtendedDeploymentContext, PreDestroy {
 
     @LogMessagesResourceBundle
-    private static final String SHARED_LOGMESSAGE_RESOURCE = "org.glassfish.deployment.LogMessages";
+    private static final String SHARED_LOGMESSAGE_RESOURCE = "com.astra.enterprise.deployment.LogMessages";
 
     // Reserve this range [NCLS-DEPLOYMENT-00001, NCLS-DEPLOYMENT-02000]
     // for message ids used in this deployment common module

@@ -16,10 +16,10 @@
  * the editor.
  */
 
-package org.glassfish.cditest.user.model;
+package com.astra.enterprise.cditest.user.model;
 
-import org.glassfish.cditest.user.api.model.Gender;
-import org.glassfish.cditest.user.api.model.User;
+import com.astra.enterprise.cditest.user.api.model.Gender;
+import com.astra.enterprise.cditest.user.api.model.User;
 
 /**
  * <p>

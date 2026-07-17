@@ -24,16 +24,16 @@ import javax.naming.InitialContext;
 import javax.naming.NamingException;
 
 import com.sun.ejte.ccl.reporter.SimpleReporterAdapter;
-import org.glassfish.devtest.ejb31.singleton.multimodule.servlet.RemoteInitTracker;
+import com.astra.enterprise.devtest.ejb31.singleton.multimodule.servlet.RemoteInitTracker;
 
 public class Client {
 
 	private static String[] BEAN_NAMES = new String[] {
-		"org.glassfish.devtest.ejb31.singleton.multimodule.servlet.InitOrderTrackerBean",
-		"org.glassfish.devtest.ejb31.singleton.multimodule.mod1.BeanA_Mod1",
-		"org.glassfish.devtest.ejb31.singleton.multimodule.mod1.RootBean_Mod1",
-		"org.glassfish.devtest.ejb31.singleton.multimodule.mod2.BeanA_Mod2",
-		"org.glassfish.devtest.ejb31.singleton.multimodule.mod2.RootBean_Mod2"
+		"com.astra.enterprise.devtest.ejb31.singleton.multimodule.servlet.InitOrderTrackerBean",
+		"com.astra.enterprise.devtest.ejb31.singleton.multimodule.mod1.BeanA_Mod1",
+		"com.astra.enterprise.devtest.ejb31.singleton.multimodule.mod1.RootBean_Mod1",
+		"com.astra.enterprise.devtest.ejb31.singleton.multimodule.mod2.BeanA_Mod2",
+		"com.astra.enterprise.devtest.ejb31.singleton.multimodule.mod2.RootBean_Mod2"
 	};
 
 	private static final String INIT_ORDER_BEAN = BEAN_NAMES[0];
@@ -64,7 +64,7 @@ public class Client {
     private void test() {
 	try {
  
-		String lookupName = "java:global/ejb-ejb31-singleton-multimoduleApp/ejb-ejb31-singleton-multimodule-ejb/InitOrderTrackerBean!org.glassfish.devtest.ejb31.singleton.multimodule.servlet.RemoteInitTracker";
+		String lookupName = "java:global/ejb-ejb31-singleton-multimoduleApp/ejb-ejb31-singleton-multimodule-ejb/InitOrderTrackerBean!com.astra.enterprise.devtest.ejb31.singleton.multimodule.servlet.RemoteInitTracker";
 		System.out.println("*****************************************************");
 		System.out.println("*** " + lookupName + " ***");
 		System.out.println("*****************************************************");

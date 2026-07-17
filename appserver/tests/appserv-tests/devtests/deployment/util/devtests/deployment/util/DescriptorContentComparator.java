@@ -139,7 +139,7 @@ public class DescriptorContentComparator {
                 return false;
             }
         } else if (p1 != null &&
-                (p1.getName().startsWith("com.sun.enterprise.deployment") || p1.getName().startsWith("org.glassfish.ejb.deployment") || p1.getName().startsWith("org.glassfish.web.deployment"))
+                (p1.getName().startsWith("com.sun.enterprise.deployment") || p1.getName().startsWith("com.astra.enterprise.ejb.deployment") || p1.getName().startsWith("com.astra.enterprise.web.deployment"))
                 ) {
 
             if (o1 instanceof Descriptor) {

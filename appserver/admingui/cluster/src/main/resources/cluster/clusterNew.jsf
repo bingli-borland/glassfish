@@ -98,7 +98,7 @@
             </sun:property>
             <event>
                 <!afterCreate
-                    includeIntegrations(type="org.glassfish.admingui:newClusterDropDown");
+                    includeIntegrations(type="com.astra.enterprise.admingui:newClusterDropDown");
                 />
             </event>
         </sun:propertySheetSection>
@@ -106,7 +106,7 @@
                 
     <event>
         <!afterCreate
-            includeIntegrations(type="org.glassfish.admingui:newClusterPropSheet");
+            includeIntegrations(type="com.astra.enterprise.admingui:newClusterPropSheet");
         />
     </event>
 

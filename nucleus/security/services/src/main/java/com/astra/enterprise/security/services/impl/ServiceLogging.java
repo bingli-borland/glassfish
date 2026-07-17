@@ -21,7 +21,7 @@ import org.glassfish.logging.annotation.LoggerInfo;
  */
 public class ServiceLogging {
 	@LogMessagesResourceBundle
-	public static final String SHARED_LOGMESSAGE_RESOURCE = "org.glassfish.security.services.LogMessages";
+	public static final String SHARED_LOGMESSAGE_RESOURCE = "com.astra.enterprise.security.services.LogMessages";
 
 	@LoggerInfo(subsystem="SECSVCS", description="Security Services Logger", publish=true)
 	public static final String SEC_SVCS_LOGGER = "javax.enterprise.security.services";

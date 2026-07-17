@@ -139,8 +139,8 @@
                                 </ui:event>
                                 <!-- Masthead Integration Point -->
                                 <ui:event type="afterCreate">
-                                    includeFirstIntegrationPoint(type="org.glassfish.admingui:masthead" root="$this{component}");
-                                    includeFirstIntegrationPoint(type="org.glassfish.admingui:favicon" root="#{view}");
+                                    includeFirstIntegrationPoint(type="com.astra.enterprise.admingui:masthead" root="$this{component}");
+                                    includeFirstIntegrationPoint(type="com.astra.enterprise.admingui:favicon" root="#{view}");
                                 </ui:event>
                             </event>
                             <h:commandButton id="execButton" text="na" style="display:none;">
@@ -183,8 +183,8 @@
                     <event>
                         <ui:event type="afterCreate">
                             // FIXME: Consider using a widget which allows multiple content types to share the right panel (i.e. accordian)
-                            includeFirstIntegrationPoint(type="org.glassfish.admingui:rightPanel" root="$this{component}");
-                            getIntegrationPoints(type="org.glassfish.admingui:rightPanelTitle" points="#{pageSession.rightContent}");
+                            includeFirstIntegrationPoint(type="com.astra.enterprise.admingui:rightPanel" root="$this{component}");
+                            getIntegrationPoints(type="com.astra.enterprise.admingui:rightPanelTitle" points="#{pageSession.rightContent}");
                         </ui:event>
                     </event>
 "                </div>

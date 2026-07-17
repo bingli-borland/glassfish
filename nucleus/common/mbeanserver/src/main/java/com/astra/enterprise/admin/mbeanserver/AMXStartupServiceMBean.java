@@ -24,7 +24,7 @@ import org.jvnet.hk2.annotations.Contract;
 /**
     MBean representing AMX, once started.
 
-    @see org.glassfish.admin.amx.loader.AMXStartupService
+    @see com.astra.enterprise.admin.amx.loader.AMXStartupService
  */
 @Contract
 public interface AMXStartupServiceMBean extends AMXLoader

@@ -115,7 +115,7 @@
         <event>
           <!afterCreate
           getUIComponent(clientId="form:commonTasksSection"  component=>$attribute{component})
-          includeIntegrations(type="org.glassfish.admingui:commonTask" root="#{component}");
+          includeIntegrations(type="com.astra.enterprise.admingui:commonTask" root="#{component}");
           />
         </event>
         <sun:hidden id="helpKey" value="$resource{help_common.commonTask}" />
@@ -137,7 +137,7 @@
               if (!#{sessionScope._noNetwork}) {
                   getClientId(component="$this{component}" clientId=>$attribute{homeId})
                   getUIComponent(clientId="#{homeId}"  component=>$attribute{component})
-                  includeFirstIntegrationPoint(type="org.glassfish.admingui:upsellframepe" root="#{component}");
+                  includeFirstIntegrationPoint(type="com.astra.enterprise.admingui:upsellframepe" root="#{component}");
               }
           />
           </event>

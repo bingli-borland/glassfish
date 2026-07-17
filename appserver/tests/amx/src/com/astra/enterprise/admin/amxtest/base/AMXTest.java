@@ -510,7 +510,7 @@ public final class AMXTest
                 }
             } else if (type.endsWith("Stats")) {
                 isSuitable = type.startsWith("com.sun.appserv.management.monitor.statistics") ||
-                        type.startsWith("org.glassfish.j2ee.statistics");
+                        type.startsWith("com.astra.enterprise.j2ee.statistics");
             }
         }
 

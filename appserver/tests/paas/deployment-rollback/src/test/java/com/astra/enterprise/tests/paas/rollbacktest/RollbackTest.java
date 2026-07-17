@@ -15,8 +15,8 @@ package com.astra.enterprise.tests.paas.rollbacktest;
 
 import junit.framework.Assert;
 import com.astra.enterprise.embeddable.*;
-import org.glassfish.paas.orchestrator.provisioning.util.FailureInducer;
-import org.glassfish.paas.orchestrator.state.*;
+import com.astra.enterprise.paas.orchestrator.provisioning.util.FailureInducer;
+import com.astra.enterprise.paas.orchestrator.state.*;
 import org.junit.Test;
 
 import java.io.File;

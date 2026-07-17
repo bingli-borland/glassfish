@@ -37,7 +37,7 @@ public class StorableGenerator
         println("import java.util.HashSet;");
         println();
         println("import org.glassfish.ha.store.spi.Storable;");
-        println("import org.glassfish.ha.store.MutableStoreEntry;");
+        println("import com.astra.enterprise.ha.store.MutableStoreEntry;");
         println();
         println("/**");
         StringTokenizer st = new StringTokenizer(javaDoc, "\n");

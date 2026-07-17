@@ -20,7 +20,7 @@
 <console-config id="ejb-lite">
         <integration-point 
                 id="ejb-lite_container"
-                type="org.glassfish.admingui:navNode" 
+                type="com.astra.enterprise.admingui:navNode" 
                 priority="250"
                 parentId="#{configNameId}" 
                 content="PluginTreeNodeEjbLite.jsf"
@@ -29,7 +29,7 @@
         <!-- Add a link under the Configuration Page -->
         <integration-point 
                 id="ejbLiteConfigurationLink"
-                type="org.glassfish.admingui:configuration" 
+                type="com.astra.enterprise.admingui:configuration" 
                 priority="250"
                 parentId="propSheetSection"
                 content="configuration/ejbLiteConfigLink.jsf"
@@ -39,7 +39,7 @@
         <!--
         <integration-point 
                 id="AppDeployment" 
-                type="org.glassfish.admingui:commonTask" 
+                type="com.astra.enterprise.admingui:commonTask" 
                 priority="100"
                 parentId="deployment"
 		content="webApp/webAppDeploymentTask.jsf"

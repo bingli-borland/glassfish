@@ -18,5 +18,5 @@
 PWD=`dirname $0`
 PWD=`dirname $0`
 cd src/main/java
-javadoc -d ../../../javadoc -exclude org.glassfish.config:org.glassfish.admingui:org.glassfish.amx:org.glassfish.branding:org.glassfish.container:org.glassfish.content:org.glassfish.deployment:org.glassfish.embedded:org.glassfish.event:org.glassfish.invocation:org.glassfish.logging:org.glassfish.monitoring:org.glassfish.naming:org.glassfish.tests -linksource org/glassfish/api/admin/cli/*.java
+javadoc -d ../../../javadoc -exclude com.astra.enterprise.config:com.astra.enterprise.admingui:com.astra.enterprise.amx:com.astra.enterprise.branding:com.astra.enterprise.container:com.astra.enterprise.content:com.astra.enterprise.deployment:com.astra.enterprise.embedded:com.astra.enterprise.event:com.astra.enterprise.invocation:com.astra.enterprise.logging:com.astra.enterprise.monitoring:com.astra.enterprise.naming:com.astra.enterprise.tests -linksource com/astra/enterprise/api/admin/cli/*.java
 cd $PWD

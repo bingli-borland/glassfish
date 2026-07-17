@@ -59,7 +59,7 @@
 <event>
 <!afterCreate
     setPageSessionAttribute(key="setDefaultTarget" value="true");
-    includeIntegrations(type="org.glassfish.admingui:TargetSectionForResource" );
+    includeIntegrations(type="com.astra.enterprise.admingui:TargetSectionForResource" );
 />
 </event>
 

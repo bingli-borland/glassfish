@@ -76,7 +76,7 @@ import com.astra.enterprise.api.logging.LogHelper;
 @ReferenceConstraint(skipDuringCreation=true, payload=Server.class)
 public interface Server extends ConfigBeanProxy, PropertyBag, Named, SystemPropertyBag, ReferenceContainer, RefContainer, Payload {
 
-    String lbEnabledSystemProperty = "org.glassfish.lb-enabled-default";
+    String lbEnabledSystemProperty = "com.astra.enterprise.lb-enabled-default";
 
     @Param(name = OPERAND_NAME, primary = true)
     @Override

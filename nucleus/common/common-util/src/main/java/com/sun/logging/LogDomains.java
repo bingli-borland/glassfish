@@ -262,7 +262,7 @@ public class LogDomains {
     /**
      * persistence logger
      */
-    public static final String PERSISTENCE_LOGGER = DOMAIN_ROOT + "org.glassfish.persistence";
+    public static final String PERSISTENCE_LOGGER = DOMAIN_ROOT + "com.astra.enterprise.persistence";
 
     /**
      * virtualization logger
@@ -272,7 +272,7 @@ public class LogDomains {
     /**
      * PaaS logger
      */
-    public static final String PAAS_LOGGER = DOMAIN_ROOT + "org.glassfish.paas";
+    public static final String PAAS_LOGGER = DOMAIN_ROOT + "com.astra.enterprise.paas";
 
     // Lock to ensure the Logger creation is synchronized (JDK 6U10 and before can deadlock)
     static Lock lock = new ReentrantLock();

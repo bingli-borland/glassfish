@@ -179,7 +179,7 @@ public class JPADeployer extends SimpleDeployer<JPAContainer, JPApplicationConta
                     // While running in embedded mode, it is not possible to guarantee that entity classes are not loaded by the app classloader before transformers are installed
                     // If that happens, weaving will not take place and EclipseLink will throw up. Provide users an option to disable weaving by passing the flag.
                     // Note that we enable weaving if not explicitly disabled by user
-                    boolean weavingEnabled = Boolean.valueOf(sc.getArguments().getProperty("org.glassfish.persistence.embedded.weaving.enabled", "true"));
+                    boolean weavingEnabled = Boolean.valueOf(sc.getArguments().getProperty("com.astra.enterprise.persistence.embedded.weaving.enabled", "true"));
 
                     ProviderContainerContractInfo providerContainerContractInfo = weavingEnabled ?
                             new ServerProviderContainerContractInfo(context, connectorRuntime, isDas) :

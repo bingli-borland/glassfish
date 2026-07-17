@@ -90,7 +90,7 @@ import org.jvnet.hk2.config.DomDocument;
  * @author Rajeshwar Patil
  */
 public class ResourceUtil {
-    private static final String DAS_LOOK_FOR_CERT_PROPERTY_NAME = "org.glassfish.admin.DASCheckAdminCert";
+    private static final String DAS_LOOK_FOR_CERT_PROPERTY_NAME = "com.astra.enterprise.admin.DASCheckAdminCert";
     private static final String MESSAGE_PARAMETERS = "messageParameters";
     private static RestConfig restConfig = null;
     // TODO: this is copied from org.jvnet.hk2.config.Dom. If we are not able to encapsulate the conversion in Dom,

@@ -748,6 +748,6 @@ public class GuiUtil {
     public static final String I18N_RESOURCE_BUNDLE = "__i18n_resource_bundle";
     public static final String RESOURCE_NAME = "com.astra.enterprise.admingui.core.Strings";
     public static final String COMMON_RESOURCE_NAME = "com.astra.enterprise.common.admingui.Strings";
-    public static final String LOGGER_NAME = "org.glassfish.admingui";
+    public static final String LOGGER_NAME = "com.astra.enterprise.admingui";
     public static final Locale guiLocale = new Locale("UTF-8");
 }

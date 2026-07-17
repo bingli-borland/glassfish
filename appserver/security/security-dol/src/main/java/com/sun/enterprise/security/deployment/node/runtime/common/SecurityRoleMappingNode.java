@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.security.deployment.node.runtime.common;
+package com.astra.enterprise.security.deployment.node.runtime.common;
 
 import com.sun.enterprise.deployment.node.XMLElement;
 import com.sun.enterprise.deployment.node.runtime.RuntimeDescriptorNode;

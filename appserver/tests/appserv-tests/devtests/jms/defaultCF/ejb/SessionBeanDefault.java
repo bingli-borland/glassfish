@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.jms.defaultcf.ejb;
+package com.astra.enterprise.test.jms.defaultcf.ejb;
 
 import javax.annotation.Resource;
 import javax.ejb.*;

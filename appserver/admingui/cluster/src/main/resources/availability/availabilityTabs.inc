@@ -26,6 +26,6 @@
 </sun:tabSet>
 <event>
     <!afterCreate
-        includeIntegrations(type="org.glassfish.admingui:availabilityTabs");
+        includeIntegrations(type="com.astra.enterprise.admingui:availabilityTabs");
     />
 </event>

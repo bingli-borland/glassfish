@@ -22,7 +22,7 @@
 Import-Package: \
                         org.glassfish.ha.store.annotations, \
                         org.glassfish.ha.store.api, \
-                        org.glassfish.ha.store.criteria, \
+                        com.astra.enterprise.ha.store.criteria, \
                         org.glassfish.ha.store.spi, \
                         org.jvnet.hk2.annotations
 

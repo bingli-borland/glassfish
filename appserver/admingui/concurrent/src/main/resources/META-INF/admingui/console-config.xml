@@ -21,7 +21,7 @@
      <!-- following is for JSR236, may need to move this to its own console plugin -->
     <integration-point
         id="concurrent-Nodes"
-        type="org.glassfish.admingui:navNode"
+        type="com.astra.enterprise.admingui:navNode"
         priority="100"
         parentId="resources"
         content="concurrentNode.jsf"
@@ -29,62 +29,62 @@
     <integration-point
         id="concurrent-Link"
         parentId="propSheetSection"
-        type="org.glassfish.admingui:resources"
+        type="com.astra.enterprise.admingui:resources"
         priority="450"
         content="concurrentLink.jsf"
     />
     <!-- add dropdown option for the resource dropdown of cluster/standalone instance resource table. -->
     <integration-point
         id="csResourceDropDown"
-        type="org.glassfish.admingui:resourceTypeDropdown"
+        type="com.astra.enterprise.admingui:resourceTypeDropdown"
         priority="250"
         content="contextServiceNew.jsf|com.astra.enterprise.concurrent.admingui.Strings|tree.ContextServices"
     />
     <integration-point
         id="csResourceFilter"
-        type="org.glassfish.admingui:resFilterDropdown"
+        type="com.astra.enterprise.admingui:resFilterDropdown"
         priority="250"
         content="context-service|com.astra.enterprise.concurrent.admingui.Strings|tree.ContextServices"
     />
 
     <integration-point
             id="mtfResourceDropDown"
-            type="org.glassfish.admingui:resourceTypeDropdown"
+            type="com.astra.enterprise.admingui:resourceTypeDropdown"
             priority="650"
             content="managedThreadFactoryNew.jsf|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedThreadFactories"
             />
 
     <integration-point
             id="mtfResourceFilter"
-            type="org.glassfish.admingui:resFilterDropdown"
+            type="com.astra.enterprise.admingui:resFilterDropdown"
             priority="650"
             content="managed-thread-factory|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedThreadFactories"
             />
 
     <integration-point
             id="mesResourceDropDown"
-            type="org.glassfish.admingui:resourceTypeDropdown"
+            type="com.astra.enterprise.admingui:resourceTypeDropdown"
             priority="550"
             content="managedExecutorServiceNew.jsf|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedExecutorServices"
             />
 
     <integration-point
             id="mesResourceFilter"
-            type="org.glassfish.admingui:resFilterDropdown"
+            type="com.astra.enterprise.admingui:resFilterDropdown"
             priority="550"
             content="managed-executor-service|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedExecutorServices"
             />
 
     <integration-point
             id="msesResourceDropDown"
-            type="org.glassfish.admingui:resourceTypeDropdown"
+            type="com.astra.enterprise.admingui:resourceTypeDropdown"
             priority="600"
             content="managedScheduledExecutorServiceNew.jsf|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedScheduledExecutorServices"
             />
 
     <integration-point
             id="msesResourceFilter"
-            type="org.glassfish.admingui:resFilterDropdown"
+            type="com.astra.enterprise.admingui:resFilterDropdown"
             priority="600"
             content="managed-scheduled-executor-service|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedScheduledExecutorServices"
             />

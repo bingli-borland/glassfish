@@ -16,10 +16,10 @@
  * the editor.
  */
 
-package org.glassfish.cditest.user.api;
+package com.astra.enterprise.cditest.user.api;
 
 import javax.ejb.EJBException;
-import org.glassfish.cditest.user.api.model.User;
+import com.astra.enterprise.cditest.user.api.model.User;
 
 /**
  * <p>

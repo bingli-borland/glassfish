@@ -20,7 +20,7 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <groupId>org.glassfish.admin</groupId>
+    <groupId>com.astra.enterprise.admin</groupId>
     <artifactId>rest-service-client</artifactId>
     <version>{{glassfish.version}}</version>
     <packaging>jar</packaging>
@@ -29,7 +29,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>rest-client</artifactId>
             <version>{{glassfish.version}}</version>
         </dependency>

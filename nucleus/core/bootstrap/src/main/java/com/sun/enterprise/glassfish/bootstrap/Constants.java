@@ -19,7 +19,7 @@ package com.sun.enterprise.glassfish.bootstrap;
 public final class Constants {
     public final static String PLATFORM_PROPERTY_KEY = "GlassFish_Platform";
     // bundle containing module startup
-    public final static String GF_KERNEL = "org.glassfish.core.kernel";
+    public final static String GF_KERNEL = "com.astra.enterprise.core.kernel";
     public static final String ARGS_PROP = "com.sun.enterprise.glassfish.bootstrap.args";
     public final static String DEFAULT_DOMAINS_DIR_PROPNAME = "AS_DEF_DOMAINS_PATH";
     public static final String ORIGINAL_CP     = "-startup-classpath";

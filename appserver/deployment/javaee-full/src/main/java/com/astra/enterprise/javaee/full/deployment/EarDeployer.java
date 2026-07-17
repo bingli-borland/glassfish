@@ -83,7 +83,7 @@ public class EarDeployer implements Deployer {
     Events events;
 
     @LogMessagesResourceBundle
-    private static final String SHARED_LOGMESSAGE_RESOURCE = "org.glassfish.deployment.LogMessages";
+    private static final String SHARED_LOGMESSAGE_RESOURCE = "com.astra.enterprise.deployment.LogMessages";
 
     // Reserve this range [AS-DEPLOYMENT-02001, AS-DEPLOYMENT-04000]
     // for message ids used in this deployment javaee-full module

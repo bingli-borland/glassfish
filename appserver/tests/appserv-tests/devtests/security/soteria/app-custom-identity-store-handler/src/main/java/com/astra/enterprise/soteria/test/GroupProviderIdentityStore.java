@@ -11,7 +11,7 @@
  */
 
 
-package com.astra.enterprise.soteria.test;
+package org.glassfish.soteria.test;
 
 import static java.util.Arrays.asList;
 import static java.util.Collections.emptySet;

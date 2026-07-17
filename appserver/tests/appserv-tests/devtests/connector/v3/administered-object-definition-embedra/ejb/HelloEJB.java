@@ -27,7 +27,7 @@ import javax.resource.AdministeredObjectDefinition;
                 interfaceName = "javax.jms.Destination",
                 className = "connector.MyAdminObject",
                 resourceAdapter="#aod-ra",
-                properties = {"org.glassfish.admin-object.resType=connector.MyAdminObject"}
+                properties = {"com.astra.enterprise.admin-object.resType=connector.MyAdminObject"}
           ),
           @AdministeredObjectDefinition(
                description = "global-scope resource defined by @AdministeredObjectDefinition", 
@@ -35,7 +35,7 @@ import javax.resource.AdministeredObjectDefinition;
                interfaceName = "javax.jms.Destination",
                className = "connector.MyAdminObject",
                resourceAdapter="#aod-ra",
-               properties = {"org.glassfish.admin-object.resType=connector.MyAdminObject"}
+               properties = {"com.astra.enterprise.admin-object.resType=connector.MyAdminObject"}
           ),
           
           @AdministeredObjectDefinition(
@@ -44,7 +44,7 @@ import javax.resource.AdministeredObjectDefinition;
                interfaceName = "javax.jms.Destination",
                className = "connector.MyAdminObject",
                resourceAdapter="#aod-ra",
-               properties = {"org.glassfish.admin-object.resType=connector.MyAdminObject"}
+               properties = {"com.astra.enterprise.admin-object.resType=connector.MyAdminObject"}
           ),
           
           @AdministeredObjectDefinition(
@@ -53,7 +53,7 @@ import javax.resource.AdministeredObjectDefinition;
                interfaceName = "javax.jms.Destination",
                className = "connector.MyAdminObject",
                resourceAdapter="#aod-ra",
-               properties = {"org.glassfish.admin-object.resType=connector.MyAdminObject"}
+               properties = {"com.astra.enterprise.admin-object.resType=connector.MyAdminObject"}
           ),
           
           @AdministeredObjectDefinition(
@@ -62,7 +62,7 @@ import javax.resource.AdministeredObjectDefinition;
                interfaceName = "javax.jms.Destination",
                className = "connector.MyAdminObject",
                resourceAdapter="#aod-ra",
-               properties = {"org.glassfish.admin-object.resType=connector.MyAdminObject"}
+               properties = {"com.astra.enterprise.admin-object.resType=connector.MyAdminObject"}
           )
 
      }

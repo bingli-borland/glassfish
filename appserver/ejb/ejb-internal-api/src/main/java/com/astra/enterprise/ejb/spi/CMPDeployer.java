@@ -26,5 +26,5 @@ public interface CMPDeployer {
 
     void unload(ClassLoader cl);
 
-    String MODULE_CLASSPATH = "org.glassfish.ejb.spi.module.classpath";
+    String MODULE_CLASSPATH = "com.astra.enterprise.ejb.spi.module.classpath";
 }

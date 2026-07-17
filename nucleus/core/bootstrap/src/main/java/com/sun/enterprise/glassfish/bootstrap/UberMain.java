@@ -43,8 +43,8 @@ public class UberMain {
         addShutdownHook(); // handle Ctrt-C.
 
         GlassFishProperties gfProps =new GlassFishProperties();
-        gfProps.setProperty("org.glassfish.embeddable.autoDelete",
-                System.getProperty("org.glassfish.embeddable.autoDelete", "true"));
+        gfProps.setProperty("com.astra.enterprise.embeddable.autoDelete",
+                System.getProperty("com.astra.enterprise.embeddable.autoDelete", "true"));
 
         gf = GlassFishRuntime.bootstrap().newGlassFish(gfProps);
         

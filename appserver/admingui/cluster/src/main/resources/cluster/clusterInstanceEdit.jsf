@@ -181,7 +181,7 @@
         <event>
             <!afterCreate
                 getUIComponent(clientId="#{sheetId}"  component=>$attribute{component})
-                includeIntegrations(type="org.glassfish.admingui:serverInstGeneralPe" root="#{component}");
+                includeIntegrations(type="com.astra.enterprise.admingui:serverInstGeneralPe" root="#{component}");
             />
         </event>
     </sun:propertySheet>

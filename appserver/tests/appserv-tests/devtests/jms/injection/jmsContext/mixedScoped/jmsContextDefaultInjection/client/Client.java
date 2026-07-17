@@ -11,11 +11,11 @@
  */
 
 
-package org.glassfish.test.jms.injection.client;
+package com.astra.enterprise.test.jms.injection.client;
 
 import javax.naming.*;
 import javax.jms.*;
-import org.glassfish.test.jms.injection.ejb.*;
+import com.astra.enterprise.test.jms.injection.ejb.*;
 import com.sun.ejte.ccl.reporter.SimpleReporterAdapter;
 
 public class Client {

@@ -13,7 +13,7 @@
 
 package com.acme;
 
-import org.glassfish.tests.ejb.sample.Simple;
+import com.astra.enterprise.tests.ejb.sample.Simple;
 
 import java.util.Map;
 import java.util.HashMap;
@@ -59,8 +59,8 @@ public class Client {
         EJBContainer c = null;
         if (args.length == 2 && args[1].equals("installed_instance")) {
             Map p = new HashMap();
-            p.put("org.glassfish.ejb.embedded.glassfish.instance.reuse", "true");
-            p.put("org.glassfish.ejb.embedded.keep-temporary-files", "true");
+            p.put("com.astra.enterprise.ejb.embedded.glassfish.instance.reuse", "true");
+            p.put("com.astra.enterprise.ejb.embedded.keep-temporary-files", "true");
             c = EJBContainer.createEJBContainer(p);
         } else {
             c = EJBContainer.createEJBContainer();
@@ -99,9 +99,9 @@ public class Client {
         EJBContainer c = null;
         try {
             Map p = new HashMap();
-            p.put("org.glassfish.ejb.embedded.glassfish.web.http.port", "8080");
-            // p.put("org.glassfish.ejb.embedded.glassfish.instance.reuse", "true");
-            System.setProperty("org.glassfish.ejb.embedded.keep-temporary-files", "true");
+            p.put("com.astra.enterprise.ejb.embedded.glassfish.web.http.port", "8080");
+            // p.put("com.astra.enterprise.ejb.embedded.glassfish.instance.reuse", "true");
+            System.setProperty("com.astra.enterprise.ejb.embedded.keep-temporary-files", "true");
             c = EJBContainer.createEJBContainer(p);
             String url = "http://localhost:8080/" + "ejb-ejb31-embedded-ejbwinwar-web/mytest";
 

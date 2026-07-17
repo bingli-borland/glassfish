@@ -314,7 +314,7 @@ class ApplicationDispatcherForward {
         // Do nothing on a 1xx, 2xx and 3xx status
         if (response.isCommitted() || statusCode < 400
                 || (reqFacHelper != null && reqFacHelper.getResponseContentCount() > 0)
-                || Boolean.TRUE.equals(request.getAttribute("org.glassfish.jsp.error_handled"))) {
+                || Boolean.TRUE.equals(request.getAttribute("com.astra.enterprise.jsp.error_handled"))) {
             return;
         }
 

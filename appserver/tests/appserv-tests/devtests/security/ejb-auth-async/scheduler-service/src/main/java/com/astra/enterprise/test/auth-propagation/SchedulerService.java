@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.authpropagation;
+package com.astra.enterprise.test.authpropagation;
 
 import javax.annotation.PostConstruct;
 import javax.annotation.Resource;

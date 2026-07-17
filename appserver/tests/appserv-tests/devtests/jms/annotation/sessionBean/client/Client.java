@@ -11,12 +11,12 @@
  */
 
 
-package org.glassfish.test.jms.annotation.client;
+package com.astra.enterprise.test.jms.annotation.client;
 
 import javax.naming.Context;
 import javax.naming.InitialContext;
 import javax.naming.NamingException;
-import org.glassfish.test.jms.annotation.ejb.MySessionBeanRemote;
+import com.astra.enterprise.test.jms.annotation.ejb.MySessionBeanRemote;
 import com.sun.ejte.ccl.reporter.SimpleReporterAdapter;
 
 public class Client {

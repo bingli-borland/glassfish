@@ -37,7 +37,7 @@ public class ConsoleClassLoader extends ClassLoader {
 
     // This is defined in the web module, but for now I don't want to depend
     // on that module to get the value of this variable.
-    public static final String HABITAT_ATTRIBUTE = "org.glassfish.servlet.habitat";
+    public static final String HABITAT_ATTRIBUTE = "com.astra.enterprise.servlet.habitat";
 
     /**
      *	<p> This constructor should not normally be used.  You should use

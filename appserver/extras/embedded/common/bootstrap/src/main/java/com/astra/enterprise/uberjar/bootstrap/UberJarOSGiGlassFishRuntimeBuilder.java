@@ -85,10 +85,10 @@ public class UberJarOSGiGlassFishRuntimeBuilder implements RuntimeBuilder {
     private static Logger logger = Logger.getLogger("embedded-glassfish");
 
     public static final String AUTO_START_BUNDLES_PROP =
-            "org.glassfish.embedded.osgimain.autostartBundles";
+            "com.astra.enterprise.embedded.osgimain.autostartBundles";
 
 
-    private static final String UBER_JAR_URI = "org.glassfish.embedded.osgimain.jarURI";
+    private static final String UBER_JAR_URI = "com.astra.enterprise.embedded.osgimain.jarURI";
 
     public GlassFishRuntime build(BootstrapProperties bsOptions) throws GlassFishException {
         // Get all the properties in the Bootstrap options and then manipulate the Properties object.
@@ -160,7 +160,7 @@ public class UberJarOSGiGlassFishRuntimeBuilder implements RuntimeBuilder {
         System.setProperty(GlassFishProperties.INSTANCE_ROOT_PROP_NAME, instanceRoot);
 
         props.setProperty("org.osgi.framework.system.packages.extra",
-                "org.glassfish.simpleglassfishapi; version=3.1");
+                "com.astra.enterprise.simpleglassfishapi; version=3.1");
 
 //        props.setProperty(org.osgi.framework.Constants.FRAMEWORK_BUNDLE_PARENT,
 //                org.osgi.framework.Constants.FRAMEWORK_BUNDLE_PARENT_FRAMEWORK);

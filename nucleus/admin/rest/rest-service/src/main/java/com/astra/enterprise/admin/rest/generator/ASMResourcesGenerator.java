@@ -20,7 +20,7 @@ import org.glassfish.hk2.api.ServiceLocator;
  */
 public class ASMResourcesGenerator extends ResourcesGeneratorBase {
 
-    protected final static String GENERATED_PATH = "org/glassfish/admin/rest/resources/generatedASM/";
+    protected final static String GENERATED_PATH = "com/astra/enterprise/admin/rest/resources/generatedASM/";
     protected final static String GENERATED_PACKAGE = GENERATED_PATH.replace("/", ".");
 
     public ASMResourcesGenerator(ServiceLocator habitat) {

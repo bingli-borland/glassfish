@@ -16,10 +16,10 @@
  * and open the template in the editor.
  */
 
-package org.glassfish.devtest.ejb31.singleton.multimodule.mod1;
+package com.astra.enterprise.devtest.ejb31.singleton.multimodule.mod1;
 
-import org.glassfish.devtest.ejb31.singleton.multimodule.servlet.RemoteInitTracker;
-import org.glassfish.devtest.ejb31.singleton.multimodule.servlet.LocalInitTracker;
+import com.astra.enterprise.devtest.ejb31.singleton.multimodule.servlet.RemoteInitTracker;
+import com.astra.enterprise.devtest.ejb31.singleton.multimodule.servlet.LocalInitTracker;
 
 import javax.ejb.DependsOn;
 import javax.ejb.Singleton;

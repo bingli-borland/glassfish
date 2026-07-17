@@ -143,7 +143,7 @@ public class ApplicationLoaderService implements org.glassfish.hk2.api.PreDestro
             "deployment/lifecycle", dlsp);
 
         deploymentTracingEnabled = System.getProperty(
-            "org.glassfish.deployment.trace");
+            "com.astra.enterprise.deployment.trace");
 
         domain = habitat.getService(Domain.class);
 

@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.jacc.test.mr8;
+package com.astra.enterprise.jacc.test.mr8;
 
 import java.io.*;
 import javax.servlet.*;

@@ -87,7 +87,7 @@ setup_kvm ()
     $A start-domain --debug
     $A create-ims-config-libvirt kvm
     $A set virtualizations.libvirt-virtualization.kvm.template-cache-size=0
-    $A create-jvm-options -Dorg.glassfish.paas.orchestrator.parallel-provisioning=true
+    $A create-jvm-options -Dcom.astra.enterprise.paas.orchestrator.parallel-provisioning=true
     $A restart-domain --debug
     $A create-server-pool --virtualization kvm --subnet 192.168.122.0/24 --portName "virbr0" cloud
 
@@ -173,7 +173,7 @@ setup_init ()
 
     $A start-domain domain1
     $A set configs.config.server-config.network-config.protocols.protocol.admin-listener.http.request-timeout-seconds=-1
-    $A create-jvm-options -Dorg.glassfish.paas.orchestrator.parallel-provisioning=true
+    $A create-jvm-options -Dcom.astra.enterprise.paas.orchestrator.parallel-provisioning=true
 }
 
 setup_ovm3 ()

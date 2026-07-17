@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.devtests.web.@testpackage@;
+package com.astra.enterprise.devtests.web.@testpackage@;
 
 import com.sun.appserv.test.BaseDevTest;
 

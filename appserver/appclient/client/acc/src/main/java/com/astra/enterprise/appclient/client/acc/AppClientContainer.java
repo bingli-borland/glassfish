@@ -602,7 +602,7 @@ public class AppClientContainer {
             invocationManager.preInvoke(ci);
             InjectionException injExc = null;
             if ( ! isInjected) {
-                int retriesLeft = Integer.getInteger("org.glassfish.appclient.acc.maxLoginRetries", 3);
+                int retriesLeft = Integer.getInteger("com.astra.enterprise.appclient.acc.maxLoginRetries", 3);
                 while (retriesLeft > 0 && ! isInjected) {
                     injExc = null;
                     try {

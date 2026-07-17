@@ -97,7 +97,7 @@ import java.util.Properties;
  */
 public interface Payload {
 
-    public static final String PAYLOAD_HEADER_NAME = "org.glassfish.payload.admin.data";
+    public static final String PAYLOAD_HEADER_NAME = "com.astra.enterprise.payload.admin.data";
 
     /**
      * Public API for outbound Payloads.

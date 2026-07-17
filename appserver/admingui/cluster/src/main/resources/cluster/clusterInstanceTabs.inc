@@ -48,6 +48,6 @@
 </sun:tabSet>
 <event>
     <!afterCreate
-	includeIntegrations(type="org.glassfish.admingui:clusterInstTab");
+	includeIntegrations(type="com.astra.enterprise.admingui:clusterInstTab");
     />
 </event>

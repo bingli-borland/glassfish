@@ -65,7 +65,7 @@ public class ContextImplUnitTest {
 
     // On the face of is these next two assertions seem perfectly reasonable
     // but in reality they prove nothing regarding the behaviour of the
-    // org.glassfish.diagnostics.context.impl code, but rather
+    // com.astra.enterprise.diagnostics.context.impl code, but rather
     // verify that the  mocking framework is doing it's job: the getLocationId
     // and getOrigin methods are overridden by the mock framework to
     // return the values above, they are not returning state from the

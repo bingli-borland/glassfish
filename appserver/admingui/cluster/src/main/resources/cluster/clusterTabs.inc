@@ -81,6 +81,6 @@
 </sun:tabSet>
 <event>
     <!afterCreate
-        includeIntegrations(type="org.glassfish.admingui:clusterTab");
+        includeIntegrations(type="com.astra.enterprise.admingui:clusterTab");
     />
 </event>

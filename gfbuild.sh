@@ -79,7 +79,7 @@ fi
 "$@"
 
 if [ ! -z "${JENKINS_HOME}" ] ; then
-  # archive the local repository org.glassfish.main
+  # archive the local repository com.astra.enterprise.main
   # the output is a tar archive split into 1MB chunks.
-  tar -cz -f - -C ${HOME}/.m2/repository org/glassfish/main | split -b 1m - ${WORKSPACE}/bundles/_maven-repo
+  tar -cz -f - -C ${HOME}/.m2/repository com/astra/enterprise/main | split -b 1m - ${WORKSPACE}/bundles/_maven-repo
 fi

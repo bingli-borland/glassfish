@@ -225,11 +225,11 @@ public class GlassFishProperties {
             "com.sun.aas.instanceRoot";
     // Key for specifying which configuration file (domain.xml) GlassFish should run with.
     private static final String CONFIG_FILE_URI_PROP_NAME =
-            "org.glassfish.embeddable.configFileURI";
+            "com.astra.enterprise.embeddable.configFileURI";
     // Key for specifying whether the specified configuration file (domain.xml) or config/domain.xml
     // at the user specified instanceRoot should be operated by GlassFish in read only mode or not.
     private static final String CONFIG_FILE_READ_ONLY =
-            "org.glassfish.embeddable.configFileReadOnly";
+            "com.astra.enterprise.embeddable.configFileReadOnly";
     private static final String NETWORK_LISTENER_KEY =
             "embedded-glassfish-config.server.network-config.network-listeners.network-listener.%s";
 

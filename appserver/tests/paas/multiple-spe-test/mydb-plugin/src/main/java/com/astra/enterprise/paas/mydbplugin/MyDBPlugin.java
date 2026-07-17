@@ -18,7 +18,7 @@ import com.sun.enterprise.util.OS;
 import com.sun.enterprise.util.ProcessExecutor;
 import com.sun.logging.LogDomains;
 import com.astra.enterprise.internal.api.ServerContext;
-import org.glassfish.paas.javadbplugin.DerbyPlugin;
+import com.astra.enterprise.paas.javadbplugin.DerbyPlugin;
 import org.glassfish.virtualization.spi.VirtualMachine;
 import javax.inject.Inject;
 

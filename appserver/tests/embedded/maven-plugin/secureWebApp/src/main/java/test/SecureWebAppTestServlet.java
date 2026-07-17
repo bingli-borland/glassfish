@@ -36,11 +36,11 @@ public class SecureWebAppTestServlet extends HttpServlet {
         print("\n[OUTPUT from SecureWebAppTestServlet]", out);
         print("[Hi from SecureWebAppTestServlet]", out);
 
-        String sysProp = System.getProperty("org.glassfish.embedded.greeting");
-        print("[System property org.glassfish.embedded.greeting = " + sysProp + "]", out);
+        String sysProp = System.getProperty("com.astra.enterprise.embedded.greeting");
+        print("[System property com.astra.enterprise.embedded.greeting = " + sysProp + "]", out);
         if(!"Hi from BHAVANI".equals(sysProp)) {
             httpServletResponse.sendError(500,
-                    "System property org.glassfish.embedded.greeting not found");
+                    "System property com.astra.enterprise.embedded.greeting not found");
             return;
         }
 

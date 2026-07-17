@@ -22,7 +22,7 @@
 	generate s.toString() calls for a string "s".
     -->
     <Match>
-        <Package name="org.glassfish.appclient.client.acc.config"/>
+        <Package name="com.astra.enterprise.appclient.client.acc.config"/>
 	<Bug pattern="DM_STRING_TOSTRING"/>
     </Match>
 

@@ -11,11 +11,11 @@
  */
 
 
-package org.glassfish.test.jms.activationproperties.client;
+package com.astra.enterprise.test.jms.activationproperties.client;
 
 import javax.naming.*;
 import javax.jms.*;
-import org.glassfish.test.jms.activationproperties.ejb.*;
+import com.astra.enterprise.test.jms.activationproperties.ejb.*;
 import com.sun.ejte.ccl.reporter.SimpleReporterAdapter;
 
 public class Client {

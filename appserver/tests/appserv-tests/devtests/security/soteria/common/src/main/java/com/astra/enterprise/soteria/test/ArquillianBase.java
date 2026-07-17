@@ -11,7 +11,7 @@
  */
 
 
-package com.astra.enterprise.soteria.test;
+package org.glassfish.soteria.test;
 
 import static java.util.logging.Level.SEVERE;
 import static org.apache.http.HttpStatus.SC_MULTIPLE_CHOICES;

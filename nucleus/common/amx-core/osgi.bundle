@@ -27,9 +27,9 @@
 		com.astra.enterprise.admin.amx.monitoring; \
 		com.astra.enterprise.admin.amx.logging; \
 		com.astra.enterprise.admin.amx.impl.mbean; \
-		org.glassfish.admin.amx.impl.loader; \
-		org.glassfish.admin.amx.impl.path; \
+		com.astra.enterprise.admin.amx.impl.loader; \
+		com.astra.enterprise.admin.amx.impl.path; \
 		com.astra.enterprise.admin.amx.impl.util; \
-		org.glassfish.admin.amx.impl.cmd; \
+		com.astra.enterprise.admin.amx.impl.cmd; \
 		com.astra.enterprise.admin.amx.impl.config.*; \
 		version=${project.osgi.version}

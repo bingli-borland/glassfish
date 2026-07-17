@@ -81,8 +81,8 @@ public class JMSConnectionFactoryDefinitionHandler extends AbstractResourceHandl
 
     private void setDefaultTransactionSupport(JMSConnectionFactoryDefinitionDescriptor desc) {
         Properties props = desc.getProperties();
-        if (props.get("org.glassfish.connector-connection-pool.transaction-support") == null)
-            props.put("org.glassfish.connector-connection-pool.transaction-support", "XATransaction");
+        if (props.get("com.astra.enterprise.connector-connection-pool.transaction-support") == null)
+            props.put("com.astra.enterprise.connector-connection-pool.transaction-support", "XATransaction");
     }
 
     /**

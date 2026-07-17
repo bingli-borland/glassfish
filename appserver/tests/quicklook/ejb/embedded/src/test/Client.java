@@ -13,7 +13,7 @@
 
 package com.acme;
 
-import org.glassfish.tests.ejb.embedded.SimpleEjb;
+import com.astra.enterprise.tests.ejb.embedded.SimpleEjb;
 
 import javax.ejb.*;
 import javax.ejb.embeddable.EJBContainer;

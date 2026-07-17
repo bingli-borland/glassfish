@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.jms.annotation.ejb;
+package com.astra.enterprise.test.jms.annotation.ejb;
 
 import java.util.logging.Level;
 import java.util.logging.Logger;
@@ -43,7 +43,7 @@ import javax.jms.TextMessage;
     resourceAdapter = "jmsra",
     user = "admin",
     password = "admin",
-    properties = {"org.glassfish.connector-connection-pool.transaction-support=XATransaction"},
+    properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=XATransaction"},
     minPoolSize = 0
 )
 

@@ -183,7 +183,7 @@ public final class SampleImpl extends AMXImplBase {
         CompositeData data = null;
         try {
 
-            data = OpenMBeanUtil.mapToCompositeData("org.glassfish.test.Sample1", "test", values);
+            data = OpenMBeanUtil.mapToCompositeData("com.astra.enterprise.test.Sample1", "test", values);
             stuff.add(data);
         } catch (final Exception e) {
             throw new RuntimeException(e);
@@ -201,7 +201,7 @@ public final class SampleImpl extends AMXImplBase {
             // might not be appropriate TabularData, investigate...
             final String[] indexNames = CollectionUtil.toArray(values.keySet(), String.class);
             final CompositeType rowType = data.getCompositeType();
-            final TabularType tabularType = new TabularType("org.glassfish.test.Sample2", "test", rowType, indexNames);
+            final TabularType tabularType = new TabularType("com.astra.enterprise.test.Sample2", "test", rowType, indexNames);
             table = new TabularDataSupport(tabularType);
             table.put(data);
         } catch (final OpenDataException e) {

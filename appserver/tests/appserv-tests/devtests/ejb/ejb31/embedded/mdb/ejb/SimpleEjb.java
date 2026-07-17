@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.tests.ejb.mdb;
+package com.astra.enterprise.tests.ejb.mdb;
 
 import javax.ejb.Singleton;
 import javax.jms.*;

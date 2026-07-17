@@ -95,7 +95,7 @@ public class DOLUtils {
             new LocalStringManagerImpl(DOLUtils.class);
 
     @LogMessagesResourceBundle
-    private static final String SHARED_LOGMESSAGE_RESOURCE = "org.glassfish.deployment.LogMessages";
+    private static final String SHARED_LOGMESSAGE_RESOURCE = "com.astra.enterprise.deployment.LogMessages";
 
     // Reserve this range [AS-DEPLOYMENT-00001, AS-DEPLOYMENT-02000]
     // for message ids used in this deployment dol module

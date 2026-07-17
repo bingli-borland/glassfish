@@ -32,10 +32,10 @@ import java.util.logging.Logger;
 
 public class Main implements BundleActivator {
 
-    private static final String UBER_JAR_URI = "org.glassfish.embedded.osgimain.jarURI";
+    private static final String UBER_JAR_URI = "com.astra.enterprise.embedded.osgimain.jarURI";
 
     public static final String AUTO_START_BUNDLES_PROP =
-            "org.glassfish.embedded.osgimain.autostartBundles";
+            "com.astra.enterprise.embedded.osgimain.autostartBundles";
 
     private List<String> excludedModules = new ArrayList();
 

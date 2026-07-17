@@ -171,7 +171,7 @@ public class GFLauncherTest {
         info.setDomainName("domainNoLog");
         info.setDropInterruptedCommands(true);
         launcher.launch();
-        assertTrue(launcher.getJvmOptions().contains("-Dorg.glassfish.job-manager.drop-interrupted-commands=true"));
+        assertTrue(launcher.getJvmOptions().contains("-Dcom.astra.enterprise.job-manager.drop-interrupted-commands=true"));
     }
 
     //private static File domain1, domain2, domain3, domain4, domain5;

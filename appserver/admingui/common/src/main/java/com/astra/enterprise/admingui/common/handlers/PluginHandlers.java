@@ -58,7 +58,7 @@ import org.glassfish.hk2.api.ServiceLocator;
  */
 public class PluginHandlers {
 
-// NOTE: This file used to exist at: v3/admingui/core/src/main/java/org/glassfish/handlers/PluginHandlers.java.
+// NOTE: This file used to exist at: v3/admingui/core/src/main/java/com/astra/enterprise/handlers/PluginHandlers.java.
 
     /**
      *	<p> Constructor.</p>

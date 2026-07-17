@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.tests.ejb.autoclose;
+package com.astra.enterprise.tests.ejb.autoclose;
 
 import javax.ejb.Stateless;
 

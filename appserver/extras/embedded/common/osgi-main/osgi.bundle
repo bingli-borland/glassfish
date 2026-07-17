@@ -16,4 +16,4 @@
 
 Bundle-Activator: com.astra.enterprise.uberjar.osgimain.Main
 
-Bundle-SymbolicName: org.glassfish.uberjar.osgi-main
+Bundle-SymbolicName: com.astra.enterprise.uberjar.osgi-main

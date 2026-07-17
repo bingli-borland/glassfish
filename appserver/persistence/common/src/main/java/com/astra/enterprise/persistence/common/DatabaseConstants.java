@@ -37,7 +37,7 @@ public interface DatabaseConstants {
     /**
      * Used as key to set propety in DeploymentContext indicating to override JTA dataource
      */
-    String JTA_DATASOURCE_JNDI_NAME_OVERRIDE = "org.glassfish.jta.datasource.jndi.name";
+    String JTA_DATASOURCE_JNDI_NAME_OVERRIDE = "com.astra.enterprise.jta.datasource.jndi.name";
 
     // Flag used to indicate a database generation mode.
     public static final String JAVA_TO_DB_FLAG = "java-to-database"; // NOI18N

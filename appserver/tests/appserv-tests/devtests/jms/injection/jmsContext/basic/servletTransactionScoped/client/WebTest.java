@@ -15,7 +15,7 @@ import java.io.*;
 import java.net.*;
 import javax.naming.*;
 import javax.jms.*;
-import org.glassfish.test.jms.injection.ejb.*;
+import com.astra.enterprise.test.jms.injection.ejb.*;
 import com.sun.ejte.ccl.reporter.*;
 
 /*

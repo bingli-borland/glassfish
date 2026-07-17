@@ -13,7 +13,7 @@
 
 package com.acme;
 
-import org.glassfish.tests.ejb.timertest.SimpleEjb;
+import com.astra.enterprise.tests.ejb.timertest.SimpleEjb;
 
 import java.util.Map;
 import java.util.HashMap;

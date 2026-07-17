@@ -13,8 +13,8 @@
 
 package com.acme;
 
-import org.glassfish.tests.ejb.sample.SimpleEjb;
-import org.glassfish.tests.ejb.sample.SimpleEntity;
+import com.astra.enterprise.tests.ejb.sample.SimpleEjb;
+import com.astra.enterprise.tests.ejb.sample.SimpleEntity;
 
 import java.util.Map;
 import java.util.HashMap;

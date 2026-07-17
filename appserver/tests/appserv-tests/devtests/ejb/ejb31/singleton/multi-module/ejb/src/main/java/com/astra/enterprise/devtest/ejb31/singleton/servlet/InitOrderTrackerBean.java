@@ -16,7 +16,7 @@
  * and open the template in the editor.
  */
 
-package org.glassfish.devtest.ejb31.singleton.multimodule.servlet;
+package com.astra.enterprise.devtest.ejb31.singleton.multimodule.servlet;
 
 import javax.ejb.Singleton;
 import javax.ejb.Startup;

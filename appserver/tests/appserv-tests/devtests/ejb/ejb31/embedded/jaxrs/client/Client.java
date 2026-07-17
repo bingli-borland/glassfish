@@ -13,7 +13,7 @@
 
 package com.acme;
 
-import org.glassfish.tests.ejb.sample.Simple;
+import com.astra.enterprise.tests.ejb.sample.Simple;
 import embedded.util.ZipUtil;
 
 import javax.ejb.*;
@@ -70,7 +70,7 @@ public class Client {
            c = EJBContainer.createEJBContainer();
             Context ic = c.getContext();
             System.out.println("Looking up EJB...");
-            Simple ejb = (Simple) ic.lookup("java:global/sample/SimpleEjb!org.glassfish.tests.ejb.sample.Simple");
+            Simple ejb = (Simple) ic.lookup("java:global/sample/SimpleEjb!com.astra.enterprise.tests.ejb.sample.Simple");
             System.out.println("Invoking EJB...");
             System.out.println("EJB said: " + ejb.saySomething());
             System.out.println("JPA call returned: " + ejb.testJPA());
@@ -103,8 +103,8 @@ public class Client {
         EJBContainer c = null;
         try {
             Map p = new HashMap();
-            p.put("org.glassfish.ejb.embedded.glassfish.web.http.port", "8080");
-            System.setProperty("org.glassfish.ejb.embedded.keep-temporary-files", "true");
+            p.put("com.astra.enterprise.ejb.embedded.glassfish.web.http.port", "8080");
+            System.setProperty("com.astra.enterprise.ejb.embedded.keep-temporary-files", "true");
             c = EJBContainer.createEJBContainer(p);
         // ok now let's look up the EJB...
             System.out.println("Testing EJB via REST...");

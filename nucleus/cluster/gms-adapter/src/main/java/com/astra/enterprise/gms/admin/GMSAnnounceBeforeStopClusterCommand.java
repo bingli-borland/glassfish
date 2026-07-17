@@ -65,7 +65,7 @@ public class GMSAnnounceBeforeStopClusterCommand implements AdminCommand {
 
 
     @LogMessagesResourceBundle
-    private static final String LOG_MESSAGES_RB = "org.glassfish.cluster.gms.LogMessages";
+    private static final String LOG_MESSAGES_RB = "com.astra.enterprise.cluster.gms.LogMessages";
 
     static final Logger GMS_LOGGER = Logger.getLogger(GMS_LOGGER_NAME, LOG_MESSAGES_RB);
 

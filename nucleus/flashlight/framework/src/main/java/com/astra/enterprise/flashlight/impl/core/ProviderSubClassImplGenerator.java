@@ -147,7 +147,7 @@ public class ProviderSubClassImplGenerator {
         @Override
         public AnnotationVisitor visitAnnotation(String desc, boolean visible) {
             AnnotationVisitor delegate = super.visitAnnotation(desc, visible);
-            if ("Lorg/glassfish/external/probe/provider/annotations/ProbeProvider;".equals(desc)) {
+            if ("Lcom/astra/enterprise/external/probe/provider/annotations/ProbeProvider;".equals(desc)) {
                 return new ProbeProviderAnnotationVisitor(delegate, token);
             }
             else {

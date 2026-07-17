@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.tests.jms.injection;
+package com.astra.enterprise.tests.jms.injection;
 
 import java.io.*;
 import java.net.*;

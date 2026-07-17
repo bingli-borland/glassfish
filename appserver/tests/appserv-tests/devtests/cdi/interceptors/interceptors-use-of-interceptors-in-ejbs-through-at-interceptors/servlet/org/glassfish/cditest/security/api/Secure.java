@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.cditest.security.api;
+package com.astra.enterprise.cditest.security.api;
 
 import static java.lang.annotation.ElementType.METHOD;
 import static java.lang.annotation.ElementType.TYPE;

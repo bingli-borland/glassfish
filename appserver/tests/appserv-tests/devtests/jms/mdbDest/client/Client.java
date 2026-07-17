@@ -11,11 +11,11 @@
  */
 
 
-package org.glassfish.test.jms.mdbdest.client;
+package com.astra.enterprise.test.jms.mdbdest.client;
 
 import javax.naming.*;
 import javax.jms.*;
-import org.glassfish.test.jms.mdbdest.ejb.*;
+import com.astra.enterprise.test.jms.mdbdest.ejb.*;
 import com.sun.ejte.ccl.reporter.SimpleReporterAdapter;
 
 public class Client {

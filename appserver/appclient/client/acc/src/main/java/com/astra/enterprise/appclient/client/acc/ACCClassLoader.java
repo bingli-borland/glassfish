@@ -101,7 +101,7 @@ public class ACCClassLoader extends URLClassLoader {
             final Field jwsLoaderParentField = ClassLoader.class.getDeclaredField("parent");
             jwsLoaderParentField.setAccessible(true);
             jwsLoaderParentField.set(systemClassLoader, instance);
-            System.setProperty("org.glassfish.appclient.acc.agentLoaderDone", "true");
+            System.setProperty("com.astra.enterprise.appclient.acc.agentLoaderDone", "true");
         
         }
     }

@@ -11,7 +11,7 @@
  */
 
 
-package com.astra.enterprise.soteria.test;
+package org.glassfish.soteria.test;
 
 import javax.annotation.PostConstruct;
 import javax.annotation.Priority;

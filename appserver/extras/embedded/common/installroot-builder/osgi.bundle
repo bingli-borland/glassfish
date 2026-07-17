@@ -18,4 +18,4 @@ Bundle-Activator: com.astra.enterprise.uberjar.builder.installroot.InstallRootBu
 
 -exportcontents: !*
 
-Bundle-SymbolicName: org.glassfish.uberjar.installroot-builder
+Bundle-SymbolicName: com.astra.enterprise.uberjar.installroot-builder

@@ -40,7 +40,7 @@ public class VerifierMain {
         gfr = GlassFishRuntime.bootstrap();
         GlassFishProperties gfp = new GlassFishProperties();
         gfp.setProperty(StartupContext.TIME_ZERO_NAME, (new Long(System.currentTimeMillis())).toString());
-        final String VERIFIER_MODULE = "org.glassfish.verifier";
+        final String VERIFIER_MODULE = "com.astra.enterprise.verifier";
         gfp.setProperty(StartupContext.STARTUP_MODULE_NAME, VERIFIER_MODULE);
 //        gfp.setConfigFileURI("file:/tmp/domain.xml");
         GlassFish gf = gfr.newGlassFish(gfp);

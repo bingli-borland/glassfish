@@ -17,7 +17,7 @@
  * Created on March 12, 2002, 9:51 AM
  */
 
-package org.glassfish.security.deployment.node.runtime;
+package com.astra.enterprise.security.deployment.node.runtime;
 
 import com.sun.enterprise.deployment.EjbIORConfigurationDescriptor;
 import com.sun.enterprise.deployment.node.DeploymentDescriptorNode;

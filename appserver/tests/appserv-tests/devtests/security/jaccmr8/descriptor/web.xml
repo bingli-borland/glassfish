@@ -29,7 +29,7 @@
     <!-- See URL patterns on @WebServlet annotation
     <servlet>
         <servlet-name>Servlet</servlet-name>
-        <servlet-class>org.glassfish.jacc.test.mr8.Servlet</servlet-class>
+        <servlet-class>com.astra.enterprise.jacc.test.mr8.Servlet</servlet-class>
     </servlet>
 
     <servlet-mapping>

@@ -50,7 +50,7 @@ public class StaticGlassFishRuntimeBuilder implements RuntimeBuilder {
         // The classloader should contain installRoot/modules/**/*.jar files.
         String installRoot = getInstallRoot(bsProps);
         if (installRoot != null) {
-            System.setProperty("org.glassfish.embeddable.installRoot", installRoot);
+            System.setProperty("com.astra.enterprise.embeddable.installRoot", installRoot);
         }
         // Required to add moduleJarURLs to support 'java -jar modules/glassfish.jar case'
         List<URL> moduleJarURLs = getModuleJarURLs(installRoot);

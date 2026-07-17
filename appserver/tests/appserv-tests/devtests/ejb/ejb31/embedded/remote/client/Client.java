@@ -13,7 +13,7 @@
 
 package com.acme;
 
-import org.glassfish.tests.ejb.remote.SimpleRemote;
+import com.astra.enterprise.tests.ejb.remote.SimpleRemote;
 
 import java.util.Map;
 import java.util.HashMap;

@@ -37,10 +37,10 @@ public class UberJarGlassFishActivator implements BundleActivator {
 
     private static Logger logger = Logger.getLogger("embedded-glassfish");
 
-    private static final String UBER_JAR_URI = "org.glassfish.embedded.osgimain.jarURI";
+    private static final String UBER_JAR_URI = "com.astra.enterprise.embedded.osgimain.jarURI";
 
     public static final String AUTO_START_BUNDLES_PROP =
-            "org.glassfish.embedded.osgimain.autostartBundles";
+            "com.astra.enterprise.embedded.osgimain.autostartBundles";
 
 
     public void start(BundleContext bundleContext) throws Exception {

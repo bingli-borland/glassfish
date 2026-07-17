@@ -39,7 +39,7 @@ Last updated: 23 June 2005<br>
 hyperlinks in this document <span style="color: rgb(255, 0, 0);">assume
 you are reading it from its location
 in the <span style="font-weight: bold;">source </span>tree</span> eg <span
-        style="font-family: monospace;">glassfish/admin/mbeanapi-impl/tests/org.glassfish.admin.amxtest</span>.<span
+        style="font-family: monospace;">glassfish/admin/mbeanapi-impl/tests/com.astra.enterprise.admin.amxtest</span>.<span
         style="font-family: monospace;"><br>
 </span>
 
@@ -111,7 +111,7 @@ Your new unit test should extend one of the classes in the table below:<br>
         </tr>
         <tr>
             <td style="vertical-align: top; font-family: monospace;">
-                org.glassfish.admin.amxtest.util.jmx.JMXTestBase<br>
+                com.astra.enterprise.admin.amxtest.util.jmx.JMXTestBase<br>
             </td>
             <td style="vertical-align: top;">Extend <span
                     style="font-family: monospace;">JMXTestBase </span>only if your unit
@@ -175,14 +175,14 @@ Your new class should thus be of the form:<span
 <span style="font-family: monospace;">}<br>
 <br>
 </span>You class should generally reside in a <span
-        style="font-family: monospace;">org.glassfish.admin.amxtest</span>
+        style="font-family: monospace;">com.astra.enterprise.admin.amxtest</span>
 subpackage <span style="font-style: italic;">which parellels the
 package of the class being tested</span>.&nbsp; For example, here are
 the classe and its unit test for SetUtil:<br>
 <br>
 <span style="font-family: monospace;">com.sun.appserv.management.util.misc.SetUtil</span><br
         style="font-family: monospace;">
-<span style="font-family: monospace;">org.glassfish.admin.amxtest.util.misc.SetUtilTest<br>
+<span style="font-family: monospace;">com.astra.enterprise.admin.amxtest.util.misc.SetUtilTest<br>
 </span>
 
 <h2>2.3&nbsp; Adding your new unit test to the official list</h2>

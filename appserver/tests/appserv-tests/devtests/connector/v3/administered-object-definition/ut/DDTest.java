@@ -69,7 +69,7 @@ public class DDTest extends TestCase {
             desc.setClassName("connector.MyAdminObject");
             desc.setDescription("global-scope resource defined in application DD");
             desc.setResourceAdapter("aod-ra");
-            desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+            desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
             expectedAODDs.put(desc.getName(), desc);
             
             desc = new AdministeredObjectDefinitionDescriptor();
@@ -78,7 +78,7 @@ public class DDTest extends TestCase {
             desc.setClassName("connector.MyAdminObject");
             desc.setDescription("application-scope resource defined in application DD");
             desc.setResourceAdapter("aod-ra");
-            desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+            desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
             expectedAODDs.put(desc.getName(), desc);
 
             TestUtil.compareAODD(expectedAODDs, actualAODDs);
@@ -144,7 +144,7 @@ public class DDTest extends TestCase {
         desc.setInterfaceName("javax.jms.Destination");
         desc.setClassName("connector.MyAdminObject");
         desc.setResourceAdapter("aod-ra");
-        desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+        desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
         expectedAODDs.put(desc.getName(), desc);
         
         desc = new AdministeredObjectDefinitionDescriptor();
@@ -153,7 +153,7 @@ public class DDTest extends TestCase {
         desc.setInterfaceName("javax.jms.Destination");
         desc.setClassName("connector.MyAdminObject");
         desc.setResourceAdapter("aod-ra");
-        desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+        desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
         expectedAODDs.put(desc.getName(), desc);
 
         desc = new AdministeredObjectDefinitionDescriptor();
@@ -162,7 +162,7 @@ public class DDTest extends TestCase {
         desc.setInterfaceName("javax.jms.Destination");
         desc.setClassName("connector.MyAdminObject");
         desc.setResourceAdapter("aod-ra");
-        desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+        desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
         expectedAODDs.put(desc.getName(), desc);
 
         TestUtil.compareAODD(expectedAODDs, ejb.getResourceDescriptors(JavaEEResourceType.AODD));
@@ -179,7 +179,7 @@ public class DDTest extends TestCase {
         desc.setInterfaceName("javax.jms.Destination");
         desc.setClassName("connector.MyAdminObject");
         desc.setResourceAdapter("aod-ra");
-        desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+        desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
         expectedAODDs.put(desc.getName(), desc);
         
         desc = new AdministeredObjectDefinitionDescriptor();
@@ -188,7 +188,7 @@ public class DDTest extends TestCase {
         desc.setInterfaceName("javax.jms.Destination");
         desc.setClassName("connector.MyAdminObject");
         desc.setResourceAdapter("aod-ra");
-        desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+        desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
         expectedAODDs.put(desc.getName(), desc);
 
         desc = new AdministeredObjectDefinitionDescriptor();
@@ -197,7 +197,7 @@ public class DDTest extends TestCase {
         desc.setInterfaceName("javax.jms.Destination");
         desc.setClassName("connector.MyAdminObject");
         desc.setResourceAdapter("aod-ra");
-        desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+        desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
         expectedAODDs.put(desc.getName(), desc);
 
         TestUtil.compareAODD(expectedAODDs, ejb.getResourceDescriptors(JavaEEResourceType.AODD));
@@ -227,7 +227,7 @@ public class DDTest extends TestCase {
                 desc.setInterfaceName("javax.jms.Destination");
                 desc.setClassName("connector.MyAdminObject");
                 desc.setResourceAdapter("aod-ra");
-                desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+                desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
                 expectedAODDs.put(desc.getName(), desc);
                 
                 desc = new AdministeredObjectDefinitionDescriptor();
@@ -236,7 +236,7 @@ public class DDTest extends TestCase {
                 desc.setInterfaceName("javax.jms.Destination");
                 desc.setClassName("connector.MyAdminObject");
                 desc.setResourceAdapter("aod-ra");
-                desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+                desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
                 expectedAODDs.put(desc.getName(), desc);
 
                 desc = new AdministeredObjectDefinitionDescriptor();
@@ -245,7 +245,7 @@ public class DDTest extends TestCase {
                 desc.setInterfaceName("javax.jms.Destination");
                 desc.setClassName("connector.MyAdminObject");
                 desc.setResourceAdapter("aod-ra");
-                desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+                desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
                 expectedAODDs.put(desc.getName(), desc);
 
                 TestUtil.compareAODD(expectedAODDs, ejbDescriptor.getResourceDescriptors(JavaEEResourceType.AODD));
@@ -288,7 +288,7 @@ public class DDTest extends TestCase {
                 desc.setInterfaceName("javax.jms.Destination");
                 desc.setClassName("connector.MyAdminObject");
                 desc.setResourceAdapter("aod-ra");
-                desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+                desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
                 expectedAODDs.put(desc.getName(), desc);
                 
                 desc = new AdministeredObjectDefinitionDescriptor();
@@ -297,7 +297,7 @@ public class DDTest extends TestCase {
                 desc.setInterfaceName("javax.jms.Destination");
                 desc.setClassName("connector.MyAdminObject");
                 desc.setResourceAdapter("aod-ra");
-                desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+                desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
                 expectedAODDs.put(desc.getName(), desc);
 
                 desc = new AdministeredObjectDefinitionDescriptor();
@@ -306,7 +306,7 @@ public class DDTest extends TestCase {
                 desc.setInterfaceName("javax.jms.Destination");
                 desc.setClassName("connector.MyAdminObject");
                 desc.setResourceAdapter("aod-ra");
-                desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+                desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
                 expectedAODDs.put(desc.getName(), desc);
 
                 TestUtil.compareAODD(expectedAODDs, ejbDescriptor.getResourceDescriptors(JavaEEResourceType.AODD));
@@ -349,7 +349,7 @@ public class DDTest extends TestCase {
                 desc.setInterfaceName("javax.jms.Destination");
                 desc.setClassName("connector.MyAdminObject");
                 desc.setResourceAdapter("aod-ra");
-                desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+                desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
                 expectedAODDs.put(desc.getName(), desc);
                 
                 desc = new AdministeredObjectDefinitionDescriptor();
@@ -358,7 +358,7 @@ public class DDTest extends TestCase {
                 desc.setInterfaceName("javax.jms.Destination");
                 desc.setClassName("connector.MyAdminObject");
                 desc.setResourceAdapter("aod-ra");
-                desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+                desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
                 expectedAODDs.put(desc.getName(), desc);
 
                 desc = new AdministeredObjectDefinitionDescriptor();
@@ -367,7 +367,7 @@ public class DDTest extends TestCase {
                 desc.setInterfaceName("javax.jms.Destination");
                 desc.setClassName("connector.MyAdminObject");
                 desc.setResourceAdapter("aod-ra");
-                desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+                desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
                 expectedAODDs.put(desc.getName(), desc);
 
                 TestUtil.compareAODD(expectedAODDs, interceptor.getResourceDescriptors(JavaEEResourceType.AODD));
@@ -409,7 +409,7 @@ public class DDTest extends TestCase {
             desc.setInterfaceName(null);
             desc.setClassName("connector.MyAdminObject");
             desc.setResourceAdapter("aod-ra");
-            desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+            desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
             expectedAODDs.put(desc.getName(), desc);
             
             desc = new AdministeredObjectDefinitionDescriptor();
@@ -418,7 +418,7 @@ public class DDTest extends TestCase {
             desc.setInterfaceName("javax.jms.Destination");
             desc.setClassName("connector.MyAdminObject");
             desc.setResourceAdapter("aod-ra");
-            desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+            desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
             expectedAODDs.put(desc.getName(), desc);
 
             desc = new AdministeredObjectDefinitionDescriptor();
@@ -427,7 +427,7 @@ public class DDTest extends TestCase {
             desc.setInterfaceName("javax.jms.Destination");
             desc.setClassName("connector.MyAdminObject");
             desc.setResourceAdapter("aod-ra");
-            desc.addProperty("org.glassfish.admin-object.resType", "connector.MyAdminObject");
+            desc.addProperty("com.astra.enterprise.admin-object.resType", "connector.MyAdminObject");
             expectedAODDs.put(desc.getName(), desc);
 
             TestUtil.compareAODD(expectedAODDs, webBundle.getResourceDescriptors(JavaEEResourceType.AODD));

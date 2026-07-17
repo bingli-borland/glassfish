@@ -16,7 +16,7 @@
  * and open the template in the editor.
  */
 
-package org.glassfish.tests.ejb.mdb;
+package com.astra.enterprise.tests.ejb.mdb;
 
 import javax.ejb.*;
 import javax.jms.*;

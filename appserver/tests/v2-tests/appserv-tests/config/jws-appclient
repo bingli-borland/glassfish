@@ -70,7 +70,7 @@ echo "_AS_INSTALL now defined as $_AS_INSTALL"
 export _AS_INSTALL
 case "`uname`" in
   CYGWIN*) _AS_INSTALL=`cygpath --windows $_AS_INSTALL`
-           cygwinProp=-Dorg.glassfish.isCygwin=true
+           cygwinProp=-Dcom.astra.enterprise.isCygwin=true
 esac
 . "${_AS_INSTALL}/config/asenv.conf"
 

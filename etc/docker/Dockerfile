@@ -41,8 +41,8 @@ RUN chmod +x /etc/entrypoint.sh && \
     # custom user
     #
     useradd -l -r -d /home/jenkins -u 1000100000 -g root -s /bin/bash jenkins && \
-    mkdir -p /home/jenkins/.m2/repository/org/glassfish/main && \
-    chmod 777 -R /home/jenkins/.m2/repository/org/glassfish/main && \
+    mkdir -p /home/jenkins/.m2/repository/com/astra/enterprise/main && \
+    chmod 777 -R /home/jenkins/.m2/repository/com/astra/enterprise/main && \
     chown -R jenkins:root /home/jenkins
 
 ENV JAVA_HOME /usr/lib/jvm/jdk8

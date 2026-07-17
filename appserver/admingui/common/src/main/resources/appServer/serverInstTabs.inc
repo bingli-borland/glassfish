@@ -54,6 +54,6 @@
 </sun:tabSet>
 <event>
     <!afterCreate
-        includeIntegrations(type="org.glassfish.admingui:serverInstTab");
+        includeIntegrations(type="com.astra.enterprise.admingui:serverInstTab");
     />
 </event>

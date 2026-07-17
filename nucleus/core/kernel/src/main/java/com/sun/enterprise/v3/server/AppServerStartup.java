@@ -138,8 +138,8 @@ public class AppServerStartup implements PostConstruct, ModuleStartup {
     private Thread serverThread;
     private boolean shutdownSignal = false;
     
-    private final static String THREAD_POLICY_PROPERTY = "org.glassfish.startupThreadPolicy";
-    private final static String MAX_STARTUP_THREAD_PROPERTY = "org.glassfish.maxStartupThreads";
+    private final static String THREAD_POLICY_PROPERTY = "com.astra.enterprise.startupThreadPolicy";
+    private final static String MAX_STARTUP_THREAD_PROPERTY = "com.astra.enterprise.maxStartupThreads";
     
     private final static String POLICY_FULLY_THREADED = "FULLY_THREADED";
     private final static String POLICY_USE_NO_THREADS = "USE_NO_THREADS";

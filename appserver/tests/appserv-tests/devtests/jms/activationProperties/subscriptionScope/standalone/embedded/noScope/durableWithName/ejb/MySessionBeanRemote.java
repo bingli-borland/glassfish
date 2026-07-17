@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.jms.activationproperties.ejb;
+package com.astra.enterprise.test.jms.activationproperties.ejb;
 
 import javax.ejb.Remote;
 

@@ -101,8 +101,8 @@ public class EjbDeployer
     private static SecureRandom random = new SecureRandom();
 
     // Property used to persist unique id across server restart.
-    static final String APP_UNIQUE_ID_PROP = "org.glassfish.ejb.container.application_unique_id";
-    static final String IS_TIMEOUT_APP_PROP = "org.glassfish.ejb.container.is_timeout_application";
+    static final String APP_UNIQUE_ID_PROP = "com.astra.enterprise.ejb.container.application_unique_id";
+    static final String IS_TIMEOUT_APP_PROP = "com.astra.enterprise.ejb.container.is_timeout_application";
 
     private AtomicLong uniqueIdCounter;
     

@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.jms.annotation.ejb;
+package com.astra.enterprise.test.jms.annotation.ejb;
 
 import javax.annotation.Resource;
 import javax.ejb.EJBException;
@@ -41,7 +41,7 @@ import javax.naming.InitialContext;
             resourceAdapter = "jmsra",
             user = "admin",
             password = "admin",
-            properties = {"org.glassfish.connector-connection-pool.transaction-support=XATransaction" },
+            properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=XATransaction" },
             minPoolSize = 0
         ),
 
@@ -52,7 +52,7 @@ import javax.naming.InitialContext;
             resourceAdapter = "jmsra",
             user = "admin",
             password = "admin",
-            properties = {"org.glassfish.connector-connection-pool.transaction-support=XATransaction"},
+            properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=XATransaction"},
             minPoolSize = 0
         ),
 
@@ -63,7 +63,7 @@ import javax.naming.InitialContext;
             resourceAdapter = "jmsra",
             user = "admin",
             password = "admin",
-            properties = {"org.glassfish.connector-connection-pool.transaction-support=XATransaction"},
+            properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=XATransaction"},
             minPoolSize = 0
         ),
 
@@ -74,7 +74,7 @@ import javax.naming.InitialContext;
             resourceAdapter = "jmsra",
             user = "admin",
             password = "admin",
-            properties = {"org.glassfish.connector-connection-pool.transaction-support=XATransaction"},
+            properties = {"com.astra.enterprise.connector-connection-pool.transaction-support=XATransaction"},
             minPoolSize = 0
         )
     }

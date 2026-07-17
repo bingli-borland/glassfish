@@ -158,7 +158,7 @@ public class DeployCommand extends DeployCommandParameters implements AdminComma
 
           timing = new DeploymentTracing();
           tracing=null;
-          if (System.getProperty("org.glassfish.deployment.trace")!=null) {
+          if (System.getProperty("com.astra.enterprise.deployment.trace")!=null) {
             tracing = new DeploymentTracing();
           }
 

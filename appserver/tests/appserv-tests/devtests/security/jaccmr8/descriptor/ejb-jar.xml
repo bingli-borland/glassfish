@@ -26,15 +26,15 @@
         <session>
             <display-name>HelloStatefulEJB</display-name>
             <ejb-name>HelloStatefulEJB</ejb-name>
-            <business-local>org.glassfish.jacc.test.mr8.HelloStateful</business-local>
-            <ejb-class>org.glassfish.jacc.test.mr8.HelloStatefulEJB</ejb-class>
+            <business-local>com.astra.enterprise.jacc.test.mr8.HelloStateful</business-local>
+            <ejb-class>com.astra.enterprise.jacc.test.mr8.HelloStatefulEJB</ejb-class>
         </session>
 		-->
 		<session>
 			<display-name>HelloEJB</display-name>
 			<ejb-name>HelloEJB</ejb-name>
-			<business-local>org.glassfish.jacc.test.mr8.Hello</business-local>
-			<ejb-class>org.glassfish.jacc.test.mr8.HelloEJB</ejb-class>
+			<business-local>com.astra.enterprise.jacc.test.mr8.Hello</business-local>
+			<ejb-class>com.astra.enterprise.jacc.test.mr8.HelloEJB</ejb-class>
 			<!-- GLASSFISH-20036 fixes IllegalStateException when role-refs are not declared.
 			     The @DeclareRoles annotation provides the linkage between roles silently.
 			<security-role-ref>

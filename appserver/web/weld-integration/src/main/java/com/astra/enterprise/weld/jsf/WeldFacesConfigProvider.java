@@ -42,7 +42,7 @@ import org.glassfish.hk2.api.ServiceLocator;
 public class WeldFacesConfigProvider implements FacesConfigResourceProvider {
 
     private static final String HABITAT_ATTRIBUTE =
-            "org.glassfish.servlet.habitat";
+            "com.astra.enterprise.servlet.habitat";
     private InvocationManager invokeMgr;
 
     private Logger logger = Logger.getLogger(WeldFacesConfigProvider.class.getName());

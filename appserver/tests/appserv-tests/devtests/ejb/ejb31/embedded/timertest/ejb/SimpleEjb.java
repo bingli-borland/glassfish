@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.tests.ejb.timertest;
+package com.astra.enterprise.tests.ejb.timertest;
 
 import javax.ejb.*;
 import javax.naming.InitialContext;

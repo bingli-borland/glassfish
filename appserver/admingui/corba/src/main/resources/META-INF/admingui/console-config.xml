@@ -20,7 +20,7 @@
 <console-config id="corba">
         <integration-point 
                 id="corba_container"
-                type="org.glassfish.admingui:navNode" 
+                type="com.astra.enterprise.admingui:navNode" 
                 priority="600"
                 parentId="#{configNameId}" 
                 content="pluginTreeNodeCorba.jsf"
@@ -29,7 +29,7 @@
         <!-- add the http ports to the Server General page -->
         <integration-point
                 id="serverGeneral"
-                type="org.glassfish.admingui:serverInstGeneralPe"
+                type="com.astra.enterprise.admingui:serverInstGeneralPe"
                 priority="300"
                 parentId=""
                 content="iiopServerPageNode.jsf"
@@ -38,7 +38,7 @@
          <!-- Add a link under the Configuration Page  -->
         <integration-point
                 id="commonConfigurationLink"
-                type="org.glassfish.admingui:configuration"
+                type="com.astra.enterprise.admingui:configuration"
                 priority="600"
                 parentId="propSheetSection"
                 content="configurationLink.jsf"

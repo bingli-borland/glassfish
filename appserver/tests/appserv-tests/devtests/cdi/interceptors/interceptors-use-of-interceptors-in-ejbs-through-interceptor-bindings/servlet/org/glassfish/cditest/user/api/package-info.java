@@ -14,4 +14,4 @@
 /**
  * The user service API interfaces
  */
-package org.glassfish.cditest.user.api;
+package com.astra.enterprise.cditest.user.api;

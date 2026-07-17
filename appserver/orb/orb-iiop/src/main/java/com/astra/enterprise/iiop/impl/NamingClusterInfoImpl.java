@@ -45,7 +45,7 @@ import javax.inject.Singleton;
 public class NamingClusterInfoImpl implements NamingClusterInfo {
     //move up to some class in top orb module
     @LoggerInfo(subsystem = "orb", description = "logger for GlassFish appserver orb modules", publish = true)
-    public static final String ORB_LOGGER_NAME = "org.glassfish.orb";
+    public static final String ORB_LOGGER_NAME = "com.astra.enterprise.orb";
 
     @LogMessagesResourceBundle
     public static final String ORB_LOGGER_RB = ORB_LOGGER_NAME + ".LogMessages";

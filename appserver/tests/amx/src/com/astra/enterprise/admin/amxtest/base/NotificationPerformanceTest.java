@@ -14,8 +14,8 @@
 package com.astra.enterprise.admin.amxtest.base;
 
 import com.sun.appserv.management.base.Util;
-import org.glassfish.admin.amx.mbean.TestDummy;
-import org.glassfish.admin.amx.mbean.TestDummyMBean;
+import com.astra.enterprise.admin.amx.mbean.TestDummy;
+import com.astra.enterprise.admin.amx.mbean.TestDummyMBean;
 import com.astra.enterprise.admin.amxtest.JMXTestBase;
 
 import javax.management.JMException;

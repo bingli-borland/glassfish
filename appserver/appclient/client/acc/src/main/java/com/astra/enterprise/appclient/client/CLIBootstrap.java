@@ -1132,8 +1132,8 @@ public class CLIBootstrap {
      */
     static class JavaInfo {
 
-        private final static String CYGWIN_PROP_NAME = "org.glassfish.isCygwin";
-        private final static String SHELL_PROP_NAME = "org.glassfish.appclient.shell";
+        private final static String CYGWIN_PROP_NAME = "com.astra.enterprise.isCygwin";
+        private final static String SHELL_PROP_NAME = "com.astra.enterprise.appclient.shell";
 
         /*
          * The appclient and appclient.bat scripts set ACCJava.

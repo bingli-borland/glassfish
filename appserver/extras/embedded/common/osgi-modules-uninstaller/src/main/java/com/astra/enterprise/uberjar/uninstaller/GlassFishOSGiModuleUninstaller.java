@@ -27,7 +27,7 @@ public class GlassFishOSGiModuleUninstaller implements BundleActivator, BundleLi
 
     private static Logger logger = Logger.getLogger("embedded-glassfish");
 
-    private final String uberSymbolicName = "org.glassfish.embedded.glassfish-activator";
+    private final String uberSymbolicName = "com.astra.enterprise.embedded.glassfish-activator";
     private Bundle myself;
 
     public void start(BundleContext bundleContext) throws Exception {

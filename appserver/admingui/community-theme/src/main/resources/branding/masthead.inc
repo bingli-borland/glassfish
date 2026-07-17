@@ -67,7 +67,7 @@
                 </sun:hyperlink>
             "</span>
             <!afterCreate
-                includeIntegrations(type="org.glassfish.admingui:mastheadStatusArea" root="$this{component}");
+                includeIntegrations(type="com.astra.enterprise.admingui:mastheadStatusArea" root="$this{component}");
             />
         </sun:panelGroup>
     </facet>

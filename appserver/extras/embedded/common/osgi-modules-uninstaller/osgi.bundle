@@ -14,8 +14,8 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
-Bundle-Activator: org.glassfish.uberjar.osgimodulesuninstaller.GlassFishOSGiModulesUninstaller
+Bundle-Activator: com.astra.enterprise.uberjar.osgimodulesuninstaller.GlassFishOSGiModulesUninstaller
 
 -exportcontents: !*
 
-Bundle-SymbolicName: org.glassfish.uberjar.osgi-modules-uninstaller
+Bundle-SymbolicName: com.astra.enterprise.uberjar.osgi-modules-uninstaller

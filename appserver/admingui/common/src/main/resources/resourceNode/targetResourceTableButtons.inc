@@ -84,7 +84,7 @@
                       labels="$attribute{labels}" values="$attribute{values}"
                 >
               <!beforeCreate
-                    getContentOfIntegrationPoints(type="org.glassfish.admingui:resourceTypeDropdown" labels="#{requestScope.labels}" values="#{requestScope.values}" );
+                    getContentOfIntegrationPoints(type="com.astra.enterprise.admingui:resourceTypeDropdown" labels="#{requestScope.labels}" values="#{requestScope.values}" );
                     listAdd(list="#{requestScope.labels}" value="$resource{i18n.common.newDropDown}",  index="0");
                     listAdd(list="#{requestScope.values}" value=""  index="0" );
                 />
@@ -98,7 +98,7 @@
             <sun:dropDown id="filter" selected="$pageSession{filterValue}" label="$resource{i18n.common.filterDropDown}" submitForm="#{true}" immediate="#{true}"
                 labels="$attribute{filterLabels}" values="$attribute{filterValues}">
                 <!beforeCreate
-                    getContentOfIntegrationPoints(type="org.glassfish.admingui:resFilterDropdown" labels="#{requestScope.filterLabels}" values="#{requestScope.filterValues}" );
+                    getContentOfIntegrationPoints(type="com.astra.enterprise.admingui:resFilterDropdown" labels="#{requestScope.filterLabels}" values="#{requestScope.filterValues}" );
                     listAdd(list="#{requestScope.filterLabels}" value="$resource{i18n.common.showAll}",  index="0", sort="true");
                     listAdd(list="#{requestScope.filterValues}" value=""  index="0" );
                 />

@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.tests.paas.bookstore;
+package com.astra.enterprise.tests.paas.bookstore;
 
 import junit.framework.Assert;
 import com.astra.enterprise.embeddable.CommandResult;

@@ -118,7 +118,7 @@
     <!afterCreate
         getUIComponent(clientId="#{formId}"  component=>$attribute{component})
         setPageSessionAttribute(key="setDefaultTarget" value="false");
-        includeIntegrations(type="org.glassfish.admingui:uploadPropertySheetTargetSection" );
+        includeIntegrations(type="com.astra.enterprise.admingui:uploadPropertySheetTargetSection" );
     />
 </event>
 

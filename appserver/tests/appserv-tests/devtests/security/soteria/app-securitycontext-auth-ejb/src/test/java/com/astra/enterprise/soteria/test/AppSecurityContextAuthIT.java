@@ -11,11 +11,11 @@
  */
 
 
-package com.astra.enterprise.soteria.test;
+package org.glassfish.soteria.test;
 
-import static com.astra.enterprise.soteria.test.Assert.assertDefaultAuthenticated;
-import static com.astra.enterprise.soteria.test.Assert.assertDefaultNotAuthenticated;
-import static com.astra.enterprise.soteria.test.ShrinkWrap.mavenWar;
+import static org.glassfish.soteria.test.Assert.assertDefaultAuthenticated;
+import static org.glassfish.soteria.test.Assert.assertDefaultNotAuthenticated;
+import static org.glassfish.soteria.test.ShrinkWrap.mavenWar;
 import static org.junit.Assert.assertTrue;
 
 import org.jboss.arquillian.container.test.api.Deployment;

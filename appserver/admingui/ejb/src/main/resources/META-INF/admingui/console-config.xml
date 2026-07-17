@@ -21,7 +21,7 @@
      <!-- Adding Tabs to the EJB Container page for MDB and EJB Timer -->
         <integration-point
                 id="ejbtabs"
-                type="org.glassfish.ejb.admingui:ejbContainerTabs"
+                type="com.astra.enterprise.ejb.admingui:ejbContainerTabs"
                 priority="20"
                 parentId="ejbContainerTabs"
                 content="configuration/mdbEjbTimerTabs.inc"
@@ -29,7 +29,7 @@
         <!-- Add links under the Configuration Page  -->
         <integration-point
                 id="ejbavailabilitytabs"
-                type="org.glassfish.admingui:availabilityTabs"
+                type="com.astra.enterprise.admingui:availabilityTabs"
                 priority="40"
                 parentId="availabilityTabs"
                 content="configuration/ejbAvailabilityTabs.inc"
@@ -37,7 +37,7 @@
      <!-- add the timer links -->
         <integration-point
                 id="ejbTimers"
-                type="org.glassfish.admingui:ejbTimerButtons"
+                type="com.astra.enterprise.admingui:ejbTimerButtons"
                 priority="200"
                 parentId=""
                 content="ejbTimerButtons.jsf"

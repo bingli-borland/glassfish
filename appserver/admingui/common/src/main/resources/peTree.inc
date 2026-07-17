@@ -93,12 +93,12 @@ monitoring     web  800
 
     <event>
         <!afterCreate
-            includeIntegrations(type="org.glassfish.admingui:navNode" root="#{pageSession.treeId}");
+            includeIntegrations(type="com.astra.enterprise.admingui:navNode" root="#{pageSession.treeId}");
             foreach(var="configName" list="#{pageSession.configsList}") {
                 if ("!(${configName}=#{pageSession.configsList[0]})") {
                     gf.encodeId(id="${configName}" result="#{requestScope.configNameId}");
                     buildUIComponentTree(layoutElement="$attribute{configTreeNodeLE}" parent="$attribute{configsTreeNode}");
-                    includeIntegrations(type="org.glassfish.admingui:navNode" root="$attribute{configsTreeNode}");
+                    includeIntegrations(type="com.astra.enterprise.admingui:navNode" root="$attribute{configsTreeNode}");
                 }
             }
         />

@@ -11,7 +11,7 @@
  */
 
 
-package org.glassfish.test.jms.injection.ejb;
+package com.astra.enterprise.test.jms.injection.ejb;
 
 import javax.ejb.Remote;
 

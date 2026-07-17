@@ -76,11 +76,11 @@ public class RestManagementResourceProvider extends AbstractRestResourceProvider
     @Override
     public Set<Class<?>> getResourceClasses(ServiceLocator habitat) {
 //         return getLazyJersey().getResourcesConfigForManagement(locatorBridge);
-        Class domainResourceClass = null;//org.glassfish.admin.rest.resources.generated.DomainResource.class;
+        Class domainResourceClass = null;//com.astra.enterprise.admin.rest.resources.generated.DomainResource.class;
 
         generateASM(habitat);
         try {
-            domainResourceClass = Class.forName("org.glassfish.admin.rest.resources.generatedASM.DomainResource");
+            domainResourceClass = Class.forName("com.astra.enterprise.admin.rest.resources.generatedASM.DomainResource");
         } catch (ClassNotFoundException ex) {
             RestLogging.restLogger.log(Level.SEVERE, null, ex);
         }

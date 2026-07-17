@@ -69,10 +69,10 @@ _AS_INSTALL=`dirname "$0"`/..
 export _AS_INSTALL
 case "`uname`" in
   CYGWIN*) _AS_INSTALL=`cygpath --windows $_AS_INSTALL`
-           cygwinProp=-Dorg.glassfish.isCygwin=true
+           cygwinProp=-Dcom.astra.enterprise.isCygwin=true
 esac
 . "${_AS_INSTALL}/config/asenv.conf"
 
 chooseJava
 
-eval `"${ACCJava}" -Dorg.glassfish.appclient.shell $cygwinProp -classpath "${_AS_INSTALL}/lib/gf-client.jar" com.astra.enterprise.appclient.client.CLIBootstrap "$@"`
+eval `"${ACCJava}" -Dcom.astra.enterprise.appclient.shell $cygwinProp -classpath "${_AS_INSTALL}/lib/gf-client.jar" com.astra.enterprise.appclient.client.CLIBootstrap "$@"`
