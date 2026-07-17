@@ -24,7 +24,7 @@
     alt="image"
 >
 <!beforeCreate
-    setResourceBundle(key="i18n_jts" bundle="org.glassfish.jts.admingui.Strings");
+    setResourceBundle(key="i18n_jts" bundle="com.astra.enterprise.jts.admingui.Strings");
 />
 </sun:treeNode>
 

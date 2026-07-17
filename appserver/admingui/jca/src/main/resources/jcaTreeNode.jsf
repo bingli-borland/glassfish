@@ -22,7 +22,7 @@
         imageURL="/resource/jca/images/connector.png">
 
     <dynamicTreeNode id="connectorResources"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/jca/images/connector.png"
 	    childExpanded="false"
@@ -38,7 +38,7 @@
         </facet>
     </dynamicTreeNode>
     <dynamicTreeNode id="connectorConnectionPools"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/jca/images/connector.png"
 	    childExpanded="false"
@@ -54,7 +54,7 @@
         </facet>
     </dynamicTreeNode>
     <dynamicTreeNode id="adminObjectResources"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/jca/images/connector.png"
 	    childExpanded="false"
@@ -70,7 +70,7 @@
         </facet>
     </dynamicTreeNode>
     <dynamicTreeNode id="workSecurityMaps"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/jca/images/connector.png"
 	    childExpanded="false"

@@ -14,5 +14,5 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
-org.glassfish.admin.rest.model.BaseModel:org.glassfish.admin.rest.model.ModelExt1
-org.glassfish.admin.rest.model.BaseModel:org.glassfish.admin.rest.model.ModelExt2
+com.astra.enterprise.admin.rest.model.BaseModel:com.astra.enterprise.admin.rest.model.ModelExt1
+com.astra.enterprise.admin.rest.model.BaseModel:com.astra.enterprise.admin.rest.model.ModelExt2

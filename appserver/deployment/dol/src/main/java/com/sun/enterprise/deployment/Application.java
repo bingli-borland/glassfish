@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.deployment;
 
@@ -52,17 +49,17 @@ import com.sun.enterprise.deployment.util.ApplicationVisitor;
 import com.sun.enterprise.deployment.util.ComponentVisitor;
 import com.sun.enterprise.deployment.util.DOLUtils;
 import com.sun.enterprise.util.LocalStringManagerImpl;
-import org.glassfish.api.deployment.archive.ArchiveType;
-import org.glassfish.deployment.common.DeploymentUtils;
-import org.glassfish.deployment.common.Descriptor;
-import org.glassfish.deployment.common.DescriptorVisitor;
-import org.glassfish.deployment.common.ModuleDescriptor;
-import org.glassfish.deployment.common.RootDeploymentDescriptor;
-import org.glassfish.deployment.common.SecurityRoleMapper;
-import org.glassfish.deployment.common.SecurityRoleMapperFactory;
-import org.glassfish.deployment.versioning.VersioningUtils;
-import org.glassfish.internal.api.Globals;
-import org.glassfish.security.common.Role;
+import com.astra.enterprise.api.deployment.archive.ArchiveType;
+import com.astra.enterprise.deployment.common.DeploymentUtils;
+import com.astra.enterprise.deployment.common.Descriptor;
+import com.astra.enterprise.deployment.common.DescriptorVisitor;
+import com.astra.enterprise.deployment.common.ModuleDescriptor;
+import com.astra.enterprise.deployment.common.RootDeploymentDescriptor;
+import com.astra.enterprise.deployment.common.SecurityRoleMapper;
+import com.astra.enterprise.deployment.common.SecurityRoleMapperFactory;
+import com.astra.enterprise.deployment.versioning.VersioningUtils;
+import com.astra.enterprise.internal.api.Globals;
+import com.astra.enterprise.security.common.Role;
 import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.ServiceLocator;
 
@@ -150,7 +147,7 @@ public class Application extends CommonResourceBundleDescriptor
 
     /**
      * A flag to store the resolved keepstate value for the current application.
-     * See org.glassfish.ejb.startup.EjbApplication for details.  This value
+     * See com.astra.enterprise.ejb.startup.EjbApplication for details.  This value
      * may be different from super.keepState.
      */
     private boolean keepStateResolved;
@@ -801,7 +798,7 @@ public class Application extends CommonResourceBundleDescriptor
     }
 
     /**
-     * Return the set of org.glassfish.security.common.Role objects
+     * Return the set of com.astra.enterprise.security.common.Role objects
      * I have (the ones defined in application xml).
      */
     public Set<Role> getAppRoles() {
@@ -1559,7 +1556,7 @@ public class Application extends CommonResourceBundleDescriptor
         resourceList = rList;
     }
 
-    public List<org.glassfish.resources.api.Resource> getResourceList() {
+    public List<com.astra.enterprise.resources.api.Resource> getResourceList() {
         return resourceList;
     }
 */

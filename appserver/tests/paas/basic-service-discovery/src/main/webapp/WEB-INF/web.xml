@@ -23,7 +23,7 @@
   xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
     <servlet>
         <servlet-name>BasicSDPaaSServlet</servlet-name>
-        <servlet-class>org.glassfish.tests.paas.basicsd.BasicSDPaaSServlet</servlet-class>
+        <servlet-class>com.astra.enterprise.tests.paas.basicsd.BasicSDPaaSServlet</servlet-class>
     </servlet>
     <servlet-mapping>
         <servlet-name>BasicSDPaaSServlet</servlet-name>

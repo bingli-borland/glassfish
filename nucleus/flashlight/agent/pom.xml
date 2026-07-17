@@ -20,12 +20,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.glassfish.main.common</groupId>
+        <groupId>com.astra.enterprise.main.common</groupId>
         <artifactId>nucleus-common</artifactId>
         <version>5.1.0</version>
         <relativePath>../../common/pom.xml</relativePath>
     </parent>
-    <groupId>org.glassfish.main.flashlight</groupId>
+    <groupId>com.astra.enterprise.main.flashlight</groupId>
     <artifactId>flashlight-agent</artifactId>
     <packaging>jar</packaging>
     <name>flashlight-agent</name>
@@ -37,8 +37,8 @@
                 <configuration>
                     <archive>
                         <manifestEntries>
-                            <Premain-Class>org.glassfish.flashlight.agent.ProbeAgentMain</Premain-Class>
-                            <Agent-Class>org.glassfish.flashlight.agent.ProbeAgentMain</Agent-Class>
+                            <Premain-Class>com.astra.enterprise.flashlight.agent.ProbeAgentMain</Premain-Class>
+                            <Agent-Class>com.astra.enterprise.flashlight.agent.ProbeAgentMain</Agent-Class>
                             <Can-Redefine-Classes>true</Can-Redefine-Classes>
                             <Can-Retransform-Classes>true</Can-Retransform-Classes>
                         </manifestEntries>

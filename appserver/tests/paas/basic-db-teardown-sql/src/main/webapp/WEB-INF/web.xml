@@ -23,7 +23,7 @@
   xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
     <servlet>
         <servlet-name>CoffeeServlet</servlet-name>
-        <servlet-class>org.glassfish.tests.paas.basicdbteardownsql.CoffeeServlet</servlet-class>
+        <servlet-class>com.astra.enterprise.tests.paas.basicdbteardownsql.CoffeeServlet</servlet-class>
     </servlet>
     <servlet-mapping>
         <servlet-name>CoffeeServlet</servlet-name>
@@ -31,7 +31,7 @@
     </servlet-mapping>
     <servlet>
         <servlet-name>DbConnectionDetailsServlet</servlet-name>
-        <servlet-class>org.glassfish.tests.paas.basicdbteardownsql.DbConnectionDetailsServlet</servlet-class>
+        <servlet-class>com.astra.enterprise.tests.paas.basicdbteardownsql.DbConnectionDetailsServlet</servlet-class>
     </servlet>
     <servlet-mapping>
         <servlet-name>DbConnectionDetailsServlet</servlet-name>

@@ -46,14 +46,14 @@ Test suit contains place for additional modules/libraries with testing content
 that are copied into the Nucleus before start and removed after stop:
 - src/addon/module/* -> <Nucleus>/modules
 (If you need to add your testing module to different directory in nucleus than
-modify org.glassfish.nucleus.admin.NucleusStartStopTest static initializer
+modify com.astra.enterprise.nucleus.admin.NucleusStartStopTest static initializer
 of COPY_LIB map constant.)
 
 -->
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.glassfish.main.tests</groupId>
+        <groupId>com.astra.enterprise.main.tests</groupId>
         <artifactId>nucleus-tests</artifactId>
         <version>5.1.0</version>
         <relativePath>../pom.xml</relativePath>
@@ -114,14 +114,14 @@ of COPY_LIB map constant.)
     </build>
     <dependencies>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>common-util</artifactId>
             <version>${project.version}</version>
             <scope>test</scope>
             <type>jar</type>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.tests</groupId>
+            <groupId>com.astra.enterprise.main.tests</groupId>
             <artifactId>utils-ng</artifactId>
             <version>${project.version}</version>
             <scope>test</scope>
@@ -143,7 +143,7 @@ of COPY_LIB map constant.)
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>rest-client</artifactId>
             <version>${project.version}</version>
             <scope>test</scope>
@@ -154,7 +154,7 @@ of COPY_LIB map constant.)
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>rest-service</artifactId>
             <version>${project.version}</version>
             <scope>test</scope>

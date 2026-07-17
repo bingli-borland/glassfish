@@ -29,7 +29,7 @@
     </servlet>
     <servlet>
         <servlet-name>JSFTestServlet</servlet-name>
-        <servlet-class>org.glassfish.tests.embedded.jsftest.JSFTestServlet</servlet-class>
+        <servlet-class>com.astra.enterprise.tests.embedded.jsftest.JSFTestServlet</servlet-class>
     </servlet>
     <servlet-mapping>
         <servlet-name>Faces Servlet</servlet-name>

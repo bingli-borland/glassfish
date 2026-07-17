@@ -1,0 +1,53 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+/*
+ * To change this template, choose Tools | Templates
+ * and open the template in the editor.
+ */
+
+package com.astra.enterprise.devtest.ejb31.singleton.servlet;
+
+import javax.ejb.Singleton;
+import javax.ejb.Startup;
+import javax.ejb.Local;
+import javax.ejb.Remote;
+import javax.annotation.PostConstruct;
+import java.util.List;
+import java.util.ArrayList;
+
+/**
+ *
+ * @author Mahesh Kannan
+ */
+@Singleton
+@Startup
+@Local(LocalInitTracker.class)
+@Remote(RemoteInitTracker.class)
+public class InitOrderTrackerBean {
+
+    private List<String> initOrder = new ArrayList<String>();
+
+    @PostConstruct
+    public void afterInit() {
+        add(this.getClass().getName());
+    }
+
+    public List getInitializedNames() {
+        return initOrder;
+    }
+
+    public void add(String name) {
+        initOrder.add(name);
+    }
+}

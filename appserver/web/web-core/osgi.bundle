@@ -35,7 +35,7 @@
                         org.apache.catalina.valves; \
                         org.apache.tomcat.util; \
                         org.apache.tomcat.util.modeler; \
-                        org.glassfish.web.valve; version=${project.osgi.version}
+                        com.astra.enterprise.web.valve; version=${project.osgi.version}
 
 # Normally Import-Package is not required, as the default value of *
 # is enough to find all static dependencies. But, when a module is

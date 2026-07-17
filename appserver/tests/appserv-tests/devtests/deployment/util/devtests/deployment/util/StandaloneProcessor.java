@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2005, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 /*
  * StandaloneProcessor.java
@@ -34,51 +31,51 @@ import javax.enterprise.deploy.shared.ModuleType;
 
 import com.sun.enterprise.deployment.ApplicationClientDescriptor;
 import com.sun.enterprise.deployment.BundleDescriptor;
-import org.glassfish.ejb.deployment.descriptor.EjbBundleDescriptorImpl;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbBundleDescriptorImpl;
 import com.sun.enterprise.deployment.WebBundleDescriptor;
 import com.sun.enterprise.deployment.WebComponentDescriptor;
 
-import org.glassfish.apf.AnnotatedElementHandler;
-import org.glassfish.apf.AnnotationHandler;
-import org.glassfish.apf.AnnotationProcessor;
-import org.glassfish.apf.ProcessingContext;
-import org.glassfish.apf.ProcessingResult;
-import org.glassfish.apf.Scanner;
+import com.astra.enterprise.apf.AnnotatedElementHandler;
+import com.astra.enterprise.apf.AnnotationHandler;
+import com.astra.enterprise.apf.AnnotationProcessor;
+import com.astra.enterprise.apf.ProcessingContext;
+import com.astra.enterprise.apf.ProcessingResult;
+import com.astra.enterprise.apf.Scanner;
 import com.sun.enterprise.deployment.annotation.context.AppClientContext;
 import com.sun.enterprise.deployment.annotation.context.EjbBundleContext;
 import com.sun.enterprise.deployment.annotation.context.WebBundleContext;
 import com.sun.enterprise.deployment.annotation.factory.SJSASFactory;
-import org.glassfish.apf.impl.AnnotationUtils;
+import com.astra.enterprise.apf.impl.AnnotationUtils;
 import com.sun.enterprise.deployment.annotation.impl.AppClientScanner;
-import org.glassfish.apf.impl.DirectoryScanner;
-import org.glassfish.ejb.deployment.annotation.impl.EjbJarScanner;
-import org.glassfish.web.deployment.annotation.impl.WarScanner;
-import org.glassfish.web.deployment.descriptor.WebBundleDescriptorImpl;
-import org.glassfish.web.deployment.descriptor.WebComponentDescriptorImpl;
+import com.astra.enterprise.apf.impl.DirectoryScanner;
+import com.astra.enterprise.ejb.deployment.annotation.impl.EjbJarScanner;
+import com.astra.enterprise.web.deployment.annotation.impl.WarScanner;
+import com.astra.enterprise.web.deployment.descriptor.WebBundleDescriptorImpl;
+import com.astra.enterprise.web.deployment.descriptor.WebComponentDescriptorImpl;
 import com.sun.enterprise.deployment.annotation.impl.ModuleScanner;
 
 import com.sun.enterprise.deployment.io.AppClientDeploymentDescriptorFile;
-import org.glassfish.ejb.deployment.io.EjbDeploymentDescriptorFile;
-import org.glassfish.web.deployment.io.WebDeploymentDescriptorFile;
-import org.glassfish.webservices.io.WebServicesDeploymentDescriptorFile;
+import com.astra.enterprise.ejb.deployment.io.EjbDeploymentDescriptorFile;
+import com.astra.enterprise.web.deployment.io.WebDeploymentDescriptorFile;
+import com.astra.enterprise.webservices.io.WebServicesDeploymentDescriptorFile;
 
 import com.sun.enterprise.deployment.util.ApplicationValidator;
 import com.sun.enterprise.deployment.util.AppClientVisitor;
 import com.sun.enterprise.deployment.util.AppClientValidator;
-import org.glassfish.ejb.deployment.util.EjbBundleValidator;
+import com.astra.enterprise.ejb.deployment.util.EjbBundleValidator;
 import com.sun.enterprise.deployment.util.EjbBundleVisitor;
-import org.glassfish.web.deployment.util.WebBundleVisitor;
-import org.glassfish.web.deployment.util.WebBundleValidator;
+import com.astra.enterprise.web.deployment.util.WebBundleVisitor;
+import com.astra.enterprise.web.deployment.util.WebBundleValidator;
 
-import org.glassfish.api.deployment.archive.ReadableArchive;
+import com.astra.enterprise.api.deployment.archive.ReadableArchive;
 import com.sun.enterprise.deploy.shared.ArchiveFactory;
 import com.sun.enterprise.module.ModulesRegistry;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.hk2.utilities.ServiceLocatorUtilities;
 import com.sun.enterprise.module.single.StaticModulesRegistry;
 import com.sun.enterprise.module.bootstrap.StartupContext;
-import org.glassfish.api.admin.ProcessEnvironment;
-import org.glassfish.api.admin.ProcessEnvironment.ProcessType;
+import com.astra.enterprise.api.admin.ProcessEnvironment;
+import com.astra.enterprise.api.admin.ProcessEnvironment.ProcessType;
 
 
 /**
@@ -250,7 +247,7 @@ public class StandaloneProcessor {
         for (Class handlerClass : elements) {
             Class[] interfaces = handlerClass.getInterfaces();
             for (Class interf : interfaces) {
-                if (interf.equals(org.glassfish.apf.AnnotationHandler.class)) {
+                if (interf.equals(com.astra.enterprise.apf.AnnotationHandler.class)) {
                     AnnotationHandler handler = (AnnotationHandler) handlerClass.newInstance();
                     if (AnnotationUtils.shouldLog("handler")) {
                         AnnotationUtils.getLogger().fine("Registering handler " + handlerClass 

@@ -20,8 +20,8 @@
 <!-- when including this page, should followed by including jvmOptions_2.inc to make a complete page -->
 
 <!initPage
-    setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings")
-    setResourceBundle(key="help_common" bundle="org.glassfish.common.admingui.Helplinks");
+    setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings")
+    setResourceBundle(key="help_common" bundle="com.astra.enterprise.common.admingui.Helplinks");
 />
 />
 

@@ -16,7 +16,7 @@
 
 
 -exportcontents: \
-                        org.glassfish.admingui.common.util; \
-                        org.glassfish.admingui.common.plugin; \
+                        com.astra.enterprise.admingui.common.util; \
+                        com.astra.enterprise.admingui.common.plugin; \
                         version=${project.osgi.version}
 

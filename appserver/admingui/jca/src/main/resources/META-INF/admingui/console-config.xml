@@ -78,7 +78,7 @@
         type="org.glassfish.admingui:appTypeDropdown"
         priority="300"
         parentId="form"
-        content="rar|org.glassfish.admingui.core.Strings|deploy.type.rar"
+        content="rar|com.astra.enterprise.admingui.core.Strings|deploy.type.rar"
     />
 
     <!-- add dropdown option for the resource dropdown of cluster/standalone instance resource table. -->
@@ -86,25 +86,25 @@
             id="jcaResourceDropDown"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="200"
-            content="jca/connectorResourceNew.jsf|org.glassfish.admingui.core.Strings|tree.connectorResources"
+            content="jca/connectorResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.connectorResources"
     />
     <integration-point
             id="adminObjResourceDropDown"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="100"
-            content="jca/adminObjectNew.jsf|org.glassfish.admingui.core.Strings|tree.adminObjectResources"
+            content="jca/adminObjectNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.adminObjectResources"
     />
     <integration-point
             id="jcaResourceFilter"
             type="org.glassfish.admingui:resFilterDropdown"
             priority="200"
-            content="connector-resource|org.glassfish.admingui.core.Strings|tree.connectorResources"
+            content="connector-resource|com.astra.enterprise.admingui.core.Strings|tree.connectorResources"
     />
     <integration-point
             id="adminObjResourceFilter"
             type="org.glassfish.admingui:resFilterDropdown"
             priority="100"
-            content="admin-object-resource|org.glassfish.admingui.core.Strings|tree.adminObjectResources"
+            content="admin-object-resource|com.astra.enterprise.admingui.core.Strings|tree.adminObjectResources"
     />
 
 </console-config>

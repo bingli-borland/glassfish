@@ -15,4 +15,4 @@
 #
 
 
--exportcontents: org.glassfish.appclient.server.core; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.appclient.server.core; version=${project.osgi.version}

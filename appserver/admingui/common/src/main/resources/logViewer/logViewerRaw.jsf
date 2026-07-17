@@ -20,8 +20,8 @@
 
 <ui:event type="initPage">
     initSessionAttributes();
-    setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings")
-    setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings");
+    setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings")
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings");
 </ui:event>
 
 <sun:page id="page1">

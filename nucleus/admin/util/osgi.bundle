@@ -15,7 +15,7 @@
 #
 
 -exportcontents: \
-                        org.glassfish.admin.cli.resources; \
+                        com.astra.enterprise.admin.cli.resources; \
                         com.sun.enterprise.admin.remote; \
                         com.sun.enterprise.admin.util; \
                         com.sun.enterprise.admin.commands; \

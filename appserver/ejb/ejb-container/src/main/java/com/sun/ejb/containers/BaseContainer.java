@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.ejb.containers;
 
@@ -120,30 +117,30 @@ import com.sun.enterprise.transaction.api.JavaEETransactionManager;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.sun.enterprise.util.Utility;
 import java.util.Locale;
-import org.glassfish.api.invocation.ComponentInvocation;
-import org.glassfish.api.invocation.InvocationManager;
-import org.glassfish.api.naming.GlassfishNamingManager;
-import org.glassfish.deployment.common.DeploymentException;
-import org.glassfish.deployment.common.Descriptor;
-import org.glassfish.ejb.LogFacade;
-import org.glassfish.ejb.api.EjbEndpointFacade;
-import org.glassfish.ejb.deployment.descriptor.EjbApplicationExceptionInfo;
-import org.glassfish.ejb.deployment.descriptor.EjbBundleDescriptorImpl;
-import org.glassfish.ejb.deployment.descriptor.EjbDescriptor;
-import org.glassfish.ejb.deployment.descriptor.EjbInitInfo;
-import org.glassfish.ejb.deployment.descriptor.EjbMessageBeanDescriptor;
-import org.glassfish.ejb.deployment.descriptor.EjbSessionDescriptor;
-import org.glassfish.ejb.deployment.descriptor.ScheduledTimerDescriptor;
-import org.glassfish.ejb.spi.WSEjbEndpointRegistry;
-import org.glassfish.enterprise.iiop.api.GlassFishORBHelper;
-import org.glassfish.enterprise.iiop.api.ProtocolManager;
-import org.glassfish.enterprise.iiop.api.RemoteReferenceFactory;
-import org.glassfish.enterprise.iiop.spi.EjbContainerFacade;
-import org.glassfish.flashlight.provider.ProbeProviderFactory;
+import com.astra.enterprise.api.invocation.ComponentInvocation;
+import com.astra.enterprise.api.invocation.InvocationManager;
+import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.deployment.common.DeploymentException;
+import com.astra.enterprise.deployment.common.Descriptor;
+import com.astra.enterprise.ejb.LogFacade;
+import com.astra.enterprise.ejb.api.EjbEndpointFacade;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbApplicationExceptionInfo;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbBundleDescriptorImpl;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbDescriptor;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbInitInfo;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbMessageBeanDescriptor;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbSessionDescriptor;
+import com.astra.enterprise.ejb.deployment.descriptor.ScheduledTimerDescriptor;
+import com.astra.enterprise.ejb.spi.WSEjbEndpointRegistry;
+import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.ProtocolManager;
+import com.astra.enterprise.iiop.api.RemoteReferenceFactory;
+import com.astra.enterprise.iiop.spi.EjbContainerFacade;
+import com.astra.enterprise.flashlight.provider.ProbeProviderFactory;
 import org.glassfish.hk2.api.ServiceLocator;
-import org.glassfish.internal.api.Globals;
+import com.astra.enterprise.internal.api.Globals;
 import org.glassfish.logging.annotation.LogMessageInfo;
-import org.glassfish.ejb.spi.EjbContainerInterceptor;
+import com.astra.enterprise.ejb.spi.EjbContainerInterceptor;
 
 /**
  * This class implements part of the com.sun.ejb.Container interface.

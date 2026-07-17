@@ -17,10 +17,10 @@
 -->
 
 <!initPage
-    setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings");
-    setResourceBundle(key="i18nf" bundle="org.glassfish.full.admingui.Strings");
-    setResourceBundle(key="i18ncs" bundle="org.glassfish.cluster.admingui.Strings")
-	setResourceBundle(key="help_full" bundle="org.glassfish.full.admingui.Helplinks");
+    setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings");
+    setResourceBundle(key="i18nf" bundle="com.astra.enterprise.full.admingui.Strings");
+    setResourceBundle(key="i18ncs" bundle="com.astra.enterprise.cluster.admingui.Strings")
+	setResourceBundle(key="help_full" bundle="com.astra.enterprise.full.admingui.Helplinks");
 />
 <!composition template="/templates/default.layout"  guiTitle="$resource{i18nf.batch.configurationTitle}"  >
 

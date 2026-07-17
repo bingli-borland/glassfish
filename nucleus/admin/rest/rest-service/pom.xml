@@ -19,7 +19,7 @@
 
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <parent>
-        <groupId>org.glassfish.main.admin</groupId>
+        <groupId>com.astra.enterprise.main.admin</groupId>
         <artifactId>rest-service-parent</artifactId>
         <version>5.1.0</version>
     </parent>
@@ -37,17 +37,17 @@
         </dependency>
         
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>gf-restadmin-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>rest-client</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>common-util</artifactId>
             <version>${project.version}</version>
         </dependency>
@@ -60,12 +60,12 @@
             <artifactId>jakarta.el-api</artifactId>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.core</groupId>
+            <groupId>com.astra.enterprise.main.core</groupId>
             <artifactId>kernel</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>glassfish-api</artifactId>
             <version>${project.version}</version>
             <scope>provided</scope>
@@ -86,7 +86,7 @@
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.flashlight</groupId>
+            <groupId>com.astra.enterprise.main.flashlight</groupId>
             <artifactId>flashlight-framework</artifactId>
             <version>${project.version}</version>
         </dependency>
@@ -111,7 +111,7 @@
         </dependency>
 
         <dependency>
-            <groupId>org.glassfish.main.security</groupId>
+            <groupId>com.astra.enterprise.main.security</groupId>
             <artifactId>security</artifactId>
             <version>${project.version}</version>
         </dependency>

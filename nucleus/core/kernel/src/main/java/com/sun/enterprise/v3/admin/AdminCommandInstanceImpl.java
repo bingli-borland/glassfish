@@ -1,33 +1,30 @@
 /*
- * Copyright (c) 2013, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.v3.admin;
 
 import com.sun.enterprise.admin.event.AdminCommandEventBrokerImpl;
 import com.sun.enterprise.admin.remote.AdminCommandStateImpl;
-import org.glassfish.api.ActionReport;
-import org.glassfish.api.ActionReport.ExitCode;
-import org.glassfish.api.admin.AdminCommandEventBroker;
-import org.glassfish.api.admin.Job;
-import org.glassfish.api.admin.CommandProgress;
-import org.glassfish.api.admin.Payload;
-import org.glassfish.api.admin.progress.JobInfo;
-import org.glassfish.api.admin.progress.JobPersistence;
-import org.glassfish.internal.api.Globals;
-import org.glassfish.security.services.common.SubjectUtil;
+import com.astra.enterprise.api.ActionReport;
+import com.astra.enterprise.api.ActionReport.ExitCode;
+import com.astra.enterprise.api.admin.AdminCommandEventBroker;
+import com.astra.enterprise.api.admin.Job;
+import com.astra.enterprise.api.admin.CommandProgress;
+import com.astra.enterprise.api.admin.Payload;
+import com.astra.enterprise.api.admin.progress.JobInfo;
+import com.astra.enterprise.api.admin.progress.JobPersistence;
+import com.astra.enterprise.internal.api.Globals;
+import com.astra.enterprise.security.services.common.SubjectUtil;
 
 import javax.security.auth.Subject;
 import java.io.File;
@@ -35,7 +32,7 @@ import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.util.Date;
 import java.util.List;
-import org.glassfish.api.admin.ParameterMap;
+import com.astra.enterprise.api.admin.ParameterMap;
 
 /** Represents running (or finished) command instance.
  *

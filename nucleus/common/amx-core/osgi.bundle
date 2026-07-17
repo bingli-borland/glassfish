@@ -15,21 +15,21 @@
 #
 
 -exportcontents: \
-		org.glassfish.admin.amx.util; \
-		org.glassfish.admin.amx.util.jmx; \
-		org.glassfish.admin.amx.util.jmx.stringifier; \
-		org.glassfish.admin.amx.util.stringifier; \
-		org.glassfish.admin.amx.annotation; \
-		org.glassfish.admin.amx.base; \
-		org.glassfish.admin.amx.core; \
-		org.glassfish.admin.amx.config; \
-		org.glassfish.admin.amx.core.proxy; \
-		org.glassfish.admin.amx.monitoring; \
-		org.glassfish.admin.amx.logging; \
-		org.glassfish.admin.amx.impl.mbean; \
+		com.astra.enterprise.admin.amx.util; \
+		com.astra.enterprise.admin.amx.util.jmx; \
+		com.astra.enterprise.admin.amx.util.jmx.stringifier; \
+		com.astra.enterprise.admin.amx.util.stringifier; \
+		com.astra.enterprise.admin.amx.annotation; \
+		com.astra.enterprise.admin.amx.base; \
+		com.astra.enterprise.admin.amx.core; \
+		com.astra.enterprise.admin.amx.config; \
+		com.astra.enterprise.admin.amx.core.proxy; \
+		com.astra.enterprise.admin.amx.monitoring; \
+		com.astra.enterprise.admin.amx.logging; \
+		com.astra.enterprise.admin.amx.impl.mbean; \
 		org.glassfish.admin.amx.impl.loader; \
 		org.glassfish.admin.amx.impl.path; \
-		org.glassfish.admin.amx.impl.util; \
+		com.astra.enterprise.admin.amx.impl.util; \
 		org.glassfish.admin.amx.impl.cmd; \
-		org.glassfish.admin.amx.impl.config.*; \
+		com.astra.enterprise.admin.amx.impl.config.*; \
 		version=${project.osgi.version}

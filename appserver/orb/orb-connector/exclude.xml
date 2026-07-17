@@ -22,7 +22,7 @@
         set in methods that are only called from the constructor.
     -->
     <Match>
-        <Class name="org.glassfish.enterprise.iiop.util.ThreadPoolStatsImpl"/>
+        <Class name="com.astra.enterprise.iiop.util.ThreadPoolStatsImpl"/>
         <Or>
             <Field name="averageTimeInQueue"/>
             <Field name="averageWorkCompletionTime"/>
@@ -40,7 +40,7 @@
         http://en.wikipedia.org/wiki/Double-checked_locking
     -->
     <Match>
-        <Class name="org.glassfish.enterprise.iiop.api.GlassFishORBHelper"/>
+        <Class name="com.astra.enterprise.iiop.api.GlassFishORBHelper"/>
         <Method name="getORB"/>
         <Bug pattern="UG_SYNC_SET_UNSYNC_GET"/>
     </Match>

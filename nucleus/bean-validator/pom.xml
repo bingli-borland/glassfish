@@ -20,12 +20,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
 
     <parent>
-        <groupId>org.glassfish.main</groupId>
+        <groupId>com.astra.enterprise.main</groupId>
         <artifactId>glassfish-nucleus-parent</artifactId>
         <version>5.1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-    <groupId>org.glassfish.main.bean-validator</groupId>
+    <groupId>com.astra.enterprise.main.bean-validator</groupId>
     <modelVersion>4.0.0</modelVersion>
     <artifactId>bean-validator</artifactId>
     <name>javax.validation:${javax.validation.version} as OSGi bundle</name>
@@ -80,7 +80,7 @@
                         <Export-Package>
                             javax.validation.*; version=${javax.validation.osgi.version},
                             org.hibernate.validator.*; version=${hibernate-validator.version},
-                            org.glassfish.validation; version=${hibernate-validator.version}
+                            com.astra.enterprise.validation; version=${hibernate-validator.version}
                         </Export-Package>
 
                         <Private-Package>

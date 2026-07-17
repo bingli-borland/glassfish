@@ -38,55 +38,55 @@
         id="csResourceDropDown"
         type="org.glassfish.admingui:resourceTypeDropdown"
         priority="250"
-        content="contextServiceNew.jsf|org.glassfish.concurrent.admingui.Strings|tree.ContextServices"
+        content="contextServiceNew.jsf|com.astra.enterprise.concurrent.admingui.Strings|tree.ContextServices"
     />
     <integration-point
         id="csResourceFilter"
         type="org.glassfish.admingui:resFilterDropdown"
         priority="250"
-        content="context-service|org.glassfish.concurrent.admingui.Strings|tree.ContextServices"
+        content="context-service|com.astra.enterprise.concurrent.admingui.Strings|tree.ContextServices"
     />
 
     <integration-point
             id="mtfResourceDropDown"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="650"
-            content="managedThreadFactoryNew.jsf|org.glassfish.concurrent.admingui.Strings|tree.ManagedThreadFactories"
+            content="managedThreadFactoryNew.jsf|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedThreadFactories"
             />
 
     <integration-point
             id="mtfResourceFilter"
             type="org.glassfish.admingui:resFilterDropdown"
             priority="650"
-            content="managed-thread-factory|org.glassfish.concurrent.admingui.Strings|tree.ManagedThreadFactories"
+            content="managed-thread-factory|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedThreadFactories"
             />
 
     <integration-point
             id="mesResourceDropDown"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="550"
-            content="managedExecutorServiceNew.jsf|org.glassfish.concurrent.admingui.Strings|tree.ManagedExecutorServices"
+            content="managedExecutorServiceNew.jsf|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedExecutorServices"
             />
 
     <integration-point
             id="mesResourceFilter"
             type="org.glassfish.admingui:resFilterDropdown"
             priority="550"
-            content="managed-executor-service|org.glassfish.concurrent.admingui.Strings|tree.ManagedExecutorServices"
+            content="managed-executor-service|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedExecutorServices"
             />
 
     <integration-point
             id="msesResourceDropDown"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="600"
-            content="managedScheduledExecutorServiceNew.jsf|org.glassfish.concurrent.admingui.Strings|tree.ManagedScheduledExecutorServices"
+            content="managedScheduledExecutorServiceNew.jsf|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedScheduledExecutorServices"
             />
 
     <integration-point
             id="msesResourceFilter"
             type="org.glassfish.admingui:resFilterDropdown"
             priority="600"
-            content="managed-scheduled-executor-service|org.glassfish.concurrent.admingui.Strings|tree.ManagedScheduledExecutorServices"
+            content="managed-scheduled-executor-service|com.astra.enterprise.concurrent.admingui.Strings|tree.ManagedScheduledExecutorServices"
             />
 
 

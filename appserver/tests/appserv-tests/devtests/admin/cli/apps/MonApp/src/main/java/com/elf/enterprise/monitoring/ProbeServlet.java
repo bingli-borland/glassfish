@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2017, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 /*
  * To change this template, choose Tools | Templates
@@ -33,10 +30,10 @@ import org.glassfish.external.probe.provider.PluginPoint;
 import org.glassfish.external.probe.provider.annotations.Probe;
 import org.glassfish.external.probe.provider.annotations.ProbeProvider;
 import org.glassfish.external.probe.provider.StatsProviderManager;
-import org.glassfish.flashlight.client.ProbeClientMediator;
-import org.glassfish.flashlight.provider.FlashlightProbe;
-import org.glassfish.flashlight.provider.ProbeProviderFactory;
-import org.glassfish.flashlight.provider.ProbeRegistry;
+import com.astra.enterprise.flashlight.client.ProbeClientMediator;
+import com.astra.enterprise.flashlight.provider.FlashlightProbe;
+import com.astra.enterprise.flashlight.provider.ProbeProviderFactory;
+import com.astra.enterprise.flashlight.provider.ProbeRegistry;
 
 /**
  * @author Byron Nevins

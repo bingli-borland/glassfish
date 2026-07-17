@@ -32,7 +32,7 @@
 	<classname> and <class-name>, and we can't fix that for compatibility.
     -->
     <Match>
-        <Class name="org.glassfish.appclient.client.acc.config.AuthRealm"/>
+        <Class name="com.astra.enterprise.appclient.client.acc.config.AuthRealm"/>
 	<Bug pattern="NM_CONFUSING"/>
     </Match>
 </FindBugsFilter>

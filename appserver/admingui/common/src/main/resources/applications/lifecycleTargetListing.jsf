@@ -17,8 +17,8 @@
 -->
 
 <!initPage
-    setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings")
-    setResourceBundle(key="help_common" bundle="org.glassfish.common.admingui.Helplinks")
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings")
+    setResourceBundle(key="help_common" bundle="com.astra.enterprise.common.admingui.Helplinks")
 />
 <!composition template="/templates/default.layout"
     guiTitle="$resource{i18n.lifecycleTargetListing.PageTitle}"

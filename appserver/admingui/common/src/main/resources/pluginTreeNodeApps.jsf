@@ -21,7 +21,7 @@
 <!--  ===================================== Applications ======================  -->
 <dynamicTreeNode
 	id="applications"
-	treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	children="#{requestScope.children}"
 	text="$resource{i18n.tree.applications}"
 	url="/common/applications/applications.jsf"
@@ -40,7 +40,7 @@
 
 <dynamicTreeNode  childNameKey="message"
 	id="lifecycles"
-	treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	children="#{requestScope.children}"
 	text="$resource{i18n.tree.lifecycle}"
 	url="/common/applications/lifecycles.jsf"

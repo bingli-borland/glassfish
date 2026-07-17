@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.connectors.authentication;
 
@@ -22,11 +19,11 @@ import com.sun.enterprise.connectors.ConnectorRuntime;
 import com.sun.enterprise.container.common.spi.util.ComponentEnvManager;
 import com.sun.enterprise.deployment.WebBundleDescriptor;
 import com.sun.logging.LogDomains;
-import org.glassfish.api.invocation.ComponentInvocation;
-import org.glassfish.deployment.common.SecurityRoleMapper;
-import org.glassfish.deployment.common.SecurityRoleMapperFactory;
-import org.glassfish.ejb.api.EJBInvocation;
-import org.glassfish.resourcebase.resources.api.PoolInfo;
+import com.astra.enterprise.api.invocation.ComponentInvocation;
+import com.astra.enterprise.deployment.common.SecurityRoleMapper;
+import com.astra.enterprise.deployment.common.SecurityRoleMapperFactory;
+import com.astra.enterprise.ejb.api.EJBInvocation;
+import com.astra.enterprise.resourcebase.resources.api.PoolInfo;
 
 import javax.ejb.EJBContext;
 import javax.security.auth.Subject;

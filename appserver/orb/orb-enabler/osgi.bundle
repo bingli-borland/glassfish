@@ -15,4 +15,4 @@
 #
 
 -exportcontents: \
-    org.glassfish.orb.admin.config; version=${project.osgi.version} 
+    com.astra.enterprise.orb.admin.config; version=${project.osgi.version} 

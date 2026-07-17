@@ -19,7 +19,7 @@
 
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <parent>
-        <groupId>org.glassfish.main.connectors</groupId>
+        <groupId>com.astra.enterprise.main.connectors</groupId>
         <artifactId>connectors</artifactId>
         <version>5.1.0</version>
         <relativePath>../pom.xml</relativePath>
@@ -61,38 +61,38 @@
             <artifactId>hk2-core</artifactId>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>config-api</artifactId>
             <version>${project.version}</version>
         </dependency>
          <dependency>
-            <groupId>org.glassfish.main.transaction</groupId>
+            <groupId>com.astra.enterprise.main.transaction</groupId>
             <artifactId>transaction-internal-api</artifactId>
             <version>${project.version}</version>
         </dependency>
          <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>admin-util</artifactId>
             <version>${project.version}</version>
          </dependency>
          <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>internal-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.tests</groupId>
+            <groupId>com.astra.enterprise.main.tests</groupId>
             <artifactId>utils</artifactId>
             <version>${project.version}</version>
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>dol</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.resources</groupId>
+            <groupId>com.astra.enterprise.main.resources</groupId>
             <artifactId>resources-connector</artifactId>
             <version>${project.version}</version>
         </dependency>

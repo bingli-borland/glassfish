@@ -23,7 +23,7 @@
 	    icon="#{request.contextPath}/resource/images/jms.gif"
             url="#{request.contextPath}/jms/jmsResources.jsf">
     <dynamicTreeNode id="jmsConnectionFactories"  
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/jms/images/canister.gif"
 	    childExpanded="false"
@@ -40,7 +40,7 @@
     </dynamicTreeNode>
 
         <dynamicTreeNode id="jmsDestinationResources"
-            treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+            treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
             children="#{requestScope.children}"
             childImageURL="/resource/jms/images/canister.gif"
             childExpanded="false"

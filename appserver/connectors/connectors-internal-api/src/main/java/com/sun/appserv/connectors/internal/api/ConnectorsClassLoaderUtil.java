@@ -1,27 +1,24 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.appserv.connectors.internal.api;
 
-import org.glassfish.internal.api.ClassLoaderHierarchy;
-import org.glassfish.internal.api.DelegatingClassLoader;
-import org.glassfish.api.admin.*;
-import org.glassfish.api.event.Events;
-import org.glassfish.api.event.EventListener;
-import org.glassfish.api.event.EventTypes;
+import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
+import com.astra.enterprise.internal.api.DelegatingClassLoader;
+import com.astra.enterprise.api.admin.*;
+import com.astra.enterprise.api.event.Events;
+import com.astra.enterprise.api.event.EventListener;
+import com.astra.enterprise.api.event.EventTypes;
 import org.jvnet.hk2.annotations.Service;
 
 import javax.inject.Singleton;

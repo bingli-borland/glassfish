@@ -15,9 +15,9 @@
 #
 
 -exportcontents: \
-    org.glassfish.enterprise.iiop.api; \
-    org.glassfish.orb.admin.config.handler; \
-    org.glassfish.enterprise.iiop.util; \
-    org.glassfish.enterprise.iiop.spi; version=${project.osgi.version} 
+    com.astra.enterprise.iiop.api; \
+    com.astra.enterprise.orb.admin.config.handler; \
+    com.astra.enterprise.iiop.util; \
+    com.astra.enterprise.iiop.spi; version=${project.osgi.version} 
  
 

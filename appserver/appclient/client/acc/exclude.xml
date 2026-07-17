@@ -27,7 +27,7 @@
         help, so exit seems OK here.
     -->
     <Match>
-        <Class name="org.glassfish.appclient.client.AppClientFacade"/>
+        <Class name="com.astra.enterprise.appclient.client.AppClientFacade"/>
         <Method name="help"/>
         <Bug pattern="DM_EXIT"/>
     </Match>
@@ -44,7 +44,7 @@
         as far as I'm concerned.
     -->
     <Match>
-        <Class name="org.glassfish.appclient.client.AppClientFacade"/>
+        <Class name="com.astra.enterprise.appclient.client.AppClientFacade"/>
         <Method name="usage"/>
         <Bug pattern="DM_EXIT"/>
     </Match>
@@ -62,7 +62,7 @@
         few releases ago, IIRC.
     -->
     <Match>
-        <Class name="org.glassfish.appclient.client.jws.boot.JWSACCMain$1"/>
+        <Class name="com.astra.enterprise.appclient.client.jws.boot.JWSACCMain$1"/>
         <Method name="run"/>
         <Bug pattern="DM_EXIT"/>
     </Match>
@@ -81,7 +81,7 @@
         FindBugs notification.
     -->
     <Match>
-        <Class name="org.glassfish.appclient.client.CLIBootstrap$UserVMArgs"/>
+        <Class name="com.astra.enterprise.appclient.client.CLIBootstrap$UserVMArgs"/>
         <Bug pattern="SIC_INNER_SHOULD_BE_STATIC_NEEDS_THIS"/>
     </Match>
 </FindBugsFilter>

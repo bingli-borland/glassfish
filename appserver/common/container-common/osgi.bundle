@@ -20,8 +20,8 @@
                         com.sun.enterprise.container.common.impl.util; \
                         com.sun.enterprise.container.common.spi; \
                         com.sun.enterprise.container.common.spi.util; \
-                        org.glassfish.ha.common; \
-                        org.glassfish.javaee.services; version=${project.osgi.version}
+                        com.astra.enterprise.ha.common; \
+                        com.astra.enterprise.javaee.services; version=${project.osgi.version}
 
 DynamicImport-Package: \
                         com.sun.enterprise.security, \

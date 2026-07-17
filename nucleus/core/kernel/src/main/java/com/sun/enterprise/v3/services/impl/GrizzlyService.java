@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2007, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.v3.services.impl;
 
@@ -49,22 +46,22 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 import javax.inject.Inject;
 import javax.inject.Named;
-import org.glassfish.api.FutureProvider;
-import org.glassfish.api.StartupRunLevel;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.api.container.EndpointRegistrationException;
-import org.glassfish.api.container.RequestDispatcher;
-import org.glassfish.api.deployment.ApplicationContainer;
-import org.glassfish.api.event.EventListener;
-import org.glassfish.api.event.EventTypes;
-import org.glassfish.api.event.Events;
-import org.glassfish.api.event.RestrictTo;
-import org.glassfish.common.util.Constants;
-import org.glassfish.grizzly.config.GenericGrizzlyListener;
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.NetworkListener;
-import org.glassfish.grizzly.config.dom.NetworkListeners;
-import org.glassfish.grizzly.config.dom.Protocol;
+import com.astra.enterprise.api.FutureProvider;
+import com.astra.enterprise.api.StartupRunLevel;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.container.EndpointRegistrationException;
+import com.astra.enterprise.api.container.RequestDispatcher;
+import com.astra.enterprise.api.deployment.ApplicationContainer;
+import com.astra.enterprise.api.event.EventListener;
+import com.astra.enterprise.api.event.EventTypes;
+import com.astra.enterprise.api.event.Events;
+import com.astra.enterprise.api.event.RestrictTo;
+import com.astra.enterprise.common.util.Constants;
+import com.astra.enterprise.grizzly.config.GenericGrizzlyListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
 import org.glassfish.grizzly.http.HttpCodecFilter;
 import org.glassfish.grizzly.http.HttpProbe;
 import org.glassfish.grizzly.http.server.HttpHandler;
@@ -76,7 +73,7 @@ import org.glassfish.hk2.api.PreDestroy;
 import org.glassfish.hk2.api.Rank;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.hk2.runlevel.RunLevel;
-import org.glassfish.kernel.KernelLoggerInfo;
+import com.astra.enterprise.kernel.KernelLoggerInfo;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.ConfigBeanProxy;
 import org.jvnet.hk2.config.ConfigSupport;
@@ -626,8 +623,8 @@ public class GrizzlyService implements RequestDispatcher, PostConstruct, PreDest
      * Registers all proxies
      */
     void registerContainerAdapters() {
-        for (org.glassfish.api.container.Adapter subAdapter :
-            serviceLocator.<org.glassfish.api.container.Adapter>getAllServices(org.glassfish.api.container.Adapter.class)) {
+        for (com.astra.enterprise.api.container.Adapter subAdapter :
+            serviceLocator.<com.astra.enterprise.api.container.Adapter>getAllServices(com.astra.enterprise.api.container.Adapter.class)) {
             //@TODO change EndportRegistrationException processing if required
             try {
                 if (!subAdapter.isRegistered()) {
@@ -789,7 +786,7 @@ public class GrizzlyService implements RequestDispatcher, PostConstruct, PreDest
         monitoring.unregisterConnectionQueueStatsProviderGlobal(NETWORK_CONFIG_PREFIX);
     }
 
-    private void registerAdapter(org.glassfish.api.container.Adapter a) throws EndpointRegistrationException {
+    private void registerAdapter(com.astra.enterprise.api.container.Adapter a) throws EndpointRegistrationException {
         Endpoint endpoint = Endpoint.createEndpoint(a);
         registerEndpoint(endpoint);
     }

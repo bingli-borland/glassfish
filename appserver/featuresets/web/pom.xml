@@ -20,7 +20,7 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.glassfish.main.featuresets</groupId>
+        <groupId>com.astra.enterprise.main.featuresets</groupId>
         <artifactId>featuresets</artifactId>
         <version>5.1.0</version>
     </parent>
@@ -32,14 +32,14 @@
     <dependencies>
         <!-- pull nucleus featureset -->
         <dependency>
-            <groupId>org.glassfish.main.featuresets</groupId>
+            <groupId>com.astra.enterprise.main.featuresets</groupId>
             <artifactId>nucleus</artifactId>
             <version>${project.version}</version>
             <type>pom</type>
         </dependency>
 
         <dependency>
-           <groupId>org.glassfish.main.admin</groupId>
+           <groupId>com.astra.enterprise.main.admin</groupId>
            <artifactId>appserver-domain</artifactId>
            <version>${project.version}</version>
             <exclusions>
@@ -58,7 +58,7 @@
 
         <!-- glassfish-common -->
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>glassfish-naming</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -69,7 +69,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>appserver-dtds</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
@@ -81,7 +81,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>appserver-schemas</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
@@ -93,7 +93,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>monitoring-core</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -104,7 +104,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.cluster</groupId>
+            <groupId>com.astra.enterprise.main.cluster</groupId>
             <artifactId>gms-bootstrap</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -251,7 +251,7 @@
 
         <!-- glassfish-grizzly-full -->
         <dependency>
-            <groupId>org.glassfish.main.grizzly</groupId>
+            <groupId>com.astra.enterprise.main.grizzly</groupId>
             <artifactId>glassfish-grizzly-extra-all</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -264,7 +264,7 @@
 
         <!-- glassfish-common-web -->
         <dependency>
-            <groupId>org.glassfish.main.security</groupId>
+            <groupId>com.astra.enterprise.main.security</groupId>
             <artifactId>security-ee</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -275,7 +275,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>amx-javaee</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -286,7 +286,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>annotation-framework</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -297,7 +297,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>container-common</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -308,7 +308,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>deployment-client</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -319,7 +319,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>deployment-javaee-core</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -330,7 +330,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>dol</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -341,7 +341,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>appserver-cli</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -352,7 +352,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>cli-optional</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -363,7 +363,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>admin-core</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -374,7 +374,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.ejb</groupId>
+            <groupId>com.astra.enterprise.main.ejb</groupId>
             <artifactId>ejb-internal-api</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -385,7 +385,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>connectors-internal-api</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -396,7 +396,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.orb</groupId>
+            <groupId>com.astra.enterprise.main.orb</groupId>
             <artifactId>orb-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -407,7 +407,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.orb</groupId>
+            <groupId>com.astra.enterprise.main.orb</groupId>
             <artifactId>orb-enabler</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -428,7 +428,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.ha</groupId>
+            <groupId>com.astra.enterprise.main.ha</groupId>
             <artifactId>ha-file-store</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -439,7 +439,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.loadbalancer</groupId>
+            <groupId>com.astra.enterprise.main.loadbalancer</groupId>
             <artifactId>load-balancer-admin</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -450,7 +450,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.loadbalancer</groupId>
+            <groupId>com.astra.enterprise.main.loadbalancer</groupId>
             <artifactId>gf-load-balancer-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -482,7 +482,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.extras</groupId>
+            <groupId>com.astra.enterprise.main.extras</groupId>
             <artifactId>appserv-rt</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -493,7 +493,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.extras</groupId>
+            <groupId>com.astra.enterprise.main.extras</groupId>
             <artifactId>javaee</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -504,7 +504,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>backup</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -515,7 +515,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.security</groupId>
+            <groupId>com.astra.enterprise.main.security</groupId>
             <artifactId>inmemory.jacc.provider</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -526,7 +526,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.security</groupId>
+            <groupId>com.astra.enterprise.main.security</groupId>
             <artifactId>jaspic.provider.framework</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -537,7 +537,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.libpam4j</groupId>
+            <groupId>com.astra.enterprise.main.libpam4j</groupId>
             <artifactId>libpam4j</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -548,7 +548,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.resourcebase.resources</groupId>
+            <groupId>com.astra.enterprise.main.resourcebase.resources</groupId>
             <artifactId>nucleus-resources</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -559,7 +559,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.resources</groupId>
+            <groupId>com.astra.enterprise.main.resources</groupId>
             <artifactId>resources-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -610,7 +610,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.transaction</groupId>
+            <groupId>com.astra.enterprise.main.transaction</groupId>
             <artifactId>transaction-internal-api</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -683,7 +683,7 @@
 
         <!-- glassfish-ha -->
           <dependency>
-              <groupId>org.glassfish.main.ha</groupId>
+              <groupId>com.astra.enterprise.main.ha</groupId>
               <artifactId>ha-shoal-cache-bootstrap</artifactId>
               <version>${project.version}</version>
             <exclusions>
@@ -694,7 +694,7 @@
             </exclusions>
           </dependency>
           <dependency>
-              <groupId>org.glassfish.main.ha</groupId>
+              <groupId>com.astra.enterprise.main.ha</groupId>
               <artifactId>ha-shoal-cache-store</artifactId>
               <version>${project.version}</version>
               <exclusions>
@@ -707,7 +707,7 @@
 
         <!-- glassfish-jca -->
         <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>descriptors</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
@@ -719,7 +719,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>descriptors</artifactId>
             <version>${project.version}</version>
             <type>jar</type>
@@ -733,7 +733,7 @@
         </dependency>
         <!--
         <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>connectors-custom-descriptors</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
@@ -746,7 +746,7 @@
         </dependency>
       -->
         <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>gf-connectors-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -757,7 +757,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>work-management</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -768,7 +768,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.resources</groupId>
+            <groupId>com.astra.enterprise.main.resources</groupId>
             <artifactId>resources-runtime</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -779,7 +779,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.resources</groupId>
+            <groupId>com.astra.enterprise.main.resources</groupId>
             <artifactId>javamail-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -790,7 +790,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.resources</groupId>
+            <groupId>com.astra.enterprise.main.resources</groupId>
             <artifactId>javamail-runtime</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -801,7 +801,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>connectors-runtime</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -812,7 +812,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>connectors-admin</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -823,7 +823,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>glassfish-ee-api</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -834,7 +834,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.jdbc</groupId>
+            <groupId>com.astra.enterprise.main.jdbc</groupId>
             <artifactId>jdbc-config</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -847,7 +847,7 @@
 
         <!-- glassfish-jta -->
         <dependency>
-            <groupId>org.glassfish.main.transaction</groupId>
+            <groupId>com.astra.enterprise.main.transaction</groupId>
             <artifactId>jta</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -860,7 +860,7 @@
 
         <!-- glassfish-web -->
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>gf-web-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -871,7 +871,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>jsf-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -882,7 +882,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>jspcaching-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -893,7 +893,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>jstl-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -904,7 +904,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>jersey-mvc-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -915,7 +915,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>stats77</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -926,7 +926,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>web-cli</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -937,7 +937,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>web-core</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -948,7 +948,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>web-embed-api</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -959,7 +959,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>web-glue</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -970,7 +970,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>web-gui-plugin-common</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -981,7 +981,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>web-ha</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -992,7 +992,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>web-naming</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1003,7 +1003,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>web-sse</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1014,7 +1014,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>war-util</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1165,7 +1165,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.security</groupId>
+            <groupId>com.astra.enterprise.main.security</groupId>
             <artifactId>websecurity</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1198,7 +1198,7 @@
 
         <!-- glassfish-jdbc -->
         <dependency>
-            <groupId>org.glassfish.main.jdbc</groupId>
+            <groupId>com.astra.enterprise.main.jdbc</groupId>
             <artifactId>templates</artifactId>
             <version>${project.parent.version}</version>
             <type>zip</type>
@@ -1210,7 +1210,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.jdbc</groupId>
+            <groupId>com.astra.enterprise.main.jdbc</groupId>
             <artifactId>templates</artifactId>
             <version>${project.parent.version}</version>
             <type>jar</type>
@@ -1223,7 +1223,7 @@
             </exclusions>
         </dependency>
         <dependency>
-          <groupId>org.glassfish.main.jdbc.jdbc-ra.jdbc-ra-distribution</groupId>
+          <groupId>com.astra.enterprise.main.jdbc.jdbc-ra.jdbc-ra-distribution</groupId>
             <artifactId>jdbc-ra</artifactId>
             <version>${project.parent.version}</version>
             <type>zip</type>
@@ -1235,7 +1235,7 @@
             </exclusions>
         </dependency>
         <dependency>
-           <groupId>org.glassfish.main.jdbc</groupId>
+           <groupId>com.astra.enterprise.main.jdbc</groupId>
            <artifactId>jdbc-admin</artifactId>
            <version>${project.version}</version>
             <exclusions>
@@ -1246,7 +1246,7 @@
             </exclusions>
         </dependency>
         <dependency>
-           <groupId>org.glassfish.main.jdbc</groupId>
+           <groupId>com.astra.enterprise.main.jdbc</groupId>
            <artifactId>jdbc-runtime</artifactId>
            <version>${project.version}</version>
             <exclusions>
@@ -1259,7 +1259,7 @@
 
         <!-- glassfish-jpa -->
        <dependency>
-           <groupId>org.glassfish.main.persistence</groupId>
+           <groupId>com.astra.enterprise.main.persistence</groupId>
            <artifactId>jpa-container</artifactId>
            <version>${project.version}</version>
             <exclusions>
@@ -1270,7 +1270,7 @@
             </exclusions>
         </dependency>
        <dependency>
-           <groupId>org.glassfish.main.persistence</groupId>
+           <groupId>com.astra.enterprise.main.persistence</groupId>
            <artifactId>gf-jpa-connector</artifactId>
            <version>${project.version}</version>
             <exclusions>
@@ -1281,7 +1281,7 @@
             </exclusions>
         </dependency>
        <dependency>
-           <groupId>org.glassfish.main.persistence</groupId>
+           <groupId>com.astra.enterprise.main.persistence</groupId>
            <artifactId>persistence-common</artifactId>
            <version>${project.version}</version>
             <exclusions>
@@ -1292,7 +1292,7 @@
             </exclusions>
         </dependency>
         <dependency>
-           <groupId>org.glassfish.main.persistence</groupId>
+           <groupId>com.astra.enterprise.main.persistence</groupId>
            <artifactId>glassfish-oracle-jdbc-driver-packages</artifactId>
            <version>${project.version}</version>
             <exclusions>
@@ -1396,7 +1396,7 @@
 
         <!-- glassfish-jts -->
         <dependency>
-            <groupId>org.glassfish.main.transaction</groupId>
+            <groupId>com.astra.enterprise.main.transaction</groupId>
             <artifactId>jts</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1409,7 +1409,7 @@
 
         <!-- glassfish-ejb-lite -->
         <dependency>
-            <groupId>org.glassfish.main.ejb</groupId>
+            <groupId>com.astra.enterprise.main.ejb</groupId>
             <artifactId>gf-ejb-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1420,7 +1420,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.core</groupId>
+            <groupId>com.astra.enterprise.main.core</groupId>
             <artifactId>javaee-kernel</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1431,7 +1431,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.ejb</groupId>
+            <groupId>com.astra.enterprise.main.ejb</groupId>
             <artifactId>ejb-container</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1442,7 +1442,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.ejb</groupId>
+            <groupId>com.astra.enterprise.main.ejb</groupId>
             <artifactId>ejb-client</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1582,7 +1582,7 @@
 
         <!-- glassfish-jcdi -->
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>weld-integration</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1593,7 +1593,7 @@
             </exclusions>
         </dependency>
         <dependency>
-              <groupId>org.glassfish.main.web</groupId>
+              <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>gf-weld-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1624,7 +1624,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>weld-integration-fragment</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1636,7 +1636,7 @@
         </dependency>
         <!--
         <dependency>
-            <groupId>org.glassfish.main.bean-validator</groupId>
+            <groupId>com.astra.enterprise.main.bean-validator</groupId>
             <artifactId>bean-validator</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1647,7 +1647,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.bean-validator-cdi</groupId>
+            <groupId>com.astra.enterprise.main.bean-validator-cdi</groupId>
             <artifactId>bean-validator-cdi</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1669,7 +1669,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>cdi-api-fragment</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1733,7 +1733,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>console-plugin-service</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1744,7 +1744,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>dataprovider</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1755,7 +1755,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>console-common</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1766,7 +1766,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui.connector</groupId>
+            <groupId>com.astra.enterprise.main.admingui.connector</groupId>
             <artifactId>gf-admingui-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1777,7 +1777,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>war</artifactId>
             <version>${project.version}</version>
             <type>war</type>
@@ -1790,7 +1790,7 @@
         </dependency>
         <!-- glassfish-gui plugins -->
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>console-community-branding-plugin</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1801,7 +1801,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>console-cluster-plugin</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1812,7 +1812,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>console-web-plugin</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1823,7 +1823,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>console-jdbc-plugin</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1834,7 +1834,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>console-jca-plugin</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1845,7 +1845,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>console-ejb-lite-plugin</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -1856,7 +1856,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admingui</groupId>
+            <groupId>com.astra.enterprise.main.admingui</groupId>
             <artifactId>console-jts-plugin</artifactId>
             <version>${project.version}</version>
             <exclusions>

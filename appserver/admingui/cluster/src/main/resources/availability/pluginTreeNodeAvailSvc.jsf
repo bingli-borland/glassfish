@@ -24,7 +24,7 @@ imageURL="/resource/cluster/images/availabilityservice.gif"
 rendered="$pageSession{availShowIt}"
 >
 <!beforeCreate
-    setResourceBundle(key="i18ncs" bundle="org.glassfish.cluster.admingui.Strings")
+    setResourceBundle(key="i18ncs" bundle="com.astra.enterprise.cluster.admingui.Strings")
     setPageSessionAttribute(key="availShowIt" value="$boolean{false}");
     if ("!(server-config=${configName})") {
         setPageSessionAttribute(key="availShowIt" value="$boolean{true}");

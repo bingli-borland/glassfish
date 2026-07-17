@@ -21,7 +21,7 @@
 
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.glassfish.main.extras</groupId>
+        <groupId>com.astra.enterprise.main.extras</groupId>
         <artifactId>extras</artifactId>
         <version>5.1.0</version>
         <relativePath>../../../pom.xml</relativePath>
@@ -97,7 +97,7 @@
                                   <property name="output.dir" value="${project.build.directory}" />
                                   <property name="stage.dir" value="${project.build.directory}/stage" />
                                   <property name="classpath.file" value="${classpath.file}" />
-                                  <property name="bundlename" value="org.glassfish.embedded.shell" />
+                                  <property name="bundlename" value="com.astra.enterprise.embedded.shell" />
                                   <property name="install.dir.name" value="${install.dir.name}" />
                               </ant>
                           </target>
@@ -119,12 +119,12 @@
             <artifactId>hk2-core</artifactId>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>glassfish-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.core</groupId>
+            <groupId>com.astra.enterprise.main.core</groupId>
             <artifactId>glassfish</artifactId>
             <version>${project.version}</version>
         </dependency>

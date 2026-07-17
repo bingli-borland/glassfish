@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2006, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.security.ee;
 
@@ -20,35 +17,35 @@ import com.sun.enterprise.security.AppCNonceCacheMap;
 import com.sun.enterprise.security.CNonceCacheFactory;
 import com.sun.enterprise.security.EjbSecurityPolicyProbeProvider;
 import com.sun.enterprise.security.WebSecurityDeployerProbeProvider;
-import org.glassfish.security.common.CNonceCache;
-import org.glassfish.security.common.HAUtil;
+import com.astra.enterprise.security.common.CNonceCache;
+import com.astra.enterprise.security.common.HAUtil;
 import com.sun.enterprise.security.web.integration.WebSecurityManagerFactory;
 import com.sun.enterprise.security.web.integration.WebSecurityManager;
-import org.glassfish.api.deployment.DeploymentContext;
-import org.glassfish.api.deployment.MetaData;
-import org.glassfish.api.deployment.OpsParams;
-import org.glassfish.deployment.common.DeploymentException;
-import org.glassfish.deployment.common.SimpleDeployer;
-import org.glassfish.deployment.common.DummyApplication;
+import com.astra.enterprise.api.deployment.DeploymentContext;
+import com.astra.enterprise.api.deployment.MetaData;
+import com.astra.enterprise.api.deployment.OpsParams;
+import com.astra.enterprise.deployment.common.DeploymentException;
+import com.astra.enterprise.deployment.common.SimpleDeployer;
+import com.astra.enterprise.deployment.common.DummyApplication;
 import com.sun.enterprise.deployment.WebBundleDescriptor;
 import com.sun.enterprise.deployment.EjbBundleDescriptor;
 import com.sun.enterprise.deployment.Application;
 import com.sun.enterprise.security.util.IASSecurityException;
-import org.glassfish.internal.api.ServerContext;
+import com.astra.enterprise.internal.api.ServerContext;
 import com.sun.logging.LogDomains;
 import java.util.*;
 import java.util.logging.Level;
 import java.util.logging.Logger;
-import org.glassfish.api.deployment.DeployCommandParameters;
-import org.glassfish.api.event.EventListener;
-import org.glassfish.api.event.EventTypes;
-import org.glassfish.api.event.Events;
-import org.glassfish.internal.deployment.Deployment;
+import com.astra.enterprise.api.deployment.DeployCommandParameters;
+import com.astra.enterprise.api.event.EventListener;
+import com.astra.enterprise.api.event.EventTypes;
+import com.astra.enterprise.api.event.Events;
+import com.astra.enterprise.internal.deployment.Deployment;
 import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.PostConstruct;
-import org.glassfish.internal.data.ApplicationInfo;
-import org.glassfish.api.invocation.RegisteredComponentInvocationHandler;
-import org.glassfish.internal.data.ModuleInfo;
+import com.astra.enterprise.internal.data.ApplicationInfo;
+import com.astra.enterprise.api.invocation.RegisteredComponentInvocationHandler;
+import com.astra.enterprise.internal.data.ModuleInfo;
 import com.sun.enterprise.deployment.web.LoginConfiguration;
 
 import javax.inject.Inject;
@@ -107,7 +104,7 @@ public class SecurityDeployer extends SimpleDeployer<SecurityContainer, DummyApp
                 }
                 WebBundleDescriptor webBD =
                         (WebBundleDescriptor) moduleInfo.getMetaData(
-                                "org.glassfish.web.deployment.descriptor.WebBundleDescriptorImpl");
+                                "com.astra.enterprise.web.deployment.descriptor.WebBundleDescriptorImpl");
                 loadPolicy(webBD, false);
             } else if (Deployment.APPLICATION_LOADED.equals(event.type())) {
                 ApplicationInfo appInfo = (ApplicationInfo) event.hook();

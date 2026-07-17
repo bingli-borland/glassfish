@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2008, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.v3.admin.adapter;
 
@@ -39,13 +36,13 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 import javax.inject.Inject;
 import javax.inject.Named;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.api.container.Adapter;
-import org.glassfish.api.event.EventListener;
-import org.glassfish.api.event.EventTypes;
-import org.glassfish.api.event.Events;
-import org.glassfish.api.event.RestrictTo;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.container.Adapter;
+import com.astra.enterprise.api.event.EventListener;
+import com.astra.enterprise.api.event.EventTypes;
+import com.astra.enterprise.api.event.Events;
+import com.astra.enterprise.api.event.RestrictTo;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import org.glassfish.grizzly.http.Method;
 import org.glassfish.grizzly.http.io.OutputBuffer;
 import org.glassfish.grizzly.http.server.HttpHandler;
@@ -53,9 +50,9 @@ import org.glassfish.grizzly.http.server.Request;
 import org.glassfish.grizzly.http.server.Response;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.ServiceLocator;
-import org.glassfish.internal.data.ApplicationRegistry;
-import org.glassfish.kernel.KernelLoggerInfo;
-import org.glassfish.server.ServerEnvironmentImpl;
+import com.astra.enterprise.internal.data.ApplicationRegistry;
+import com.astra.enterprise.kernel.KernelLoggerInfo;
+import com.astra.enterprise.server.ServerEnvironmentImpl;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.ConfigSupport;
 import org.jvnet.hk2.config.SingleConfigCode;

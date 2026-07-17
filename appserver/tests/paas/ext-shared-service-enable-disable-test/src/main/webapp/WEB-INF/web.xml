@@ -29,7 +29,7 @@
     </servlet>
     <servlet>
         <servlet-name>list</servlet-name>
-        <servlet-class>org.glassfish.tests.paas.enabledisable.ExtSharedServiceEnableDisableServlet</servlet-class>
+        <servlet-class>com.astra.enterprise.tests.paas.enabledisable.ExtSharedServiceEnableDisableServlet</servlet-class>
     </servlet>
     <servlet-mapping>
         <servlet-name>Faces Servlet</servlet-name>

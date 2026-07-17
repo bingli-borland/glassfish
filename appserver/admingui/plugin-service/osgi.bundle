@@ -15,4 +15,4 @@
 #
 
 
--exportcontents: org.glassfish.admingui.plugin; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.admingui.plugin; version=${project.osgi.version}

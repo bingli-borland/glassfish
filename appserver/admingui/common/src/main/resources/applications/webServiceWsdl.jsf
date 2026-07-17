@@ -18,9 +18,9 @@
 
 <sun:page id="page1">
     <!beforeCreate
-        setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings")
-        setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings")
-        setResourceBundle(key="help_common" bundle="org.glassfish.common.admingui.Helplinks");
+        setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings")
+        setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings")
+        setResourceBundle(key="help_common" bundle="com.astra.enterprise.common.admingui.Helplinks");
         getRequestValue(key="appName" value="#{pageSession.appName}");
         getRequestValue(key="wsdl" value="#{pageSession.wsdl}");
         getTargetURLList(

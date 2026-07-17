@@ -17,7 +17,7 @@
 -->
 
 <dynamicTreeNode id="resourceAdapterConfigs"
-	treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	children="#{requestScope.children}"
 	childImageURL="/resource/jca/images/connector.png"
 	childExpanded="false"
@@ -26,7 +26,7 @@
         imageURL="/resource/jca/images/connector.png"
 	url="/jca/resourceAdapterConfigs.jsf">
     <ui:event type="beforeCreate">
-	setResourceBundle(key="i18njca" bundle="org.glassfish.jca.admingui.Strings");
+	setResourceBundle(key="i18njca" bundle="com.astra.enterprise.jca.admingui.Strings");
 	gf.restRequest(endpoint="#{sessionScope.REST_URL}/resources/resource-adapter-config.json" method="get" result="#{requestScope.resp}");
 	setAttribute(key="children" value="#{requestScope.resp.data.extraProperties.childResources}");
     </ui:event>

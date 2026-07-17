@@ -19,8 +19,8 @@
 <!-- iiopListenerEdit.jsf -->
 
 <!initPage
-    setResourceBundle(key="i18n_corba" bundle="org.glassfish.corba.admingui.Strings")
-    setResourceBundle(key="help_corba" bundle="org.glassfish.corba.admingui.Helplinks");
+    setResourceBundle(key="i18n_corba" bundle="com.astra.enterprise.corba.admingui.Strings")
+    setResourceBundle(key="help_corba" bundle="com.astra.enterprise.corba.admingui.Helplinks");
 />
 <!composition template="/templates/default.layout"  guiTitle="$resource{i18n_corba.iiopListener.editPageTitle}" >
 <!define name="content">

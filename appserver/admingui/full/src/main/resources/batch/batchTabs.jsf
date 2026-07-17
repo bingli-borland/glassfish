@@ -18,8 +18,8 @@
 
 <sun:tab id="serverBatch" immediate="true" text="$resource{i18nf.batch.batchTabs}" toolTip="$resource{i18nf.batch.batchTabs}">
     <!beforeCreate
-        setResourceBundle(key="i18nf" bundle="org.glassfish.full.admingui.Strings");
-        setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings");
+        setResourceBundle(key="i18nf" bundle="com.astra.enterprise.full.admingui.Strings");
+        setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings");
     />
     <!command
         setSessionAttribute(key="serverInstTabs" value="batchJobs");

@@ -17,8 +17,8 @@
 -->
 
 <!initPage
-    setResourceBundle(key="i18njms" bundle="org.glassfish.jms.admingui.Strings");
-    setResourceBundle(key="helpjms" bundle="org.glassfish.jms.admingui.Helplinks")
+    setResourceBundle(key="i18njms" bundle="com.astra.enterprise.jms.admingui.Strings");
+    setResourceBundle(key="helpjms" bundle="com.astra.enterprise.jms.admingui.Helplinks")
     setPageSessionAttribute(key="jmsConfigType" value="Basic");
 />
 <sun:property id="jmsConfigTypeProp"  labelAlign="left" noWrap="#{true}" overlapLabel="#{false}" 

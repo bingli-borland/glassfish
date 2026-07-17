@@ -15,7 +15,7 @@
 #
 
 -exportcontents: \
-                        org.glassfish.admin.rest.client, org.glassfish.admin.rest.client.utils
+                        com.astra.enterprise.admin.rest.client, com.astra.enterprise.admin.rest.client.utils
 DynamicImport-Package: \
                         com.sun.ws.rs.ext, \
                         javax.ws.rs, \
@@ -24,8 +24,8 @@ DynamicImport-Package: \
                         com.sun.enterprise.server.logging.logviewer.backend, \
                         org.glassfish.external.statistics, \
                         org.glassfish.external.statistics.impl, \
-                        org.glassfish.flashlight, \
-                        org.glassfish.flashlight.datatree, \
+                        com.astra.enterprise.flashlight, \
+                        com.astra.enterprise.flashlight.datatree, \
                         com.sun.enterprise.security, \
                         com.sun.enterprise.security.auth.login, \
                         com.sun.enterprise.security.auth.realm, \

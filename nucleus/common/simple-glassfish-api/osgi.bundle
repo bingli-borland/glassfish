@@ -23,4 +23,4 @@
 # The version number is hard coded in ./nucleus/osgi-platforms/felix/src/main/resources/glassfish/config/osgi.properties
 # So, we must change in ./nucleus/osgi-platforms/felix/src/main/resources/glassfish/config/osgi.properties
 # every time we change this version number.
--exportcontents: org.glassfish.embeddable;org.glassfish.embeddable.spi;version=3.1.1
+-exportcontents: com.astra.enterprise.embeddable;com.astra.enterprise.embeddable.spi;version=3.1.1

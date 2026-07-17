@@ -17,9 +17,9 @@
 -->
 
 <!initPage
-    setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings");
-    setResourceBundle(key="i18njms" bundle="org.glassfish.jms.admingui.Strings");
-    setResourceBundle(key="helpjms" bundle="org.glassfish.jms.admingui.Helplinks")
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings");
+    setResourceBundle(key="i18njms" bundle="com.astra.enterprise.jms.admingui.Strings");
+    setResourceBundle(key="helpjms" bundle="com.astra.enterprise.jms.admingui.Helplinks")
     setAttribute(key="edit" value="#{false}" )
 />
 

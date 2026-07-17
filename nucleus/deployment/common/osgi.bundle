@@ -18,16 +18,16 @@
 -exportcontents: \
                         com.sun.enterprise.deploy.shared; \
                         com.sun.enterprise.deployment.deploy.shared; \
-                        org.glassfish.loader.util; \
-                        org.glassfish.deployment.common; \
-                        org.glassfish.deployment.versioning; \
-                        org.glassfish.deployment.monitor; version=${project.osgi.version} 
+                        com.astra.enterprise.loader.util; \
+                        com.astra.enterprise.deployment.common; \
+                        com.astra.enterprise.deployment.versioning; \
+                        com.astra.enterprise.deployment.monitor; version=${project.osgi.version} 
                         
 Import-Package: \
                         javax.rmi.CORBA, \
                         *
                         
 DynamicImport-Package: \
-                        org.glassfish.flashlight.provider, \
+                        com.astra.enterprise.flashlight.provider, \
                         org.objectweb.asm;password=GlassFish, \
                         org.objectweb.asm.commons;password=GlassFish

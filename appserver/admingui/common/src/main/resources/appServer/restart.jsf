@@ -17,7 +17,7 @@
 -->
 
 <!initPage
-    setResourceBundle(key="i18n" bundle="org.glassfish.common.admingui.Strings")
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.common.admingui.Strings")
 />
 <sun:page id="page">
 <!composition template="/templates/default.layout"  guiTitle="$resource{i18n.masthead.restartRequired}" >

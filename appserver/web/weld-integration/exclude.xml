@@ -22,7 +22,7 @@
          as they are intended to be invoked only by CDI. This is not an error.
      -->
     <Match>
-        <Class name="org.glassfish.cdi.hk2.HK2IntegrationExtension"/>
+        <Class name="com.astra.enterprise.cdi.hk2.HK2IntegrationExtension"/>
         <Or>
             <Method returns="void" name="injectionTargetObserver" params="javax.enterprise.inject.spi.ProcessInjectionTarget" />
             <Method returns="void" name="afterDiscoveryObserver" params="javax.enterprise.inject.spi.AfterBeanDiscovery" />

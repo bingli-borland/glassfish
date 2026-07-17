@@ -20,7 +20,7 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.glassfish.main.featuresets</groupId>
+        <groupId>com.astra.enterprise.main.featuresets</groupId>
         <artifactId>nucleus-featuresets</artifactId>
         <version>5.1.0</version>
     </parent>
@@ -32,7 +32,7 @@
     <dependencies>
         <!-- pull atomic featureset -->
         <dependency>
-            <groupId>org.glassfish.main.featuresets</groupId>
+            <groupId>com.astra.enterprise.main.featuresets</groupId>
             <artifactId>atomic</artifactId>
             <version>${project.version}</version>
             <type>pom</type>
@@ -42,7 +42,7 @@
 
         <!-- TODO remove the pre-staging in those zips, just plain resources zip -->
         <dependency>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>nucleus-dtds</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
@@ -55,7 +55,7 @@
         </dependency>
         <!-- TODO remove the pre-staging in those zips, just plain resources zip -->
         <dependency>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>nucleus-schemas</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -67,7 +67,7 @@
             <type>zip</type>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>monitoring-core</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -78,7 +78,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.cluster</groupId>
+            <groupId>com.astra.enterprise.main.cluster</groupId>
             <artifactId>gms-bootstrap</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -113,7 +113,7 @@
 
         <!-- nucleus-cluster -->
         <dependency>
-            <groupId>org.glassfish.main.cluster</groupId>
+            <groupId>com.astra.enterprise.main.cluster</groupId>
             <artifactId>cluster-cli</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -124,7 +124,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.cluster</groupId>
+            <groupId>com.astra.enterprise.main.cluster</groupId>
             <artifactId>cluster-admin</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -135,7 +135,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.cluster</groupId>
+            <groupId>com.astra.enterprise.main.cluster</groupId>
             <artifactId>cluster-common</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -146,7 +146,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.cluster</groupId>
+            <groupId>com.astra.enterprise.main.cluster</groupId>
             <artifactId>gms-adapter</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -157,7 +157,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.cluster</groupId>
+            <groupId>com.astra.enterprise.main.cluster</groupId>
             <artifactId>cluster-ssh</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -180,7 +180,7 @@
 
         <!-- nucleus-management -->
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>gf-restadmin-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -191,7 +191,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>rest-service</artifactId>
             <version>${project.version}</version>
             <exclusions>
@@ -202,7 +202,7 @@
             </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>rest-client</artifactId>
             <version>${project.version}</version>
             <exclusions>

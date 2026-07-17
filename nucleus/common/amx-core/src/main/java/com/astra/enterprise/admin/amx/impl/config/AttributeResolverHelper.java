@@ -1,0 +1,80 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.admin.amx.impl.config;
+
+import com.astra.enterprise.admin.amx.config.AMXConfigProxy;
+import org.glassfish.external.arc.Stability;
+import org.glassfish.external.arc.Taxonomy;
+import org.jvnet.hk2.config.TranslationException;
+import org.jvnet.hk2.config.VariableResolver;
+
+/**
+ * Helper to resolve attribute configuration values eg
+ * ${com.sun.aas.installRoot} once they have already been obtained in "raw"
+ * form. If the goal is to fetch the attribute values in already-resolved form,
+ * do so directly via
+ *
+ * @{link AttributeResolver#resolveAttribute}. <p> Values can be resolved into
+ * String, boolean or int. <p> Example usage:</b>
+ * <pre>
+ * HTTPListenerConfig l = ...; // or any AMXConfigProxy sub-interface
+ * AttributeResolverHelper h = new AttributeResolverHelper( l );
+ * int port = h.resolveInt( l.getPort() );
+ * </pre> Alternately, the static method form can be used:<br>
+ * <pre>
+ * HTTPListenerConfig l = ...; // or any AMXConfigProxy sub-interface
+ * int port = AttributeResolverHelper.resolveInt( l, value );
+ * </pre>
+ */
+@Taxonomy( stability = Stability.UNCOMMITTED)
+public class AttributeResolverHelper extends VariableResolver {
+
+    private static void debug(final String s) {
+        System.out.println("##### " + s);
+    }
+
+    public AttributeResolverHelper(final AMXConfigProxy amx) {
+    }
+
+    @Override
+    protected String getVariableValue(final String varName) throws TranslationException {
+        String result = varName;
+
+        // first look for a system property
+        final Object value = System.getProperty(varName);
+        if (value != null) {
+            result = "" + value;
+        }
+        // Removed code that walked hierarchy since this is not called.
+        return result;
+    }
+
+    /**
+     * Return true if the string is a template string of the for ${...}
+     */
+    public static boolean needsResolving(final String value) {
+        return value != null && value.indexOf("${") >= 0;
+    }
+
+    /**
+     * Resolve the String using the target resolver (MBean).
+     */
+    public String resolve(final String in) throws TranslationException {
+        final String result = translate(in);
+
+        //debug( "AttributeResolverHelper.resolve(): " + in + " ===> " + result );
+
+        return result;
+    }
+}

@@ -17,7 +17,7 @@
 -->
 
 <dynamicTreeNode id="mailResources"
-	treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	children="#{requestScope.children}"
 	childImageURL="/resource/full/images/javaMailSession.gif"
 	childExpanded="false"

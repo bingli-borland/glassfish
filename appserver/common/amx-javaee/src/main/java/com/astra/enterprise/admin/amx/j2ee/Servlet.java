@@ -1,0 +1,28 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.admin.amx.j2ee;
+
+import com.astra.enterprise.admin.amx.annotation.ManagedAttribute;
+import com.astra.enterprise.admin.amx.annotation.ManagedOperation;
+import com.astra.enterprise.admin.amx.core.AMXMBeanMetadata;
+
+
+/**
+	@see org.glassfish.admin.amx.monitor.ServletMonitor
+	@see org.glassfish.admin.amx.monitor.WebModuleVirtualServerMonitor
+ */
+@AMXMBeanMetadata(type=J2EETypes.SERVLET, leaf=true)
+public interface Servlet extends J2EEManagedObject
+{	
+}

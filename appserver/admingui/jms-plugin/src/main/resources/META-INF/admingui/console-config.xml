@@ -91,12 +91,12 @@
             id="jmsResourceDropDown"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="150"
-            content="jms/jmsConnectionNew.jsf|org.glassfish.admingui.core.Strings|tree.connectionFactories"
+            content="jms/jmsConnectionNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.connectionFactories"
     />
     <integration-point
             id="jmsResourceDropDown2"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="350"
-            content="jms/jmsDestinationNew.jsf|org.glassfish.admingui.core.Strings|tree.destinationResources"
+            content="jms/jmsDestinationNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.destinationResources"
     />
 </console-config>

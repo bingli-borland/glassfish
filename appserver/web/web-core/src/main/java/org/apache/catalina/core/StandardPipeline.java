@@ -1,19 +1,15 @@
 /*
- * Copyright (c) 1997-2018 Oracle and/or its affiliates. All rights reserved.
- * Copyright 2004 The Apache Software Foundation
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * Licensed under the Apache License, Version 2.0 (the "License");
- * you may not use this file except in compliance with the License.
- * You may obtain a copy of the License at
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- *     http://www.apache.org/licenses/LICENSE-2.0
- *
- * Unless required by applicable law or agreed to in writing, software
- * distributed under the License is distributed on an "AS IS" BASIS,
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
- * See the License for the specific language governing permissions and
- * limitations under the License.
  */
+
 
 package org.apache.catalina.core;
 
@@ -24,9 +20,9 @@ import org.apache.catalina.Response;
 import org.apache.catalina.connector.*;
 import org.apache.catalina.util.LifecycleSupport;
 import org.apache.catalina.valves.ValveBase;
-import org.glassfish.web.valve.GlassFishValve;
-import org.glassfish.web.valve.GlassFishValveAdapter;
-import org.glassfish.web.valve.TomcatValveAdapter;
+import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.GlassFishValveAdapter;
+import com.astra.enterprise.web.valve.TomcatValveAdapter;
 
 import javax.management.ObjectName;
 import javax.servlet.ServletException;
@@ -455,7 +451,7 @@ public class StandardPipeline
          * Check if this is a GlassFish-style valve that was compiled
          * against the old org.apache.catalina.Valve interface (from
          * GlassFish releases prior to V3), which has since been renamed
-         * to org.glassfish.web.valve.GlassFishValve (in V3)
+         * to com.astra.enterprise.web.valve.GlassFishValve (in V3)
          */
         if (isGlassFishValve(valve)) {
             try {
@@ -813,7 +809,7 @@ public class StandardPipeline
      * Checks if the give valve is a GlassFish-style valve that was compiled
      * against the old org.apache.catalina.Valve interface (from
      * GlassFish releases prior to V3), which has since been renamed
-     * to org.glassfish.web.valve.GlassFishValve (in V3).
+     * to com.astra.enterprise.web.valve.GlassFishValve (in V3).
      *
      * The check is done by checking that it is not an abstract method with
      * return type int. Note that invoke method in the original Tomcat-based

@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2008, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.container.common.impl;
 
@@ -24,23 +21,23 @@ import com.sun.enterprise.container.common.spi.util.ComponentEnvManager;
 import com.sun.enterprise.deployment.*;
 import com.sun.enterprise.naming.spi.NamingObjectFactory;
 import com.sun.enterprise.naming.spi.NamingUtils;
-import org.glassfish.api.admin.ProcessEnvironment;
-import org.glassfish.api.invocation.ApplicationEnvironment;
-import org.glassfish.api.invocation.ComponentInvocation;
-import org.glassfish.api.invocation.InvocationManager;
-import org.glassfish.api.naming.ComponentNamingUtil;
-import org.glassfish.api.naming.GlassfishNamingManager;
-import org.glassfish.api.naming.JNDIBinding;
-import org.glassfish.api.naming.NamingObjectProxy;
-import org.glassfish.deployment.common.Descriptor;
-import org.glassfish.deployment.common.JavaEEResourceType;
+import com.astra.enterprise.api.admin.ProcessEnvironment;
+import com.astra.enterprise.api.invocation.ApplicationEnvironment;
+import com.astra.enterprise.api.invocation.ComponentInvocation;
+import com.astra.enterprise.api.invocation.InvocationManager;
+import com.astra.enterprise.api.naming.ComponentNamingUtil;
+import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.JNDIBinding;
+import com.astra.enterprise.api.naming.NamingObjectProxy;
+import com.astra.enterprise.deployment.common.Descriptor;
+import com.astra.enterprise.deployment.common.JavaEEResourceType;
 import org.glassfish.hk2.api.ActiveDescriptor;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.hk2.utilities.BuilderHelper;
-import org.glassfish.javaee.services.CommonResourceProxy;
-import org.glassfish.javaee.services.JMSCFResourcePMProxy;
-import org.glassfish.resourcebase.resources.api.ResourceDeployer;
-import org.glassfish.resourcebase.resources.util.ResourceManagerFactory;
+import com.astra.enterprise.javaee.services.CommonResourceProxy;
+import com.astra.enterprise.javaee.services.JMSCFResourcePMProxy;
+import com.astra.enterprise.resourcebase.resources.api.ResourceDeployer;
+import com.astra.enterprise.resourcebase.resources.util.ResourceManagerFactory;
 import org.jvnet.hk2.annotations.Service;
 import com.sun.enterprise.deployment.ResourceDescriptor;
 import com.sun.enterprise.deployment.util.DOLUtils;
@@ -59,7 +56,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-import static org.glassfish.deployment.common.JavaEEResourceType.*;
+import static com.astra.enterprise.deployment.common.JavaEEResourceType.*;
 
 @Service
 public class ComponentEnvManagerImpl

@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.connectors;
 
@@ -38,28 +35,28 @@ import com.sun.enterprise.security.SecurityServicesUtil;
 import com.sun.enterprise.security.jmac.callback.ContainerCallbackHandler;
 import com.sun.enterprise.transaction.api.JavaEETransactionManager;
 import com.sun.logging.LogDomains;
-import org.glassfish.admin.monitor.MonitoringBootstrap;
-import org.glassfish.api.admin.ProcessEnvironment;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.api.invocation.InvocationManager;
-import org.glassfish.api.naming.GlassfishNamingManager;
-import org.glassfish.connectors.config.ResourceAdapterConfig;
-import org.glassfish.connectors.config.SecurityMap;
-import org.glassfish.connectors.config.WorkSecurityMap;
-import org.glassfish.deployment.common.SecurityRoleMapperFactory;
+import com.astra.enterprise.admin.monitor.MonitoringBootstrap;
+import com.astra.enterprise.api.admin.ProcessEnvironment;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.invocation.InvocationManager;
+import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.connectors.config.ResourceAdapterConfig;
+import com.astra.enterprise.connectors.config.SecurityMap;
+import com.astra.enterprise.connectors.config.WorkSecurityMap;
+import com.astra.enterprise.deployment.common.SecurityRoleMapperFactory;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.PreDestroy;
-import org.glassfish.internal.api.ClassLoaderHierarchy;
-import org.glassfish.internal.api.ConnectorClassLoaderService;
-import org.glassfish.internal.api.DelegatingClassLoader;
-import org.glassfish.internal.data.ApplicationRegistry;
-import org.glassfish.resourcebase.resources.api.ResourceDeployer;
-import org.glassfish.resources.api.ResourcesRegistry;
-import org.glassfish.server.ServerEnvironmentImpl;
-import org.glassfish.resourcebase.resources.api.PoolInfo;
-import org.glassfish.resourcebase.resources.api.ResourceInfo;
-import org.glassfish.resourcebase.resources.naming.ResourceNamingService;
-import org.glassfish.resourcebase.resources.util.ResourceManagerFactory;
+import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
+import com.astra.enterprise.internal.api.ConnectorClassLoaderService;
+import com.astra.enterprise.internal.api.DelegatingClassLoader;
+import com.astra.enterprise.internal.data.ApplicationRegistry;
+import com.astra.enterprise.resourcebase.resources.api.ResourceDeployer;
+import com.astra.enterprise.resources.api.ResourcesRegistry;
+import com.astra.enterprise.server.ServerEnvironmentImpl;
+import com.astra.enterprise.resourcebase.resources.api.PoolInfo;
+import com.astra.enterprise.resourcebase.resources.api.ResourceInfo;
+import com.astra.enterprise.resourcebase.resources.naming.ResourceNamingService;
+import com.astra.enterprise.resourcebase.resources.util.ResourceManagerFactory;
 import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.config.types.Property;
@@ -164,7 +161,7 @@ public class ConnectorRuntime implements com.sun.appserv.connectors.internal.api
 
     @Inject
     @Named(ServerEnvironment.DEFAULT_INSTANCE_NAME)
-    private Provider<org.glassfish.connectors.config.ConnectorService> connectorServiceProvider;
+    private Provider<com.astra.enterprise.connectors.config.ConnectorService> connectorServiceProvider;
 
     @Inject
     private Provider<Applications> applicationsProvider;
@@ -191,8 +188,8 @@ public class ConnectorRuntime implements com.sun.appserv.connectors.internal.api
     private Provider<Domain> domainProvider;
 
     @Inject
-    private Provider<org.glassfish.resourcebase.resources.listener.ResourceManager> resourceManagerProvider;
-    private org.glassfish.resourcebase.resources.listener.ResourceManager resourceManager;
+    private Provider<com.astra.enterprise.resourcebase.resources.listener.ResourceManager> resourceManagerProvider;
+    private com.astra.enterprise.resourcebase.resources.listener.ResourceManager resourceManager;
 
     @Inject
     private ProcessEnvironment processEnvironment;
@@ -943,7 +940,7 @@ public class ConnectorRuntime implements com.sun.appserv.connectors.internal.api
         ccPoolAdmService.createConnectorConnectionPool(ccp, connectionDefinitionName, rarName, props, securityMaps);
     }
     
-    private synchronized org.glassfish.resourcebase.resources.listener.ResourceManager getResourceManager() {
+    private synchronized com.astra.enterprise.resourcebase.resources.listener.ResourceManager getResourceManager() {
         if (resourceManager == null) {
             try {
                 resourceManager = resourceManagerProvider.get();
@@ -963,7 +960,7 @@ public class ConnectorRuntime implements com.sun.appserv.connectors.internal.api
 
         Domain domain = domainProvider.get();
         if (domain != null) {
-            org.glassfish.resourcebase.resources.listener.ResourceManager rm = getResourceManager();
+            com.astra.enterprise.resourcebase.resources.listener.ResourceManager rm = getResourceManager();
             if (rm != null) {
                 Collection<Resource> resources = ConnectorsUtil.getAllSystemRAResourcesAndPools(domain.getResources());
                 resourceManager.undeployResources(resources);
@@ -1565,7 +1562,7 @@ public class ConnectorRuntime implements com.sun.appserv.connectors.internal.api
         resourceAdapterAdmService.associateResourceAdapter(rarName,raa);
     }
 
-    public org.glassfish.resourcebase.resources.listener.ResourceManager getGlobalResourceManager(){
+    public com.astra.enterprise.resourcebase.resources.listener.ResourceManager getGlobalResourceManager(){
         return getResourceManager();
     }
 

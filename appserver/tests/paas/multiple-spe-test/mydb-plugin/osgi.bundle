@@ -17,4 +17,4 @@
 #DynamicImport-Package: *; resolution:=optional
 
 -exportcontents: \
-    org.glassfish.paas.mydbplugin; version=${project.osgi.version}
+    com.astra.enterprise.paas.mydbplugin; version=${project.osgi.version}

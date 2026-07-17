@@ -25,22 +25,22 @@
                         com.sun.ejb.monitoring.probes; \
                         com.sun.ejb.spi.io; \
                         com.sun.ejb.spi.container; \
-                        org.glassfish.ejb.deployment.annotation.handlers; \
-                        org.glassfish.ejb.deployment.descriptor; \
-                        org.glassfish.ejb.deployment.descriptor.runtime; version=${project.osgi.version}
+                        com.astra.enterprise.ejb.deployment.annotation.handlers; \
+                        com.astra.enterprise.ejb.deployment.descriptor; \
+                        com.astra.enterprise.ejb.deployment.descriptor.runtime; version=${project.osgi.version}
 
-# See issue #10545 to know why we have explicitly added org.glassfish.apf.context
+# See issue #10545 to know why we have explicitly added com.astra.enterprise.apf.context
 # in Import-Package
 Import-Package: \
                         javax.xml.soap;resolution:=optional, \
                         javax.xml.ws;resolution:=optional, \
                         javax.xml.ws.handler;resolution:=optional, \
                         javax.jws;resolution:=optional, \
-                        org.glassfish.apf.context, \
-                        org.glassfish.ejb.deployment.archive, \
+                        com.astra.enterprise.apf.context, \
+                        com.astra.enterprise.ejb.deployment.archive, \
                         *
 
 Bundle-SymbolicName: \
                         ${project.groupId}.${project.artifactId}
 # dependent flashlight package resolved at runtime
-DynamicImport-Package: org.glassfish.flashlight.provider
+DynamicImport-Package: com.astra.enterprise.flashlight.provider

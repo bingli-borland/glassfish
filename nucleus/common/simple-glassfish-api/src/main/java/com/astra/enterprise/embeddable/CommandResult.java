@@ -1,0 +1,48 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.embeddable;
+
+/**
+ * Encapsulates the result of a command invoked using {@link CommandRunner#run}.
+ *
+ * @author Sanjeeb.Sahoo@Sun.COM
+ */
+public interface CommandResult {
+    /**
+     * A command can have following types of exit status.
+     */
+    enum ExitStatus {
+        SUCCESS,
+        WARNING,
+        FAILURE
+    }
+
+    /**
+     * @return exit status of the command
+     */
+    ExitStatus getExitStatus();
+
+    /**
+     * @return command output
+     */
+    String getOutput();
+
+    /**
+     * This method returns any exception raised during command invocation, If the command's exit status
+     * is {@link ExitStatus#SUCCESS}, then this method will return null.
+     *
+     * @return any exception that occurred during this command execution.
+     */
+    Throwable getFailureCause();
+}

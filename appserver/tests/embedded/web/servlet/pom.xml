@@ -63,7 +63,7 @@
                   <argument>-Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=9009</argument-->
                   <argument>-classpath</argument>
                   <classpath/>
-                  <argument>org.glassfish.tests.embedded.web.servlet.ServletMain</argument>
+                  <argument>com.astra.enterprise.tests.embedded.web.servlet.ServletMain</argument>
               </arguments>
               <classpathScope>test</classpathScope>
               <includeProjectDependencies>true</includeProjectDependencies>

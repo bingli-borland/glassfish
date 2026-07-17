@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2008, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.v3.admin;
 
@@ -45,27 +42,27 @@ import javax.inject.Scope;
 import javax.inject.Singleton;
 import javax.security.auth.Subject;
 import javax.validation.*;
-import org.glassfish.admin.payload.PayloadFilesManager;
-import org.glassfish.api.ActionReport;
-import org.glassfish.api.Param;
-import org.glassfish.api.admin.*;
-import org.glassfish.api.admin.AdminCommandEventBroker.AdminCommandListener;
-import org.glassfish.api.admin.Payload;
-import org.glassfish.api.admin.ProcessEnvironment;
-import org.glassfish.api.admin.SupplementalCommandExecutor.SupplementalCommand;
-import org.glassfish.api.logging.LogHelper;
-import org.glassfish.common.util.admin.CommandModelImpl;
-import org.glassfish.common.util.admin.ManPageFinder;
-import org.glassfish.common.util.admin.MapInjectionResolver;
-import org.glassfish.common.util.admin.UnacceptableValueException;
-import org.glassfish.config.support.CommandTarget;
-import org.glassfish.config.support.GenericCrudCommand;
-import org.glassfish.config.support.TargetType;
+import com.astra.enterprise.admin.payload.PayloadFilesManager;
+import com.astra.enterprise.api.ActionReport;
+import com.astra.enterprise.api.Param;
+import com.astra.enterprise.api.admin.*;
+import com.astra.enterprise.api.admin.AdminCommandEventBroker.AdminCommandListener;
+import com.astra.enterprise.api.admin.Payload;
+import com.astra.enterprise.api.admin.ProcessEnvironment;
+import com.astra.enterprise.api.admin.SupplementalCommandExecutor.SupplementalCommand;
+import com.astra.enterprise.api.logging.LogHelper;
+import com.astra.enterprise.common.util.admin.CommandModelImpl;
+import com.astra.enterprise.common.util.admin.ManPageFinder;
+import com.astra.enterprise.common.util.admin.MapInjectionResolver;
+import com.astra.enterprise.common.util.admin.UnacceptableValueException;
+import com.astra.enterprise.config.support.CommandTarget;
+import com.astra.enterprise.config.support.GenericCrudCommand;
+import com.astra.enterprise.config.support.TargetType;
 import org.glassfish.hk2.api.MultiException;
 import org.glassfish.hk2.api.ServiceLocator;
-import org.glassfish.internal.api.*;
-import org.glassfish.internal.deployment.DeploymentTargetResolver;
-import org.glassfish.kernel.KernelLoggerInfo;
+import com.astra.enterprise.internal.api.*;
+import com.astra.enterprise.internal.deployment.DeploymentTargetResolver;
+import com.astra.enterprise.kernel.KernelLoggerInfo;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.component.*;
 import org.jvnet.hk2.config.InjectionManager;
@@ -1241,7 +1238,7 @@ public class CommandRunnerImpl implements CommandRunner {
                         "Parameter mapping, validation, injection completed successfully; Starting paramater injection"));
 
                 // Read cluster annotation attributes
-                org.glassfish.api.admin.ExecuteOn clAnnotation = model.getClusteringAttributes();
+                com.astra.enterprise.api.admin.ExecuteOn clAnnotation = model.getClusteringAttributes();
                 if (clAnnotation == null) {
                     runtimeTypes.add(RuntimeType.DAS);
                     runtimeTypes.add(RuntimeType.INSTANCE);

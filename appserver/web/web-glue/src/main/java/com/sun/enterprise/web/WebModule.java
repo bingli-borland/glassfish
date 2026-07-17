@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.web;
 
@@ -21,7 +18,7 @@ import com.sun.enterprise.config.serverbeans.ConfigBeansUtilities;
 import com.sun.enterprise.config.serverbeans.ServerTags;
 import com.sun.enterprise.container.common.spi.util.JavaEEIOUtils;
 import com.sun.enterprise.deployment.*;
-import org.glassfish.web.deployment.annotation.handlers.ServletSecurityHandler;
+import com.astra.enterprise.web.deployment.annotation.handlers.ServletSecurityHandler;
 import com.sun.enterprise.deployment.runtime.web.SunWebApp;
 import com.sun.enterprise.deployment.web.*;
 import com.sun.enterprise.security.integration.RealmInitializer;
@@ -41,24 +38,24 @@ import org.apache.catalina.loader.WebappLoader;
 import org.apache.catalina.servlets.DefaultServlet;
 import org.apache.catalina.session.StandardManager;
 import org.apache.jasper.servlet.JspServlet;
-import org.glassfish.api.deployment.DeploymentContext;
-import org.glassfish.embeddable.web.Context;
-import org.glassfish.embeddable.web.config.FormLoginConfig;
-import org.glassfish.embeddable.web.config.LoginConfig;
-import org.glassfish.embeddable.web.config.SecurityConfig;
-import org.glassfish.embeddable.web.config.TransportGuarantee;
+import com.astra.enterprise.api.deployment.DeploymentContext;
+import com.astra.enterprise.embeddable.web.Context;
+import com.astra.enterprise.embeddable.web.config.FormLoginConfig;
+import com.astra.enterprise.embeddable.web.config.LoginConfig;
+import com.astra.enterprise.embeddable.web.config.SecurityConfig;
+import com.astra.enterprise.embeddable.web.config.TransportGuarantee;
 import org.glassfish.hk2.classmodel.reflect.Types;
-import org.glassfish.internal.api.ServerContext;
-import org.glassfish.security.common.Role;
-import org.glassfish.web.LogFacade;
-import org.glassfish.web.admin.monitor.ServletProbeProvider;
-import org.glassfish.web.admin.monitor.SessionProbeProvider;
-import org.glassfish.web.admin.monitor.WebModuleProbeProvider;
-import org.glassfish.web.deployment.descriptor.*;
-import org.glassfish.web.deployment.runtime.SessionConfig;
-import org.glassfish.web.deployment.runtime.*;
-import org.glassfish.web.loader.ServletContainerInitializerUtil;
-import org.glassfish.web.valve.GlassFishValve;
+import com.astra.enterprise.internal.api.ServerContext;
+import com.astra.enterprise.security.common.Role;
+import com.astra.enterprise.web.LogFacade;
+import com.astra.enterprise.web.admin.monitor.ServletProbeProvider;
+import com.astra.enterprise.web.admin.monitor.SessionProbeProvider;
+import com.astra.enterprise.web.admin.monitor.WebModuleProbeProvider;
+import com.astra.enterprise.web.deployment.descriptor.*;
+import com.astra.enterprise.web.deployment.runtime.SessionConfig;
+import com.astra.enterprise.web.deployment.runtime.*;
+import com.astra.enterprise.web.loader.ServletContainerInitializerUtil;
+import com.astra.enterprise.web.valve.GlassFishValve;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.config.types.Property;
 
@@ -970,8 +967,8 @@ public class WebModule extends PwcWebModule implements Context {
      */
     protected void configureValves(){
         if (iasBean != null && iasBean.getValve() != null && iasBean.sizeValve() > 0) {
-            org.glassfish.web.deployment.runtime.Valve[] valves = iasBean.getValve();
-            for (org.glassfish.web.deployment.runtime.Valve valve: valves) {
+            com.astra.enterprise.web.deployment.runtime.Valve[] valves = iasBean.getValve();
+            for (com.astra.enterprise.web.deployment.runtime.Valve valve: valves) {
                 addValve(valve);
             }
         }
@@ -1050,11 +1047,11 @@ public class WebModule extends PwcWebModule implements Context {
      * @param valveDescriptor the object containing the information to
      * create the valve.
      */
-    protected void addValve(org.glassfish.web.deployment.runtime.Valve valveDescriptor) {
+    protected void addValve(com.astra.enterprise.web.deployment.runtime.Valve valveDescriptor) {
         String valveName = valveDescriptor.getAttributeValue(
-                org.glassfish.web.deployment.runtime.Valve.NAME);
+                com.astra.enterprise.web.deployment.runtime.Valve.NAME);
         String className = valveDescriptor.getAttributeValue(
-                org.glassfish.web.deployment.runtime.Valve.CLASS_NAME);
+                com.astra.enterprise.web.deployment.runtime.Valve.CLASS_NAME);
         if (valveName == null) {
             logger.log(Level.WARNING, LogFacade.VALVE_MISSING_NAME,
                        getName());
@@ -1484,7 +1481,7 @@ public class WebModule extends PwcWebModule implements Context {
      */
     Loader configureLoader(SunWebApp bean) {
 
-        org.glassfish.web.deployment.runtime.ClassLoader clBean = null;
+        com.astra.enterprise.web.deployment.runtime.ClassLoader clBean = null;
 
         WebappLoader loader = new V3WebappLoader(wmInfo.getAppClassLoader());
 
@@ -1658,10 +1655,10 @@ public class WebModule extends PwcWebModule implements Context {
      */
     private void configureLoaderAttributes(
             Loader loader,
-            org.glassfish.web.deployment.runtime.ClassLoader clBean) {
+            com.astra.enterprise.web.deployment.runtime.ClassLoader clBean) {
 
         String value = clBean.getAttributeValue(
-                org.glassfish.web.deployment.runtime.ClassLoader.DELEGATE);
+                com.astra.enterprise.web.deployment.runtime.ClassLoader.DELEGATE);
 
         /*
          * The DOL will *always* return a value: If 'delegate' has not been
@@ -1679,7 +1676,7 @@ public class WebModule extends PwcWebModule implements Context {
         // Get any extra paths to be added to the class path of this
         // class loader
         value = clBean.getAttributeValue(
-                org.glassfish.web.deployment.runtime.ClassLoader.EXTRA_CLASS_PATH);
+                com.astra.enterprise.web.deployment.runtime.ClassLoader.EXTRA_CLASS_PATH);
         if (value != null) {
             // Parse the extra classpath into its ':' and ';' separated
             // components. Ignore ':' as a separator if it is preceded by
@@ -1721,7 +1718,7 @@ public class WebModule extends PwcWebModule implements Context {
         }
 
         value = clBean.getAttributeValue(
-                org.glassfish.web.deployment.runtime.ClassLoader.DYNAMIC_RELOAD_INTERVAL);
+                com.astra.enterprise.web.deployment.runtime.ClassLoader.DYNAMIC_RELOAD_INTERVAL);
         if (value != null) {
             // Log warning if dynamic-reload-interval is specified
             // in sun-web.xml since it is not supported
@@ -1738,7 +1735,7 @@ public class WebModule extends PwcWebModule implements Context {
      */
     private void configureLoaderProperties(
             Loader loader,
-            org.glassfish.web.deployment.runtime.ClassLoader clBean) {
+            com.astra.enterprise.web.deployment.runtime.ClassLoader clBean) {
 
         String name = null;
         String value = null;
@@ -2170,15 +2167,15 @@ public class WebModule extends PwcWebModule implements Context {
             getWebBundleDescriptor().setLoginConfiguration(loginConf);
         }
 
-        Set<org.glassfish.embeddable.web.config.SecurityConstraint> securityConstraints =
+        Set<com.astra.enterprise.embeddable.web.config.SecurityConstraint> securityConstraints =
                 config.getSecurityConstraints();
-        for (org.glassfish.embeddable.web.config.SecurityConstraint sc : securityConstraints) {
+        for (com.astra.enterprise.embeddable.web.config.SecurityConstraint sc : securityConstraints) {
 
             com.sun.enterprise.deployment.web.SecurityConstraint securityConstraint = new SecurityConstraintImpl();
 
-            Set<org.glassfish.embeddable.web.config.WebResourceCollection> wrcs =
+            Set<com.astra.enterprise.embeddable.web.config.WebResourceCollection> wrcs =
                         sc.getWebResourceCollection();
-            for (org.glassfish.embeddable.web.config.WebResourceCollection wrc : wrcs) {
+            for (com.astra.enterprise.embeddable.web.config.WebResourceCollection wrc : wrcs) {
 
                 WebResourceCollectionImpl webResourceColl = new WebResourceCollectionImpl();
                 webResourceColl.setDisplayName(wrc.getName());

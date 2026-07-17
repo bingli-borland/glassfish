@@ -29,6 +29,6 @@
 	    border="0" immediate="true" alt="$resource{i18n.tree.appServer}"/>
     </facet>
     <!beforeCreate
-        setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings")
+        setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings")
     />
 </sun:treeNode>

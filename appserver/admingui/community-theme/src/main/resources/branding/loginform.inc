@@ -23,7 +23,7 @@
 </f:verbatim>
         <sun:image url="#{request.contextPath}/resource/community-theme/images/login-product_name_open.png" alt="$resource{theme.productName}" height="42" width="329" >
         <!beforeCreate
-                setResourceBundle(key="theme" bundle="org.glassfish.admingui.community-theme.Strings");
+                setResourceBundle(key="theme" bundle="com.astra.enterprise.admingui.community-theme.Strings");
             />
         </sun:image>
 <f:verbatim>

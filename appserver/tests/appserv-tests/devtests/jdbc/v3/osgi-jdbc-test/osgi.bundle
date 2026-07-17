@@ -15,5 +15,5 @@
 #
 
 -exportcontents: !*
-Bundle-Activator: org.glassfish.osgijdbc_test.JDBCActivator
+Bundle-Activator: com.astra.enterprise.osgijdbc_test.JDBCActivator
 

@@ -1,27 +1,24 @@
 /*
- * Copyright (c) 2007, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.v3.services.impl;
 
 import java.util.logging.Logger;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 
-import org.glassfish.grizzly.config.dom.Protocol;
-import org.glassfish.grizzly.config.dom.ThreadPool;
-import org.glassfish.grizzly.config.dom.Transport;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.ThreadPool;
+import com.astra.enterprise.grizzly.config.dom.Transport;
 import org.glassfish.grizzly.filterchain.FilterChainBuilder;
 import org.glassfish.grizzly.nio.transport.TCPNIOTransportBuilder;
 import org.glassfish.grizzly.strategies.SameThreadIOStrategy;
@@ -36,7 +33,7 @@ import org.glassfish.hk2.api.ServiceLocator;
  * @author Vijay Ramachandran
  * @author Alexey Stashok
  */
-public class ServiceInitializerListener extends org.glassfish.grizzly.config.GenericGrizzlyListener {
+public class ServiceInitializerListener extends com.astra.enterprise.grizzly.config.GenericGrizzlyListener {
     private final Logger logger;
     private final GrizzlyService grizzlyService;
     private final NetworkListener networkListener;

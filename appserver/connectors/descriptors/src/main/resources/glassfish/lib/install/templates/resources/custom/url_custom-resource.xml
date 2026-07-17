@@ -22,7 +22,7 @@
 
     Template file to create URL Object provider custom resources.
     By specifying the built-in "factory-class" as 
-    org.glassfish.resources.custom.factory.URLObjectFactory,
+    com.astra.enterprise.resources.custom.factory.URLObjectFactory,
     "res-type" as java.net.URL 
     and any of the following combination of parameters to the Constructor
      * protocol, host, port, file
@@ -61,7 +61,7 @@
 
 
     <resources>
-        <custom-resource res-type="java.net.URL" jndi-name="custom/my-url" factory-class="org.glassfish.resources.custom.factory.URLObjectFactory">
+        <custom-resource res-type="java.net.URL" jndi-name="custom/my-url" factory-class="com.astra.enterprise.resources.custom.factory.URLObjectFactory">
           <property name="protocol" value="http" />
           <property name="host" value="java.sun.com" />
           <property name="file" value="/index.html" />
@@ -74,7 +74,7 @@
 -->
 
 <resources>
-    <custom-resource res-type="java.net.URL" jndi-name="<RESOURCE_NAME>" factory-class="org.glassfish.resources.custom.factory.URLObjectFactory">
+    <custom-resource res-type="java.net.URL" jndi-name="<RESOURCE_NAME>" factory-class="com.astra.enterprise.resources.custom.factory.URLObjectFactory">
       <property name="<PARAMETER_1>" value="<VALUE_1>" />
       <property name="<PARAMETER_2>" value="<VALUE_2>" />
       <property name="<PARAMETER_3>" value="<VALUE_3>" />

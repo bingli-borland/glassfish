@@ -17,7 +17,7 @@
 -->
 
 <!initPage
-    setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings");
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings");
     initProductInfoAttributes();
 />
 <!-- WE MAY HAVE TO LOCALIZE THE PRODUCT IMAGE. CHECKING IN FOR NOW UNTIL LOGIN COMPONENT IS READY -->

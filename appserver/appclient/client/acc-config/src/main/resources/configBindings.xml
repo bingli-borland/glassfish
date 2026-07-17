@@ -36,7 +36,7 @@
         Here is the custom conversion for those.
     -->
     <conversion name="boolean" type="boolean"
-        parse="org.glassfish.appclient.client.acc.config.util.XML.parseBoolean"
+        parse="com.astra.enterprise.appclient.client.acc.config.util.XML.parseBoolean"
         print="java.lang.Boolean.toString"/>
 
     <conversion name="int" type="int"
@@ -44,11 +44,11 @@
         print="javax.xml.bind.DatatypeConverter.printInt"/>
 
     <conversion name="providerType" type="java.lang.String"
-        parse="org.glassfish.appclient.client.acc.config.util.XML.parseProviderType" />
+        parse="com.astra.enterprise.appclient.client.acc.config.util.XML.parseProviderType" />
 
-    <conversion name="password" type="org.glassfish.appclient.client.acc.config.util.XML.Password"
-        parse="org.glassfish.appclient.client.acc.config.util.XML.Password.parse"
-        print="org.glassfish.appclient.client.acc.config.util.XML.Password.print" />
+    <conversion name="password" type="com.astra.enterprise.appclient.client.acc.config.util.XML.Password"
+        parse="com.astra.enterprise.appclient.client.acc.config.util.XML.Password.parse"
+        print="com.astra.enterprise.appclient.client.acc.config.util.XML.Password.print" />
 
     <element name="client-container" type="class" root="true">
         <attribute name="send-password" property="SendPassword" convert="boolean"/>
@@ -122,7 +122,7 @@
       <javaType
             xmlType="BOOLEAN"
             javaType="boolean"
-            parseMethod="org.glassfish.appclient.client.acc.XML.parseBoolean"
+            parseMethod="com.astra.enterprise.appclient.client.acc.XML.parseBoolean"
             printMethod="javax.xml.bind.DatatypeConverter.printBoolean"
             />
 

@@ -16,4 +16,4 @@
 
 
 -exportcontents: \
-                        org.glassfish.jms.admin.cli; version=${project.osgi.version}
+                        com.astra.enterprise.jms.admin.cli; version=${project.osgi.version}

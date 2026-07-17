@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.admin.monitor.stats;
 
@@ -21,13 +18,13 @@ import java.util.Iterator;
 import java.util.Map;
 import java.util.ArrayList;
 import java.util.HashMap;
-import org.glassfish.j2ee.statistics.Stats;
-import org.glassfish.j2ee.statistics.Statistic;
+import com.astra.enterprise.j2ee.statistics.Stats;
+import com.astra.enterprise.j2ee.statistics.Statistic;
 
 /** Provides for generic implementation of any Stats interface. This class facilitates
  * composition over inheritance for all the classes that implement their
  * specific Stats interfaces. None of them has to implement the methods defined
- * by the {@link org.glassfish.j2ee.statistics.Stats} interface. This class
+ * by the {@link com.astra.enterprise.j2ee.statistics.Stats} interface. This class
  * implements the same interface and does that job. All that implementing classes
  * have to do is implement the specific accessing methods in their Stats interfaces
  * and delegate the rest to this class. <b> This class invokes all these methods in
@@ -130,7 +127,7 @@ public class GenericStatsImpl implements Stats {
     }
     
     private boolean extendsStatsInterface(Class i) {
-        final Class statsInterface = org.glassfish.j2ee.statistics.Stats.class;
+        final Class statsInterface = com.astra.enterprise.j2ee.statistics.Stats.class;
         return ( statsInterface.isAssignableFrom(i) );
     }
     
@@ -181,7 +178,7 @@ public class GenericStatsImpl implements Stats {
     }
     
     private boolean isStatsInterfaceMethod(String name) {
-        final Method[] methods = org.glassfish.j2ee.statistics.Stats.class.getMethods();
+        final Method[] methods = com.astra.enterprise.j2ee.statistics.Stats.class.getMethods();
         boolean isInterfaceMethod = false;
         for (int i = 0 ; i < methods.length ; i++) {
             if (methods[i].getName().equals(name)) {

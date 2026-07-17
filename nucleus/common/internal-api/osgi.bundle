@@ -15,16 +15,16 @@
 #
 
 -exportcontents: \
-                        org.glassfish.internal.api; \
-                        org.glassfish.internal.data; \
-                        org.glassfish.internal.config; \
-                        org.glassfish.internal.deployment; \
-                        org.glassfish.transaction.api; \
-                        org.glassfish.flashlight.datatree; \
-                        org.glassfish.j2ee.statistics; \
-                        org.glassfish.internal.grizzly; \
-                        org.glassfish.internal.embedded; \
-                        org.glassfish.internal.embedded.admin; \
-                        org.glassfish.internal.logging; \
-                        org.glassfish.flashlight; version=${project.osgi.version}
+                        com.astra.enterprise.internal.api; \
+                        com.astra.enterprise.internal.data; \
+                        com.astra.enterprise.internal.config; \
+                        com.astra.enterprise.internal.deployment; \
+                        com.astra.enterprise.transaction.api; \
+                        com.astra.enterprise.flashlight.datatree; \
+                        com.astra.enterprise.j2ee.statistics; \
+                        com.astra.enterprise.internal.grizzly; \
+                        com.astra.enterprise.internal.embedded; \
+                        com.astra.enterprise.internal.embedded.admin; \
+                        com.astra.enterprise.internal.logging; \
+                        com.astra.enterprise.flashlight; version=${project.osgi.version}
 

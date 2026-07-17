@@ -22,7 +22,7 @@
 
     Template file to create Primitive Types or String Object provider custom resources.
     By specifying the built-in "factory-class" as 
-    org.glassfish.resources.custom.factory.PrimitivesAndStringFactory, 
+    com.astra.enterprise.resources.custom.factory.PrimitivesAndStringFactory, 
     "res-type" (short/int/long/float/double/char/byte/String)
     and a property named "value" with the required value, a custom-resource can be created 
     that can be used by applications.
@@ -59,7 +59,7 @@
 
     <resources>
         <custom-resource res-type="long" jndi-name="custom/my-primitive-long" 
-         factory-class="org.glassfish.resources.custom.factory.PrimitivesAndStringFactory">
+         factory-class="com.astra.enterprise.resources.custom.factory.PrimitivesAndStringFactory">
           <property name="value" value="2008" />
         </custom-resource>
     </resources> 
@@ -71,7 +71,7 @@
 
 <resources>
     <custom-resource res-type="<TYPE_OF_PRIMITIVE>" jndi-name="<RESOURCE_NAME>" 
-     factory-class="org.glassfish.resources.custom.factory.PrimitivesAndStringFactory">
+     factory-class="com.astra.enterprise.resources.custom.factory.PrimitivesAndStringFactory">
       <property name="value" value="<VALUE>" />
     </custom-resource>
 </resources>

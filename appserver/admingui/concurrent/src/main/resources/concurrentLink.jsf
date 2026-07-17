@@ -23,6 +23,6 @@
         <sun:staticText text="$resource{i18ncon.tree.concurrentResources}" />
     </sun:hyperlink>
     <!beforeCreate
-        setResourceBundle(key="i18ncon" bundle="org.glassfish.concurrent.admingui.Strings");
+        setResourceBundle(key="i18ncon" bundle="com.astra.enterprise.concurrent.admingui.Strings");
     />
 </sun:property>

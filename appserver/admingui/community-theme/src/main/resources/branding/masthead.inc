@@ -17,7 +17,7 @@
 -->
 
 <!initPage
-    setResourceBundle(key="theme" bundle="org.glassfish.admingui.community-theme.Strings");
+    setResourceBundle(key="theme" bundle="com.astra.enterprise.admingui.community-theme.Strings");
 />
 
 <sun:masthead id="Masthead" productImageURL="#{request.contextPath}/resource/community-theme/images/masthead-product_name_open.png" 

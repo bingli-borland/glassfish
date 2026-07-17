@@ -25,7 +25,7 @@
       <ejb-name>MEJBBean</ejb-name>
       <home>javax.management.j2ee.ManagementHome</home>
       <remote>javax.management.j2ee.Management</remote>
-      <ejb-class>org.glassfish.admin.mejb.MEJBBean</ejb-class>
+      <ejb-class>com.astra.enterprise.admin.mejb.MEJBBean</ejb-class>
       <session-type>Stateless</session-type>
       <transaction-type>Bean</transaction-type>
 

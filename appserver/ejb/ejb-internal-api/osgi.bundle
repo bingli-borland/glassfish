@@ -14,5 +14,5 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
--exportcontents: org.glassfish.ejb.api; \
-                 org.glassfish.ejb.spi; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.ejb.api; \
+                 com.astra.enterprise.ejb.spi; version=${project.osgi.version}

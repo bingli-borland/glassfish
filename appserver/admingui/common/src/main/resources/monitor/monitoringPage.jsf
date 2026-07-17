@@ -17,9 +17,9 @@
 -->
 
 <!initPage 
-    setResourceBundle(key="common" bundle="org.glassfish.common.admingui.Strings")
-    setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings")
-    setResourceBundle(key="help_web" bundle="org.glassfish.common.admingui.Helplinks")
+    setResourceBundle(key="common" bundle="com.astra.enterprise.common.admingui.Strings")
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings")
+    setResourceBundle(key="help_web" bundle="com.astra.enterprise.common.admingui.Helplinks")
 />
 
 <!composition template="/templates/default.layout"  guiTitle="$resource{common.monitoring.Title}" >

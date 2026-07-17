@@ -16,11 +16,11 @@
 
 -exportcontents: \
                  org.glassfish.resources.admin; \
-                 org.glassfish.resources.admin.cli; \
-                 org.glassfish.resources.api; \
-                 org.glassfish.resources.config; \
+                 com.astra.enterprise.resources.admin.cli; \
+                 com.astra.enterprise.resources.api; \
+                 com.astra.enterprise.resources.config; \
                  org.glassfish.resources.custom; \
-                 org.glassfish.resources.custom.factory; \
-                 org.glassfish.resources.listener; \
-                 org.glassfish.resources.naming; \
-                 org.glassfish.resources.util; version=${project.osgi.version}
+                 com.astra.enterprise.resources.custom.factory; \
+                 com.astra.enterprise.resources.listener; \
+                 com.astra.enterprise.resources.naming; \
+                 com.astra.enterprise.resources.util; version=${project.osgi.version}

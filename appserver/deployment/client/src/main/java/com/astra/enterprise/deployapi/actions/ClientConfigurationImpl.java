@@ -1,0 +1,87 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.deployapi.actions;
+
+import java.io.*;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+
+import javax.enterprise.deploy.spi.exceptions.ClientExecuteException;
+import javax.enterprise.deploy.spi.status.ClientConfiguration;
+import javax.enterprise.deploy.spi.TargetModuleID;
+
+import com.astra.enterprise.deployapi.TargetImpl;
+import com.astra.enterprise.deployapi.TargetModuleIDImpl;
+import com.sun.enterprise.util.LocalStringManagerImpl;
+
+
+/**
+ * This implementation of the ClientConfiguration interface allow
+ * for limited support of Application Client
+ *
+ * @author Jerome Dochez
+ */
+public class ClientConfigurationImpl implements ClientConfiguration {
+    
+    TargetModuleIDImpl targetModuleID; // TODO neither transient or Serializable we need to choose one or the other
+    String originalArchivePath;
+    
+    private static LocalStringManagerImpl localStrings =
+	  new LocalStringManagerImpl(ClientConfigurationImpl.class);    
+    
+    /** Creates a new instance of ClientConfigurationImpl */
+    public ClientConfigurationImpl(TargetModuleIDImpl targetModuleID) {
+        this.targetModuleID = targetModuleID;
+    }
+                
+    /** This method performs an exec and starts the
+     * application client running in another process.
+     *
+     * @throws ClientExecuteException when the configuration
+     *         is incomplete.
+     */
+    public void execute() throws ClientExecuteException {
+        if (targetModuleID==null) {
+            throw new ClientExecuteException(localStrings.getLocalString(
+                "enterprise.deployapi.actions.clientconfigurationimpl.nomoduleid", 
+                "No moduleID for deployed application found"));
+        }
+        TargetImpl target = (TargetImpl) targetModuleID.getTarget();
+        String moduleID;
+        if (targetModuleID.getParentTargetModuleID()!=null) {            
+            moduleID = targetModuleID.getParentTargetModuleID().getModuleID();
+        } else {
+            moduleID = targetModuleID.getModuleID();
+        }
+        
+        
+        try {
+            // retrieve the stubs from the server
+            String location = target.exportClientStubs(moduleID, System.getProperty("java.io.tmpdir"));
+       
+            // invoke now the appclient...
+            String j2eeHome = System.getProperty("com.sun.aas.installRoot");
+            String appClientBinary = j2eeHome + File.separatorChar + "bin" + File.separatorChar + "appclient";
+            String command = appClientBinary + " -client " + location;
+            
+            Runtime.getRuntime().exec(command);
+            
+        } catch(Exception e) {
+            Logger.getAnonymousLogger().log(Level.WARNING, "Error occurred", e); 
+            throw new ClientExecuteException(localStrings.getLocalString(
+                "enterprise.deployapi.actions.clientconfigurationimpl.exception", 
+                "Exception while invoking application client : \n {0}", new Object[] { e.getMessage() }));
+        }
+    }
+}

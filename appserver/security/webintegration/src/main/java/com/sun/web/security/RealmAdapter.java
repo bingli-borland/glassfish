@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.web.security;
 
@@ -21,9 +18,9 @@ import com.sun.enterprise.security.jmac.config.HttpServletHelper;
 import com.sun.enterprise.security.web.integration.WebPrincipal;
 import com.sun.enterprise.security.web.integration.WebSecurityManager;
 import com.sun.enterprise.security.web.integration.WebSecurityManagerFactory;
-import org.glassfish.security.common.NonceInfo;
+import com.astra.enterprise.security.common.NonceInfo;
 import com.sun.enterprise.security.CNonceCacheFactory;
-import org.glassfish.security.common.CNonceCache;
+import com.astra.enterprise.security.common.CNonceCache;
 import com.sun.enterprise.security.auth.digest.impl.HttpAlgorithmParameterImpl;
 import java.io.IOException;
 import java.net.*;
@@ -64,14 +61,14 @@ import org.apache.catalina.deploy.SecurityConstraint;
 import org.apache.catalina.realm.Constants;
 import org.apache.catalina.realm.RealmBase;
 import org.apache.catalina.ContainerEvent;
-import org.glassfish.api.invocation.ComponentInvocation;
-import org.glassfish.internal.api.ServerContext;
+import com.astra.enterprise.api.invocation.ComponentInvocation;
+import com.astra.enterprise.internal.api.ServerContext;
 //import com.sun.enterprise.Switch;
 import com.sun.enterprise.deployment.Application;
 import com.sun.enterprise.deployment.RunAsIdentityDescriptor;
 import com.sun.enterprise.deployment.WebBundleDescriptor;
 import com.sun.enterprise.deployment.WebComponentDescriptor;
-//import org.glassfish.deployment.common.SecurityRoleMapper;
+//import com.astra.enterprise.deployment.common.SecurityRoleMapper;
 import com.sun.enterprise.deployment.web.LoginConfiguration;
 import com.sun.enterprise.security.AppCNonceCacheMap;
 import com.sun.enterprise.security.SecurityContext;
@@ -105,10 +102,10 @@ import javax.inject.Inject;
 import javax.security.jacc.PolicyContext;
 import javax.servlet.ServletContext;
 import javax.servlet.ServletException;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.NetworkListener;
-import org.glassfish.grizzly.config.dom.NetworkListeners;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
 import org.glassfish.hk2.api.PerLookup;
 import org.glassfish.hk2.api.PostConstruct;
 

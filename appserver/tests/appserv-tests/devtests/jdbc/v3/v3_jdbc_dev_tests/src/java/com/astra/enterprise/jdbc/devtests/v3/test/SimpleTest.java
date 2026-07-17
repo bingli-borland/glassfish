@@ -1,0 +1,26 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.jdbc.devtests.v3.test;
+
+import java.io.PrintWriter;
+import java.util.Map;
+import javax.sql.DataSource;
+
+/**
+ *
+ * @author jagadish
+ */
+public interface SimpleTest {
+    Map<String,Boolean> runTest(DataSource ds, PrintWriter out);
+}

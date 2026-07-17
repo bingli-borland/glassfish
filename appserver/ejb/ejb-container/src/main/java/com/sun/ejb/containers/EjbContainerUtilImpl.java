@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2008, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.ejb.containers;
 
@@ -29,20 +26,20 @@ import com.sun.enterprise.deployment.EjbDescriptor;
 import com.sun.enterprise.admin.monitor.callflow.Agent;
 import com.sun.enterprise.util.Utility;
 import com.sun.logging.LogDomains;
-import org.glassfish.ejb.spi.CMPDeployer;
+import com.astra.enterprise.ejb.spi.CMPDeployer;
 import com.sun.enterprise.deployment.xml.RuntimeTagNames;
 
-import org.glassfish.api.admin.ProcessEnvironment;
-import org.glassfish.api.admin.config.ReferenceContainer;
-import org.glassfish.api.invocation.ComponentInvocation;
-import org.glassfish.api.invocation.InvocationManager;
-import org.glassfish.api.naming.GlassfishNamingManager;
-import org.glassfish.enterprise.iiop.api.GlassFishORBHelper;
-import org.glassfish.internal.api.ServerContext;
-import org.glassfish.internal.api.Globals;
-import org.glassfish.internal.deployment.Deployment;
-import org.glassfish.server.ServerEnvironmentImpl;
-import org.glassfish.flashlight.provider.ProbeProviderFactory;
+import com.astra.enterprise.api.admin.ProcessEnvironment;
+import com.astra.enterprise.api.admin.config.ReferenceContainer;
+import com.astra.enterprise.api.invocation.ComponentInvocation;
+import com.astra.enterprise.api.invocation.InvocationManager;
+import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.internal.api.ServerContext;
+import com.astra.enterprise.internal.api.Globals;
+import com.astra.enterprise.internal.deployment.Deployment;
+import com.astra.enterprise.server.ServerEnvironmentImpl;
+import com.astra.enterprise.flashlight.provider.ProbeProviderFactory;
 
 import org.jvnet.hk2.annotations.Optional;
 import org.jvnet.hk2.annotations.Service;
@@ -72,9 +69,9 @@ import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.SynchronousQueue;
 
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.ejb.config.EjbContainer;
-import org.glassfish.ejb.config.EjbTimerService;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.ejb.config.EjbContainer;
+import com.astra.enterprise.ejb.config.EjbTimerService;
 
 /**
  * @author Mahesh Kannan

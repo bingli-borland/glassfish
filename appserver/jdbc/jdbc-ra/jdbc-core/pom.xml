@@ -20,12 +20,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <parent>
     <artifactId>jdbc-ra</artifactId>
-    <groupId>org.glassfish.main.jdbc.jdbc-ra</groupId>
+    <groupId>com.astra.enterprise.main.jdbc.jdbc-ra</groupId>
     <version>5.1.0</version>
     <relativePath>../pom.xml</relativePath>
   </parent>
   <modelVersion>4.0.0</modelVersion>
-  <groupId>org.glassfish.main.jdbc.jdbc-ra.jdbc-core</groupId>
+  <groupId>com.astra.enterprise.main.jdbc.jdbc-ra.jdbc-core</groupId>
   <artifactId>jdbc-core</artifactId>
   <packaging>glassfish-jar</packaging>
   
@@ -52,17 +52,17 @@
 
   <dependencies>
       <dependency>
-          <groupId>org.glassfish.main.common</groupId>
+          <groupId>com.astra.enterprise.main.common</groupId>
           <artifactId>glassfish-api</artifactId>
           <version>${project.version}</version>
       </dependency>		    
       <dependency>
-          <groupId>org.glassfish.main.connectors</groupId>
+          <groupId>com.astra.enterprise.main.connectors</groupId>
           <artifactId>connectors-internal-api</artifactId>
           <version>${project.version}</version>
       </dependency>
       <dependency>
-          <groupId>org.glassfish.main.common</groupId>
+          <groupId>com.astra.enterprise.main.common</groupId>
           <artifactId>common-util</artifactId>
           <version>${project.version}</version>
       </dependency>

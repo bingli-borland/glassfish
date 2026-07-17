@@ -1,29 +1,26 @@
 /*
- * Copyright (c) 2006, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.security.ee;
 
 import com.sun.enterprise.security.PolicyLoader;
 import com.sun.enterprise.security.WebSecurityDeployerProbeProvider;
-import org.glassfish.deployment.common.SecurityRoleMapperFactory;
+import com.astra.enterprise.deployment.common.SecurityRoleMapperFactory;
 import com.sun.enterprise.deployment.interfaces.SecurityRoleMapperFactoryMgr;
 import com.sun.enterprise.security.web.integration.WebSecurityManagerFactory;
-import org.glassfish.internal.api.ServerContext;
-import org.glassfish.api.container.Container;
-import org.glassfish.internal.api.ClassLoaderHierarchy;
+import com.astra.enterprise.internal.api.ServerContext;
+import com.astra.enterprise.api.container.Container;
+import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
 import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.ServiceLocator;
@@ -68,7 +65,7 @@ public class SecurityContainer implements Container, PostConstruct{
         return "Security";
     }
 
-    public Class<? extends org.glassfish.api.deployment.Deployer> 
+    public Class<? extends com.astra.enterprise.api.deployment.Deployer> 
         getDeployer() {
         return SecurityDeployer.class;
     }

@@ -25,6 +25,6 @@
     <sun:staticText text="$resource{i18n.tree.connectorService}" />
     </sun:hyperlink>
     <!beforeCreate
-        setResourceBundle(key="i18njca" bundle="org.glassfish.jca.admingui.Strings");
+        setResourceBundle(key="i18njca" bundle="com.astra.enterprise.jca.admingui.Strings");
     />
 </sun:property>

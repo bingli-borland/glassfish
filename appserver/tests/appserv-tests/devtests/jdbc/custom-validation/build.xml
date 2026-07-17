@@ -92,7 +92,7 @@
         <antcall target="asadmin-common">
             <param name="admin.command" value="set"/>
             <param name="operand.props"
-                   value="${resources.dottedname.prefix}.jdbc-connection-pool.${poolname}.validation_classname=org.glassfish.api.jdbc.validation.DerbyConnectionValidation"/>
+                   value="${resources.dottedname.prefix}.jdbc-connection-pool.${poolname}.validation_classname=com.astra.enterprise.api.jdbc.validation.DerbyConnectionValidation"/>
         </antcall>
 
         <antcall target="asadmin-common">

@@ -15,8 +15,8 @@
 #
 
 
--exportcontents: org.glassfish.flashlight.agent; version=${project.osgi.version}
-Premain-Class: org.glassfish.flashlight.agent.ProbeAgentMain
-Agent-Class: org.glassfish.flashlight.agent.ProbeAgentMain
+-exportcontents: com.astra.enterprise.flashlight.agent; version=${project.osgi.version}
+Premain-Class: com.astra.enterprise.flashlight.agent.ProbeAgentMain
+Agent-Class: com.astra.enterprise.flashlight.agent.ProbeAgentMain
 Can-Redefine-Classes: true
 Can-Retransform-Classes: true

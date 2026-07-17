@@ -74,7 +74,7 @@
           <jar destfile="osgi-resources-client-bundle.jar" basedir="${build.classes.dir}" includes="**/Client.class" excludes="**/*ResourcesTestActivator.class">
               <manifest>
                 <attribute name="Main-Class"
-                    value="org.glassfish.osgi_resources_test.client.Client"/>
+                    value="com.astra.enterprise.osgi_resources_test.client.Client"/>
                 </manifest>
           </jar>
     </target>
@@ -88,7 +88,7 @@
     </target>
 
     <target name="check-results">
-        <java classname="org.glassfish.osgi_resources_test.client.Client" fork="true">
+        <java classname="com.astra.enterprise.osgi_resources_test.client.Client" fork="true">
         <classpath>
             <pathelement location="${env.S1AS_HOME}/../javadb/lib/derbynet.jar"/>
             <pathelement location="${env.S1AS_HOME}/../javadb/lib/derbyclient.jar"/>

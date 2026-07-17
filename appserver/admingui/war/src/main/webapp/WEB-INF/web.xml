@@ -32,7 +32,7 @@
     </context-param>
     <context-param>
         <param-name>com.sun.jsftemplating.CLASSLOADER</param-name>
-        <param-value>org.glassfish.admingui.common.plugin.ConsoleClassLoader</param-value>
+        <param-value>com.astra.enterprise.admingui.common.plugin.ConsoleClassLoader</param-value>
     </context-param>
     <context-param>
         <param-name>com.sun.jsftemplating.RESOURCE_PREFIX</param-name>
@@ -75,14 +75,14 @@
     </servlet>
     <servlet>
 	<servlet-name>DownloadServlet</servlet-name>
-	<servlet-class>org.glassfish.admingui.common.servlet.DownloadServlet</servlet-class>
+	<servlet-class>com.astra.enterprise.admingui.common.servlet.DownloadServlet</servlet-class>
 	<init-param>
 	    <param-name>ContentSources</param-name>
 	    <param-value>
-                org.glassfish.admingui.common.servlet.LBConfigContentSource,
-                org.glassfish.admingui.common.servlet.ClientStubsContentSource,
-                org.glassfish.admingui.common.servlet.LogFilesContentSource
-                org.glassfish.admingui.common.servlet.LogViewerContentSource
+                com.astra.enterprise.admingui.common.servlet.LBConfigContentSource,
+                com.astra.enterprise.admingui.common.servlet.ClientStubsContentSource,
+                com.astra.enterprise.admingui.common.servlet.LogFilesContentSource
+                com.astra.enterprise.admingui.common.servlet.LogViewerContentSource
 	    </param-value>
 	</init-param>
 	<init-param>

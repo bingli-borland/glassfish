@@ -18,10 +18,10 @@
                         com.sun.enterprise.admin.monitor.jndi; \
                         com.sun.enterprise.admin.monitor.util; \
                         com.sun.enterprise.management.support; \
-                        org.glassfish.flashlight; \
-                        org.glassfish.flashlight.annotations; \
-                        org.glassfish.flashlight.datatree.factory; \
-                        org.glassfish.flashlight.statistics; \
-                        org.glassfish.flashlight.statistics.factory; \
-                        org.glassfish.admin.monitor; \
-                        org.glassfish.admin.monitor.cli; version=${project.osgi.version}
+                        com.astra.enterprise.flashlight; \
+                        com.astra.enterprise.flashlight.annotations; \
+                        com.astra.enterprise.flashlight.datatree.factory; \
+                        com.astra.enterprise.flashlight.statistics; \
+                        com.astra.enterprise.flashlight.statistics.factory; \
+                        com.astra.enterprise.admin.monitor; \
+                        com.astra.enterprise.admin.monitor.cli; version=${project.osgi.version}

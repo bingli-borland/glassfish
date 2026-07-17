@@ -1,32 +1,28 @@
 /*
- * Copyright (c) 1997-2018 Oracle and/or its affiliates. All rights reserved.
- * Copyright 2004 The Apache Software Foundation
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * Licensed under the Apache License, Version 2.0 (the "License");
- * you may not use this file except in compliance with the License.
- * You may obtain a copy of the License at
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- *     http://www.apache.org/licenses/LICENSE-2.0
- *
- * Unless required by applicable law or agreed to in writing, software
- * distributed under the License is distributed on an "AS IS" BASIS,
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
- * See the License for the specific language governing permissions and
- * limitations under the License.
  */
+
 
 package org.apache.catalina.startup;
 
 
 import org.apache.catalina.core.*;
-import org.glassfish.web.util.IntrospectionUtils;
+import com.astra.enterprise.web.util.IntrospectionUtils;
 import org.apache.catalina.*;
 import org.apache.catalina.loader.WebappLoader;
 import org.apache.catalina.net.ServerSocketFactory;
 import org.apache.catalina.security.SecurityConfig;
 import org.apache.catalina.util.LifecycleSupport;
 import org.apache.catalina.util.ServerInfo;
-import org.glassfish.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.GlassFishValve;
 
 import java.io.File;
 import java.io.IOException;

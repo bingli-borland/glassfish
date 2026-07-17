@@ -1,0 +1,86 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.web.admin.monitor;
+
+import java.security.Principal;
+import org.glassfish.external.probe.provider.annotations.Probe;
+import org.glassfish.external.probe.provider.annotations.ProbeParam;
+import org.glassfish.external.probe.provider.annotations.ProbeProvider;
+
+/**
+ * Provider interface for servlet related probes.
+ */
+@ProbeProvider(moduleProviderName="glassfish", moduleName="web", probeProviderName="servlet")
+public class ServletProbeProvider {
+
+    /**
+     * Emits notification that a servlet has been initialized.
+     *
+     * @param servletName the name of the servlet that was initialized
+     * @param appName the name of the app to which the servlet belongs
+     * @param hostName the name of the virtual server on which the app has 
+     * been deployed
+     */
+    @Probe(name="servletInitializedEvent")
+    public void servletInitializedEvent(
+        @ProbeParam("servletName") String servletName,
+        @ProbeParam("appName") String appName,
+        @ProbeParam("hostName") String hostName) {}
+
+    /**
+     * Emits notification that a servlet has been destroyed.
+     *
+     * @param servletName the name of the servlet that was destroyed
+     * @param appName the name of the app to which the servlet belongs
+     * @param hostName the name of the virtual server on which the app has 
+     * been deployed
+     */
+    @Probe(name="servletDestroyedEvent")
+    public void servletDestroyedEvent(
+        @ProbeParam("servletName") String servletName,
+        @ProbeParam("appName") String appName,
+        @ProbeParam("hostName") String hostName) {}
+
+    /**
+     * Emits notification that a servlet is about to enter its service
+     * method.
+     *
+     * @param servletName the name of the servlet
+     * @param appName the name of the app to which the servlet belongs
+     * @param hostName the name of the virtual server on which the app has 
+     * been deployed
+     */
+    @Probe(name="beforeServiceEvent")
+    public void beforeServiceEvent(
+        @ProbeParam("servletName") String servletName,
+        @ProbeParam("appName") String appName,
+        @ProbeParam("hostName") String hostName) {}
+
+    /**
+     * Emits notification that a servlet has returned from its service
+     * method.
+     *
+     * @param servletName the name of the servlet
+     * @param responseStatus the response status
+     * @param appName the name of the app to which the servlet belongs
+     * @param hostName the name of the virtual server on which the app has 
+     * been deployed
+     */
+    @Probe(name="afterServiceEvent")
+    public void afterServiceEvent(
+        @ProbeParam("servletName") String servletName,
+        @ProbeParam("responseStatus") int responseStatus,
+        @ProbeParam("appName") String appName,
+        @ProbeParam("hostName") String hostName) {}
+}

@@ -25,14 +25,14 @@
     By specifying :
 
     a) the built-in "factory-class" as 
-       org.glassfish.resources.custom.factory.PropertiesFactory,
+       com.astra.enterprise.resources.custom.factory.PropertiesFactory,
     b) "res-type" as "java.util.Properties"
     c) and by specifying :
        either the required list of properties specified in
        custom-resource's properties
        or 
        path to the properties file using a property named
-       org.glassfish.resources.custom.factory.PropertiesFactory.fileName
+       com.astra.enterprise.resources.custom.factory.PropertiesFactory.fileName
        or
        both list of properties as well file-name in which case value specified 
        via property will override the values from file-name
@@ -77,20 +77,20 @@
     <resources>
 
         <custom-resource res-type="java.util.Properties" jndi-name="custom/my-simple-properties" 
-         factory-class="org.glassfish.resources.custom.factory.PropertiesFactory">
+         factory-class="com.astra.enterprise.resources.custom.factory.PropertiesFactory">
             <property name="Integer" value="25" />
       	    <property name="String" value="Primitives-And-String" />
         </custom-resource>
 
         <custom-resource res-type="java.util.Properties" jndi-name="custom/my-properties-from-file" 
-         factory-class="org.glassfish.resources.custom.factory.PropertiesFactory">
-            <property name="org.glassfish.resources.custom.factory.PropertiesFactory.fileName" 
+         factory-class="com.astra.enterprise.resources.custom.factory.PropertiesFactory">
+            <property name="com.astra.enterprise.resources.custom.factory.PropertiesFactory.fileName" 
              value="simple-properties.properties" />
         </custom-resource>
 
         <custom-resource res-type="java.util.Properties" jndi-name="custom/my-properties-from-xml-file" 
-         factory-class="org.glassfish.resources.custom.factory.PropertiesFactory">
-      	    <property name="org.glassfish.resources.custom.factory.PropertiesFactory.fileName" 
+         factory-class="com.astra.enterprise.resources.custom.factory.PropertiesFactory">
+      	    <property name="com.astra.enterprise.resources.custom.factory.PropertiesFactory.fileName" 
              value="simple-properties.xml" />
         </custom-resource>
 
@@ -103,7 +103,7 @@
 
 <resources>
     <custom-resource res-type="java.util.Properties" jndi-name="<RESOURCE_NAME>" 
-     factory-class="org.glassfish.resources.custom.factory.PropertiesFactory">
+     factory-class="com.astra.enterprise.resources.custom.factory.PropertiesFactory">
       <property name="PROPERTY_1" value="<VALUE_1>" />
       <property name="PROPERTY_2" value="<VALUE_2>" />
     </custom-resource>

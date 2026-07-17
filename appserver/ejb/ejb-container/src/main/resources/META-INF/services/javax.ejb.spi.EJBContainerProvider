@@ -15,4 +15,4 @@
 #
 
 # GlassFish Implementation of the EJBContainerProvider.
-org.glassfish.ejb.embedded.EJBContainerProviderImpl
+com.astra.enterprise.ejb.embedded.EJBContainerProviderImpl

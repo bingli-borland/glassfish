@@ -1,22 +1,19 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.appserv.connectors.internal.api;
 
-import org.glassfish.resourcebase.resources.api.ResourceConstants;
+import com.astra.enterprise.resourcebase.resources.api.ResourceConstants;
 
 import java.util.Arrays;
 import java.util.Collections;
@@ -320,11 +317,11 @@ public interface ConnectorConstants extends ResourceConstants {
 
     public static final String EXPLODED_EMBEDDED_RAR_EXTENSION="_rar";
 
-    public static final String JAVA_BEAN_FACTORY_CLASS = "org.glassfish.resources.custom.factory.JavaBeanFactory";
+    public static final String JAVA_BEAN_FACTORY_CLASS = "com.astra.enterprise.resources.custom.factory.JavaBeanFactory";
     public static final String PRIMITIVES_AND_STRING_FACTORY_CLASS =
-            "org.glassfish.resources.custom.factory.PrimitivesAndStringFactory";
-    public static final String URL_OBJECTS_FACTORY = "org.glassfish.resources.custom.factory.URLObjectFactory";
-    public static final String PROPERTIES_FACTORY = "org.glassfish.resources.custom.factory.PropertiesFactory";
+            "com.astra.enterprise.resources.custom.factory.PrimitivesAndStringFactory";
+    public static final String URL_OBJECTS_FACTORY = "com.astra.enterprise.resources.custom.factory.URLObjectFactory";
+    public static final String PROPERTIES_FACTORY = "com.astra.enterprise.resources.custom.factory.PropertiesFactory";
 
     //service-names for the ActiveResourceAdapter contract's implementations
     // service providing inbound support

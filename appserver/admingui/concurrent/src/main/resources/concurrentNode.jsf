@@ -22,7 +22,7 @@
         imageURL="/resource/jdbc/images/JDBC.gif">
     
     <dynamicTreeNode id="contextServices"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
             childImageURL="/resource/jdbc/images/JDBC.gif"
             childExpanded="false"
@@ -39,7 +39,7 @@
     </dynamicTreeNode>
         
     <dynamicTreeNode id="managedThreadFactories"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
             childImageURL="/resource/jdbc/images/JDBC.gif"
             childExpanded="false"
@@ -56,7 +56,7 @@
     </dynamicTreeNode>
         
     <dynamicTreeNode id="managedExecutorServices"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/jdbc/images/JDBC.gif"
 	    childExpanded="false"
@@ -73,7 +73,7 @@
     </dynamicTreeNode>
         
     <dynamicTreeNode id="managedScheduledExecutorServices"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
             childImageURL="/resource/jdbc/images/JDBC.gif"
             childExpanded="false"
@@ -89,6 +89,6 @@
 	</facet>
     </dynamicTreeNode>
     <!beforeCreate
-        setResourceBundle(key="i18ncon" bundle="org.glassfish.concurrent.admingui.Strings");
+        setResourceBundle(key="i18ncon" bundle="com.astra.enterprise.concurrent.admingui.Strings");
     />
 </sun:treeNode>

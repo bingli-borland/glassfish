@@ -34,4 +34,4 @@ Import-Package: \
     *
 
 # dependent flashlight package resolved at runtime
-DynamicImport-Package: org.glassfish.flashlight.provider
+DynamicImport-Package: com.astra.enterprise.flashlight.provider

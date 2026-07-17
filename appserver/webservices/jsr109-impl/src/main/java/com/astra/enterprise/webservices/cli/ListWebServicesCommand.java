@@ -1,0 +1,130 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.webservices.cli;
+
+import com.sun.enterprise.config.serverbeans.Application;
+import com.astra.enterprise.api.ActionReport;
+import com.astra.enterprise.api.Param;
+import com.astra.enterprise.api.admin.AdminCommand;
+import com.astra.enterprise.api.admin.AdminCommandContext;
+import com.astra.enterprise.api.admin.CommandLock;
+import com.astra.enterprise.api.admin.ExecuteOn;
+import com.astra.enterprise.api.admin.RuntimeType;
+import com.astra.enterprise.webservices.WebServicesContainer;
+import com.astra.enterprise.webservices.deployment.DeployedEndpointData;
+import com.astra.enterprise.webservices.deployment.WebServicesDeploymentMBean;
+import org.jvnet.hk2.annotations.Optional;
+
+import org.jvnet.hk2.annotations.Service;
+import org.glassfish.hk2.api.PerLookup;
+
+import java.util.Map;
+import java.util.Properties;
+import javax.inject.Inject;
+import javax.inject.Provider;
+import com.astra.enterprise.api.admin.RestEndpoint;
+import com.astra.enterprise.api.admin.RestEndpoints;
+import com.astra.enterprise.api.admin.RestParam;
+
+/**
+ * CLI for listing all web services.
+ * <p>
+ * asadmin __list-webservices [--appname <appname> [--modulename <modulename> [--
+endpointname <endpointname>]]]
+ *
+ * Will be executed on DAS
+
+ * @author Jitendra Kotamraju
+ */
+@Service(name = "__list-webservices")
+@PerLookup
+@CommandLock(CommandLock.LockType.NONE)
+@ExecuteOn(RuntimeType.DAS)
+@RestEndpoints({
+    @RestEndpoint(configBean=Application.class,
+        opType=RestEndpoint.OpType.GET, 
+        path="list-webservices", 
+        description="list-webservices",
+        params={
+            @RestParam(name="appName", value="$parent")
+        })
+})
+public class ListWebServicesCommand implements AdminCommand {
+    @Inject @Optional
+    private Provider<WebServicesContainer> containerProvider;
+
+    @Param(optional=true, alias="applicationname")
+    String appName;
+
+    @Param(optional=true)
+    String moduleName;
+
+    @Param(optional=true)
+    String endpointName;
+
+    @Override
+    public void execute(AdminCommandContext context) {
+        ActionReport report = context.getActionReport();
+        report.setActionExitCode(ActionReport.ExitCode.SUCCESS);
+        WebServicesContainer container = containerProvider.get();
+        if (container == null) {
+            return;
+        }
+        WebServicesDeploymentMBean bean = container.getDeploymentBean();
+
+        if (appName != null && moduleName != null && endpointName != null) {
+            Map<String, Map<String, Map<String, DeployedEndpointData>>> endpoints =
+                    bean.getEndpoint(appName, moduleName, endpointName);
+            fillEndpoints(report, endpoints);
+        } else if (appName != null && moduleName != null) {
+            Map<String, Map<String, Map<String, DeployedEndpointData>>> endpoints =
+                    bean.getEndpoints(appName, moduleName);
+            fillEndpoints(report, endpoints);
+        } else if (appName != null) {
+            Map<String, Map<String, Map<String, DeployedEndpointData>>> endpoints =
+                    bean.getEndpoints(appName);
+            fillEndpoints(report, endpoints);
+        } else {
+            Map<String, Map<String, Map<String, DeployedEndpointData>>> endpoints = bean.getEndpoints();
+            fillEndpoints(report, endpoints);
+        }
+
+    }
+
+    private void fillEndpoints(ActionReport report, Map<String, Map<String, Map<String, DeployedEndpointData>>> endpoints) {
+        if (!endpoints.isEmpty()) {
+            Properties extra = new Properties();
+            extra.putAll(endpoints);
+            report.setExtraProperties(extra);
+            ActionReport.MessagePart top = report.getTopMessagePart();
+            for(Map.Entry<String, Map<String, Map<String, DeployedEndpointData>>> app : endpoints.entrySet()) {
+                ActionReport.MessagePart child = top.addChild();
+                child.setMessage("application:"+app.getKey());
+                for(Map.Entry<String, Map<String, DeployedEndpointData>> module : app.getValue().entrySet()) {
+                    child = child.addChild();
+                    child.setMessage("  module:"+module.getKey());
+                    for(Map.Entry<String, DeployedEndpointData> endpoint : module.getValue().entrySet()) {
+                        child = child.addChild();
+                        child.setMessage("    endpoint:"+endpoint.getKey());
+                        for(Map.Entry<String, String> endpointData : endpoint.getValue().getStaticAsMap().entrySet()) {
+                            child = child.addChild();
+                            child.setMessage("      "+endpointData.getKey()+":"+endpointData.getValue());
+                        }
+                    }
+                }
+            }   
+        }
+    }
+
+}

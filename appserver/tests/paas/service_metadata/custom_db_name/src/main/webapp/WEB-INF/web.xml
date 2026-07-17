@@ -23,7 +23,7 @@
   xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
     <servlet>
         <servlet-name>CustomDBNameServlet</servlet-name>
-        <servlet-class>org.glassfish.tests.paas.customdbname.CustomDBNameServlet</servlet-class>
+        <servlet-class>com.astra.enterprise.tests.paas.customdbname.CustomDBNameServlet</servlet-class>
     </servlet>
     <servlet-mapping>
         <servlet-name>CustomDBNameServlet</servlet-name>

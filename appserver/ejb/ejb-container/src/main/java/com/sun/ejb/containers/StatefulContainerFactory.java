@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.ejb.containers;
 
@@ -41,16 +38,16 @@ import com.sun.enterprise.config.serverbeans.Config;
 import com.sun.enterprise.security.SecurityManager;
 import com.sun.enterprise.util.Utility;
 import com.sun.logging.LogDomains;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.api.deployment.DeployCommandParameters;
-import org.glassfish.api.deployment.DeploymentContext;
-import org.glassfish.ejb.LogFacade;
-import org.glassfish.ejb.config.EjbContainer;
-import org.glassfish.ejb.config.EjbContainerAvailability;
-import org.glassfish.ejb.deployment.descriptor.EjbDescriptor;
-import org.glassfish.ejb.deployment.descriptor.EjbSessionDescriptor;
-import org.glassfish.gms.bootstrap.GMSAdapter;
-import org.glassfish.gms.bootstrap.GMSAdapterService;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.deployment.DeployCommandParameters;
+import com.astra.enterprise.api.deployment.DeploymentContext;
+import com.astra.enterprise.ejb.LogFacade;
+import com.astra.enterprise.ejb.config.EjbContainer;
+import com.astra.enterprise.ejb.config.EjbContainerAvailability;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbDescriptor;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbSessionDescriptor;
+import com.astra.enterprise.gms.bootstrap.GMSAdapter;
+import com.astra.enterprise.gms.bootstrap.GMSAdapterService;
 import org.glassfish.ha.store.api.BackingStore;
 import org.glassfish.ha.store.api.BackingStoreConfiguration;
 import org.glassfish.ha.store.api.BackingStoreException;

@@ -1,1 +1,1 @@
-org.glassfish.weld.jsf.WeldFacesConfigProvider
+com.astra.enterprise.weld.jsf.WeldFacesConfigProvider

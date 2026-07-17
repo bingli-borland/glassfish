@@ -23,9 +23,9 @@
     -->
     <Match>
         <Or>
-            <Class name="org.glassfish.api.deployment.OpsParams"/>
-            <Class name="org.glassfish.api.deployment.DeployCommandParameters"/>
-            <Class name="org.glassfish.api.deployment.UndeployCommandParameters"/>
+            <Class name="com.astra.enterprise.api.deployment.OpsParams"/>
+            <Class name="com.astra.enterprise.api.deployment.DeployCommandParameters"/>
+            <Class name="com.astra.enterprise.api.deployment.UndeployCommandParameters"/>
         </Or>
         <Bug pattern="URF_UNREAD_PUBLIC_OR_PROTECTED_FIELD"/>
     </Match>

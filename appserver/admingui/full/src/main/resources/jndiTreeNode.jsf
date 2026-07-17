@@ -24,7 +24,7 @@
     >
 
     <dynamicTreeNode id="customResources"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/full/images/jndi.gif"
 	    childExpanded="false"
@@ -40,7 +40,7 @@
         </facet>
     </dynamicTreeNode>
     <dynamicTreeNode id="externalResources"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/full/images/jndi.gif"
 	    childExpanded="false"

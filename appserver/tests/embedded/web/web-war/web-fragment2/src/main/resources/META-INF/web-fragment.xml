@@ -22,7 +22,7 @@
   <filter>
     <icon/>
     <filter-name>wftest2.WFTestFilter2</filter-name>
-    <filter-class>org.glassfish.tests.embedded.webwar.webfragment2.WFTestFilter2</filter-class>
+    <filter-class>com.astra.enterprise.tests.embedded.webwar.webfragment2.WFTestFilter2</filter-class>
   </filter>
   <filter-mapping>
     <filter-name>wftest2.WFTestFilter2</filter-name>

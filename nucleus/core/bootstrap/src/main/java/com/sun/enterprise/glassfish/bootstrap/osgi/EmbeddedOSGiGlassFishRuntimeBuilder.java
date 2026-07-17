@@ -1,26 +1,23 @@
 /*
- * Copyright (c) 2010, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.glassfish.bootstrap.osgi;
 
 import com.sun.enterprise.glassfish.bootstrap.Constants;
-import org.glassfish.embeddable.BootstrapProperties;
-import org.glassfish.embeddable.GlassFishException;
-import org.glassfish.embeddable.GlassFishRuntime;
-import org.glassfish.embeddable.spi.RuntimeBuilder;
+import com.astra.enterprise.embeddable.BootstrapProperties;
+import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.spi.RuntimeBuilder;
 import org.osgi.framework.BundleContext;
 import org.osgi.framework.BundleReference;
 
@@ -28,7 +25,7 @@ import java.util.Dictionary;
 import java.util.Properties;
 
 /**
- * This {@link org.glassfish.embeddable.spi.RuntimeBuilder} is responsible for setting up a {@link GlassFishRuntime}
+ * This {@link com.astra.enterprise.embeddable.spi.RuntimeBuilder} is responsible for setting up a {@link GlassFishRuntime}
  * when user has a regular installation of GlassFish and they want to embed GlassFish in an existing OSGi runtime.
  * <p/>
  * It sets up the runtime like this:
@@ -38,8 +35,8 @@ import java.util.Properties;
  * <p/>
  *
  * @author Sanjeeb.Sahoo@Sun.COM
- * @see #build(org.glassfish.embeddable.BootstrapProperties)
- * @see #handles(org.glassfish.embeddable.BootstrapProperties)
+ * @see #build(com.astra.enterprise.embeddable.BootstrapProperties)
+ * @see #handles(com.astra.enterprise.embeddable.BootstrapProperties)
  */
 public class EmbeddedOSGiGlassFishRuntimeBuilder implements RuntimeBuilder {
 

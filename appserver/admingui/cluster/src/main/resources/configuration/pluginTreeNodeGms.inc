@@ -23,7 +23,7 @@
         rendered="$pageSession{gmsShowIt}"
     >
     <ui:event type="beforeCreate">
-        setResourceBundle(key="i18ncs" bundle="org.glassfish.cluster.admingui.Strings");
+        setResourceBundle(key="i18ncs" bundle="com.astra.enterprise.cluster.admingui.Strings");
         setPageSessionAttribute(key="gmsShowIt" value="$boolean{false}");
         if ("!(server-config=${configName})") {
             setPageSessionAttribute(key="gmsShowIt" value="$boolean{true}");

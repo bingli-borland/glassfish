@@ -1,0 +1,81 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.iiop.impl;
+
+import com.sun.corba.ee.spi.folb.ClusterInstanceInfo;
+import com.sun.corba.ee.spi.folb.GroupInfoService;
+import com.sun.corba.ee.spi.folb.GroupInfoServiceObserver;
+import org.glassfish.logging.annotation.LogMessageInfo;
+
+import java.util.List;
+import java.util.logging.Level;
+
+import static com.astra.enterprise.iiop.impl.NamingClusterInfoImpl.logger;
+
+/**
+ * Called when the GroupInfoService that you register with
+ * has a change.  You should call the GroupInfoService
+ * <code>getClusterInstanceInfo</code> method to get
+ * updated info.
+ * @author Ken Cavanaugh
+ * @author Sheetal Vartak
+ */
+public class GroupInfoServiceObserverImpl implements GroupInfoServiceObserver {
+    @LogMessageInfo(message = "Problem with membership change notification. Exception occurred : {0}",
+    cause = "check server.log for details",
+    action = "check network configuration and cluster setup")
+    public static final String GROUPINFOSERVICE_MEMBERSHIP_NOTIFICATION_PROBLEM = "AS-ORB-00003";
+
+    private GroupInfoService gis;
+    private RoundRobinPolicy rr ;
+
+    public GroupInfoServiceObserverImpl(GroupInfoService gis,
+        RoundRobinPolicy rr ) {
+
+	this.gis = gis;
+        this.rr = rr ;
+    }
+
+    // This method is called for internally forced updates: 
+    // see SerialInitContextFactory.getInitialContext.
+    public void forceMembershipChange() {
+        doMembershipChange();
+        if (logger.isLoggable(Level.FINE)) {
+            logger.log(Level.FINE, "GroupInfoServiceObserverImpl.forceMembershipChange called");
+        }
+    }
+
+    @Override
+    // This method is called when the client is informed about a cluster
+    // membership change through ClientGroupManager.receive_star.
+    public void membershipChange() {
+        doMembershipChange();
+        if (logger.isLoggable(Level.FINE)) {
+            logger.log(Level.FINE, "GroupInfoServiceObserverImpl.membershipChange called");
+        }
+    }
+
+    private void doMembershipChange() {
+        try {
+            List<ClusterInstanceInfo> instanceInfoList =
+                    gis.getClusterInstanceInfo(null, rr.getHostPortList());
+            if (instanceInfoList != null && instanceInfoList.size() > 0) {
+                rr.setClusterInstanceInfo(instanceInfoList);
+            }
+        } catch (Exception e) {
+            logger.log(Level.SEVERE, GROUPINFOSERVICE_MEMBERSHIP_NOTIFICATION_PROBLEM, e);
+            logger.log(Level.SEVERE, "", e);
+        }
+    }
+}

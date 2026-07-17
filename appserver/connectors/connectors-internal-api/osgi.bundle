@@ -15,7 +15,7 @@
 #
 
 -exportcontents: com.sun.appserv.connectors.internal.api; \
-    		 org.glassfish.connectors.config; \
-    		 org.glassfish.connectors.config.validators; \
-                 org.glassfish.api.jdbc.validation; \
+    		 com.astra.enterprise.connectors.config; \
+    		 com.astra.enterprise.connectors.config.validators; \
+                 com.astra.enterprise.api.jdbc.validation; \
                  com.sun.appserv.connectors.internal.spi; version=${project.osgi.version}

@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.devtest.client;
 
@@ -28,17 +25,17 @@ import javax.naming.InitialContext;
 import javax.naming.NamingException;
 
 import com.sun.ejte.ccl.reporter.SimpleReporterAdapter;
-import org.glassfish.devtest.ejb31.singleton.servlet.RemoteInitTracker;
+import com.astra.enterprise.devtest.ejb31.singleton.servlet.RemoteInitTracker;
 
 public class Client {
 
 
 	private static String[] EXPECTED_ORDER = new String[] {
-		"org.glassfish.devtest.ejb31.singleton.servlet.InitOrderTrackerBean",
-		"org.glassfish.devtest.ejb31.singleton.mod1.BeanA_Mod1",
-		"org.glassfish.devtest.ejb31.singleton.mod1.RootBean_Mod1",
-		"org.glassfish.devtest.ejb31.singleton.mod2.BeanA_Mod2",
-		"org.glassfish.devtest.ejb31.singleton.mod2.RootBean_Mod2"
+		"com.astra.enterprise.devtest.ejb31.singleton.servlet.InitOrderTrackerBean",
+		"com.astra.enterprise.devtest.ejb31.singleton.mod1.BeanA_Mod1",
+		"com.astra.enterprise.devtest.ejb31.singleton.mod1.RootBean_Mod1",
+		"com.astra.enterprise.devtest.ejb31.singleton.mod2.BeanA_Mod2",
+		"com.astra.enterprise.devtest.ejb31.singleton.mod2.RootBean_Mod2"
 	};
 
     private static SimpleReporterAdapter stat =
@@ -59,7 +56,7 @@ public class Client {
     private void test() {
 	try {
  
-		String lookupName = "java:global/ejb-ejb31-singleton-threemodulesApp/ejb-ejb31-singleton-threemodules-ejb/InitOrderTrackerBean!org.glassfish.devtest.ejb31.singleton.servlet.RemoteInitTracker";
+		String lookupName = "java:global/ejb-ejb31-singleton-threemodulesApp/ejb-ejb31-singleton-threemodules-ejb/InitOrderTrackerBean!com.astra.enterprise.devtest.ejb31.singleton.servlet.RemoteInitTracker";
 		System.out.println("*****************************************************");
 		System.out.println("*** " + lookupName + " ***");
 		System.out.println("*****************************************************");

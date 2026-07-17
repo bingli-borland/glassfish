@@ -14,7 +14,7 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
--exportcontents: org.glassfish.faces.integration.*; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.faces.integration.*; version=${project.osgi.version}
 
 Import-Package: \
                 com.sun.logging.enterprise.system.container.web, \

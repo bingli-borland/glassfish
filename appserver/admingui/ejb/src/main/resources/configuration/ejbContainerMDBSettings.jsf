@@ -17,9 +17,9 @@
 -->
 
 <!initPage
-    setResourceBundle(key="i18n_ejb" bundle="org.glassfish.ejb.admingui.Strings");
-    setResourceBundle(key="i18n_ejbLite" bundle="org.glassfish.ejb-lite.admingui.Strings");
-    setResourceBundle(key="help_ejb" bundle="org.glassfish.ejb.admingui.Helplinks");
+    setResourceBundle(key="i18n_ejb" bundle="com.astra.enterprise.ejb.admingui.Strings");
+    setResourceBundle(key="i18n_ejbLite" bundle="com.astra.enterprise.ejb-lite.admingui.Strings");
+    setResourceBundle(key="help_ejb" bundle="com.astra.enterprise.ejb.admingui.Helplinks");
 />
 <!composition template="/templates/default.layout"  guiTitle="$resource{i18n_ejb.headings.ejbMdbSettings}" >
 <!define name="content">

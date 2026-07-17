@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2008, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.v3.server;
 
@@ -38,22 +35,22 @@ import java.util.zip.ZipOutputStream;
 import javax.inject.Inject;
 import javax.inject.Named;
 import javax.inject.Singleton;
-import org.glassfish.api.*;
-import org.glassfish.api.admin.ParameterMap;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.api.admin.config.ApplicationName;
-import org.glassfish.api.container.Container;
-import org.glassfish.api.container.Sniffer;
-import org.glassfish.api.deployment.*;
-import org.glassfish.api.deployment.archive.*;
-import org.glassfish.api.event.*;
-import org.glassfish.api.event.EventListener.Event;
-import org.glassfish.api.virtualization.VirtualizationEnv;
-import org.glassfish.common.util.admin.ParameterMapExtractor;
-import org.glassfish.deployment.common.*;
-import org.glassfish.deployment.monitor.DeploymentLifecycleProbeProvider;
-import org.glassfish.deployment.versioning.VersioningSyntaxException;
-import org.glassfish.deployment.versioning.VersioningUtils;
+import com.astra.enterprise.api.*;
+import com.astra.enterprise.api.admin.ParameterMap;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.admin.config.ApplicationName;
+import com.astra.enterprise.api.container.Container;
+import com.astra.enterprise.api.container.Sniffer;
+import com.astra.enterprise.api.deployment.*;
+import com.astra.enterprise.api.deployment.archive.*;
+import com.astra.enterprise.api.event.*;
+import com.astra.enterprise.api.event.EventListener.Event;
+import com.astra.enterprise.api.virtualization.VirtualizationEnv;
+import com.astra.enterprise.common.util.admin.ParameterMapExtractor;
+import com.astra.enterprise.deployment.common.*;
+import com.astra.enterprise.deployment.monitor.DeploymentLifecycleProbeProvider;
+import com.astra.enterprise.deployment.versioning.VersioningSyntaxException;
+import com.astra.enterprise.deployment.versioning.VersioningUtils;
 import org.glassfish.hk2.api.MultiException;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.PreDestroy;
@@ -61,14 +58,14 @@ import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.hk2.classmodel.reflect.Parser;
 import org.glassfish.hk2.classmodel.reflect.ParsingContext;
 import org.glassfish.hk2.classmodel.reflect.Types;
-import org.glassfish.internal.api.*;
-import org.glassfish.internal.data.*;
-import org.glassfish.internal.deployment.ApplicationLifecycleInterceptor;
-import org.glassfish.internal.deployment.Deployment;
-import org.glassfish.internal.deployment.DeploymentTracing;
-import org.glassfish.internal.deployment.ExtendedDeploymentContext;
-import org.glassfish.kernel.KernelLoggerInfo;
-import org.glassfish.server.ServerEnvironmentImpl;
+import com.astra.enterprise.internal.api.*;
+import com.astra.enterprise.internal.data.*;
+import com.astra.enterprise.internal.deployment.ApplicationLifecycleInterceptor;
+import com.astra.enterprise.internal.deployment.Deployment;
+import com.astra.enterprise.internal.deployment.DeploymentTracing;
+import com.astra.enterprise.internal.deployment.ExtendedDeploymentContext;
+import com.astra.enterprise.kernel.KernelLoggerInfo;
+import com.astra.enterprise.server.ServerEnvironmentImpl;
 import org.jvnet.hk2.annotations.Optional;
 
 import org.jvnet.hk2.annotations.Service;

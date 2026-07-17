@@ -26,7 +26,7 @@
         the other case.
     -->
     <Match>
-        <Class name="org.glassfish.ejb.deployment.annotation.handlers.EJBHandler"/>
+        <Class name="com.astra.enterprise.ejb.deployment.annotation.handlers.EJBHandler"/>
         <Method name="setEjbIntfType"/>
         <Bug pattern="DB_DUPLICATE_BRANCHES"/>
     </Match>

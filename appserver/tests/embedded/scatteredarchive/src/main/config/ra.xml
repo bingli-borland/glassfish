@@ -29,7 +29,7 @@
     <resourceadapter>
 
         <resourceadapter-class>
-            org.glassfish.tests.embedded.scatteredarchive.ScatteredArchiveTestRA
+            com.astra.enterprise.tests.embedded.scatteredarchive.ScatteredArchiveTestRA
         </resourceadapter-class>
     </resourceadapter>
 

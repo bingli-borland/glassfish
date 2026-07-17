@@ -17,8 +17,8 @@
 -->
 
 <!initPage
-    setResourceBundle(key="i18n_jts" bundle="org.glassfish.jts.admingui.Strings");
-    setResourceBundle(key="help_jts" bundle="org.glassfish.jts.admingui.Helplinks");
+    setResourceBundle(key="i18n_jts" bundle="com.astra.enterprise.jts.admingui.Strings");
+    setResourceBundle(key="help_jts" bundle="com.astra.enterprise.jts.admingui.Helplinks");
 />
 <!composition template="/templates/default.layout"  guiTitle="$resource{i18n_jts.ts.TransactionService}" >
 <!define name="content">

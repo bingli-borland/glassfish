@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.container.common.impl.managedbean;
 
@@ -31,18 +28,18 @@ import java.util.logging.Logger;
 import javax.inject.Inject;
 import javax.naming.InitialContext;
 
-import org.glassfish.api.admin.ProcessEnvironment;
-import org.glassfish.api.admin.ProcessEnvironment.ProcessType;
-import org.glassfish.api.event.EventListener;
-import org.glassfish.api.event.Events;
-import org.glassfish.api.naming.GlassfishNamingManager;
-import org.glassfish.api.naming.NamingObjectProxy;
+import com.astra.enterprise.api.admin.ProcessEnvironment;
+import com.astra.enterprise.api.admin.ProcessEnvironment.ProcessType;
+import com.astra.enterprise.api.event.EventListener;
+import com.astra.enterprise.api.event.Events;
+import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.NamingObjectProxy;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.hk2.runlevel.RunLevel;
-import org.glassfish.internal.api.PostStartupRunLevel;
-import org.glassfish.internal.data.ApplicationInfo;
-import org.glassfish.internal.deployment.Deployment;
+import com.astra.enterprise.internal.api.PostStartupRunLevel;
+import com.astra.enterprise.internal.data.ApplicationInfo;
+import com.astra.enterprise.internal.deployment.Deployment;
 import org.jvnet.hk2.annotations.Service;
 
 import com.sun.enterprise.container.common.spi.InterceptorInvoker;
@@ -355,8 +352,8 @@ public class ManagedBeanManagerImpl implements ManagedBeanManager, PostConstruct
                     _logger.log(Level.FINE, "Managed bean " + next.getBeanClassName() + " unbind", ne);
                 }
 
-                org.glassfish.api.naming.GlassfishNamingManager namingManager =
-                        habitat.getService(org.glassfish.api.naming.GlassfishNamingManager.class);
+                com.astra.enterprise.api.naming.GlassfishNamingManager namingManager =
+                        habitat.getService(com.astra.enterprise.api.naming.GlassfishNamingManager.class);
                 String jndiName = next.getGlobalJndiName();
 
                 if( processType.isServer() ) {

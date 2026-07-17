@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2011, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.resource.deployer;
 
@@ -22,11 +19,11 @@ import com.sun.enterprise.config.serverbeans.Application;
 import com.sun.enterprise.config.serverbeans.Module;
 import com.sun.enterprise.config.serverbeans.Resource;
 import com.sun.enterprise.config.serverbeans.Resources;
-import org.glassfish.resourcebase.resources.api.ResourceConflictException;
-import org.glassfish.resourcebase.resources.api.ResourceDeployer;
-import org.glassfish.resources.api.GlobalResourceDeployer;
-import org.glassfish.resourcebase.resources.api.ResourceConstants;
-import org.glassfish.resourcebase.resources.util.ResourceUtil;
+import com.astra.enterprise.resourcebase.resources.api.ResourceConflictException;
+import com.astra.enterprise.resourcebase.resources.api.ResourceDeployer;
+import com.astra.enterprise.resources.api.GlobalResourceDeployer;
+import com.astra.enterprise.resourcebase.resources.api.ResourceConstants;
+import com.astra.enterprise.resourcebase.resources.util.ResourceUtil;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -113,7 +110,7 @@ public abstract class AbstractConnectorResourceDeployer extends GlobalResourceDe
      * @param appName application-name
      * @param staleRars List of Stale Resource Adapters (ie., were defined in old app, not in new app)
      * @param resources resources that need to be checked for stale RAR references.
-     * @throws org.glassfish.resources.api.ResourceConflictException When any of the resource has reference to old RAR
+     * @throws com.astra.enterprise.resources.api.ResourceConflictException When any of the resource has reference to old RAR
      */
     public static void validateResourcesForStaleReference(String appName, List<Module> staleRars, Resources resources)
             throws ResourceConflictException {

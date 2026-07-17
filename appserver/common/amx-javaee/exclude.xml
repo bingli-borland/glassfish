@@ -26,7 +26,7 @@
          Approval: Bill
      -->
     <Match>
-        <Class name="org.glassfish.admin.amx.impl.j2ee.J2EEDeployedObjectImplBase"/>
+        <Class name="com.astra.enterprise.admin.amx.impl.j2ee.J2EEDeployedObjectImplBase"/>
         <Method name="getdeploymentDescriptor"/>
         <Bug pattern="NM_CONFUSING"/>
     </Match>

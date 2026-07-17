@@ -19,7 +19,7 @@
 <FindBugsFilter>
     <!--
         The com.sun.appserv.BytecodePreprocessor interface trivially extends
-        the org.glassfish.api.BytecodePreprocessor, for compatibility with
+        the com.astra.enterprise.api.BytecodePreprocessor, for compatibility with
         previous versions.
     -->
     <Match>

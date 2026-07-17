@@ -86,7 +86,7 @@
   </admin-object-resource>
 
 <custom-resource res-type="java.lang.String" jndi-name="java:app/custom/primitive-resource" 
-     factory-class="org.glassfish.resources.custom.factory.PrimitivesAndStringFactory">
+     factory-class="com.astra.enterprise.resources.custom.factory.PrimitivesAndStringFactory">
       <property name="value" value="TEST" />
     </custom-resource>
 <jdbc-resource pool-name="java:app/sr" jndi-name="java:app/jdbc/sr"  />

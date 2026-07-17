@@ -1,2 +1,2 @@
-org.glassfish.cdi.transaction.TransactionalExtension
-org.glassfish.cdi.transaction.TransactionScopedContextExtension
+com.astra.enterprise.cdi.transaction.TransactionalExtension
+com.astra.enterprise.cdi.transaction.TransactionScopedContextExtension

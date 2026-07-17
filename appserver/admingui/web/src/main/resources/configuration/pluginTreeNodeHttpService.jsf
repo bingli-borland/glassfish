@@ -23,10 +23,10 @@
     imageURL="/resource/web/images/httpservice.gif"
     >
     <!beforeCreate
-        setResourceBundle(key="i18n_web" bundle="org.glassfish.web.admingui.Strings");
+        setResourceBundle(key="i18n_web" bundle="com.astra.enterprise.web.admingui.Strings");
     />
     <dynamicTreeNode id="httpListeners"
-        treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+        treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
         children="#{requestScope.children}"
         childImageURL="/resource/web/images/http.gif"
         childExpanded="false"

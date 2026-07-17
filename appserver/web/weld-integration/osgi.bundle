@@ -14,13 +14,13 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
--exportcontents: org.glassfish.weld.*; \
-                 org.glassfish.cdi.*; version=${project.osgi.version}
-Bundle-Activator: org.glassfish.weld.WeldActivator
+-exportcontents: com.astra.enterprise.weld.*; \
+                 com.astra.enterprise.cdi.*; version=${project.osgi.version}
+Bundle-Activator: com.astra.enterprise.weld.WeldActivator
 
 # Because this module needs to run in web profile which does not have
 # full javaee deployment support, we mark corresponding package as optional.
-Import-Package: org.glassfish.javaee.full.deployment; resolution:= optional, \
+Import-Package: com.astra.enterprise.javaee.full.deployment; resolution:= optional, \
                 javax.transaction;, \
                 *
 

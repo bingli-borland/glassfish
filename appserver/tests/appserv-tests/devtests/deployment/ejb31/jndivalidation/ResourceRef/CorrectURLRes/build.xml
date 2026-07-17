@@ -50,7 +50,7 @@
     <target name="deploy.custom.resource">
         <antcall target="common.create.customresource">
             <param name="resource.type" value="java.net.URL" />
-            <param name="resource.factory.class" value="org.glassfish.resources.custom.factory.URLFactory" />
+            <param name="resource.factory.class" value="com.astra.enterprise.resources.custom.factory.URLFactory" />
             <param name="resource.value" value="http\://www.oracle.com" />
             <param name="resource.name" value="resource/myURL" />
         </antcall>

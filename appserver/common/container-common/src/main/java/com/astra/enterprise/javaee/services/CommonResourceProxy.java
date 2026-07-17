@@ -1,0 +1,78 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.javaee.services;
+
+import com.sun.appserv.connectors.internal.api.ConnectorsUtil;
+import com.astra.enterprise.api.naming.NamingObjectProxy;
+import com.sun.enterprise.deployment.ResourceDescriptor;
+import org.glassfish.hk2.api.PerLookup;
+import org.glassfish.hk2.api.ServiceLocator;
+import com.astra.enterprise.internal.api.Globals;
+import com.astra.enterprise.resourcebase.resources.api.ResourceDeployer;
+import com.astra.enterprise.resourcebase.resources.util.ResourceManagerFactory;
+import org.jvnet.hk2.annotations.Service;
+
+import javax.inject.Inject;
+import javax.naming.Context;
+import javax.naming.NamingException;
+import java.io.Serializable;
+
+/**
+ * Created with IntelliJ IDEA.
+ * User: naman
+ * Date: 27/8/12
+ * Time: 2:51 PM
+ * To change this template use File | Settings | File Templates.
+ */
+@Service
+@PerLookup
+public class CommonResourceProxy implements NamingObjectProxy.InitializationNamingObjectProxy, Serializable {
+
+    @Inject
+    protected transient ServiceLocator serviceLocator;
+    protected ResourceDescriptor desc;
+    protected String actualResourceName;
+
+    public synchronized Object create(Context ic) throws NamingException {
+        if (actualResourceName == null) {
+
+            actualResourceName = ConnectorsUtil.deriveResourceName
+                    (desc.getResourceId(), desc.getName(), desc.getResourceType());
+
+            try {
+                if (serviceLocator == null) {
+                    serviceLocator = Globals.getDefaultHabitat();
+                    if (serviceLocator == null) {
+                        throw new NamingException("Unable to create resource " +
+                                "[" + desc.getName() + " ] as habitat is null");
+                    }
+                }
+                getResourceDeployer(desc).deployResource(desc);
+            } catch (Exception e) {
+                NamingException ne = new NamingException("Unable to create resource [" + desc.getName() + " ]");
+                ne.initCause(e);
+                throw ne;
+            }
+        }
+        return ic.lookup(actualResourceName);
+    }
+
+    protected ResourceDeployer getResourceDeployer(Object resource) {
+        return serviceLocator.<ResourceManagerFactory>getService(ResourceManagerFactory.class).getResourceDeployer(resource);
+    }
+
+    public synchronized void setDescriptor(ResourceDescriptor desc) {
+        this.desc = desc;
+    }
+}

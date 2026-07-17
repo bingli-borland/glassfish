@@ -15,6 +15,6 @@
 #
 
 -exportcontents: \
-                 org.glassfish.resources.deployer; \
-                 org.glassfish.resources.beans; \
-                 org.glassfish.resources.module; version=${project.osgi.version}
+                 com.astra.enterprise.resources.deployer; \
+                 com.astra.enterprise.resources.beans; \
+                 com.astra.enterprise.resources.module; version=${project.osgi.version}

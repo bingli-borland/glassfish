@@ -15,7 +15,7 @@
 #
 
 
--exportcontents: org.glassfish.jspcaching.integration.*; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.jspcaching.integration.*; version=${project.osgi.version}
 
 Import-Package: \
                 com.sun.logging.enterprise.system.container.web, \

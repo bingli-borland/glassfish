@@ -1,0 +1,103 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.webservices.node;
+
+import com.sun.enterprise.deployment.xml.WebServicesTagNames;
+import com.sun.enterprise.deployment.Addressing;
+import com.sun.enterprise.deployment.RespectBinding;
+import com.sun.enterprise.deployment.node.DisplayableComponentNode;
+import com.sun.enterprise.deployment.node.XMLElement;
+
+import java.util.Map;
+
+import org.w3c.dom.Node;
+
+/**
+ * This node does xml marshalling to/from web service respect-binding elements
+ *
+ * @author Bhakti Mehta
+ */
+public class RespectBindingNode extends DisplayableComponentNode {
+
+    private final static XMLElement tag =
+        new XMLElement(WebServicesTagNames.RESPECT_BINDING);
+
+
+    public RespectBindingNode() {
+        super();
+    }
+
+    /**
+     * @return the XML tag associated with this XMLNode
+     */
+    protected XMLElement getXMLRootTag() {
+        return tag;
+    }
+
+    @Override
+    protected RespectBinding createDescriptor() {
+       return new RespectBinding();
+    }
+
+
+    /**
+     * all sub-implementation of this class can use a dispatch table to map xml element to
+     * method name on the descriptor class for setting the element value.
+     *
+     * @return the map with the element name as a key, the setter method as a value
+     */
+    protected Map getDispatchTable() {
+        Map table = super.getDispatchTable();
+        table.put(WebServicesTagNames.RESPECT_BINDING_ENABLED, "setEnabled");
+
+        return table;
+    }
+
+    /**
+     * receives notification of the value for a particular tag
+     *
+     * @param element the xml element
+     * @param value it's associated value
+     */
+    public void setElementValue(XMLElement element, String value) {
+        String qname = element.getQName();
+        RespectBinding rb = (RespectBinding) getDescriptor();
+        if (WebServicesTagNames.RESPECT_BINDING_ENABLED.equals(qname)) {
+            rb.setEnabled( Boolean.valueOf(value));
+        } else super.setElementValue(element, value);
+    }
+
+    /**
+     * write the method descriptor class to a query-method DOM tree and
+     * return it
+     *
+     * @param parent node in the DOM tree
+     * @param node name for the root element of this xml fragment
+     * @param the descriptor to write
+     * @return the DOM tree top node
+     */
+    public Node writeDescriptor(Node parent, String nodeName,
+                                RespectBinding rb) {
+        Node wshNode = super.writeDescriptor(parent, nodeName, rb);
+
+        writeDisplayableComponentInfo(wshNode, rb);
+        appendTextChild(wshNode,
+                WebServicesTagNames.RESPECT_BINDING_ENABLED,
+                Boolean.valueOf(rb.isEnabled()).toString());
+
+        return wshNode;
+    }
+
+  
+}

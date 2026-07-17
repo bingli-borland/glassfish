@@ -1,0 +1,100 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.config.support;
+
+import com.sun.enterprise.config.serverbeans.AccessLog;
+import com.sun.enterprise.config.serverbeans.Config;
+import com.sun.enterprise.config.serverbeans.Configs;
+import com.sun.enterprise.config.serverbeans.HttpService;
+import com.sun.enterprise.config.util.ConfigApiLoggerInfo;
+
+import com.astra.enterprise.api.admin.AdminCommandContext;
+import org.jvnet.hk2.annotations.Service;
+import org.jvnet.hk2.config.ConfigSupport;
+import org.jvnet.hk2.config.SingleConfigCode;
+import org.jvnet.hk2.config.TransactionFailure;
+import org.jvnet.hk2.config.types.Property;
+
+import javax.inject.Inject;
+
+import java.util.Iterator;
+import java.util.List;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+
+@Service
+public class HttpServicePropertiesUpgrade extends BaseLegacyConfigurationUpgrade {
+    @Inject
+    private Configs configs;
+
+    public void execute(AdminCommandContext context) {
+        for (Config config : configs.getConfig()) {
+            HttpService service = config.getHttpService();
+            if(service == null)
+                continue;
+            boolean done = false;
+            try {
+                final List<Property> properties = service.getProperty();
+                final Iterator<Property> iterator = properties.iterator();
+                while (!done && iterator.hasNext()) {
+                    final Property property = iterator.next();
+                    String name = property.getName();
+                    if ("accessLoggingEnabled".equals(name)
+                        || "accessLogBufferSize".equals(name)
+                        || "accessLogWriteInterval".equals(name)
+                        || "sso-enabled".equals(name)) {
+                        done = true;
+                        upgrade(context, property, service);
+                    }
+                }
+            } catch (TransactionFailure tf) {
+                ConfigApiLoggerInfo.getLogger().log(Level.SEVERE, 
+                        ConfigApiLoggerInfo.ERR_UPGRADE_HTTP_SVC_PROPS, tf);
+                throw new RuntimeException(tf);
+            }
+        }
+    }
+
+    private void upgrade(final AdminCommandContext context, final Property property, final HttpService service)
+            throws TransactionFailure {
+        if ("accessLoggingEnabled".equals(property.getName())) {
+            updatePropertyToAttribute(context, service, "accessLoggingEnabled", "accessLoggingEnabled");
+        } else if ("accessLogBufferSize".equals(property.getName())) {
+            ConfigSupport.apply(new SingleConfigCode<AccessLog>() {
+                @Override
+                public Object run(AccessLog param) {
+                    param.setBufferSizeBytes(property.getValue());
+                    return param;
+                }
+            }, service.getAccessLog());
+            removeProperty(service, "accessLogBufferSize");
+            report(context,
+                "Moved http-service.property.accessLogBufferSize to http-service.access-log.buffer-size-bytes");
+        } else if ("accessLogWriteInterval".equals(property.getName())) {
+            ConfigSupport.apply(new SingleConfigCode<AccessLog>() {
+                @Override
+                public Object run(AccessLog param) {
+                    param.setWriteIntervalSeconds(property.getValue());
+                    return param;
+                }
+            }, service.getAccessLog());
+            removeProperty(service, "accessLogWriteInterval");
+            report(context,
+                "Moved http-service.property.accessLogWriteInterval to http-service.access-log.write-interval-seconds");
+        } else if ("sso-enabled".equals(property.getName())) {
+            updatePropertyToAttribute(context, service, "sso-enabled", "ssoEnabled");
+        }
+    }
+
+}

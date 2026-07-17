@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2008, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.v3.server;
 
@@ -39,16 +36,16 @@ import java.util.logging.Logger;
 import javax.inject.Inject;
 import javax.inject.Provider;
 import javax.inject.Singleton;
-import org.glassfish.api.FutureProvider;
-import org.glassfish.api.StartupRunLevel;
-import org.glassfish.api.admin.CommandRunner;
-import org.glassfish.api.admin.ParameterMap;
-import org.glassfish.api.admin.ProcessEnvironment;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.api.event.EventListener.Event;
-import org.glassfish.api.event.EventTypes;
-import org.glassfish.api.event.Events;
-import org.glassfish.common.util.Constants;
+import com.astra.enterprise.api.FutureProvider;
+import com.astra.enterprise.api.StartupRunLevel;
+import com.astra.enterprise.api.admin.CommandRunner;
+import com.astra.enterprise.api.admin.ParameterMap;
+import com.astra.enterprise.api.admin.ProcessEnvironment;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.event.EventListener.Event;
+import com.astra.enterprise.api.event.EventTypes;
+import com.astra.enterprise.api.event.Events;
+import com.astra.enterprise.common.util.Constants;
 import org.glassfish.hk2.api.ActiveDescriptor;
 import org.glassfish.hk2.api.Descriptor;
 import org.glassfish.hk2.api.DynamicConfiguration;
@@ -67,11 +64,11 @@ import org.glassfish.hk2.runlevel.RunLevelController;
 import org.glassfish.hk2.runlevel.RunLevelFuture;
 import org.glassfish.hk2.runlevel.RunLevelListener;
 import org.glassfish.hk2.utilities.BuilderHelper;
-import org.glassfish.internal.api.InitRunLevel;
-import org.glassfish.internal.api.InternalSystemAdministrator;
-import org.glassfish.internal.api.PostStartupRunLevel;
-import org.glassfish.kernel.KernelLoggerInfo;
-import org.glassfish.server.ServerEnvironmentImpl;
+import com.astra.enterprise.internal.api.InitRunLevel;
+import com.astra.enterprise.internal.api.InternalSystemAdministrator;
+import com.astra.enterprise.internal.api.PostStartupRunLevel;
+import com.astra.enterprise.kernel.KernelLoggerInfo;
+import com.astra.enterprise.server.ServerEnvironmentImpl;
 import org.jvnet.hk2.annotations.Service;
 
 

@@ -25,6 +25,6 @@
         <sun:staticText text="$resource{i18n_web.tree.webContainer}" />
     </sun:hyperlink>
     <!beforeCreate
-        setResourceBundle(key="i18n_web" bundle="org.glassfish.web.admingui.Strings");
+        setResourceBundle(key="i18n_web" bundle="com.astra.enterprise.web.admingui.Strings");
     />
 </sun:property>

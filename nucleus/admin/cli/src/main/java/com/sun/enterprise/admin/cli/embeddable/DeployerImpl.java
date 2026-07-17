@@ -1,29 +1,26 @@
 /*
- * Copyright (c) 2009, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.admin.cli.embeddable;
 
-import org.glassfish.admin.payload.PayloadFilesManager;
-import org.glassfish.admin.payload.PayloadImpl;
-import org.glassfish.api.ActionReport;
-import org.glassfish.api.admin.CommandException;
-import org.glassfish.api.admin.ParameterMap;
-import org.glassfish.api.admin.Payload;
-import org.glassfish.embeddable.Deployer;
-import org.glassfish.embeddable.GlassFishException;
+import com.astra.enterprise.admin.payload.PayloadFilesManager;
+import com.astra.enterprise.admin.payload.PayloadImpl;
+import com.astra.enterprise.api.ActionReport;
+import com.astra.enterprise.api.admin.CommandException;
+import com.astra.enterprise.api.admin.ParameterMap;
+import com.astra.enterprise.api.admin.Payload;
+import com.astra.enterprise.embeddable.Deployer;
+import com.astra.enterprise.embeddable.GlassFishException;
 import org.jvnet.hk2.annotations.ContractsProvided;
 
 import org.jvnet.hk2.annotations.Service;
@@ -45,7 +42,7 @@ import java.util.Collection;
 import java.util.Properties;
 import java.util.logging.Level;
 import java.util.logging.Logger;
-import org.glassfish.internal.api.InternalSystemAdministrator;
+import com.astra.enterprise.internal.api.InternalSystemAdministrator;
 
 /**
  * This is an implementation of {@link Deployer}.
@@ -95,7 +92,7 @@ public class DeployerImpl implements Deployer {
             String command = "deploy";
             ActionReport actionReport = executer.createActionReport();
             ParameterMap commandParams = executer.getParameters(command, newParams);
-            org.glassfish.api.admin.CommandRunner.CommandInvocation inv =
+            com.astra.enterprise.api.admin.CommandRunner.CommandInvocation inv =
                     executer.getCommandRunner().getCommandInvocation(command, actionReport, kernelIdentity.getSubject());
             inv.parameters(commandParams);
             // set outputbound payload if --retrieve option is specified.

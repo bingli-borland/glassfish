@@ -17,7 +17,7 @@
 -->
 
 <dynamicTreeNode id="threadPools"
-	treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	children="#{requestScope.children}"
 	childImageURL="/resource/web/images/threadPool.gif"
 	childExpanded="false"
@@ -26,7 +26,7 @@
         imageURL="/resource/web/images/threadPool.gif"
 	url="/web/configuration/threadPools.jsf?configName=${configName}">
     <ui:event type="beforeCreate">
-        setResourceBundle(key="i18n_web" bundle="org.glassfish.web.admingui.Strings");
+        setResourceBundle(key="i18n_web" bundle="com.astra.enterprise.web.admingui.Strings");
 	gf.restRequest(endpoint="#{sessionScope.REST_URL}/configs/config/${configName}/thread-pools/thread-pool.json" method="get" result="#{requestScope.resp}");
 	setAttribute(key="children" value="#{requestScope.resp.data.extraProperties.childResources}");
     </ui:event>

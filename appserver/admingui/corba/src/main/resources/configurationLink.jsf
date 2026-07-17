@@ -25,7 +25,7 @@
         <sun:staticText text="$resource{i18n_corba.tree.orb}" />
     </sun:hyperlink>
     <!beforeCreate
-        setResourceBundle(key="i18n_corba" bundle="org.glassfish.corba.admingui.Strings")
+        setResourceBundle(key="i18n_corba" bundle="com.astra.enterprise.corba.admingui.Strings")
     />
 </sun:property>
 

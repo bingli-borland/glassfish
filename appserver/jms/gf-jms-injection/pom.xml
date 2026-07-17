@@ -19,7 +19,7 @@
 
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <parent>
-        <groupId>org.glassfish.main.jms</groupId>
+        <groupId>com.astra.enterprise.main.jms</groupId>
         <artifactId>jms</artifactId>
         <version>5.1.0</version>
         <relativePath>../pom.xml</relativePath>
@@ -45,19 +45,19 @@
 
     <dependencies>
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>internal-api</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>glassfish-api</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <dependency>
-            <groupId>org.glassfish.main.web</groupId>
+            <groupId>com.astra.enterprise.main.web</groupId>
             <artifactId>weld-integration</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
@@ -70,7 +70,7 @@
         </dependency>
 
          <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>connectors-internal-api</artifactId>
             <version>${project.version}</version>
         </dependency>

@@ -22,7 +22,7 @@
         fine to me.  This seems like a bug in FindBugs.
     -->
     <Match>
-        <Class name="org.glassfish.contextpropagation.internal.Utils"/>
+        <Class name="com.astra.enterprise.contextpropagation.internal.Utils"/>
         <Method name="toString"/>
         <Bug pattern="INT_BAD_COMPARISON_WITH_SIGNED_BYTE"/>
     </Match>

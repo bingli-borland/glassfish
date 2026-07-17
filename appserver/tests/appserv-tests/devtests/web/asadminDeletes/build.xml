@@ -51,7 +51,7 @@
     </target>
 
     <target name="all" depends="init-common, build">
-        <run-test classname="org.glassfish.devtests.web.asadmindeletes.WebTest" classpath="${test}"/>
+        <run-test classname="com.astra.enterprise.devtests.web.asadmindeletes.WebTest" classpath="${test}"/>
     </target>
 
     <target name="usage">

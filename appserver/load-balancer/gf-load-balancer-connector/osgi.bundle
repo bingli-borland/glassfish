@@ -15,5 +15,5 @@
 #
 
 -exportcontents: \
-                        org.glassfish.loadbalancer.config; \
-                        org.glassfish.loadbalancer.config.customvalidators; version=${project.osgi.version}
+                        com.astra.enterprise.loadbalancer.config; \
+                        com.astra.enterprise.loadbalancer.config.customvalidators; version=${project.osgi.version}

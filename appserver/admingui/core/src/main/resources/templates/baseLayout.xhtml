@@ -17,7 +17,7 @@
 -->
 
 <ui:event type="initPage">
-    setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings");
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings");
     getPluginIdFromViewId(viewId="#{facesContext.viewRoot.viewId}", pluginId="#{pluginId}");
 </ui:event>
 
@@ -28,8 +28,8 @@
             initSessionAttributes();
             if ("!#{sessionScope.fieldLengths}") {
                 // Reads a properties file located at:
-                //   v3/admingui/common/src/main/resources/org/glassfish/common/FieldLengths.properties
-                setResourceBundle(key="tmpLengths" bundle="org.glassfish.common.FieldLengths");
+                //   v3/admingui/common/src/main/resources/com/astra/enterprise/common/FieldLengths.properties
+                setResourceBundle(key="tmpLengths" bundle="com.astra.enterprise.common.FieldLengths");
 
                 // Passes the ResourceBundle (#{tmpLengths}) into Java code... the ResourceBundle will
                 // need to be converted into a Map<String, String> (or maybe Map<String, Integer>?)

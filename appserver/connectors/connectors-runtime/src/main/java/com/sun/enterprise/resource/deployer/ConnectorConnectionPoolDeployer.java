@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.resource.deployer;
 
@@ -30,10 +27,10 @@ import com.sun.enterprise.deployment.ConnectorConfigProperty;
 import com.sun.enterprise.deployment.ConnectorDescriptor;
 import com.sun.enterprise.util.i18n.StringManager;
 import com.sun.logging.LogDomains;
-import org.glassfish.connectors.config.SecurityMap;
-import org.glassfish.resourcebase.resources.api.PoolInfo;
-import org.glassfish.resourcebase.resources.api.ResourceDeployer;
-import org.glassfish.resourcebase.resources.api.ResourceDeployerInfo;
+import com.astra.enterprise.connectors.config.SecurityMap;
+import com.astra.enterprise.resourcebase.resources.api.PoolInfo;
+import com.astra.enterprise.resourcebase.resources.api.ResourceDeployer;
+import com.astra.enterprise.resourcebase.resources.api.ResourceDeployerInfo;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.types.Property;
 
@@ -49,7 +46,7 @@ import java.util.logging.Logger;
  */
 
 @Service
-@ResourceDeployerInfo(org.glassfish.connectors.config.ConnectorConnectionPool.class)
+@ResourceDeployerInfo(com.astra.enterprise.connectors.config.ConnectorConnectionPool.class)
 @Singleton
 public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDeployer{
 
@@ -74,9 +71,9 @@ public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDe
             _logger.fine("ConnectorConnectionPoolDeployer : deployResource ");
         }
 
-        final org.glassfish.connectors.config.ConnectorConnectionPool
+        final com.astra.enterprise.connectors.config.ConnectorConnectionPool
                 domainCcp =
-                (org.glassfish.connectors.config.ConnectorConnectionPool) resource;
+                (com.astra.enterprise.connectors.config.ConnectorConnectionPool) resource;
 
         // If the user is trying to modify the default pool,
         // redirect call to redeployResource
@@ -128,8 +125,8 @@ public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDe
      * {@inheritDoc}
      */
     public void deployResource(Object resource) throws Exception {
-        org.glassfish.connectors.config.ConnectorConnectionPool ccp =
-                (org.glassfish.connectors.config.ConnectorConnectionPool)resource;
+        com.astra.enterprise.connectors.config.ConnectorConnectionPool ccp =
+                (com.astra.enterprise.connectors.config.ConnectorConnectionPool)resource;
         PoolInfo poolInfo = ConnectorsUtil.getPoolInfo(ccp);
         deployResource(resource, poolInfo.getApplicationName(), poolInfo.getModuleName());
     }
@@ -141,9 +138,9 @@ public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDe
         if(_logger.isLoggable(Level.FINE)) {
             _logger.fine("ConnectorConnectionPoolDeployer : undeployResource : ");
         }
-        final org.glassfish.connectors.config.ConnectorConnectionPool
+        final com.astra.enterprise.connectors.config.ConnectorConnectionPool
                 domainCcp =
-                (org.glassfish.connectors.config.ConnectorConnectionPool) resource;
+                (com.astra.enterprise.connectors.config.ConnectorConnectionPool) resource;
         PoolInfo poolInfo = new PoolInfo(domainCcp.getName(), applicationName, moduleName);
         actualUndeployResource(domainCcp, poolInfo);
     }
@@ -156,15 +153,15 @@ public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDe
         if(_logger.isLoggable(Level.FINE)) {
             _logger.fine("ConnectorConnectionPoolDeployer : undeployResource : ");
         }
-        final org.glassfish.connectors.config.ConnectorConnectionPool
+        final com.astra.enterprise.connectors.config.ConnectorConnectionPool
                 domainCcp =
-                (org.glassfish.connectors.config.ConnectorConnectionPool) resource;
+                (com.astra.enterprise.connectors.config.ConnectorConnectionPool) resource;
         PoolInfo poolInfo = ConnectorsUtil.getPoolInfo(domainCcp);
 
         actualUndeployResource(domainCcp, poolInfo);
     }
 
-    private void actualUndeployResource(org.glassfish.connectors.config.ConnectorConnectionPool domainCcp,
+    private void actualUndeployResource(com.astra.enterprise.connectors.config.ConnectorConnectionPool domainCcp,
                                         PoolInfo poolInfo) throws ConnectorRuntimeException {
         if(_logger.isLoggable(Level.FINE)) {
             _logger.log(Level.FINE, "Calling backend to delete ConnectorConnectionPool", domainCcp);
@@ -190,9 +187,9 @@ public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDe
             throws Exception {
         //Connector connection pool reconfiguration or
         //change in security maps 
-        org.glassfish.connectors.config.ConnectorConnectionPool
+        com.astra.enterprise.connectors.config.ConnectorConnectionPool
                 domainCcp =
-                (org.glassfish.connectors.config.ConnectorConnectionPool) resource;
+                (com.astra.enterprise.connectors.config.ConnectorConnectionPool) resource;
         List<SecurityMap> securityMaps = domainCcp.getSecurityMap();
 
         //Since 8.1 PE/SE/EE, only if pool has already been deployed in this 
@@ -242,7 +239,7 @@ public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDe
      * {@inheritDoc}
      */
     public boolean handles(Object resource){
-        return resource instanceof org.glassfish.connectors.config.ConnectorConnectionPool;
+        return resource instanceof com.astra.enterprise.connectors.config.ConnectorConnectionPool;
     }
 
     /**
@@ -274,7 +271,7 @@ public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDe
     }
 
     private ConnectorConnectionPool getConnectorConnectionPool(
-            org.glassfish.connectors.config.ConnectorConnectionPool domainCcp, PoolInfo poolInfo)
+            com.astra.enterprise.connectors.config.ConnectorConnectionPool domainCcp, PoolInfo poolInfo)
             throws Exception {
         ConnectorConnectionPool ccp ;
         ccp = new ConnectorConnectionPool(poolInfo);
@@ -467,7 +464,7 @@ public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDe
      * easy in case of a reconfig
      */
     public void convertElementPropertyToPoolProperty(ConnectorConnectionPool ccp,
-                                                     org.glassfish.connectors.config.ConnectorConnectionPool domainCcp) {
+                                                     com.astra.enterprise.connectors.config.ConnectorConnectionPool domainCcp) {
         List<Property> elemProps = domainCcp.getProperty();
         if (elemProps == null) {
             return;
@@ -536,7 +533,7 @@ public class ConnectorConnectionPoolDeployer extends AbstractConnectorResourceDe
     }
 
     private boolean isAuthCredentialsDefinedInPool(
-            org.glassfish.connectors.config.ConnectorConnectionPool domainCcp) {
+            com.astra.enterprise.connectors.config.ConnectorConnectionPool domainCcp) {
         List<Property> elemProps = domainCcp.getProperty();
         if (elemProps == null) {
             return false;

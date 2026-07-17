@@ -15,5 +15,5 @@
 #
 
 
--exportcontents: org.glassfish.persistence.common; \
-                 org.glassfish.persistence.common.database; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.persistence.common; \
+                 com.astra.enterprise.persistence.common.database; version=${project.osgi.version}

@@ -17,7 +17,7 @@
 -->
 
 <ui:event type="initPage">
-    setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings");
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings");
     if(!$session{supportCluster}) {
         if (!$pageSession{configName}) {
             setPageSessionAttribute(key="configName" value="server-config");

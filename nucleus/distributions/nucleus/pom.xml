@@ -20,7 +20,7 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.glassfish.main.distributions</groupId>
+        <groupId>com.astra.enterprise.main.distributions</groupId>
         <artifactId>nucleus-distributions</artifactId>
         <version>5.1.0</version>
     </parent>
@@ -48,14 +48,14 @@
 
    <dependencies>
         <dependency>
-            <groupId>org.glassfish.main.featuresets</groupId>
+            <groupId>com.astra.enterprise.main.featuresets</groupId>
             <artifactId>nucleus</artifactId>
             <version>${project.version}</version>
             <type>pom</type>
             <optional>true</optional>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.distributions</groupId>
+            <groupId>com.astra.enterprise.main.distributions</groupId>
             <artifactId>nucleus-common</artifactId>
             <version>${project.version}</version>
             <type>zip</type>

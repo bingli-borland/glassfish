@@ -1091,11 +1091,11 @@ AS_ADMIN_MASTERPASSWORD=${master.password}
 </target>
 
 <!-- CLASSPATH including embedded ant-tasks.jar and uber jar (or static-shell jar) should be set externally -->
-<taskdef name="glassfish-embedded-deploy" classname="org.glassfish.ant.embedded.tasks.DeployTask"/>
-<taskdef name="glassfish-embedded-undeploy" classname="org.glassfish.ant.embedded.tasks.UndeployTask"/>
-<taskdef name="glassfish-embedded-start" classname="org.glassfish.ant.embedded.tasks.StartServerTask"/>
-<taskdef name="glassfish-embedded-stop" classname="org.glassfish.ant.embedded.tasks.StopServerTask"/>
-<taskdef name="glassfish-embedded-admin" classname="org.glassfish.ant.embedded.tasks.AdminTask"/>
+<taskdef name="glassfish-embedded-deploy" classname="com.astra.enterprise.ant.embedded.tasks.DeployTask"/>
+<taskdef name="glassfish-embedded-undeploy" classname="com.astra.enterprise.ant.embedded.tasks.UndeployTask"/>
+<taskdef name="glassfish-embedded-start" classname="com.astra.enterprise.ant.embedded.tasks.StartServerTask"/>
+<taskdef name="glassfish-embedded-stop" classname="com.astra.enterprise.ant.embedded.tasks.StopServerTask"/>
+<taskdef name="glassfish-embedded-admin" classname="com.astra.enterprise.ant.embedded.tasks.AdminTask"/>
 
 <target name="start-server-embedded-with-static-shell" if="env.S1AS_HOME">
     <echo> === EMBEDDED STARTING WITH GLASSFISH INSTALLATION at ${env.S1AS_HOME} === </echo>

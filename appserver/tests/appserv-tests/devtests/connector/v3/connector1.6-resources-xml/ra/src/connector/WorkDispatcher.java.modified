@@ -17,7 +17,7 @@
 package connector;
 
 import com.sun.enterprise.connectors.work.inflow.CustomWorkContext_D;
-import org.glassfish.security.common.PrincipalImpl;
+import com.astra.enterprise.security.common.PrincipalImpl;
 
 import java.lang.reflect.Method;
 import javax.resource.spi.ActivationSpec;

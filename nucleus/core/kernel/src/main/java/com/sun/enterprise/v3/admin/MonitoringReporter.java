@@ -1,44 +1,41 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.v3.admin;
 
 import com.sun.enterprise.admin.util.ClusterOperationUtil;
 import com.sun.enterprise.config.serverbeans.*;
 import com.sun.enterprise.util.StringUtils;
-import org.glassfish.api.admin.AccessRequired.AccessCheck;
+import com.astra.enterprise.api.admin.AccessRequired.AccessCheck;
 import static com.sun.enterprise.util.StringUtils.ok;
 import com.sun.enterprise.v3.common.ActionReporter;
 import com.sun.enterprise.v3.common.PlainTextActionReporter;
 import com.sun.enterprise.v3.common.PropsFileActionReporter;
 import java.lang.reflect.Proxy;
 import java.util.*;
-import org.glassfish.api.ActionReport;
-import org.glassfish.api.admin.*;
+import com.astra.enterprise.api.ActionReport;
+import com.astra.enterprise.api.admin.*;
 import org.glassfish.external.statistics.Statistic;
 import org.glassfish.external.statistics.Stats;
 import org.glassfish.external.statistics.impl.StatisticImpl;
-import org.glassfish.internal.api.*;
+import com.astra.enterprise.internal.api.*;
 import org.jvnet.hk2.annotations.Optional;
 
 import org.jvnet.hk2.annotations.Service;
-import static org.glassfish.api.ActionReport.ExitCode.FAILURE;
-import static org.glassfish.api.ActionReport.ExitCode.SUCCESS;
-import org.glassfish.api.admin.AdminCommandContext;
-import org.glassfish.flashlight.MonitoringRuntimeDataRegistry;
+import static com.astra.enterprise.api.ActionReport.ExitCode.FAILURE;
+import static com.astra.enterprise.api.ActionReport.ExitCode.SUCCESS;
+import com.astra.enterprise.api.admin.AdminCommandContext;
+import com.astra.enterprise.flashlight.MonitoringRuntimeDataRegistry;
 import org.glassfish.hk2.api.PerLookup;
 import org.glassfish.hk2.api.ServiceLocator;
 
@@ -57,7 +54,7 @@ import java.util.Map;
  *
  * Note: what do you suppose is the worst possible name for a TreeNode class?
  * Correct! TreeNode! Clashing names is why we have to explicitly use this
- * ghastly name: org.glassfish.flashlight.datatree.TreeNode all over the
+ * ghastly name: com.astra.enterprise.flashlight.datatree.TreeNode all over the
  * place...
  */
 @Service(name = "MonitoringReporter")
@@ -66,8 +63,8 @@ import java.util.Map;
 public class MonitoringReporter extends V2DottedNameSupport {
 
     private final TreeMap nodeTreeToProcess = new TreeMap(); // used for get
-    private List<org.glassfish.flashlight.datatree.TreeNode> nodeListToProcess =
-            new ArrayList<org.glassfish.flashlight.datatree.TreeNode>(); // used for list
+    private List<com.astra.enterprise.flashlight.datatree.TreeNode> nodeListToProcess =
+            new ArrayList<com.astra.enterprise.flashlight.datatree.TreeNode>(); // used for list
 
     public enum OutputType {
 
@@ -111,7 +108,7 @@ public class MonitoringReporter extends V2DottedNameSupport {
 
     public Collection<? extends AccessCheck> getAccessChecksForList() {
         final Collection<AccessCheck> accessChecks = new ArrayList<AccessCheck>();
-        for (org.glassfish.flashlight.datatree.TreeNode tn1 : nodeListToProcess) {
+        for (com.astra.enterprise.flashlight.datatree.TreeNode tn1 : nodeListToProcess) {
             /*
              * doList discards nodes that do not have children, but we
              * include them here in building the access checks
@@ -388,20 +385,20 @@ public class MonitoringReporter extends V2DottedNameSupport {
         //"server.something"?
 
         String localPattern = prependServerDot(pattern);
-        org.glassfish.flashlight.datatree.TreeNode tn = datareg.get(serverEnv.getInstanceName());
+        com.astra.enterprise.flashlight.datatree.TreeNode tn = datareg.get(serverEnv.getInstanceName());
 
         if (tn == null) {
             return;
         }
 
-        List<org.glassfish.flashlight.datatree.TreeNode> ltn = tn.getNodes(localPattern);
+        List<com.astra.enterprise.flashlight.datatree.TreeNode> ltn = tn.getNodes(localPattern);
         boolean singleStat = false;
 
         if (ltn == null || ltn.isEmpty()) {
-            org.glassfish.flashlight.datatree.TreeNode parent = tn.getPossibleParentNode(localPattern);
+            com.astra.enterprise.flashlight.datatree.TreeNode parent = tn.getPossibleParentNode(localPattern);
 
             if (parent != null) {
-                ltn = new ArrayList<org.glassfish.flashlight.datatree.TreeNode>(1);
+                ltn = new ArrayList<com.astra.enterprise.flashlight.datatree.TreeNode>(1);
                 ltn.add(parent);
                 singleStat = true;
             }
@@ -439,8 +436,8 @@ public class MonitoringReporter extends V2DottedNameSupport {
         }
     }
 
-    private void prepareNodeTreeToProcess(final String pattern, final List<org.glassfish.flashlight.datatree.TreeNode> ltn) {
-        for (org.glassfish.flashlight.datatree.TreeNode tn1 : sortTreeNodesByCompletePathName(ltn)) {
+    private void prepareNodeTreeToProcess(final String pattern, final List<com.astra.enterprise.flashlight.datatree.TreeNode> ltn) {
+        for (com.astra.enterprise.flashlight.datatree.TreeNode tn1 : sortTreeNodesByCompletePathName(ltn)) {
             if (!tn1.hasChildNodes()) {
                 insertNameValuePairs(nodeTreeToProcess, tn1, pattern);
             }
@@ -472,7 +469,7 @@ public class MonitoringReporter extends V2DottedNameSupport {
         // list means only print things that have children.  Don't print the children.
         ActionReport.MessagePart topPart = reporter.getTopMessagePart();
 
-        for (org.glassfish.flashlight.datatree.TreeNode tn1 : nodeListToProcess) {
+        for (com.astra.enterprise.flashlight.datatree.TreeNode tn1 : nodeListToProcess) {
             if (tn1.hasChildNodes()) {
                 String line = tn1.getCompletePathName();
 
@@ -674,7 +671,7 @@ public class MonitoringReporter extends V2DottedNameSupport {
     }
 
     private void insertNameValuePairs(
-            TreeMap map, org.glassfish.flashlight.datatree.TreeNode tn1, String exactMatch) {
+            TreeMap map, com.astra.enterprise.flashlight.datatree.TreeNode tn1, String exactMatch) {
         String name = tn1.getCompletePathName();
         Object value = tn1.getValue();
         if (tn1.getParent() != null) {

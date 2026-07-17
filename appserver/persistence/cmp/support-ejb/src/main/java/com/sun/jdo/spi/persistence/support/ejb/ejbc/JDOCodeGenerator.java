@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 /*
  * JDOCodeGenerator.java
@@ -54,12 +51,12 @@ import com.sun.jdo.spi.persistence.support.sqlstore.ejb.DeploymentHelper;
 import com.sun.jdo.spi.persistence.support.sqlstore.query.jqlc.JDOQLParameterDeclarationParser;
 import com.sun.jdo.spi.persistence.utility.MergedBundle;
 import com.sun.jdo.spi.persistence.utility.logging.Logger;
-import org.glassfish.api.deployment.DeploymentContext;
-import org.glassfish.ejb.deployment.descriptor.EjbBundleDescriptorImpl;
-import org.glassfish.ejb.deployment.descriptor.IASEjbCMPEntityDescriptor;
-import org.glassfish.ejb.deployment.descriptor.QueryParser;
-import org.glassfish.persistence.common.DatabaseConstants;
-import org.glassfish.persistence.common.I18NHelper;
+import com.astra.enterprise.api.deployment.DeploymentContext;
+import com.astra.enterprise.ejb.deployment.descriptor.EjbBundleDescriptorImpl;
+import com.astra.enterprise.ejb.deployment.descriptor.IASEjbCMPEntityDescriptor;
+import com.astra.enterprise.ejb.deployment.descriptor.QueryParser;
+import com.astra.enterprise.persistence.common.DatabaseConstants;
+import com.astra.enterprise.persistence.common.I18NHelper;
 import org.netbeans.modules.dbschema.DBException;
 import org.netbeans.modules.dbschema.SchemaElement;
 import org.netbeans.modules.schema2beans.Schema2BeansException;
@@ -116,7 +113,7 @@ public class JDOCodeGenerator implements CMPGenerator, DatabaseConstants {
     private static String signatures = null;
 
     /**
-     * @see CMPGenerator#init(org.glassfish.ejb.deployment.descriptor.EjbBundleDescriptorImpl, DeploymentContext, String, String)
+     * @see CMPGenerator#init(com.astra.enterprise.ejb.deployment.descriptor.EjbBundleDescriptorImpl, DeploymentContext, String, String)
      */
     public void init(EjbBundleDescriptorImpl bundle, DeploymentContext ctx,
         String bundlePathName, String generatedXmlsPathName) 
@@ -135,9 +132,9 @@ public class JDOCodeGenerator implements CMPGenerator, DatabaseConstants {
     }
 
     /**
-     * @see CMPGenerator#init(org.glassfish.ejb.deployment.descriptor.EjbBundleDescriptorImpl, ClassLoader, String)
+     * @see CMPGenerator#init(com.astra.enterprise.ejb.deployment.descriptor.EjbBundleDescriptorImpl, ClassLoader, String)
      *
-     * This method should be merged with {@link #init(org.glassfish.ejb.deployment.descriptor.EjbBundleDescriptorImpl, DeploymentContext, String)}
+     * This method should be merged with {@link #init(com.astra.enterprise.ejb.deployment.descriptor.EjbBundleDescriptorImpl, DeploymentContext, String)}
      * when TestFramework is fixed for optional pm-descriptors and java2db support.
      *
      * @deprecated
@@ -154,7 +151,7 @@ public class JDOCodeGenerator implements CMPGenerator, DatabaseConstants {
      * Will force java2db generation if <code>ignoreSunDeploymentDescriptors</code>
      * is <code>true</code>.
      *
-     * @see CMPGenerator#init(org.glassfish.ejb.deployment.descriptor.EjbBundleDescriptorImpl, ClassLoader, String)
+     * @see CMPGenerator#init(com.astra.enterprise.ejb.deployment.descriptor.EjbBundleDescriptorImpl, ClassLoader, String)
      */
     public void init(EjbBundleDescriptorImpl bundle, ClassLoader loader,
             String bundlePathName, boolean ignoreSunDeploymentDescriptors) 

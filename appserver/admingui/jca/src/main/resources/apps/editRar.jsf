@@ -19,7 +19,7 @@
 <!-- editRar.jsf -->
 
 <!initPage
-    setResourceBundle(key="i18njca" bundle="org.glassfish.jca.admingui.Strings");
+    setResourceBundle(key="i18njca" bundle="com.astra.enterprise.jca.admingui.Strings");
     setPageSessionAttribute(key="showDeploymentOrder" value="#{true}")
     setPageSessionAttribute(key="showJavaWebStart" value="#{false}")
     setPageSessionAttribute(key="showVS" value="#{false}")

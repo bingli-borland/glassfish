@@ -18,9 +18,9 @@
 
 <sun:tabSet id="batchExecutionTabs" immediate="$boolean{true}" selected="#{sessionScope.batchExecutionTabs}">
     <!beforeCreate
-            setResourceBundle(key="i18nf" bundle="org.glassfish.full.admingui.Strings");
-            setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings");
-            setResourceBundle(key="i18ncs" bundle="org.glassfish.cluster.admingui.Strings")
+            setResourceBundle(key="i18nf" bundle="com.astra.enterprise.full.admingui.Strings");
+            setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings");
+            setResourceBundle(key="i18ncs" bundle="com.astra.enterprise.cluster.admingui.Strings")
         />
     <sun:tab id="jobParameters" immediate="$boolean{true}" text="$resource{i18nf.batch.jobParametersTab}" toolTip="$resource{i18nf.batch.jobParametersTabTip}" >
         <!command

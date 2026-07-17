@@ -1,22 +1,19 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.security.auth.login;
 
-import org.glassfish.security.common.Group;
+import com.astra.enterprise.security.common.Group;
 import java.util.Set;
 import java.util.Iterator;
 import java.util.Enumeration;
@@ -50,7 +47,7 @@ import com.sun.enterprise.security.auth.realm.NoSuchUserException;
 import com.sun.enterprise.security.common.ClientSecurityContext;
 //import com.sun.enterprise.appclient.AppContainer;
 import com.sun.enterprise.security.common.SecurityConstants;
-import org.glassfish.internal.api.Globals;
+import com.astra.enterprise.internal.api.Globals;
 
 
 /** 
@@ -253,8 +250,8 @@ public class LoginContextDriver  {
         
         final Subject s = new Subject();
 
-        final org.glassfish.security.common.PrincipalImpl p 
-            = new org.glassfish.security.common.PrincipalImpl(username);
+        final com.astra.enterprise.security.common.PrincipalImpl p 
+            = new com.astra.enterprise.security.common.PrincipalImpl(username);
 
         final GSSUPName name = new GSSUPName(username, realmName);
 

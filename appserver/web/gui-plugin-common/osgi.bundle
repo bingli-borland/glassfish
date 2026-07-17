@@ -15,4 +15,4 @@
 #
 
 
--exportcontents: org.glassfish.web.plugin.common; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.web.plugin.common; version=${project.osgi.version}

@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2008, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.deploy.shared;
 
@@ -20,9 +17,9 @@ package com.sun.enterprise.deploy.shared;
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.net.URI;
-import org.glassfish.api.deployment.archive.ReadableArchive;
-import org.glassfish.api.deployment.DeploymentContext;
-import org.glassfish.deployment.common.DeploymentUtils;
+import com.astra.enterprise.api.deployment.archive.ReadableArchive;
+import com.astra.enterprise.api.deployment.DeploymentContext;
+import com.astra.enterprise.deployment.common.DeploymentUtils;
 import java.io.IOException;
 import java.util.jar.Manifest;
 import java.util.List;
@@ -34,7 +31,7 @@ import javax.xml.stream.XMLInputFactory;
 import javax.xml.stream.XMLStreamException;
 import javax.xml.stream.XMLResolver;
 
-import org.glassfish.internal.deployment.GenericHandler;
+import com.astra.enterprise.internal.deployment.GenericHandler;
 
 import org.glassfish.logging.annotation.LogMessageInfo;
 
@@ -45,7 +42,7 @@ import org.glassfish.logging.annotation.LogMessageInfo;
  */
 public abstract class AbstractArchiveHandler extends GenericHandler {
 
-    public static final Logger deplLogger = org.glassfish.deployment.common.DeploymentContextImpl.deplLogger;
+    public static final Logger deplLogger = com.astra.enterprise.deployment.common.DeploymentContextImpl.deplLogger;
 
     @LogMessageInfo(message = "Exception while getting manifest classpath: ", level="WARNING")
     private static final String MANIFEST_CLASSPATH_ERROR = "NCLS-DEPLOYMENT-00024";

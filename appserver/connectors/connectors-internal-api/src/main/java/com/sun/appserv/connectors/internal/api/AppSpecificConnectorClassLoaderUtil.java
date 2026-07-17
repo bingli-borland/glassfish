@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2009, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.appserv.connectors.internal.api;
 
@@ -51,18 +48,18 @@ import com.sun.enterprise.deployment.runtime.connector.ResourceAdapter;
 import com.sun.enterprise.deployment.runtime.connector.SunConnector;
 import com.sun.enterprise.deployment.util.DOLUtils;
 import com.sun.logging.LogDomains;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.connectors.config.AdminObjectResource;
-import org.glassfish.connectors.config.ConnectorConnectionPool;
-import org.glassfish.connectors.config.ConnectorResource;
-import org.glassfish.connectors.config.ConnectorService;
-import org.glassfish.connectors.config.ResourceAdapterConfig;
-import org.glassfish.connectors.config.WorkSecurityMap;
-import org.glassfish.deployment.common.Descriptor;
-import org.glassfish.deployment.common.ModuleDescriptor;
-import org.glassfish.deployment.common.RootDeploymentDescriptor;
-import org.glassfish.internal.data.ApplicationInfo;
-import org.glassfish.internal.data.ApplicationRegistry;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.connectors.config.AdminObjectResource;
+import com.astra.enterprise.connectors.config.ConnectorConnectionPool;
+import com.astra.enterprise.connectors.config.ConnectorResource;
+import com.astra.enterprise.connectors.config.ConnectorService;
+import com.astra.enterprise.connectors.config.ResourceAdapterConfig;
+import com.astra.enterprise.connectors.config.WorkSecurityMap;
+import com.astra.enterprise.deployment.common.Descriptor;
+import com.astra.enterprise.deployment.common.ModuleDescriptor;
+import com.astra.enterprise.deployment.common.RootDeploymentDescriptor;
+import com.astra.enterprise.internal.data.ApplicationInfo;
+import com.astra.enterprise.internal.data.ApplicationRegistry;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.types.Property;
 

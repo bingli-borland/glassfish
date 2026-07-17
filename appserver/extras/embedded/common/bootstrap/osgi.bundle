@@ -14,10 +14,10 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
-Bundle-Activator: org.glassfish.uberjar.activator.UberJarGlassFishActivator
+Bundle-Activator: com.astra.enterprise.uberjar.activator.UberJarGlassFishActivator
 
--exportcontents: org.glassfish.embeddable; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.embeddable; version=${project.osgi.version}
 
-Main-Class: org.glassfish.uberjar.UberJarMain
+Main-Class: com.astra.enterprise.uberjar.UberJarMain
 
-Bundle-SymbolicName: org.glassfish.uberjar.activator
+Bundle-SymbolicName: com.astra.enterprise.uberjar.activator

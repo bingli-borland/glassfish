@@ -36,7 +36,7 @@
                 type="org.glassfish.admingui:appTypeDropdown"
                 priority="1000"
                 parentId="form"
-                content="other|org.glassfish.admingui.core.Strings|deploy.type.other"
+                content="other|com.astra.enterprise.admingui.core.Strings|deploy.type.other"
 
         />
 

@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2010, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.security.admin.cli;
 
@@ -25,25 +22,25 @@ import com.sun.enterprise.config.serverbeans.SecureAdmin;
 import com.sun.enterprise.config.serverbeans.SecureAdminHelper.SecureAdminCommandException;
 import com.sun.enterprise.security.SecurityLoggerInfo;
 
-import org.glassfish.grizzly.config.dom.FileCache;
-import org.glassfish.grizzly.config.dom.Http;
-import org.glassfish.grizzly.config.dom.HttpRedirect;
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.NetworkListener;
-import org.glassfish.grizzly.config.dom.PortUnification;
-import org.glassfish.grizzly.config.dom.Protocol;
-import org.glassfish.grizzly.config.dom.ProtocolFinder;
-import org.glassfish.grizzly.config.dom.Protocols;
-import org.glassfish.grizzly.config.dom.Ssl;
+import com.astra.enterprise.grizzly.config.dom.FileCache;
+import com.astra.enterprise.grizzly.config.dom.Http;
+import com.astra.enterprise.grizzly.config.dom.HttpRedirect;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.PortUnification;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.ProtocolFinder;
+import com.astra.enterprise.grizzly.config.dom.Protocols;
+import com.astra.enterprise.grizzly.config.dom.Ssl;
 import java.beans.PropertyVetoException;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
-import org.glassfish.api.ActionReport;
-import org.glassfish.api.admin.AdminCommand;
-import org.glassfish.api.admin.AdminCommandContext;
+import com.astra.enterprise.api.ActionReport;
+import com.astra.enterprise.api.admin.AdminCommand;
+import com.astra.enterprise.api.admin.AdminCommandContext;
 import javax.inject.Inject;
 import org.jvnet.hk2.config.ConfigSupport;
 import org.jvnet.hk2.config.SingleConfigCode;
@@ -590,7 +587,7 @@ public abstract class SecureAdminCommand implements AdminCommand {
 
         private final String name;
         private final String protocolName;
-        private final String classname = "org.glassfish.grizzly.config.portunif.HttpProtocolFinder";
+        private final String classname = "com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder";
 
         private ProtocolFinderInfo(final String name, final String protocolName) {
             this.name = name;
@@ -607,7 +604,7 @@ public abstract class SecureAdminCommand implements AdminCommand {
         private final static String HTTP_FINDER_PROTOCOL_FINDER_NAME = "http-finder";
         private final static String ADMIN_HTTP_REDIRECT_FINDER_NAME = "admin-http-redirect";
 
-        private final static String PROTOCOL_FINDER_CLASSNAME = "org.glassfish.grizzly.config.portunif.HttpProtocolFinder";
+        private final static String PROTOCOL_FINDER_CLASSNAME = "com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder";
 
 
         private HttpRedirect writeableHttpRedirect(

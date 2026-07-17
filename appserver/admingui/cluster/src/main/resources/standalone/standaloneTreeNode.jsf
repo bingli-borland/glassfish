@@ -17,7 +17,7 @@
 -->
 
 <dynamicTreeNode id="standaloneTreeNode"
-	treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	children="#{requestScope.children}"
 	childImageURL="/resource/images/instance.gif"
 	childExpanded="false"
@@ -27,7 +27,7 @@
         imageURL="/resource/images/instance.gif"
 	url="/cluster/standalone/standaloneInstances.jsf">
     <ui:event type="beforeCreate">
-	setResourceBundle(key="i18ncs" bundle="org.glassfish.cluster.admingui.Strings");
+	setResourceBundle(key="i18ncs" bundle="com.astra.enterprise.cluster.admingui.Strings");
 	gf.restRequest(endpoint="#{sessionScope.REST_URL}/list-instances.json?standaloneonly=true" method="get" result="#{requestScope.resp}"); 
 	setAttribute(key="children" value="#{requestScope.resp.data.extraProperties.instanceList}");
     </ui:event>

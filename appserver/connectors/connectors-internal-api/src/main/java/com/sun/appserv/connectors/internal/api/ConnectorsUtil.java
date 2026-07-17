@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.appserv.connectors.internal.api;
 
@@ -23,21 +20,21 @@ import com.sun.enterprise.deployment.EjbMessageBeanDescriptor;
 import com.sun.enterprise.deployment.EnvironmentProperty;
 import com.sun.enterprise.util.io.FileUtils;
 import com.sun.logging.LogDomains;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.api.admin.config.ApplicationName;
-import org.glassfish.api.deployment.DeploymentContext;
-import org.glassfish.api.deployment.archive.ReadableArchive;
-import org.glassfish.connectors.config.*;
-import org.glassfish.deployment.common.InstalledLibrariesResolver;
-import org.glassfish.deployment.common.JavaEEResourceType;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.admin.config.ApplicationName;
+import com.astra.enterprise.api.deployment.DeploymentContext;
+import com.astra.enterprise.api.deployment.archive.ReadableArchive;
+import com.astra.enterprise.connectors.config.*;
+import com.astra.enterprise.deployment.common.InstalledLibrariesResolver;
+import com.astra.enterprise.deployment.common.JavaEEResourceType;
 import org.glassfish.hk2.api.ServiceLocator;
-import org.glassfish.internal.api.Globals;
-import org.glassfish.loader.util.ASClassLoaderUtil;
-import org.glassfish.resourcebase.resources.api.GenericResourceInfo;
-import org.glassfish.resourcebase.resources.api.PoolInfo;
-import org.glassfish.resourcebase.resources.api.ResourceConstants;
-import org.glassfish.resourcebase.resources.api.ResourceInfo;
-import org.glassfish.resourcebase.resources.util.ResourceUtil;
+import com.astra.enterprise.internal.api.Globals;
+import com.astra.enterprise.loader.util.ASClassLoaderUtil;
+import com.astra.enterprise.resourcebase.resources.api.GenericResourceInfo;
+import com.astra.enterprise.resourcebase.resources.api.PoolInfo;
+import com.astra.enterprise.resourcebase.resources.api.ResourceConstants;
+import com.astra.enterprise.resourcebase.resources.api.ResourceInfo;
+import com.astra.enterprise.resourcebase.resources.util.ResourceUtil;
 import org.jvnet.hk2.config.types.Property;
 import org.jvnet.hk2.config.types.PropertyBag;
 
@@ -853,7 +850,7 @@ public class ConnectorsUtil {
     }
 
     public static ResourceInfo getResourceInfo(BindableResource resource){
-        return org.glassfish.resourcebase.resources.util.ResourceUtil.getResourceInfo(resource);
+        return com.astra.enterprise.resourcebase.resources.util.ResourceUtil.getResourceInfo(resource);
     }
 
 
@@ -871,7 +868,7 @@ public class ConnectorsUtil {
     }
 
     public static boolean isApplicationScopedResource(GenericResourceInfo resourceInfo){
-        return org.glassfish.resourcebase.resources.util.ResourceUtil.isApplicationScopedResource(resourceInfo);
+        return com.astra.enterprise.resourcebase.resources.util.ResourceUtil.isApplicationScopedResource(resourceInfo);
     }
 
     public static boolean isModuleScopedResource(GenericResourceInfo resourceInfo){

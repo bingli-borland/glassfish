@@ -60,7 +60,7 @@
 
     <resources>
         <custom-resource res-type="org.glassfish.resource.custom.test.Customer" jndi-name="custom/my-java-bean" 
-         factory-class="org.glassfish.resources.custom.factory.JavaBeanFactory">
+         factory-class="com.astra.enterprise.resources.custom.factory.JavaBeanFactory">
           <property name="customerId" value="cu-101" />
           <property name="customerLocation" value="San Francisco" />
           <property name="customerSince" value="1990" />
@@ -74,7 +74,7 @@
 
 <resources>
     <custom-resource res-type="<FULLY_QUALIFIED_CLASS_NAME_OF_JAVABEAN>" jndi-name="<RESOURCE_NAME>" 
-      factory-class="org.glassfish.resources.custom.factory.JavaBeanFactory">
+      factory-class="com.astra.enterprise.resources.custom.factory.JavaBeanFactory">
       <property name="ATTRIBUTE_1" value="VALUE_1" />
       <property name="ATTRIBUTE_2" value="VALUE_2" />
     </custom-resource>

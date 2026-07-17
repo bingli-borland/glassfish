@@ -47,7 +47,7 @@
               <arguments>
                   <argument>-classpath</argument>
                   <classpath/>
-                  <argument>org.glassfish.tests.embedded.ejb.main.EmbeddedMainTest</argument>
+                  <argument>com.astra.enterprise.tests.embedded.ejb.main.EmbeddedMainTest</argument>
               </arguments>
               <classpathScope>test</classpathScope>
               <includeProjectDependencies>true</includeProjectDependencies>
@@ -76,7 +76,7 @@
                 <scope>test</scope>
             </dependency>
             <dependency>
-                <groupId>org.glassfish.main.extras</groupId>
+                <groupId>com.astra.enterprise.main.extras</groupId>
                 <artifactId>glassfish-embedded-web</artifactId>
                 <version>${project.version}</version>
                 <scope>test</scope>

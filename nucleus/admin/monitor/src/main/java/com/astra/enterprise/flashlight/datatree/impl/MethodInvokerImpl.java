@@ -1,0 +1,75 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+/*
+ * To change this template, choose Tools | Templates
+ * and open the template in the editor.
+ */
+
+package com.astra.enterprise.flashlight.datatree.impl;
+
+import com.astra.enterprise.flashlight.datatree.MethodInvoker;
+
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
+/**
+ *
+ * @author Harpreet Singh
+ */
+public class MethodInvokerImpl extends AbstractTreeNode implements MethodInvoker {
+    Method method;
+    Object methodInstance;
+
+    public void setMethod (Method m){
+        method = m;
+    }
+    public Method getMethod (){
+        return method;
+    }
+    
+    public void setInstance (Object i){
+        methodInstance = i;
+    }
+    
+    public Object getInstance (){
+    
+        return methodInstance;
+    }
+    
+    @Override
+    // TBD Put Logger calls.
+    public Object getValue (){
+        Object retValue = null;
+        try {
+            if (method == null){
+                throw new RuntimeException ("Flashlight:MethodInvoker: method, " +
+                        "is null - cannot be null.");
+            }
+            if (methodInstance == null)
+                 throw new RuntimeException ("Flashlight:MethodInvoker: object, " +
+                        " instance is null - cannot be null.");
+                
+            if (super.isEnabled())
+                retValue = method.invoke(methodInstance, null);
+        } catch (IllegalAccessException ex) {
+            
+            // Logger.getLogger(MethodInvokerImpl.class.getName()).log(Level.SEVERE, null, ex);
+        } catch (IllegalArgumentException ex) {
+            // Logger.getLogger(MethodInvokerImpl.class.getName()).log(Level.SEVERE, null, ex);
+        } catch (InvocationTargetException ex) {
+            // Logger.getLogger(MethodInvokerImpl.class.getName()).log(Level.SEVERE, null, ex);
+        }
+        return retValue;
+    }
+
+}

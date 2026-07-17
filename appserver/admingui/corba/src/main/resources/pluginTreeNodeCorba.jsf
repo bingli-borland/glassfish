@@ -23,7 +23,7 @@
     imageURL="/resource/images/orb.gif"
     >
     <dynamicTreeNode id="iiopListeners"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/corba/images/orb.gif"
 	    childExpanded="false"
@@ -37,6 +37,6 @@
 	</ui:event>
     </dynamicTreeNode>
     <!beforeCreate
-        setResourceBundle(key="i18n_corba" bundle="org.glassfish.corba.admingui.Strings")
+        setResourceBundle(key="i18n_corba" bundle="com.astra.enterprise.corba.admingui.Strings")
     />
 </sun:treeNode>

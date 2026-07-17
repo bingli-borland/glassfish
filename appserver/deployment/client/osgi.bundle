@@ -15,7 +15,7 @@
 #
 
 -exportcontents: \
-			org.glassfish.deployment.client; \
-			org.glassfish.deployapi; version=${project.osgi.version}
+			com.astra.enterprise.deployment.client; \
+			com.astra.enterprise.deployapi; version=${project.osgi.version}
 Bundle-SymbolicName: ${project.groupId}.${project.artifactId}
 

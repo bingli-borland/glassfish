@@ -1,23 +1,20 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.connectors.jms.system;
 
-//import org.glassfish.api.monitoring.MonitoringItem;
-//import org.glassfish.jms.admin.monitor.config.JmsServiceMI;
+//import com.astra.enterprise.api.monitoring.MonitoringItem;
+//import com.astra.enterprise.jms.admin.monitor.config.JmsServiceMI;
 import com.sun.enterprise.connectors.jms.config.JmsService;
 import com.sun.enterprise.connectors.jms.config.JmsHost;
 import com.sun.enterprise.connectors.jms.system.ActiveJmsResourceAdapter;
@@ -32,7 +29,7 @@ import com.sun.appserv.connectors.internal.api.ConnectorConstants;
 
 import com.sun.appserv.connectors.internal.api.ConnectorRuntimeException;
 import com.sun.appserv.connectors.internal.api.ConnectorsUtil;
-import org.glassfish.internal.api.PostStartupRunLevel;
+import com.astra.enterprise.internal.api.PostStartupRunLevel;
 
 import com.sun.enterprise.config.serverbeans.Config;
 
@@ -42,7 +39,7 @@ import javax.inject.Inject;
 import javax.inject.Named;
 import javax.inject.Provider;
 
-import org.glassfish.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.admin.ServerEnvironment;
 //import com.sun.enterprise.config.serverbeans.MonitoringService;
 
 //import java.beans.PropertyVetoException;

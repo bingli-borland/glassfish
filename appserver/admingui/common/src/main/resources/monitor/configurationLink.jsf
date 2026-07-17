@@ -25,7 +25,7 @@
         <sun:staticText text="$resource{i18nc.tree.monitoring}" />
     </sun:hyperlink>
     <!beforeCreate
-        setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings");
+        setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings");
     />
 </sun:property>
 

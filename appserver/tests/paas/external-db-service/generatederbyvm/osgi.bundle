@@ -17,4 +17,4 @@
 #DynamicImport-Package: *; resolution:=optional
 
 -exportcontents: \
-    org.glassfish.tests.paas.externaldbservicetest.generatederbyvm; version=${project.osgi.version}
+    com.astra.enterprise.tests.paas.externaldbservicetest.generatederbyvm; version=${project.osgi.version}

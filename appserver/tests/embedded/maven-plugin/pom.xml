@@ -180,12 +180,12 @@
                     </configuration>
                     <dependencies>
                         <dependency>
-                            <groupId>org.glassfish.main.common</groupId>
+                            <groupId>com.astra.enterprise.main.common</groupId>
                             <artifactId>simple-glassfish-api</artifactId>
                             <version>${project.version}</version>
                         </dependency>                    
                         <dependency>
-                            <groupId>org.glassfish.main.extras</groupId>
+                            <groupId>com.astra.enterprise.main.extras</groupId>
                             <artifactId>glassfish-embedded-all</artifactId>
                             <version>${project.version}</version>
                         </dependency>
@@ -226,7 +226,7 @@
                 <scope>provided</scope>
             </dependency>
             <dependency>
-                <groupId>org.glassfish.main.extras</groupId>
+                <groupId>com.astra.enterprise.main.extras</groupId>
                 <artifactId>glassfish-embedded-all</artifactId>
                 <version>${project.version}</version>
                 <scope>test</scope>

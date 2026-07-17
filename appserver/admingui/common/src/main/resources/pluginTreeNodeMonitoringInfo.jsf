@@ -25,6 +25,6 @@
     imageURL="/resource/images/monitor.gif"
     expanded="true">
     <!beforeCreate
-        setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings")
+        setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings")
     />
 </sun:treeNode>

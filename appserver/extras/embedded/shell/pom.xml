@@ -21,7 +21,7 @@
 
 
     <parent>
-        <groupId>org.glassfish.main.extras</groupId>
+        <groupId>com.astra.enterprise.main.extras</groupId>
         <artifactId>extras</artifactId>
         <version>5.1.0</version>
         <relativePath>../../pom.xml</relativePath>

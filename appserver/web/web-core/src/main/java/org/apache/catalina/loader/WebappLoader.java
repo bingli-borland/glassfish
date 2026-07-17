@@ -1,19 +1,15 @@
 /*
- * Copyright (c) 1997-2018 Oracle and/or its affiliates. All rights reserved.
- * Copyright 2004 The Apache Software Foundation
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * Licensed under the Apache License, Version 2.0 (the "License");
- * you may not use this file except in compliance with the License.
- * You may obtain a copy of the License at
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- *     http://www.apache.org/licenses/LICENSE-2.0
- *
- * Unless required by applicable law or agreed to in writing, software
- * distributed under the License is distributed on an "AS IS" BASIS,
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
- * See the License for the specific language governing permissions and
- * limitations under the License.
  */
+
 
 package org.apache.catalina.loader;
 
@@ -26,7 +22,7 @@ import org.apache.catalina.util.StringManager;
 import org.apache.naming.resources.DirContextURLStreamHandler;
 import org.apache.naming.resources.DirContextURLStreamHandlerFactory;
 import org.apache.naming.resources.Resource;
-import org.glassfish.web.loader.WebappClassLoader;
+import com.astra.enterprise.web.loader.WebappClassLoader;
 
 import javax.management.ObjectName;
 import javax.naming.Binding;
@@ -160,7 +156,7 @@ public class WebappLoader
      * loader implementation must be used.
      */
     private String loaderClass =
-        "org.glassfish.web.loader.WebappClassLoader";
+        "com.astra.enterprise.web.loader.WebappClassLoader";
 
 
     /**

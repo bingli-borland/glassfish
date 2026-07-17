@@ -18,8 +18,8 @@
 
 <!-- jca/connectorService.jsf -->
 <!initPage
-    setResourceBundle(key="i18njca" bundle="org.glassfish.jca.admingui.Strings");
-    setResourceBundle(key="help_jca" bundle="org.glassfish.jca.admingui.Helplinks")
+    setResourceBundle(key="i18njca" bundle="com.astra.enterprise.jca.admingui.Strings");
+    setResourceBundle(key="help_jca" bundle="com.astra.enterprise.jca.admingui.Helplinks")
 />
 <!composition template="/templates/default.layout"  guiTitle="$resource{i18njca.connectorService.editPageTitle}" >
 <!define name="content">

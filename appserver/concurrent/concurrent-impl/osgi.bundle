@@ -14,6 +14,6 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
--exportcontents: org.glassfish.concurrent.admin;\
-                 org.glassfish.concurrent.runtime;\
-                 org.glassfish.concurrent.runtime.deployer; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.concurrent.admin;\
+                 com.astra.enterprise.concurrent.runtime;\
+                 com.astra.enterprise.concurrent.runtime.deployer; version=${project.osgi.version}

@@ -19,7 +19,7 @@
 <!-- restart-2.jsf -->
 
 <!initPage
-    setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings");
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings");
 />
 
 <sun:page id="page1">

@@ -1,0 +1,47 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.web.deployment.node.runtime.gf;
+
+import com.sun.enterprise.deployment.node.XMLElement;
+import com.sun.enterprise.deployment.node.runtime.RuntimeDescriptorNode;
+import com.sun.enterprise.deployment.xml.RuntimeTagNames;
+import com.astra.enterprise.web.deployment.runtime.JspConfig;
+
+/**
+ * This node is the superclass for all web related runtime nodes
+ *
+ */
+public class JspConfigRuntimeNode extends RuntimeDescriptorNode {
+    /**
+     * Initialize the child handlers
+     */
+    public JspConfigRuntimeNode() {
+
+        registerElementHandler(new XMLElement(RuntimeTagNames.PROPERTY),
+                WebPropertyNode.class, "addWebProperty");
+    }
+
+    protected JspConfig descriptor = null;
+
+    /**
+     * @return the descriptor instance to associate with this XMLNode
+     */
+    @Override
+    public JspConfig getDescriptor() {
+        if (descriptor==null) {
+            descriptor = new JspConfig();
+        }
+        return descriptor;
+    }
+}

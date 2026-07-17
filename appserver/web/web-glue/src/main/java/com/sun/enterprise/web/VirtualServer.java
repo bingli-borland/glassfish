@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.web;
 
@@ -51,27 +48,27 @@ import org.apache.catalina.deploy.ErrorPage;
 import org.apache.catalina.valves.RemoteAddrValve;
 import org.apache.catalina.valves.RemoteHostValve;
 
-import org.glassfish.api.ActionReport;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.api.deployment.DeployCommandParameters;
-import org.glassfish.api.deployment.OpsParams;
-import org.glassfish.api.deployment.UndeployCommandParameters;
-import org.glassfish.api.deployment.archive.ArchiveHandler;
-import org.glassfish.api.deployment.archive.ReadableArchive;
-import org.glassfish.deployment.common.ApplicationConfigInfo;
-import org.glassfish.deployment.common.DeploymentContextImpl;
-import org.glassfish.deployment.common.DeploymentUtils;
-import org.glassfish.embeddable.CommandRunner;
-import org.glassfish.embeddable.GlassFishException;
-import org.glassfish.embeddable.web.Context;
-import org.glassfish.embeddable.web.ConfigException;
-import org.glassfish.embeddable.web.WebListener;
-import org.glassfish.embeddable.web.config.VirtualServerConfig;
+import com.astra.enterprise.api.ActionReport;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.deployment.DeployCommandParameters;
+import com.astra.enterprise.api.deployment.OpsParams;
+import com.astra.enterprise.api.deployment.UndeployCommandParameters;
+import com.astra.enterprise.api.deployment.archive.ArchiveHandler;
+import com.astra.enterprise.api.deployment.archive.ReadableArchive;
+import com.astra.enterprise.deployment.common.ApplicationConfigInfo;
+import com.astra.enterprise.deployment.common.DeploymentContextImpl;
+import com.astra.enterprise.deployment.common.DeploymentUtils;
+import com.astra.enterprise.embeddable.CommandRunner;
+import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.web.Context;
+import com.astra.enterprise.embeddable.web.ConfigException;
+import com.astra.enterprise.embeddable.web.WebListener;
+import com.astra.enterprise.embeddable.web.config.VirtualServerConfig;
 import org.glassfish.grizzly.Buffer;
 import org.glassfish.grizzly.Connection;
 import org.glassfish.grizzly.ConnectionProbe;
-import org.glassfish.grizzly.config.GenericGrizzlyListener;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.GenericGrizzlyListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import org.glassfish.grizzly.http.ContentEncoding;
 import org.glassfish.grizzly.http.HttpContent;
 import org.glassfish.grizzly.http.HttpCodecFilter;
@@ -85,20 +82,20 @@ import org.glassfish.grizzly.http.util.HttpStatus;
 import org.glassfish.grizzly.filterchain.FilterChainContext;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.hk2.api.ServiceLocatorFactory;
-import org.glassfish.web.LogFacade;
-import org.glassfish.web.admin.monitor.RequestProbeProvider;
-import org.glassfish.web.deployment.archivist.WebArchivist;
-import org.glassfish.web.deployment.descriptor.WebBundleDescriptorImpl;
+import com.astra.enterprise.web.LogFacade;
+import com.astra.enterprise.web.admin.monitor.RequestProbeProvider;
+import com.astra.enterprise.web.deployment.archivist.WebArchivist;
+import com.astra.enterprise.web.deployment.descriptor.WebBundleDescriptorImpl;
 
-import org.glassfish.internal.api.ClassLoaderHierarchy;
-import org.glassfish.internal.api.ServerContext;
-import org.glassfish.internal.api.Globals;
-import org.glassfish.internal.data.ApplicationInfo;
-import org.glassfish.internal.data.ApplicationRegistry;
-import org.glassfish.internal.deployment.Deployment;
-import org.glassfish.internal.deployment.ExtendedDeploymentContext;
-import org.glassfish.web.loader.WebappClassLoader;
-import org.glassfish.web.valve.GlassFishValve;
+import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
+import com.astra.enterprise.internal.api.ServerContext;
+import com.astra.enterprise.internal.api.Globals;
+import com.astra.enterprise.internal.data.ApplicationInfo;
+import com.astra.enterprise.internal.data.ApplicationRegistry;
+import com.astra.enterprise.internal.deployment.Deployment;
+import com.astra.enterprise.internal.deployment.ExtendedDeploymentContext;
+import com.astra.enterprise.web.loader.WebappClassLoader;
+import com.astra.enterprise.web.valve.GlassFishValve;
 
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.config.Transaction;
@@ -136,7 +133,7 @@ import org.w3c.dom.*;
  */
 
 public class VirtualServer extends StandardHost 
-        implements org.glassfish.embeddable.web.VirtualServer {
+        implements com.astra.enterprise.embeddable.web.VirtualServer {
 
     private static final String STATE = "state";
     private static final String SSO_MAX_IDLE ="sso-max-inactive-seconds";
@@ -1484,9 +1481,9 @@ public class VirtualServer extends StandardHost
         String stateValue = vsBean.getState();
         if (!stateValue.equalsIgnoreCase(ON) &&
                 getName().equalsIgnoreCase(
-                    org.glassfish.api.web.Constants.ADMIN_VS)){
+                    com.astra.enterprise.api.web.Constants.ADMIN_VS)){
             throw new IllegalArgumentException(
-                "virtual-server " + org.glassfish.api.web.Constants.ADMIN_VS +
+                "virtual-server " + com.astra.enterprise.api.web.Constants.ADMIN_VS +
                 " state property cannot be modified");
         }
 

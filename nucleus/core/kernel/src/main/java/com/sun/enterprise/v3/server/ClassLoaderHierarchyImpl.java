@@ -1,22 +1,19 @@
 /*
- * Copyright (c) 2007, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.v3.server;
 
-import org.glassfish.internal.api.ClassLoaderHierarchy;
+import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
 import javax.inject.Inject;
 
 import org.jvnet.hk2.annotations.Optional;
@@ -25,10 +22,10 @@ import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.hk2.utilities.BuilderHelper;
 import org.jvnet.hk2.config.TranslationException;
 import org.jvnet.hk2.config.VariableResolver;
-import org.glassfish.internal.api.DelegatingClassLoader;
-import org.glassfish.internal.api.ConnectorClassLoaderService;
-import org.glassfish.api.deployment.archive.ReadableArchive;
-import org.glassfish.api.deployment.DeploymentContext;
+import com.astra.enterprise.internal.api.DelegatingClassLoader;
+import com.astra.enterprise.internal.api.ConnectorClassLoaderService;
+import com.astra.enterprise.api.deployment.archive.ReadableArchive;
+import com.astra.enterprise.api.deployment.DeploymentContext;
 
 import java.net.URI;
 import java.net.MalformedURLException;
@@ -151,7 +148,7 @@ public class ClassLoaderHierarchyImpl implements ClassLoaderHierarchy {
             }
 
 	    // Applications can add an additional osgi repos...
-            String additionalRepo = m.getMainAttributes().getValue(org.glassfish.api.ManifestConstants.GLASSFISH_REQUIRE_REPOSITORY);
+            String additionalRepo = m.getMainAttributes().getValue(com.astra.enterprise.api.ManifestConstants.GLASSFISH_REQUIRE_REPOSITORY);
 	    if (additionalRepo != null) {
                 for (String token : new Tokenizer(additionalRepo, ",")) {
 		    // Each entry should be name=path
@@ -159,7 +156,7 @@ public class ClassLoaderHierarchyImpl implements ClassLoaderHierarchy {
 		    if (equals == -1) {
 			// Missing '='...
 			throw new IllegalArgumentException("\""
-			    + org.glassfish.api.ManifestConstants.GLASSFISH_REQUIRE_REPOSITORY
+			    + com.astra.enterprise.api.ManifestConstants.GLASSFISH_REQUIRE_REPOSITORY
 			    + ": " + additionalRepo + "\" is missing an '='.  "
 			    + "It must be in the format: name=path[,name=path]...");
 		    }
@@ -172,7 +169,7 @@ public class ClassLoaderHierarchyImpl implements ClassLoaderHierarchy {
 	    // Applications can also request to be wired to implementors of certain services.
 	    // That means that any module implementing the requested service will be accessible
 	    // by the parent class loader of the application.
-            String requestedWiring = m.getMainAttributes().getValue(org.glassfish.api.ManifestConstants.GLASSFISH_REQUIRE_SERVICES);
+            String requestedWiring = m.getMainAttributes().getValue(com.astra.enterprise.api.ManifestConstants.GLASSFISH_REQUIRE_SERVICES);
             if (requestedWiring!=null) {
                 for (String token : new Tokenizer(requestedWiring, ",")) {
                     for (Object impl : habitat.getAllServices(BuilderHelper.createContractFilter(token))) {

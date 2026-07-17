@@ -19,8 +19,8 @@
 <!-- concurent/managedScheduledExecutorServiceNew.jsf -->
 
 <!initPage
-    setResourceBundle(key="i18ncon" bundle="org.glassfish.concurrent.admingui.Strings");
-    setResourceBundle(key="help_con" bundle="org.glassfish.concurrent.admingui.Helplinks")
+    setResourceBundle(key="i18ncon" bundle="com.astra.enterprise.concurrent.admingui.Strings");
+    setResourceBundle(key="help_con" bundle="com.astra.enterprise.concurrent.admingui.Helplinks")
     setAttribute(key="edit" value="#{false}");
 />
 <!composition template="/templates/default.layout"  guiTitle="$resource{i18ncon.managedScheduledExecutorService.newPageTitle}" >

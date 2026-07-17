@@ -1,1 +1,1 @@
-org.glassfish.faces.integration.GlassFishInjectionProvider:org.glassfish.faces.integration.GlassFishInjectionProvider
+com.astra.enterprise.faces.integration.GlassFishInjectionProvider:com.astra.enterprise.faces.integration.GlassFishInjectionProvider

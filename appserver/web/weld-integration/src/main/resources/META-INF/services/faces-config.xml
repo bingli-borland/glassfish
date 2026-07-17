@@ -31,7 +31,7 @@
     <!--</lifecycle>-->
 
     <factory>
-        <application-factory>org.glassfish.weld.jsf.WeldApplicationFactory</application-factory>
+        <application-factory>com.astra.enterprise.weld.jsf.WeldApplicationFactory</application-factory>
     </factory>
 
     

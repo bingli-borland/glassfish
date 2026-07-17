@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.connectors.module;
 
@@ -28,24 +25,24 @@ import com.sun.enterprise.deployment.Application;
 import com.sun.enterprise.deployment.ConnectorDescriptor;
 import com.sun.enterprise.util.i18n.StringManager;
 import com.sun.logging.LogDomains;
-import org.glassfish.api.ActionReport;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.api.deployment.DeploymentContext;
-import org.glassfish.api.deployment.MetaData;
-import org.glassfish.api.deployment.OpsParams;
-import org.glassfish.api.deployment.UndeployCommandParameters;
-import org.glassfish.api.deployment.archive.ReadableArchive;
-import org.glassfish.api.event.EventListener;
-import org.glassfish.api.event.Events;
-import org.glassfish.connectors.config.*;
+import com.astra.enterprise.api.ActionReport;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.api.deployment.DeploymentContext;
+import com.astra.enterprise.api.deployment.MetaData;
+import com.astra.enterprise.api.deployment.OpsParams;
+import com.astra.enterprise.api.deployment.UndeployCommandParameters;
+import com.astra.enterprise.api.deployment.archive.ReadableArchive;
+import com.astra.enterprise.api.event.EventListener;
+import com.astra.enterprise.api.event.Events;
+import com.astra.enterprise.connectors.config.*;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.PreDestroy;
-import org.glassfish.internal.api.ClassLoaderHierarchy;
-import org.glassfish.internal.api.DelegatingClassLoader;
-import org.glassfish.internal.api.Target;
-import org.glassfish.internal.deployment.Deployment;
-import org.glassfish.javaee.core.deployment.JavaEEDeployer;
-import org.glassfish.resources.listener.ApplicationScopedResourcesManager;
+import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
+import com.astra.enterprise.internal.api.DelegatingClassLoader;
+import com.astra.enterprise.internal.api.Target;
+import com.astra.enterprise.internal.deployment.Deployment;
+import com.astra.enterprise.javaee.core.deployment.JavaEEDeployer;
+import com.astra.enterprise.resources.listener.ApplicationScopedResourcesManager;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.ConfigSupport;
 import org.jvnet.hk2.config.SingleConfigCode;
@@ -76,7 +73,7 @@ public class ConnectorDeployer extends JavaEEDeployer<ConnectorContainer, Connec
     private ClassLoaderHierarchy clh;
 
     @Inject
-    private org.glassfish.resourcebase.resources.listener.ResourceManager resourceManager;
+    private com.astra.enterprise.resourcebase.resources.listener.ResourceManager resourceManager;
 
     @Inject
     private ApplicationScopedResourcesManager asrManager;

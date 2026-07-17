@@ -16,10 +16,10 @@
 
 
 -exportcontents: \
-    org.glassfish.enterprise.iiop.impl; version=${project.osgi.version} 
+    com.astra.enterprise.iiop.impl; version=${project.osgi.version} 
 
-ORB-Class-Provider: org.glassfish.enterprise.iiop.impl.PEORBConfigurator \
- org.glassfish.enterprise.iiop.impl.GlassFishORBInitializer
+ORB-Class-Provider: com.astra.enterprise.iiop.impl.PEORBConfigurator \
+ com.astra.enterprise.iiop.impl.GlassFishORBInitializer
 
 
 

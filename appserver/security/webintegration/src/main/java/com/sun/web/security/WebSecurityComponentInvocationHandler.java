@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.web.security;
 
@@ -21,12 +18,12 @@ import com.sun.logging.LogDomains;
 import java.util.logging.Logger;
 import org.apache.catalina.Realm;
 import org.apache.catalina.core.ContainerBase;
-import org.glassfish.api.invocation.ComponentInvocation;
-import org.glassfish.api.invocation.ComponentInvocation.ComponentInvocationType;
-import org.glassfish.api.invocation.ComponentInvocationHandler;
-import org.glassfish.api.invocation.RegisteredComponentInvocationHandler;
-import org.glassfish.api.invocation.InvocationException;
-import org.glassfish.api.invocation.InvocationManager;
+import com.astra.enterprise.api.invocation.ComponentInvocation;
+import com.astra.enterprise.api.invocation.ComponentInvocation.ComponentInvocationType;
+import com.astra.enterprise.api.invocation.ComponentInvocationHandler;
+import com.astra.enterprise.api.invocation.RegisteredComponentInvocationHandler;
+import com.astra.enterprise.api.invocation.InvocationException;
+import com.astra.enterprise.api.invocation.InvocationManager;
 
 import org.jvnet.hk2.annotations.Service;
 import javax.inject.Singleton;

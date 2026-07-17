@@ -15,18 +15,18 @@
 #
 
 -exportcontents: \
-                        org.glassfish.security.services.api; \
-                        org.glassfish.security.services.api.authentication; \
-                        org.glassfish.security.services.api.authorization; \
-                        org.glassfish.security.services.api.common; \
-                        org.glassfish.security.services.api.context; \
-                        org.glassfish.security.services.spi; \
-                        org.glassfish.security.services.spi.authentication; \
-                        org.glassfish.security.services.spi.authorization; \
-                        org.glassfish.security.services.common; \
-                        org.glassfish.security.services.commands; \
-                        org.glassfish.security.services.impl; \
-                        org.glassfish.security.services.impl.common; \
-                        org.glassfish.security.services.impl.authorization; \
-                        org.glassfish.security.services.provider.authorization; \
-                        org.glassfish.security.services.config; version=${project.osgi.version}
+                        com.astra.enterprise.security.services.api; \
+                        com.astra.enterprise.security.services.api.authentication; \
+                        com.astra.enterprise.security.services.api.authorization; \
+                        com.astra.enterprise.security.services.api.common; \
+                        com.astra.enterprise.security.services.api.context; \
+                        com.astra.enterprise.security.services.spi; \
+                        com.astra.enterprise.security.services.spi.authentication; \
+                        com.astra.enterprise.security.services.spi.authorization; \
+                        com.astra.enterprise.security.services.common; \
+                        com.astra.enterprise.security.services.commands; \
+                        com.astra.enterprise.security.services.impl; \
+                        com.astra.enterprise.security.services.impl.common; \
+                        com.astra.enterprise.security.services.impl.authorization; \
+                        com.astra.enterprise.security.services.provider.authorization; \
+                        com.astra.enterprise.security.services.config; version=${project.osgi.version}

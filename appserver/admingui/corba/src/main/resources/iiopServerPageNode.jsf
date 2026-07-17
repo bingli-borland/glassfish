@@ -25,7 +25,7 @@
 <sun:property id="iiopPorts"  labelAlign="left" noWrap="#{true}" overlapLabel="#{false}" label="$resource{i18n_corba.serverPage.iiopPorts}" >
     <sun:staticText id="ports" text="#{pageSession.iiopPorts}"/>
     <!beforeCreate
-        setResourceBundle(key="i18n_corba" bundle="org.glassfish.corba.admingui.Strings")
+        setResourceBundle(key="i18n_corba" bundle="com.astra.enterprise.corba.admingui.Strings")
         gf.getEntityAttrs(endpoint="#{sessionScope.REST_URL}/servers/server/#{pageSession.instanceName}", valueMap="#{pageSession.vMap}");
         setPageSessionAttribute(key="iiopListenerUrl", value="#{sessionScope.REST_URL}/configs/config/#{pageSession.vMap['configRef']}/iiop-service/iiop-listener");
         gf.getChildrenNamesList(endpoint="#{pageSession.iiopListenerUrl}" result="#{pageSession.iiopList}");

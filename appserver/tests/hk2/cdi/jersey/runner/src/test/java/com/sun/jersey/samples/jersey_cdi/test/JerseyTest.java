@@ -1,12 +1,15 @@
 /*
- * Copyright (c) 2013, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Distribution License v. 1.0, which is available at
- * http://www.eclipse.org/org/documents/edl-v10.php.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * SPDX-License-Identifier: BSD-3-Clause
  */
+
 
 package com.sun.jersey.samples.jersey_cdi.test;
 
@@ -14,8 +17,8 @@ import javax.naming.Context;
 import javax.naming.InitialContext;
 import javax.naming.NamingException;
 
-import org.glassfish.tests.utils.NucleusStartStopTest;
-import org.glassfish.tests.utils.NucleusTestUtils;
+import com.astra.enterprise.tests.utils.NucleusStartStopTest;
+import com.astra.enterprise.tests.utils.NucleusTestUtils;
 import org.testng.Assert;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;

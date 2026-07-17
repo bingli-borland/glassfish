@@ -15,4 +15,4 @@
 #
 
 
--exportcontents: org.glassfish.flashlight.client; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.flashlight.client; version=${project.osgi.version}

@@ -24,19 +24,19 @@
     <description>this a dummy web app</description>
         
     <listener>
-        <listener-class>org.glassfish.tests.webapi.TestListener</listener-class>
+        <listener-class>com.astra.enterprise.tests.webapi.TestListener</listener-class>
     </listener>
 
     <servlet>
         <servlet-name>TestGF</servlet-name>
         <description>Test GF root servlet</description>
-        <servlet-class>org.glassfish.tests.webapi.TestServlet</servlet-class>
+        <servlet-class>com.astra.enterprise.tests.webapi.TestServlet</servlet-class>
     </servlet>
 
     <servlet>
         <servlet-name>TestGF2</servlet-name>
         <description>Test GF secondary servlet</description>
-        <servlet-class>org.glassfish.tests.webapi.TestServlet</servlet-class>
+        <servlet-class>com.astra.enterprise.tests.webapi.TestServlet</servlet-class>
     </servlet>
     
     <servlet-mapping>

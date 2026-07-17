@@ -17,8 +17,8 @@
 -->
 
 <!initPage
-    setResourceBundle(key="i18njms" bundle="org.glassfish.jms.admingui.Strings");
-    setResourceBundle(key="helpjms" bundle="org.glassfish.jms.admingui.Helplinks")
+    setResourceBundle(key="i18njms" bundle="com.astra.enterprise.jms.admingui.Strings");
+    setResourceBundle(key="helpjms" bundle="com.astra.enterprise.jms.admingui.Helplinks")
     setPageSessionAttribute(key="clusterType" value="conventional");
     if (!#{pageSession.jmsTypeOptionGrp}) {
         setPageSessionAttribute(key="jmsTypeOptionGrp" value="EMBEDDED");

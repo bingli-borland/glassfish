@@ -1,0 +1,221 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.webservices;
+
+import com.sun.enterprise.container.common.spi.util.ComponentEnvManager;
+import com.sun.enterprise.deployment.JndiNameEnvironment;
+import com.sun.enterprise.deployment.WebServicesDescriptor;
+import com.sun.enterprise.deployment.WebServiceEndpoint;
+import com.sun.enterprise.deployment.WebBundleDescriptor;
+import com.sun.enterprise.deployment.WebComponentDescriptor;
+
+import com.astra.enterprise.webservices.monitoring.JAXRPCEndpointImpl;
+
+//TBD
+//import com.sun.enterprise.security.jmac.provider.ServerAuthConfig;
+
+
+// JAX-RPC SPI
+import com.sun.xml.rpc.spi.JaxRpcObjectFactory;
+import com.sun.xml.rpc.spi.runtime.ImplementorCache;
+import com.sun.xml.rpc.spi.runtime.ImplementorCacheDelegate;
+import com.sun.xml.rpc.spi.runtime.RuntimeEndpointInfo;
+import com.sun.xml.rpc.spi.runtime.ServletDelegate;
+import com.sun.xml.rpc.spi.runtime.ServletSecondDelegate;
+import com.sun.xml.rpc.spi.runtime.SystemHandlerDelegate;
+import java.text.MessageFormat;
+
+import javax.servlet.*;
+import javax.servlet.http.*;
+import javax.xml.ws.WebServiceException;
+import java.util.*;
+import java.util.logging.Logger;
+import java.util.logging.Level;
+import com.astra.enterprise.internal.api.Globals;
+import com.astra.enterprise.webservices.monitoring.EndpointImpl;
+import com.astra.enterprise.webservices.monitoring.WebServiceEngineImpl;
+
+/**
+ * This class is delegated to by the container-provided servlet-class 
+ * that is written into the web.xml at deployment time.  It overrides
+ * the JAXRPC servlet delegate to register endpoint information and
+ * intercept certain events.
+ */
+public class ServletWebServiceDelegate extends ServletSecondDelegate {
+
+    private static final Logger logger = LogUtils.getLogger();
+    private WebServiceEndpoint endpoint_;
+
+    private ServletDelegate rpcDelegate_;
+
+    private JaxRpcObjectFactory rpcFactory_;
+
+    private WebServiceEngineImpl wsEngine_;
+    private JAXRPCEndpointImpl endpointImpl_;
+
+    private com.astra.enterprise.webservices.SecurityService  secServ;
+
+    public ServletWebServiceDelegate (ServletDelegate firstDelegate) {
+        rpcDelegate_ = firstDelegate;
+        rpcFactory_ = JaxRpcObjectFactory.newInstance();
+        wsEngine_ = WebServiceEngineImpl.getInstance();
+        if (Globals.getDefaultHabitat() != null) {
+            secServ = Globals.get(com.astra.enterprise.webservices.SecurityService.class);
+        }
+    }
+
+    @Override
+    public void postInit(ServletConfig servletConfig) throws ServletException {
+
+        String servletName = "unknown";
+
+        try {
+            WebServiceContractImpl wscImpl = WebServiceContractImpl.getInstance();
+            ComponentEnvManager compEnvManager = wscImpl.getComponentEnvManager();
+            JndiNameEnvironment jndiNameEnv = compEnvManager.getCurrentJndiNameEnvironment();
+            WebBundleDescriptor webBundle = null;
+            if (jndiNameEnv != null && jndiNameEnv instanceof WebBundleDescriptor){
+                webBundle = ((WebBundleDescriptor)jndiNameEnv);
+            } else {
+               throw new WebServiceException("Cannot intialize the JAXRPCServlet for " + jndiNameEnv);
+            }
+            ClassLoader classLoader = Thread.currentThread().getContextClassLoader();
+            servletName = servletConfig.getServletName();
+            WebComponentDescriptor webComponent =
+                    webBundle.getWebComponentByCanonicalName(servletName);
+            if( webComponent != null ) {
+                WebServicesDescriptor webServices = webBundle.getWebServices();
+                Collection endpoints =
+                        webServices.getEndpointsImplementedBy(webComponent);
+                // Only 1 endpoint per servlet is supported, even though
+                // data structure implies otherwise. 
+                endpoint_ = (WebServiceEndpoint) endpoints.iterator().next();
+                registerEndpoint(classLoader);
+
+                // if a conventional authentication mechanism has NOT been configured
+                // for the endpoint create and install system handler for web services
+                // security
+                if (secServ != null) {
+                    SystemHandlerDelegate securityHandlerDelegate = secServ.getSecurityHandler(endpoint_);
+                    if (securityHandlerDelegate != null) {
+                        rpcDelegate_.setSystemHandlerDelegate(securityHandlerDelegate);
+
+                        // need to invoke the endpoint lifecylcle
+                        EndpointImpl obj = wsEngine_.createHandler(securityHandlerDelegate, endpoint_);
+                        if (obj instanceof JAXRPCEndpointImpl)
+                            endpointImpl_ = JAXRPCEndpointImpl.class.cast(obj);
+                        rpcDelegate_.setSystemHandlerDelegate(endpointImpl_);
+                    }
+                }
+
+            } else {
+                throw new ServletException(servletName + " not found");
+            }
+        } catch(Throwable t) {
+            String msg = MessageFormat.format(
+                    logger.getResourceBundle().getString(LogUtils.SERVLET_ENDPOINT_FAILURE),
+                    servletName);
+            logger.log(Level.WARNING, msg, t);
+            throw new ServletException(t);
+        }
+    }
+
+    public void destroy() {
+        wsEngine_.removeHandler(endpoint_);
+    }
+
+    @Override
+    public void doGet(HttpServletRequest request,
+                      HttpServletResponse response) throws ServletException {
+
+        // normal WSDL retrieval invocation
+        WsUtil wsUtil = new WsUtil();
+        try {
+            wsUtil.handleGet(request, response, endpoint_);
+        } catch(Exception e) {
+            String msg = MessageFormat.format(
+                    logger.getResourceBundle().getString(LogUtils.SERVLET_ENDPOINT_GET_ERROR),
+                    endpoint_.getEndpointName());
+            logger.log(Level.WARNING, msg, e);
+        }
+    }
+
+    public  void doPost(HttpServletRequest request,
+                        HttpServletResponse response) throws ServletException {
+
+        rpcDelegate_.doPost(request, response);
+
+    }
+
+    @Override
+    public void warnMissingContextInformation() {
+        // context info not used within j2ee integration, so override
+        // this method to prevent warning message
+    }
+
+    @Override
+    public ImplementorCache createImplementorCache(ServletConfig sc) {
+        ImplementorCache ic = rpcFactory_.createImplementorCache(sc);
+        ImplementorCacheDelegate delegate =
+                new ImplementorCacheDelegateImpl(sc);
+        ic.setDelegate(delegate);
+        return ic;
+    }
+
+    private void registerEndpoint(ClassLoader loader)
+            throws Exception {
+
+        //
+        // Convert J2EE deployment descriptor information into 
+        // JAXRPC endpoint data structure
+        //
+
+        RuntimeEndpointInfo endpointInfo =
+                rpcFactory_.createRuntimeEndpointInfo();
+
+        Class serviceEndpointInterfaceClass =
+                loader.loadClass(endpoint_.getServiceEndpointInterface());
+        Class implementationClass =
+                loader.loadClass(endpoint_.getServletImplClass());
+        String tieClassName = endpoint_.getTieClassName();
+        if(tieClassName != null) {
+            Class tieClass = loader.loadClass(tieClassName);
+            endpointInfo.setTieClass(tieClass);
+        }
+
+        endpointInfo.setRemoteInterface(serviceEndpointInterfaceClass);
+        endpointInfo.setImplementationClass(implementationClass);
+
+        endpointInfo.setName(endpoint_.getEndpointName());
+
+
+        // No need to set model file name or wsdl file, since we override
+        // the code that serves up the final WSDL.
+        //endpointInfo.setModelFileName()
+        //endpointInfo.setWSDLFileName()
+
+        endpointInfo.setDeployed(true);
+        endpointInfo.setPortName(endpoint_.getWsdlPort());
+
+        endpointInfo.setServiceName(endpoint_.getServiceName());
+
+        // For web components, this will be relative to the web app
+        // context root.  Make sure there is a leading slash.
+        String uri = endpoint_.getEndpointAddressUri();
+        uri = uri.startsWith("/") ? uri : "/" + uri;
+        endpointInfo.setUrlPattern(uri);
+
+        rpcDelegate_.registerEndpointUrlPattern(endpointInfo);
+    }
+}

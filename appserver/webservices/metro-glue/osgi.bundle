@@ -15,8 +15,8 @@
 #
 
 
-Export-Package: org.glassfish.webservices.metroglue; version=${project.osgi.version}
+Export-Package: com.astra.enterprise.webservices.metroglue; version=${project.osgi.version}
 
 # dependent flashlight package resolved at runtime
-DynamicImport-Package: org.glassfish.flashlight.provider
+DynamicImport-Package: com.astra.enterprise.flashlight.provider
 

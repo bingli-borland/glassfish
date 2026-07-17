@@ -16,8 +16,8 @@
 
 
 -exportcontents: \
-                        org.glassfish.apf; \
-                        org.glassfish.apf.context; \
-                        org.glassfish.apf.factory; \
-                        org.glassfish.apf.impl; version=${project.osgi.version}
+                        com.astra.enterprise.apf; \
+                        com.astra.enterprise.apf.context; \
+                        com.astra.enterprise.apf.factory; \
+                        com.astra.enterprise.apf.impl; version=${project.osgi.version}
 

@@ -35,7 +35,7 @@
         Perhaps later.
     -->
     <parent>
-        <groupId>org.glassfish.main.appclient</groupId>
+        <groupId>com.astra.enterprise.main.appclient</groupId>
         <artifactId>client</artifactId>
         <version>5.1.0</version>
         <relativePath>../pom.xml</relativePath>
@@ -119,14 +119,14 @@ this or the downstream JARs and so attempts to find things fail.
                             <index>true</index>
 -->
                             <manifest>
-                                <mainClass>org.glassfish.appclient.client.AppClientFacade</mainClass>
-                                <packageName>org.glassfish.appclient.client.acc</packageName>
+                                <mainClass>com.astra.enterprise.appclient.client.AppClientFacade</mainClass>
+                                <packageName>com.astra.enterprise.appclient.client.acc</packageName>
                                 <addClasspath>true</addClasspath>
                                 <classpathLayoutType>custom</classpathLayoutType>
                                 <customClasspathLayout>../modules/$${artifact.artifactId}$${dashClassifier?}.$${artifact.extension}</customClasspathLayout>
                             </manifest>
                             <manifestEntries>
-                                <PreMain-Class>org.glassfish.appclient.client.acc.agent.AppClientContainerAgent</PreMain-Class>
+                                <PreMain-Class>com.astra.enterprise.appclient.client.acc.agent.AppClientContainerAgent</PreMain-Class>
 				<GlassFish-ServerExcluded>true</GlassFish-ServerExcluded>
                             </manifestEntries>
                         </archive>
@@ -166,7 +166,7 @@ this or the downstream JARs and so attempts to find things fail.
             accurate Class-Path for the manifest.
         -->
         <dependency>
-            <groupId>org.glassfish.main.appclient</groupId>
+            <groupId>com.astra.enterprise.main.appclient</groupId>
             <artifactId>gf-client-module</artifactId>
             <version>${project.version}</version>
         </dependency>

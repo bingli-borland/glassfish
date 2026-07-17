@@ -1,0 +1,78 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.flashlight.provider;
+
+import org.jvnet.hk2.annotations.Service;
+
+import java.util.Collection;
+import java.util.ArrayList;
+import java.util.Set;
+import java.util.HashSet;
+
+/**
+ * @author Mahesh Kannan
+ */
+@Service
+public class ProbeProviderEventManager {
+
+    private Collection<ProbeProviderListener> listeners = new ArrayList<ProbeProviderListener>();
+
+    private Set<String> registeredTuples = new HashSet<String>();
+
+    public synchronized void registerProbeProviderListener(ProbeProviderListener listener) {
+        listeners.add(listener);
+        for (String str : registeredTuples) {
+            String[] names = str.split(":");
+            String m1 = null;
+            String p1 = null;
+            String a1 = null;
+            if (names.length >= 1) {
+                m1 = names[0].length() == 0 ? null : names[0];
+            }
+            if (names.length >= 2) {
+                p1 = names[1].length() == 0 ? null : names[1];
+            }
+            if (names.length >= 3) {
+                a1 = names[2].length() == 0 ? null : names[2];
+            }
+            listener.providerRegistered(m1, p1, a1);
+            //System.out.println("Notifying listener");
+        }
+    }
+
+    public synchronized void unregisterProbeProviderListener(ProbeProviderListener listener) {
+        listeners.remove(listener);
+    }
+
+    public synchronized void notifyListenersOnRegister(String moduleName, String providerName, String appName) {
+        String moduleName1 = moduleName == null ? "" : moduleName;
+        String providerName1 = providerName == null ? "" : providerName;
+        String appName1 = appName == null ? "" : appName;
+        for (ProbeProviderListener listener : listeners) {
+            listener.providerRegistered(moduleName, providerName, appName);
+        }
+        registeredTuples.add(moduleName1 + ":" + providerName1 + ":" + appName1);
+    }
+
+    public synchronized void notifyListenersOnUnregister(String moduleName, String providerName, String appName) {
+        String moduleName1 = moduleName == null ? "" : moduleName;
+        String providerName1 = providerName == null ? "" : providerName;
+        String appName1 = appName == null ? "" : appName;
+        for (ProbeProviderListener listener : listeners) {
+            listener.providerUnregistered(moduleName, providerName, appName);
+        }
+        registeredTuples.remove(moduleName1 + ":" + providerName1 + ":" + appName1);
+    }
+
+}

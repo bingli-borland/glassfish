@@ -15,4 +15,4 @@
 #
 
 
--exportcontents: org.glassfish.javaee.full.deployment; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.javaee.full.deployment; version=${project.osgi.version}

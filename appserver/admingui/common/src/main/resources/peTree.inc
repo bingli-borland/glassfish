@@ -57,7 +57,7 @@ monitoring     web  800
     />
     <!--<h:commandButton id="update" style="display: none;">
         <!command
-            setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings");
+            setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings");
 
             // Must use entire treeForm so that all IntegrationPoints are considered
             getUIComponent(clientId="treeForm", component="#{requestScope.oldComp}");

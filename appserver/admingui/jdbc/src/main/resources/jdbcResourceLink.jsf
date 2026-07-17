@@ -24,6 +24,6 @@
         <sun:staticText text="$resource{i18njdbc.tree.jdbc}" />
     </sun:hyperlink>
     <!beforeCreate
-        setResourceBundle(key="i18njdbc" bundle="org.glassfish.jdbc.admingui.Strings");
+        setResourceBundle(key="i18njdbc" bundle="com.astra.enterprise.jdbc.admingui.Strings");
     />
 </sun:property>

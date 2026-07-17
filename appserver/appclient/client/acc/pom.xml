@@ -19,7 +19,7 @@
 
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <parent>
-        <groupId>org.glassfish.main.appclient</groupId>
+        <groupId>com.astra.enterprise.main.appclient</groupId>
         <artifactId>client</artifactId>
         <version>5.1.0</version>
     </parent>
@@ -119,7 +119,7 @@
                        <goal>unpack-dependencies</goal>
                      </goals>
                      <configuration>
-                       <includeGroupIds>org.glassfish.main.deployment</includeGroupIds>
+                       <includeGroupIds>com.astra.enterprise.main.deployment</includeGroupIds>
                        <includeArtifactIds>appserver-schemas,appserver-dtds</includeArtifactIds>
                        <includes>**/*.dtd,**/*.xsd</includes>
                      </configuration>
@@ -134,7 +134,7 @@
                             <archive>
 
                                 <manifest>
-                                    <mainClass>org.glassfish.main.appclient.client.acc.AppClientCommand</mainClass>
+                                    <mainClass>com.astra.enterprise.main.appclient.client.acc.AppClientCommand</mainClass>
                                 </manifest>
                                 <!--
                                     It's discouraging to have to specify the class path
@@ -161,13 +161,13 @@
             required for annotation processing support
         -->
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>common-util</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <dependency>
-            <groupId>org.glassfish.main.ejb</groupId>
+            <groupId>com.astra.enterprise.main.ejb</groupId>
             <artifactId>ejb-full-container</artifactId>
             <version>${project.version}</version>
         </dependency>
@@ -180,7 +180,7 @@
         -->
         <dependency>
             <scope>provided</scope>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>appserver-dtds</artifactId>
             <type>zip</type>
             <version>${project.version}</version>
@@ -188,7 +188,7 @@
 
         <dependency>
             <scope>provided</scope>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>appserver-schemas</artifactId>
             <type>zip</type>
             <version>${project.version}</version>
@@ -197,7 +197,7 @@
 
         <!-- required for InjectionManager -->
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>container-common</artifactId>
             <version>${project.version}</version>
         </dependency>
@@ -205,7 +205,7 @@
             Required for AnnotationDetector, AnnotationScanner, PersistenceUnitDescriptor
         -->
         <dependency>
-            <groupId>org.glassfish.main.deployment</groupId>
+            <groupId>com.astra.enterprise.main.deployment</groupId>
             <artifactId>dol</artifactId>
             <version>${project.version}</version>
         </dependency>
@@ -214,7 +214,7 @@
             Required for security.
         -->
         <dependency>
-            <groupId>org.glassfish.main.security</groupId>
+            <groupId>com.astra.enterprise.main.security</groupId>
             <artifactId>appclient.security</artifactId>
             <version>${project.version}</version>
         </dependency>
@@ -222,45 +222,45 @@
             Required for ClientNamingConfigurator
         -->
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>glassfish-api</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <!-- required for ClientPipeCloser -->
         <dependency>
-            <groupId>org.glassfish.main.security</groupId>
+            <groupId>com.astra.enterprise.main.security</groupId>
             <artifactId>webservices.security</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <dependency>
-            <groupId>org.glassfish.main.common</groupId>
+            <groupId>com.astra.enterprise.main.common</groupId>
             <artifactId>glassfish-naming</artifactId>
             <version>${project.version}</version>
         </dependency>
 
 	 <dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>work-management</artifactId>
             <version>${project.version}</version>
         </dependency>
 
  	<dependency>
-            <groupId>org.glassfish.main.connectors</groupId>
+            <groupId>com.astra.enterprise.main.connectors</groupId>
             <artifactId>connectors-inbound-runtime</artifactId>
             <version>${project.version}</version>
         </dependency>
 
 
         <dependency>
-            <groupId>org.glassfish.main.orb</groupId>
+            <groupId>com.astra.enterprise.main.orb</groupId>
             <artifactId>orb-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <dependency>
-            <groupId>org.glassfish.main.webservices</groupId>
+            <groupId>com.astra.enterprise.main.webservices</groupId>
             <artifactId>webservices-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
@@ -278,32 +278,32 @@
 
         <dependency>
             <scope>runtime</scope>
-            <groupId>org.glassfish.main.orb</groupId>
+            <groupId>com.astra.enterprise.main.orb</groupId>
             <artifactId>orb-iiop</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <dependency>
-            <groupId>org.glassfish.main.core</groupId>
+            <groupId>com.astra.enterprise.main.core</groupId>
             <artifactId>glassfish</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <dependency>
-            <groupId>org.glassfish.main.appclient</groupId>
+            <groupId>com.astra.enterprise.main.appclient</groupId>
             <artifactId>acc-config</artifactId>
             <version>${project.version}</version>
         </dependency>
 
      <dependency>
-         <groupId>org.glassfish.main.transaction</groupId>
+         <groupId>com.astra.enterprise.main.transaction</groupId>
          <artifactId>jts</artifactId>
          <version>${project.version}</version>
      </dependency>
 
      <dependency>
          <scope>runtime</scope>
-         <groupId>org.glassfish.main.jms</groupId>
+         <groupId>com.astra.enterprise.main.jms</groupId>
          <artifactId>jms-core</artifactId>
          <version>${project.version}</version>
      </dependency>
@@ -318,20 +318,20 @@
      <dependency>
          <type>pom</type>
          <scope>runtime</scope>
-         <groupId>org.glassfish.main.persistence</groupId>
+         <groupId>com.astra.enterprise.main.persistence</groupId>
          <artifactId>eclipselink-wrapper</artifactId>
          <version>${project.version}</version>
      </dependency>
 
      <dependency>
-         <groupId>org.glassfish.main.persistence</groupId>
+         <groupId>com.astra.enterprise.main.persistence</groupId>
          <artifactId>jpa-container</artifactId>
          <version>${project.version}</version>
      </dependency>
 
      <dependency>
          <scope>runtime</scope>
-         <groupId>org.glassfish.main.persistence.cmp</groupId>
+         <groupId>com.astra.enterprise.main.persistence.cmp</groupId>
          <artifactId>cmp-internal-api</artifactId>
          <version>${project.version}</version>
      </dependency>
@@ -373,7 +373,7 @@
         This is needed because it provides the sniffer/detector/moduletype
         -->
         <dependency>
-            <groupId>org.glassfish.main.appclient.server</groupId>
+            <groupId>com.astra.enterprise.main.appclient.server</groupId>
             <artifactId>appclient-connector</artifactId>
             <version>${project.version}</version>
             <scope>runtime</scope>
@@ -385,13 +385,13 @@
       -->
       <dependency>
           <scope>runtime</scope>
-          <groupId>org.glassfish.main.resources</groupId>
+          <groupId>com.astra.enterprise.main.resources</groupId>
           <artifactId>javamail-connector</artifactId>
           <version>${project.version}</version>
       </dependency>
       <dependency>
           <scope>runtime</scope>
-          <groupId>org.glassfish.main.resources</groupId>
+          <groupId>com.astra.enterprise.main.resources</groupId>
           <artifactId>javamail-runtime</artifactId>
           <version>${project.version}</version>
       </dependency>

@@ -8,7 +8,7 @@ Specification-Vendor: GlassFish Community
 Implementation-Vendor: GlassFish Community
 Implementation-Title: osgi-resources_test
 Implementation-Version: 3.1-SNAPSHOT
-Bundle-SymbolicName: org.glassfish.osgi_resources_test
+Bundle-SymbolicName: com.astra.enterprise.osgi_resources_test
 Class-Path: hk2-api.jar hk2.jar hk2-core.jar class-model.jar config.jar auto-depen
  ds.jar asm-all-repackaged.jar tiger-types.jar bean-validator.jar jtyp
  e.jar osgi-javaee-base.jar glassfish-api.jar config-types.jar grizzly
@@ -19,7 +19,7 @@ Tool: Bnd-0.0.357
 Bundle-Name: Test module for : OSGi Resources bundle test module 
 Bundle-Vendor: GlassFish Community
 Bundle-Version: 3.1.0.SNAPSHOT
-Bundle-Activator: org.glassfish.osgi_resources_test.ResourcesTestActivator
+Bundle-Activator: com.astra.enterprise.osgi_resources_test.ResourcesTestActivator
 Bundle-License: https://glassfish.dev.java.net/nonav/public/CDDL+GPL.html
-Import-Package: javax.sql,org.osgi.framework;version="1.5",org.osgi.service.jdbc;version="1.0",org.glassfish.api,org.glassfish.internal.api,org.glassfish.hk2.api,javax.security.auth,org.glassfish.api.admin,org.jvnet.hk2.component,javax.jms
+Import-Package: javax.sql,org.osgi.framework;version="1.5",org.osgi.service.jdbc;version="1.0",com.astra.enterprise.api,com.astra.enterprise.internal.api,org.glassfish.hk2.api,javax.security.auth,com.astra.enterprise.api.admin,org.jvnet.hk2.component,javax.jms
 Bundle-DocURL: https://glassfish.dev.java.net

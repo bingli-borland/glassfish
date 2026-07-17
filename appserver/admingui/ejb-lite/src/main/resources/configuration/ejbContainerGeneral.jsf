@@ -20,8 +20,8 @@
 
 
 <!initPage
-    setResourceBundle(key="i18n_ejbLite" bundle="org.glassfish.ejb-lite.admingui.Strings");
-    setResourceBundle(key="help_ejbLite" bundle="org.glassfish.ejb-lite.admingui.Helplinks");
+    setResourceBundle(key="i18n_ejbLite" bundle="com.astra.enterprise.ejb-lite.admingui.Strings");
+    setResourceBundle(key="help_ejbLite" bundle="com.astra.enterprise.ejb-lite.admingui.Helplinks");
 />
 <!composition template="/templates/default.layout"  guiTitle="$resource{i18n_ejbLite.headings.ejbSettings}" >
 <!define name="content">

@@ -17,7 +17,7 @@
 # See issue 8474 for com.sun.ejb.portable: this is needed so that the ORB can unmarshal
 # HandleImpl.
 -exportcontents: \
-                        org.glassfish.ha.store.adapter.file; version=${project.osgi.version}
+                        com.astra.enterprise.ha.store.adapter.file; version=${project.osgi.version}
 
 Import-Package: \
                         org.glassfish.ha.store.annotations, \
@@ -30,4 +30,4 @@ Bundle-SymbolicName: \
                         ${project.groupId}.${project.artifactId}
 
 # dependent flashlight package resolved at runtime
-# DynamicImport-Package: org.glassfish.flashlight.provider
+# DynamicImport-Package: com.astra.enterprise.flashlight.provider

@@ -1,0 +1,31 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.admin.amx.impl.j2ee;
+
+import com.astra.enterprise.admin.amx.j2ee.JCAConnectionFactory;
+
+import javax.management.ObjectName;
+import com.astra.enterprise.admin.amx.j2ee.J2EEManagedObject;
+
+/**
+ */
+public final class JCAConnectionFactoryImpl
+        extends J2EEManagedObjectImplBase {
+    public static final Class<? extends J2EEManagedObject> INTF = JCAConnectionFactory.class;
+
+    public JCAConnectionFactoryImpl(
+            final ObjectName parentObjectName, final Metadata meta) {
+        super(parentObjectName, meta, INTF);
+    }
+}

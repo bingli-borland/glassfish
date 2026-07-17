@@ -145,7 +145,7 @@
           </provider-config>
         </message-security-config>
         <message-security-config auth-layer="HttpServlet">
-            <provider-config provider-type="server" provider-id="GFConsoleAuthModule" class-name="org.glassfish.admingui.common.security.AdminConsoleAuthModule">
+            <provider-config provider-type="server" provider-id="GFConsoleAuthModule" class-name="com.astra.enterprise.admingui.common.security.AdminConsoleAuthModule">
                 <request-policy auth-source="sender"></request-policy>
                 <response-policy></response-policy>
                 <property name="loginPage" value="/login.jsf"></property>
@@ -422,8 +422,8 @@
                  </protocol>
                  <protocol name="pu-protocol">
                    <port-unification>
-                     <protocol-finder protocol="sec-admin-listener" name="http-finder" classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
-                     <protocol-finder protocol="admin-http-redirect" name="admin-http-redirect" classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
+                     <protocol-finder protocol="sec-admin-listener" name="http-finder" classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
+                     <protocol-finder protocol="admin-http-redirect" name="admin-http-redirect" classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
                    </port-unification>
                  </protocol>
 

@@ -22,7 +22,7 @@
             url="#{request.contextPath}/jms/jmsService.jsf?configName=${configName}"
 	    icon="#{request.contextPath}/resource/images/jms.gif">
     <dynamicTreeNode id="jmsHosts"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/jms/images/canister.gif"
 	    childExpanded="false"

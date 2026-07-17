@@ -15,4 +15,4 @@
 #
 
 
--exportcontents: org.glassfish.admin.mbeanserver; version=${project.osgi.version}
+-exportcontents: com.astra.enterprise.admin.mbeanserver; version=${project.osgi.version}

@@ -1,1 +1,1 @@
-org.glassfish.sse.impl.ServerSentEventServletContainerInitializer
+com.astra.enterprise.sse.impl.ServerSentEventServletContainerInitializer

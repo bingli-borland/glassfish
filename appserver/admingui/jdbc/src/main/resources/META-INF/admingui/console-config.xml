@@ -45,14 +45,14 @@
                 id="jdbcResourceDropDown"
                 type="org.glassfish.admingui:resourceTypeDropdown"
                 priority="450"
-                content="jdbc/jdbcResourceNew.jsf|org.glassfish.admingui.core.Strings|tree.jdbcResources"
+                content="jdbc/jdbcResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.jdbcResources"
         />
         
         <integration-point
                 id="jdbcResourceFilter"
                 type="org.glassfish.admingui:resFilterDropdown"
                 priority="450"
-                content="jdbc-resource|org.glassfish.admingui.core.Strings|tree.jdbcResources"
+                content="jdbc-resource|com.astra.enterprise.admingui.core.Strings|tree.jdbcResources"
         />
 
 </console-config>

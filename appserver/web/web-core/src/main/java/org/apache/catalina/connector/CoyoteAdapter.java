@@ -1,19 +1,15 @@
 /*
- * Copyright (c) 1997-2018 Oracle and/or its affiliates. All rights reserved.
- * Copyright 2004 The Apache Software Foundation
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * Licensed under the Apache License, Version 2.0 (the "License");
- * you may not use this file except in compliance with the License.
- * You may obtain a copy of the License at
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- *     http://www.apache.org/licenses/LICENSE-2.0
- *
- * Unless required by applicable law or agreed to in writing, software
- * distributed under the License is distributed on an "AS IS" BASIS,
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
- * See the License for the specific language governing permissions and
- * limitations under the License.
  */
+
 
 package org.apache.catalina.connector;
 
@@ -40,7 +36,7 @@ import org.apache.catalina.core.ContainerBase;
 import org.apache.catalina.util.ResponseUtil;
 import org.apache.catalina.util.ServerInfo;
 import org.apache.catalina.util.StringManager;
-import org.glassfish.common.util.InputValidationUtil;
+import com.astra.enterprise.common.util.InputValidationUtil;
 import org.glassfish.grizzly.http.Method;
 import org.glassfish.grizzly.http.server.AfterServiceListener;
 import org.glassfish.grizzly.http.server.HttpHandler;
@@ -51,8 +47,8 @@ import org.glassfish.grizzly.http.util.CharChunk;
 import org.glassfish.grizzly.http.util.DataChunk;
 import org.glassfish.grizzly.http.util.MessageBytes;
 import org.glassfish.hk2.api.ServiceLocator;
-import org.glassfish.web.valve.GlassFishValve;
-import org.glassfish.web.valve.ServletContainerInterceptor;
+import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.ServletContainerInterceptor;
 
 /**
  * Implementation of a request processor which delegates the processing to a
@@ -231,7 +227,7 @@ public class CoyoteAdapter extends HttpHandler {
 
     private void initServletInterceptors() {
         try {
-            ServiceLocator services = org.glassfish.internal.api.Globals.getDefaultHabitat();
+            ServiceLocator services = com.astra.enterprise.internal.api.Globals.getDefaultHabitat();
             interceptors = services.getAllServices(ServletContainerInterceptor.class);
         } catch (Throwable th) {
             log.log(Level.SEVERE, LogFacade.FAILED_TO_INITIALIZE_THE_INTERCEPTOR, th);

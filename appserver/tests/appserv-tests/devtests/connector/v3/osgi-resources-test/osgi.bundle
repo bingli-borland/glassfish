@@ -15,5 +15,5 @@
 #
 
 -exportcontents: !*
-Bundle-Activator: org.glassfish.osgi_resources_test.ResourcesTestActivator
+Bundle-Activator: com.astra.enterprise.osgi_resources_test.ResourcesTestActivator
 

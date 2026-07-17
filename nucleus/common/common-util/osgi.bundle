@@ -14,7 +14,7 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
-Bundle-Activator: org.glassfish.common.util.CommonUtilsActivator
+Bundle-Activator: com.astra.enterprise.common.util.CommonUtilsActivator
 -exportcontents: \
                         com.sun.appserv.ha.spi; \
                         com.sun.appserv.ha.util; \
@@ -45,11 +45,11 @@ Bundle-Activator: org.glassfish.common.util.CommonUtilsActivator
                         com.sun.enterprise.util.uuid; \
                         com.sun.enterprise.util.zip; \
                         com.sun.logging; \
-                        org.glassfish.admin.payload; \
-                        org.glassfish.common.util.admin; \
-                        org.glassfish.common.util; \
-                        org.glassfish.quality; \
-                        org.glassfish.common.util.timer; \
-                        org.glassfish.security.common; \
+                        com.astra.enterprise.admin.payload; \
+                        com.astra.enterprise.common.util.admin; \
+                        com.astra.enterprise.common.util; \
+                        com.astra.enterprise.quality; \
+                        com.astra.enterprise.common.util.timer; \
+                        com.astra.enterprise.security.common; \
                         com.sun.logging.enterprise.system.core; \
-                        org.glassfish.server; version=${project.osgi.version}
+                        com.astra.enterprise.server; version=${project.osgi.version}

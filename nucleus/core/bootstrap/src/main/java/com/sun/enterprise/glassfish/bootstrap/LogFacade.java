@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2013, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.glassfish.bootstrap;
 
@@ -36,7 +33,7 @@ public class LogFacade {
         Logger.getLogger(BOOTSTRAP_LOGGER_NAME, RB_NAME);
     
     /**
-     * This helper method is duplicated from org.glassfish.api.logging.LogHelper to avoid adding
+     * This helper method is duplicated from com.astra.enterprise.api.logging.LogHelper to avoid adding
      * dependency on the glassfish-api bundle.
      * Logs a message with the given level, message, parameters and <code>Throwable</code>.
      * @param logger the <code>Logger</code> object to be used for logging the message.

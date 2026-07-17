@@ -74,7 +74,7 @@ org.apache.felix.fileinstall-autodeploy-bundles.cfg
 osgi-web-container.jar
 Started bundle: file:
 com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.
-org.glassfish.admin.amx.impl.config.AMXConfigLoader
+com.astra.enterprise.admin.amx.impl.config.AMXConfigLoader
 amx-pref =
 Unprocessed event : UnprocessedChangeEvent
 org.apache.felix.bundlerepository.jar
@@ -109,7 +109,7 @@ Initiating Jersey application
 custom-resource =
 profiler =
 config =
-Registered org.glassfish.ha.store.adapter.cache.ShoalBackingStoreProxy
+Registered com.astra.enterprise.ha.store.adapter.cache.ShoalBackingStoreProxy
 Stopping com.sun.enterprise.v3.server.AppServerStartup
 Metro monitoring rootname successfully
 Exception while processing 

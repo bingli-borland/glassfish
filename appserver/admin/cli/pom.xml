@@ -20,7 +20,7 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.glassfish.main.admin</groupId>
+        <groupId>com.astra.enterprise.main.admin</groupId>
         <artifactId>admin</artifactId>
         <version>5.1.0</version>
     </parent>
@@ -49,7 +49,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>org.glassfish.admin.cli.AsadminMain</mainClass>
+                            <mainClass>com.astra.enterprise.admin.cli.AsadminMain</mainClass>
                         </manifest>
                         <manifestEntries>
                             <Class-Path>../../modules/admin-cli.jar</Class-Path>
@@ -61,7 +61,7 @@
     </build>
     <dependencies>
         <dependency>
-            <groupId>org.glassfish.main.admin</groupId>
+            <groupId>com.astra.enterprise.main.admin</groupId>
             <artifactId>admin-cli</artifactId>
             <version>${project.parent.version}</version>
         </dependency>

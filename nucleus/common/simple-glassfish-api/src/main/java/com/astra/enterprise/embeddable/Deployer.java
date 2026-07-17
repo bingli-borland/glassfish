@@ -1,0 +1,96 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.embeddable;
+
+import java.io.File;
+import java.io.InputStream;
+import java.net.URI;
+import java.util.Collection;
+import java.util.Map;
+
+/**
+ * Deployer service for GlassFish. Using this service, one can deploy and undeploy applications.
+ * It accepts URI as an input for deployment and hence is very easily extensible. User can install their own
+ * custom URL handler in Java runtime and create URIs with their custom scheme and pass them to deploy method.
+ *
+ * @see com.astra.enterprise.embeddable.GlassFish#getDeployer()
+ * @see java.net.URL#setURLStreamHandlerFactory(java.net.URLStreamHandlerFactory)
+ *
+ * @author Sanjeeb.Sahoo@Sun.COM
+ */
+public interface Deployer {
+    /**
+     * Deploys an application identified by a URI. URI is used as it is very extensible.
+     * GlassFish does not care about what URI scheme is used as long as there is a URL handler installed
+     * in the JVM to handle the scheme and a JarInputStream can be obtained from the given URI.
+     * This method takes a var-arg argument for the deployment options. Any option that's applicable
+     * to "asadmin deploy" command is also applicable here with same semantics. Please refer to GlassFish
+     * deployment guide for all available options.
+     *
+     * <p/>Examples:
+     * <pre>
+     *
+     *           deployer.deploy(new URI("http://acme.com/foo.war"));
+     *
+     *           deployer.deploy(new URI("http://acme.com/foo.war"),
+     *                                    "--name", "bar", "--force", "true", "--create-tables", "true");
+     * </pre>
+     * @param archive URI identifying the application to be deployed.
+     * @param params Optional list of deployment options.
+     * @return the name of the deployed application
+     */
+    String deploy(URI archive, String... params) throws GlassFishException;
+
+    /**
+     * Deploys an application identified by a file. Invoking this method is equivalent to invoking
+     * {@link #deploy(URI, String...) <tt>deploy(file.toURI, params)</tt>}.
+     *
+     * @param file File or directory identifying the application to be deployed.
+     * @param params Optional list of deployment options.
+     * @return the name of the deployed application
+     */
+    String deploy(File file, String... params) throws GlassFishException;
+
+    /**
+     * Deploys an application from the specified <code>InputStream</code> object.
+     * The input stream is closed when this method completes, even if an exception is thrown.
+     *
+     * @param is InputStream used to read the content of the application.
+     * @param params Optional list of deployment options.
+     * @return the name of the deployed application
+     */
+    String deploy(InputStream is, String... params) throws GlassFishException;
+
+    /**
+     * Undeploys an application from {@link GlassFish}
+     * This method takes a var-arg argument for the undeployment options. Any option that's applicable
+     * to "asadmin undeploy" command is also applicable here with same semantics. Please refer to GlassFish
+     * deployment guide for all available options.
+     *
+     * <p/>Example:
+     * <pre>
+     *          deployer.undeploy("foo", "--drop-tables", "true");
+     * </pre>
+     *
+     * @param appName Identifier of the application to be undeployed.
+     * @param params Undeployment options.
+     */
+    void undeploy(String appName, String... params) throws GlassFishException;
+
+    /**
+     * Return names of all the deployed applications.
+     * @return names of deployed applications.
+     */
+    Collection<String> getDeployedApplications() throws GlassFishException;
+}

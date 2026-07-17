@@ -55,7 +55,7 @@
         type="org.glassfish.admingui:appTypeDropdown"
         priority="200"
         parentId="form"
-        content="ear|org.glassfish.admingui.core.Strings|deploy.type.ear"
+        content="ear|com.astra.enterprise.admingui.core.Strings|deploy.type.ear"
 
     />
     <integration-point
@@ -77,7 +77,7 @@
         type="org.glassfish.admingui:appTypeDropdown"
         priority="300"
         parentId="form"
-        content="appClient|org.glassfish.admingui.core.Strings|deploy.type.appClient"
+        content="appClient|com.astra.enterprise.admingui.core.Strings|deploy.type.appClient"
 
     />
      <integration-point
@@ -99,7 +99,7 @@
         type="org.glassfish.admingui:appTypeDropdown"
         priority="400"
         parentId="form"
-        content="jar|org.glassfish.admingui.core.Strings|deploy.type.ejb"
+        content="jar|com.astra.enterprise.admingui.core.Strings|deploy.type.ejb"
     />
      <integration-point
         id="full_edit_ejb"
@@ -111,38 +111,38 @@
             id="jmailResourceDropDown"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="500"
-            content="full/mailResourceNew.jsf|org.glassfish.admingui.core.Strings|tree.javaMailSessions"
+            content="full/mailResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.javaMailSessions"
     />
     <integration-point
             id="customResourceDropDown"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="300"
-            content="full/customResourceNew.jsf|org.glassfish.admingui.core.Strings|tree.customResources"
+            content="full/customResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.customResources"
     />
     <integration-point
             id="externalResourceDropDown"
             type="org.glassfish.admingui:resourceTypeDropdown"
             priority="400"
-            content="full/externalResourceNew.jsf|org.glassfish.admingui.core.Strings|tree.externalResources"
+            content="full/externalResourceNew.jsf|com.astra.enterprise.admingui.core.Strings|tree.externalResources"
     />
 
     <integration-point
             id="jmailFilter"
             type="org.glassfish.admingui:resFilterDropdown"
             priority="500"
-            content="mail-resource|org.glassfish.admingui.core.Strings|tree.javaMailSessions"
+            content="mail-resource|com.astra.enterprise.admingui.core.Strings|tree.javaMailSessions"
     />
     <integration-point
             id="customFilter"
             type="org.glassfish.admingui:resFilterDropdown"
             priority="300"
-            content="custom-resource|org.glassfish.admingui.core.Strings|tree.customResources"
+            content="custom-resource|com.astra.enterprise.admingui.core.Strings|tree.customResources"
     />
     <integration-point
             id="externalFilter"
             type="org.glassfish.admingui:resFilterDropdown"
             priority="400"
-            content="external-jndi-resource|org.glassfish.admingui.core.Strings|tree.externalResources"
+            content="external-jndi-resource|com.astra.enterprise.admingui.core.Strings|tree.externalResources"
     />
 
 

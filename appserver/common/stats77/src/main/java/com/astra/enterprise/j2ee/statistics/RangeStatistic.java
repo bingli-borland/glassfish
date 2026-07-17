@@ -1,0 +1,34 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.j2ee.statistics;
+
+/**
+ * Specifies standard measurements of the lowest and highest values an attribute has held as well as its current value. 
+ */
+public interface RangeStatistic extends Statistic {
+    /**
+     * The highest value this attribute has held since the beginning of the measurement. 
+     */
+    long getHighWaterMark();
+
+    /**
+     * The lowest value this attribute has held since the beginning of the measurement. 
+     */
+    long getLowWaterMark();
+
+    /**
+     * The current value of this attribute. 
+     */
+    long getCurrent();
+}

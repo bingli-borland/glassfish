@@ -15,9 +15,9 @@
 #
 
 -exportcontents: \
-	org.glassfish.admin.amx.j2ee.*; \
-	org.glassfish.admin.amx.impl.j2ee; \
-	org.glassfish.admin.amx.impl.j2ee.loader; \
+	com.astra.enterprise.admin.amx.j2ee.*; \
+	com.astra.enterprise.admin.amx.impl.j2ee; \
+	com.astra.enterprise.admin.amx.impl.j2ee.loader; \
 	version=${project.osgi.version}
 		
 Import-Package: \

@@ -1,29 +1,26 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.web;
 
 import org.apache.catalina.Context;
 import org.apache.catalina.core.StandardContext;
-import org.glassfish.web.LogFacade;
-import org.glassfish.web.config.serverbeans.SessionProperties;
-import org.glassfish.web.deployment.runtime.ManagerProperties;
-import org.glassfish.web.deployment.runtime.SessionManager;
-import org.glassfish.web.deployment.runtime.StoreProperties;
-import org.glassfish.web.deployment.runtime.WebProperty;
+import com.astra.enterprise.web.LogFacade;
+import com.astra.enterprise.web.config.serverbeans.SessionProperties;
+import com.astra.enterprise.web.deployment.runtime.ManagerProperties;
+import com.astra.enterprise.web.deployment.runtime.SessionManager;
+import com.astra.enterprise.web.deployment.runtime.StoreProperties;
+import com.astra.enterprise.web.deployment.runtime.WebProperty;
 
 import java.io.File;
 import java.util.ArrayList;
@@ -119,14 +116,14 @@ public abstract class BasePersistenceStrategyBuilder
     
     public void readInstanceLevelParams(ServerConfigLookup serverConfigLookup) {
 
-        org.glassfish.web.config.serverbeans.SessionManager smBean =
+        com.astra.enterprise.web.config.serverbeans.SessionManager smBean =
             serverConfigLookup.getInstanceSessionManager();
      
         if (smBean != null) {
             // The persistence-type controls what properties of the 
             // session manager can be configured
             
-            org.glassfish.web.config.serverbeans.ManagerProperties mgrBean =
+            com.astra.enterprise.web.config.serverbeans.ManagerProperties mgrBean =
                 smBean.getManagerProperties();
             if (mgrBean != null) {
                 // manager reap-interval-in-seconds
@@ -199,7 +196,7 @@ public abstract class BasePersistenceStrategyBuilder
                 }*/
             }
             
-            org.glassfish.web.config.serverbeans.StoreProperties storeBean =
+            com.astra.enterprise.web.config.serverbeans.StoreProperties storeBean =
                 smBean.getStoreProperties();
             
             if (storeBean != null) {

@@ -16,9 +16,9 @@
 
 -exportcontents: \
                         com.sun.enterprise.webservice; \
-                        org.glassfish.webservices; \
-                        org.glassfish.webservices.config; \
-                        org.glassfish.webservices.monitoring; version=${project.osgi.version}
+                        com.astra.enterprise.webservices; \
+                        com.astra.enterprise.webservices.config; \
+                        com.astra.enterprise.webservices.monitoring; version=${project.osgi.version}
 Import-Package: \
                        com.sun.enterprise.deployment.*, \
                        com.sun.enterprise.deployment.annotation.*, \
@@ -26,4 +26,4 @@ Import-Package: \
                        javax.ejb;resolution:=optional, \
                        * 
 # dependent flashlight package resolved at runtime
-DynamicImport-Package: org.glassfish.flashlight.provider
+DynamicImport-Package: com.astra.enterprise.flashlight.provider

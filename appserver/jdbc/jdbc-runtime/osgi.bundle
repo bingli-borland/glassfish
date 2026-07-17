@@ -15,11 +15,11 @@
 #
 
 -exportcontents: \
-                 org.glassfish.jdbcruntime;\
-                 org.glassfish.jdbcruntime.service;\
-    		 #org.glassfish.jdbc.config; \
-    		 #org.glassfish.jdbc.config.validators; \
-                 org.glassfish.jdbc.util;\
+                 com.astra.enterprise.jdbcruntime;\
+                 com.astra.enterprise.jdbcruntime.service;\
+    		 #com.astra.enterprise.jdbc.config; \
+    		 #com.astra.enterprise.jdbc.config.validators; \
+                 com.astra.enterprise.jdbc.util;\
                  org.glassfish.jdbc; version=${project.osgi.version}
 
 # This module uses classes from this pkg using reflection, so
@@ -27,4 +27,4 @@
 # discover such dependencies.
 #Import-Package: javax.resource.spi.endpoint, *
 # dependent flashlight package resolved at runtime
-DynamicImport-Package: org.glassfish.flashlight.provider
+DynamicImport-Package: com.astra.enterprise.flashlight.provider

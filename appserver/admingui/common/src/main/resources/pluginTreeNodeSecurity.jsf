@@ -28,7 +28,7 @@
     </facet>
 
     <dynamicTreeNode id="realms"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/common/security/images/security.gif"
 	    childExpanded="false"
@@ -46,7 +46,7 @@
     </dynamicTreeNode>
 
     <dynamicTreeNode id="auditModules"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/common/security/images/security.gif"
 	    childExpanded="false"
@@ -65,7 +65,7 @@
     </dynamicTreeNode>
 
     <dynamicTreeNode id="jaccProviders"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/common/security/images/security.gif"
 	    childExpanded="false"
@@ -82,7 +82,7 @@
     </dynamicTreeNode>
 
     <dynamicTreeNode id="messageSecurity"
-	    treeAdaptorClass="org.glassfish.admingui.common.tree.ListTreeAdaptor"
+	    treeAdaptorClass="com.astra.enterprise.admingui.common.tree.ListTreeAdaptor"
 	    children="#{requestScope.children}"
 	    childImageURL="/resource/common/security/images/jms.gif"
 	    childExpanded="false"

@@ -14,7 +14,7 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
--exportcontents: org.glassfish.web.sniffer; \
-		 org.glassfish.web.config.serverbeans; \
-                 org.glassfish.web.plugin.common; \
+-exportcontents: com.astra.enterprise.web.sniffer; \
+		 com.astra.enterprise.web.config.serverbeans; \
+                 com.astra.enterprise.web.plugin.common; \
 		 version=${project.osgi.version}

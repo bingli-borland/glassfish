@@ -16,5 +16,5 @@
 
 
 -exportcontents: \
-                        org.glassfish.sse.api; \
+                        com.astra.enterprise.sse.api; \
                         version=${project.osgi.version}

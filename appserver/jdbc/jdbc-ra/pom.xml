@@ -19,14 +19,14 @@
 
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <parent>
-      <groupId>org.glassfish.main</groupId>
+      <groupId>com.astra.enterprise.main</groupId>
       <artifactId>glassfish-parent</artifactId>
       <version>5.1.0</version>
       <relativePath>../../pom.xml</relativePath>
   </parent>
 
   <modelVersion>4.0.0</modelVersion>
-  <groupId>org.glassfish.main.jdbc.jdbc-ra</groupId>
+  <groupId>com.astra.enterprise.main.jdbc.jdbc-ra</groupId>
   <artifactId>jdbc-ra</artifactId>
   <name>JDBC Resource Adapter</name>
   <packaging>pom</packaging>
@@ -40,7 +40,7 @@
           <configuration>
               <!-- configuration for the run mojo -->
               <distribution>
-                  <groupId>org.glassfish.main.distributions</groupId>
+                  <groupId>com.astra.enterprise.main.distributions</groupId>
                   <artifactId>web</artifactId>
                   <version>${project.version}</version>
               </distribution>

@@ -1,0 +1,22 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+package com.astra.enterprise.internal.embedded;
+
+/**
+ * BindException are thrown when port cannot be bound to a port number
+ *
+ * @author Jerome Dochez
+ */
+public class BindException extends Exception {
+}

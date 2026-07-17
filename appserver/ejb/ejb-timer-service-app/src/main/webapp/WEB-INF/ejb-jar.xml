@@ -21,8 +21,8 @@
   <enterprise-beans>
     <session>
       <ejb-name>TimerBean</ejb-name>
-      <local>org.glassfish.ejb.persistent.timer.TimerLocal</local>
-      <ejb-class>org.glassfish.ejb.persistent.timer.TimerBean</ejb-class>
+      <local>com.astra.enterprise.ejb.persistent.timer.TimerLocal</local>
+      <ejb-class>com.astra.enterprise.ejb.persistent.timer.TimerBean</ejb-class>
       <session-type>Stateless</session-type>
       <transaction-type>Container</transaction-type>
     </session>

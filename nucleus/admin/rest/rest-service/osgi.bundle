@@ -15,18 +15,18 @@
 #
 
 -exportcontents: \
-                        org.glassfish.admin.rest, \
-                        org.glassfish.admin.rest.adapter, \
-                        org.glassfish.admin.rest.model, \
-						org.glassfish.admin.rest.utils, \
-						org.glassfish.admin.rest.composite, \
-						org.glassfish.admin.rest.composite.metadata, \
-						org.glassfish.admin.rest.resources.composite, \
-						org.glassfish.admin.rest.wadl, \
-						org.glassfish.admin.rest.utils.xml
+                        com.astra.enterprise.admin.rest, \
+                        com.astra.enterprise.admin.rest.adapter, \
+                        com.astra.enterprise.admin.rest.model, \
+						com.astra.enterprise.admin.rest.utils, \
+						com.astra.enterprise.admin.rest.composite, \
+						com.astra.enterprise.admin.rest.composite.metadata, \
+						com.astra.enterprise.admin.rest.resources.composite, \
+						com.astra.enterprise.admin.rest.wadl, \
+						com.astra.enterprise.admin.rest.utils.xml
 DynamicImport-Package: \
-                        org.glassfish.flashlight, \
-                        org.glassfish.flashlight.datatree
+                        com.astra.enterprise.flashlight, \
+                        com.astra.enterprise.flashlight.datatree
 
 # logging packages are not always available in every distribution, 
 # e.g., in some embedded setup, we may disable logging altogether.

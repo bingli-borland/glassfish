@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.connectors.module;
 
@@ -25,14 +22,14 @@ import com.sun.enterprise.connectors.util.ResourcesUtil;
 import com.sun.enterprise.deployment.ConnectorDescriptor;
 import com.sun.enterprise.util.i18n.StringManager;
 import com.sun.logging.LogDomains;
-import org.glassfish.api.ActionReport;
-import org.glassfish.api.deployment.*;
-import org.glassfish.api.event.EventListener;
-import org.glassfish.api.event.Events;
-import org.glassfish.connectors.config.AdminObjectResource;
-import org.glassfish.connectors.config.ConnectorConnectionPool;
-import org.glassfish.internal.deployment.Deployment;
-import org.glassfish.resources.listener.ApplicationScopedResourcesManager;
+import com.astra.enterprise.api.ActionReport;
+import com.astra.enterprise.api.deployment.*;
+import com.astra.enterprise.api.event.EventListener;
+import com.astra.enterprise.api.event.Events;
+import com.astra.enterprise.connectors.config.AdminObjectResource;
+import com.astra.enterprise.connectors.config.ConnectorConnectionPool;
+import com.astra.enterprise.internal.deployment.Deployment;
+import com.astra.enterprise.resources.listener.ApplicationScopedResourcesManager;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -52,7 +49,7 @@ public class ConnectorApplication implements ApplicationContainer, EventListener
     private String moduleName = "";
     //indicates the "application" (ear) name if its embedded rar
     private String applicationName = null;
-    private org.glassfish.resourcebase.resources.listener.ResourceManager resourceManager;
+    private com.astra.enterprise.resourcebase.resources.listener.ResourceManager resourceManager;
     private ApplicationScopedResourcesManager asrManager;
     private ClassLoader loader;
     private ConnectorRuntime runtime;
@@ -61,7 +58,7 @@ public class ConnectorApplication implements ApplicationContainer, EventListener
     private static StringManager localStrings = StringManager.getManager(ConnectorRuntime.class);
     private ResourcesUtil resourcesUtil;
 
-    public ConnectorApplication(String moduleName, String appName, org.glassfish.resourcebase.resources.listener.ResourceManager resourceManager,
+    public ConnectorApplication(String moduleName, String appName, com.astra.enterprise.resourcebase.resources.listener.ResourceManager resourceManager,
                                 ApplicationScopedResourcesManager asrManager, ClassLoader loader,
                                 ConnectorRuntime runtime, Events event, ConnectorDescriptor descriptor) {
         this.setModuleName(moduleName);

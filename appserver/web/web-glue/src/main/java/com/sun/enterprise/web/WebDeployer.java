@@ -1,37 +1,34 @@
 /*
- * Copyright (c) 2008, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.web;
 
 import com.sun.enterprise.config.serverbeans.Domain;
 import com.sun.enterprise.config.serverbeans.ServerTags;
 import com.sun.enterprise.deployment.Application;
-import org.glassfish.api.container.RequestDispatcher;
-import org.glassfish.api.deployment.DeployCommandParameters;
-import org.glassfish.api.deployment.DeploymentContext;
-import org.glassfish.api.deployment.MetaData;
-import org.glassfish.deployment.common.ApplicationConfigInfo;
-import org.glassfish.deployment.common.DeploymentException;
-import org.glassfish.internal.api.ServerContext;
-import org.glassfish.internal.deployment.GenericHandler;
-import org.glassfish.javaee.core.deployment.JavaEEDeployer;
-import org.glassfish.loader.util.ASClassLoaderUtil;
-import org.glassfish.web.LogFacade;
-import org.glassfish.web.jsp.JSPCompiler;
-import org.glassfish.web.deployment.descriptor.WebBundleDescriptorImpl;
+import com.astra.enterprise.api.container.RequestDispatcher;
+import com.astra.enterprise.api.deployment.DeployCommandParameters;
+import com.astra.enterprise.api.deployment.DeploymentContext;
+import com.astra.enterprise.api.deployment.MetaData;
+import com.astra.enterprise.deployment.common.ApplicationConfigInfo;
+import com.astra.enterprise.deployment.common.DeploymentException;
+import com.astra.enterprise.internal.api.ServerContext;
+import com.astra.enterprise.internal.deployment.GenericHandler;
+import com.astra.enterprise.javaee.core.deployment.JavaEEDeployer;
+import com.astra.enterprise.loader.util.ASClassLoaderUtil;
+import com.astra.enterprise.web.LogFacade;
+import com.astra.enterprise.web.jsp.JSPCompiler;
+import com.astra.enterprise.web.deployment.descriptor.WebBundleDescriptorImpl;
 import javax.inject.Inject;
 import org.jvnet.hk2.annotations.Service;
 

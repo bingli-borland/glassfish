@@ -21,7 +21,7 @@
         A Servant is always a Tie, but the compiler can't know that.
     -->
     <Match>
-        <Class name="org.glassfish.enterprise.iiop.impl.POARemoteReferenceFactory"/>
+        <Class name="com.astra.enterprise.iiop.impl.POARemoteReferenceFactory"/>
         <Method name="postinvoke"/>
         <Bug pattern="BC_UNCONFIRMED_CAST"/>
     </Match>

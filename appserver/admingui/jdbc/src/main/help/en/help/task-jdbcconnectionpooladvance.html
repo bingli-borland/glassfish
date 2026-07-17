@@ -53,7 +53,7 @@
 </li>
 <li>
 <p>In the SQL Trace Listeners field, type a comma-separated list of listener implementation class names to specify that SQL statements executed by applications will be traced.</p>
-<p>The listener classes must implement the <code>org.glassfish.api.jdbc.SQLTraceListener</code> interface. Use of listeners enables easy filtering of log messages for the SQL statements and helps administrators analyze the statements.</p>
+<p>The listener classes must implement the <code>com.astra.enterprise.api.jdbc.SQLTraceListener</code> interface. Use of listeners enables easy filtering of log messages for the SQL statements and helps administrators analyze the statements.</p>
 </li>
 <li>
 <p>Select the Wrap JDBC Objects Enabled checkbox for applications to get wrapped JDBC objects for <code>Statement</code>, <code>PreparedStatement</code>, <code>CallableStatement</code>, <code>ResultSet</code>, <code>DatabaseMetaData</code>.</p>
@@ -147,7 +147,7 @@
 </li>
 <li>
 <p>If you selected <code>custom-validation</code> from the Validation Method drop-down list, type the custom validation implementation class name or select it from the Validation Class Name drop-down list.</p>
-<p>The class name provided must be accessible to GlassFish Server. The specified class must implement the <code>org.glassfish.api.jdbc.ConnectionValidation</code> interface.</p>
+<p>The class name provided must be accessible to GlassFish Server. The specified class must implement the <code>com.astra.enterprise.api.jdbc.ConnectionValidation</code> interface.</p>
 </li>
 <li>
 <p>Select the On Any Failure Close All Connections checkbox to have the server close and reestablish all connections in the pool in the event of a single connection failure.</p>

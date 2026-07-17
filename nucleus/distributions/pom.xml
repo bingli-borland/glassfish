@@ -20,12 +20,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.glassfish.main</groupId>
+        <groupId>com.astra.enterprise.main</groupId>
         <artifactId>glassfish-nucleus-parent</artifactId>
         <version>5.1.0</version>
     </parent>
     <packaging>pom</packaging>
-    <groupId>org.glassfish.main.distributions</groupId>
+    <groupId>com.astra.enterprise.main.distributions</groupId>
     <artifactId>nucleus-distributions</artifactId>
     <name>Nucleus distributions</name>
 
@@ -54,7 +54,7 @@
         <stage.dir.name>stage</stage.dir.name>
         <stage.dir>${project.build.directory}/${stage.dir.name}</stage.dir>
         <temp.dir>${project.build.directory}/dependency</temp.dir>
-        <include.group.ids>org.glassfish.main.packager</include.group.ids>
+        <include.group.ids>com.astra.enterprise.main.packager</include.group.ids>
         <install.dir.name>${nucleus.install.dir.name}</install.dir.name>
         <create-domain.args>--user admin create-domain --nopassword --savelogin=true --checkports=false --adminport 4848 --instanceport 8080 --keytooloptions CN=localhost domain1</create-domain.args>
     </properties>
@@ -99,7 +99,7 @@
                             <id>default-featuresets-dependencies</id>
                             <phase>process-resources</phase>
                             <configuration>
-                                <featureSetGroupIdIncludes>org.glassfish.main.featuresets</featureSetGroupIdIncludes>
+                                <featureSetGroupIdIncludes>com.astra.enterprise.main.featuresets</featureSetGroupIdIncludes>
                                 <stageDirectory>${temp.dir}</stageDirectory>
                                 <excludes>META-INF/**</excludes>
                                 <mappings>

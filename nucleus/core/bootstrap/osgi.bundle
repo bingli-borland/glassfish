@@ -24,7 +24,7 @@ Bundle-Activator: com.sun.enterprise.glassfish.bootstrap.osgi.GlassFishMainActiv
 # rest of GlassFish bundles. Please contact Sahoo or Bhavani before you make any change in this 
 # bundle's manifest.
 Import-Package: \
-    org.glassfish.embeddable.*,
+    com.astra.enterprise.embeddable.*,
     org.osgi.*
 
 DynamicImport-Package: *
@@ -38,5 +38,5 @@ DynamicImport-Package: *
 # simple-glassfish-api/osgi.bundle. That's the source of truth.
 # Also note that, those embeddable packages use semantic versioning.
 -exportcontents: \
-    org.glassfish.embeddable.*; version=3.1.1, \
+    com.astra.enterprise.embeddable.*; version=3.1.1, \
     com.sun.enterprise.glassfish.bootstrap; version=${project.osgi.version}

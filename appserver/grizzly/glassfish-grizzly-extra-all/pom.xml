@@ -19,7 +19,7 @@
 
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <parent>
-        <groupId>org.glassfish.main.grizzly</groupId>
+        <groupId>com.astra.enterprise.main.grizzly</groupId>
         <artifactId>glassfish-grizzly</artifactId>
         <version>5.1.0</version>
         <relativePath>../pom.xml</relativePath>
@@ -83,12 +83,12 @@
                 <configuration>
                     <instructions>
                         <Export-Package>
-                            org.glassfish.grizzly.comet.*;version=${grizzly.version},
-                            org.glassfish.grizzly.websockets.*;version=${grizzly.version},
-                            org.glassfish.grizzly.http.ajp.*;version=${grizzly.version},
-                            org.glassfish.grizzly.servlet.*;version=${grizzly.version},
-                            org.glassfish.grizzly.extras.*;version=${project.version},
-                            org.glassfish.extras.grizzly.*;version=${project.version}
+                            com.astra.enterprise.grizzly.comet.*;version=${grizzly.version},
+                            com.astra.enterprise.grizzly.websockets.*;version=${grizzly.version},
+                            com.astra.enterprise.grizzly.http.ajp.*;version=${grizzly.version},
+                            com.astra.enterprise.grizzly.servlet.*;version=${grizzly.version},
+                            com.astra.enterprise.grizzly.extras.*;version=${project.version},
+                            com.astra.enterprise.extras.grizzly.*;version=${project.version}
                         </Export-Package>
                         <Import-Package>*</Import-Package>
                         <Include-Resource>META-INF/hk2-locator/=target/classes/META-INF/hk2-locator/</Include-Resource>
@@ -131,7 +131,7 @@
             <artifactId>grizzly-http-ajp</artifactId>
         </dependency>
         <dependency>
-            <groupId>org.glassfish.main.grizzly</groupId>
+            <groupId>com.astra.enterprise.main.grizzly</groupId>
             <artifactId>glassfish-grizzly-container</artifactId>
             <version>${project.version}</version>
         </dependency>

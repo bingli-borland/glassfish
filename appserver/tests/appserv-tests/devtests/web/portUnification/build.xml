@@ -45,7 +45,7 @@
                    value="--type=osgi build/dummy-protocol.jar"/>
         </antcall>
 
-        <run-test classname="org.glassfish.devtests.web.portunif.PortUnificationTest" classpath="${reportbuilder.path.property}"/>
+        <run-test classname="com.astra.enterprise.devtests.web.portunif.PortUnificationTest" classpath="${reportbuilder.path.property}"/>
         <antcall target="asadmin-common-ignore-fail">
             <param name="admin.command" value="undeploy" />
             <param name="operand.props"

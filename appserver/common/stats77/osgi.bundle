@@ -18,4 +18,4 @@
                         com.sun.enterprise.admin.monitor.registry; \
                         com.sun.enterprise.admin.monitor.stats; \
                         com.sun.enterprise.admin.monitor.stats.lb; \
-                        org.glassfish.j2ee.statistics; version=${project.osgi.version}
+                        com.astra.enterprise.j2ee.statistics; version=${project.osgi.version}

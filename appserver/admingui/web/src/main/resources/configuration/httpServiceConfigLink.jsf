@@ -18,7 +18,7 @@
 
 <event>
     <!beforeCreate
-        setResourceBundle(key="i18n_web" bundle="org.glassfish.web.admingui.Strings");
+        setResourceBundle(key="i18n_web" bundle="com.astra.enterprise.web.admingui.Strings");
     />
 </event>
 <sun:property>

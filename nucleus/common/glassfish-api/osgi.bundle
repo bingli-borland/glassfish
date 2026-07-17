@@ -17,25 +17,25 @@
 -exportcontents: \
                         com.sun.appserv.jdbc; \
                         com.sun.appserv.server; \
-                        org.glassfish.api; \
-                        org.glassfish.api.admin; \
+                        com.astra.enterprise.api; \
+                        com.astra.enterprise.api.admin; \
                         org.glassfish.api.admin.cli; \
-                        org.glassfish.api.admin.config; \
-                        org.glassfish.api.admin.progress; \
-                        org.glassfish.api.admingui; \
-                        org.glassfish.api.amx; \
-                        org.glassfish.api.container; \
-                        org.glassfish.api.content; \
-                        org.glassfish.api.deployment; \
-                        org.glassfish.api.deployment.archive; \
-                        org.glassfish.api.event; \
-                        org.glassfish.api.invocation; \
-                        org.glassfish.api.jdbc; \
-                        org.glassfish.api.logging; \
+                        com.astra.enterprise.api.admin.config; \
+                        com.astra.enterprise.api.admin.progress; \
+                        com.astra.enterprise.api.admingui; \
+                        com.astra.enterprise.api.amx; \
+                        com.astra.enterprise.api.container; \
+                        com.astra.enterprise.api.content; \
+                        com.astra.enterprise.api.deployment; \
+                        com.astra.enterprise.api.deployment.archive; \
+                        com.astra.enterprise.api.event; \
+                        com.astra.enterprise.api.invocation; \
+                        com.astra.enterprise.api.jdbc; \
+                        com.astra.enterprise.api.logging; \
                         org.glassfish.api.interceptor; \
                         org.glassfish.api.managedbean; \
-                        org.glassfish.api.monitoring; \
-                        org.glassfish.api.naming; \
-                        org.glassfish.api.virtualization; \
-                        org.glassfish.api.web; \
-                        org.glassfish.api.branding; version=${project.version}
+                        com.astra.enterprise.api.monitoring; \
+                        com.astra.enterprise.api.naming; \
+                        com.astra.enterprise.api.virtualization; \
+                        com.astra.enterprise.api.web; \
+                        com.astra.enterprise.api.branding; version=${project.version}

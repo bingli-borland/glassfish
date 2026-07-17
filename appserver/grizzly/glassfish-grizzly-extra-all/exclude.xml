@@ -34,7 +34,7 @@
         so no resource bundle is needed.
     -->
     <Match>
-        <Class name="org.glassfish.grizzly.extras.addons.AjpAddOnProvider"/>
+        <Class name="com.astra.enterprise.grizzly.extras.addons.AjpAddOnProvider"/>
         <Bug pattern="GF_MISSING_LOGMESSAGES_RB_ANNOTATION"/>
     </Match>
 </FindBugsFilter>

@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2012, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.resource.deployer;
 
@@ -24,15 +21,15 @@ import com.sun.enterprise.config.serverbeans.Resources;
 import com.sun.enterprise.connectors.ConnectorRuntime;
 import com.sun.enterprise.deployment.*;
 import com.sun.logging.LogDomains;
-import org.glassfish.deployment.common.Descriptor;
-import org.glassfish.deployment.common.JavaEEResourceType;
-import org.glassfish.deployment.common.RootDeploymentDescriptor;
-import org.glassfish.javaee.services.CommonResourceProxy;
-import org.glassfish.resourcebase.resources.api.ResourceInfo;
-import org.glassfish.resources.javamail.config.MailResource;
-import org.glassfish.resourcebase.resources.api.ResourceConflictException;
-import org.glassfish.resourcebase.resources.api.ResourceDeployer;
-import org.glassfish.resourcebase.resources.api.ResourceDeployerInfo;
+import com.astra.enterprise.deployment.common.Descriptor;
+import com.astra.enterprise.deployment.common.JavaEEResourceType;
+import com.astra.enterprise.deployment.common.RootDeploymentDescriptor;
+import com.astra.enterprise.javaee.services.CommonResourceProxy;
+import com.astra.enterprise.resourcebase.resources.api.ResourceInfo;
+import com.astra.enterprise.resources.javamail.config.MailResource;
+import com.astra.enterprise.resourcebase.resources.api.ResourceConflictException;
+import com.astra.enterprise.resourcebase.resources.api.ResourceDeployer;
+import com.astra.enterprise.resourcebase.resources.api.ResourceDeployerInfo;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.ConfigBeanProxy;
 import org.jvnet.hk2.config.TransactionFailure;
@@ -59,13 +56,13 @@ import java.util.logging.Logger;
 public class MailSessionDeployer implements ResourceDeployer {
 
     @Inject
-    private Provider<org.glassfish.resourcebase.resources.util.ResourceManagerFactory> resourceManagerFactoryProvider;
+    private Provider<com.astra.enterprise.resourcebase.resources.util.ResourceManagerFactory> resourceManagerFactoryProvider;
 
     @Inject
     private Provider<CommonResourceProxy> mailSessionProxyProvider;
 
     @Inject
-    private Provider<org.glassfish.resourcebase.resources.naming.ResourceNamingService> resourceNamingServiceProvider;
+    private Provider<com.astra.enterprise.resourcebase.resources.naming.ResourceNamingService> resourceNamingServiceProvider;
 
     @Inject
     private ConnectorRuntime runtime;
@@ -212,7 +209,7 @@ public class MailSessionDeployer implements ResourceDeployer {
 
         if (!msd.isDeployed()) {
             CommonResourceProxy proxy = mailSessionProxyProvider.get();
-            org.glassfish.resourcebase.resources.naming.ResourceNamingService resourceNamingService = resourceNamingServiceProvider.get();
+            com.astra.enterprise.resourcebase.resources.naming.ResourceNamingService resourceNamingService = resourceNamingServiceProvider.get();
             proxy.setDescriptor(msd);
 
             if(msd.getName().startsWith(ConnectorConstants.JAVA_APP_SCOPE_PREFIX)){

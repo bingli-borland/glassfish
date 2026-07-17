@@ -16,7 +16,7 @@
 
 
 -exportcontents: \
-		org.glassfish.admin.mejb;\
+		com.astra.enterprise.admin.mejb;\
 		version=${project.osgi.version}
         
         

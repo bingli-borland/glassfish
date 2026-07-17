@@ -21,7 +21,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
   <parent>
-    <groupId>org.glassfish.main.extras</groupId>
+    <groupId>com.astra.enterprise.main.extras</groupId>
     <artifactId>glassfish-embedded-common</artifactId>
     <version>5.1.0</version>
     <relativePath>../pom.xml</relativePath>
@@ -45,7 +45,7 @@
                         <configuration>
                             <artifactItems>
                                 <artifactItem>
-                                    <groupId>org.glassfish.main.distributions</groupId>
+                                    <groupId>com.astra.enterprise.main.distributions</groupId>
                                     <artifactId>glassfish</artifactId>
                                     <version>${project.version}</version>
                                     <type>zip</type>

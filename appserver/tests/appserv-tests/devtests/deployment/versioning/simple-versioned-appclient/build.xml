@@ -49,7 +49,7 @@
   <property name="appType" value="appClient"/>
 
   <!-- classRunclient: the full name of the client class for runclient's target -->
-  <property name="classRunclient" value="org.glassfish.appclient.client.AppClientFacade"/>
+  <property name="classRunclient" value="com.astra.enterprise.appclient.client.AppClientFacade"/>
 
   <!-- some properties to build the jvm.arguments property -->
   <property name="gfClientJar" value="${inst}/lib/gf-client.jar"/>
@@ -58,7 +58,7 @@
 
   <!-- the jvm args used in the runclient target -->
   <property name="jvm.arg1" value="-Djava.security.policy=${inst}/lib/appclient/client.policy"/>
-  <property name="jvm.arg2" value="-Djava.system.class.loader=org.glassfish.appclient.client.acc.agent.ACCAgentClassLoader"/>
+  <property name="jvm.arg2" value="-Djava.system.class.loader=com.astra.enterprise.appclient.client.acc.agent.ACCAgentClassLoader"/>
   <property name="jvm.arg3" value="-javaagent:${gfClientJar}=mode=ascript,arg=-configxml,arg=${sunAccXml},client=jar=${appClientStubsFile}"/>
   <property name="jvm.arguments" value="${jvm.arg1} ${jvm.arg2} ${jvm.arg3}"/>
 

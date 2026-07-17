@@ -18,9 +18,9 @@
 
 <!-- standalone/standaloneInstanceProperties.jsf -->
 <!initPage
-    setResourceBundle(key="i18nc" bundle="org.glassfish.common.admingui.Strings")
-    setResourceBundle(key="i18ncs" bundle="org.glassfish.cluster.admingui.Strings")
-    setResourceBundle(key="help_cluster" bundle="org.glassfish.cluster.admingui.Helplinks");
+    setResourceBundle(key="i18nc" bundle="com.astra.enterprise.common.admingui.Strings")
+    setResourceBundle(key="i18ncs" bundle="com.astra.enterprise.cluster.admingui.Strings")
+    setResourceBundle(key="help_cluster" bundle="com.astra.enterprise.cluster.admingui.Helplinks");
 />
 <!-- i18n -->
 <!composition template="/templates/default.layout"  guiTitle="Standalone Instance #{pageSession.instanceName} $resource{i18ncs.PropertiesTitle}" >

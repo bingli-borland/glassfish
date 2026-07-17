@@ -23,7 +23,7 @@
 	createDefaultViewRoot(viewRoot="#{requestScope.newVR}");
 	gf.navigate("#{requestScope.newVR}");
     }
-    setResourceBundle(key="i18n" bundle="org.glassfish.admingui.core.Strings");
+    setResourceBundle(key="i18n" bundle="com.astra.enterprise.admingui.core.Strings");
     getRequestValue(key="contextRef" value="#{pageSession.tempContextRef}" );
     urlencode(value="#{pageSession.tempContextRef}" encoding="UTF-8" result="#{pageSession.contextRef}");
 </ui:event>
@@ -44,7 +44,7 @@
 	    </sun:tabSet>
 	    </sun:form>
 	    <dynamicTreeNode id="tocTree" 
-		treeAdaptorClass="org.glassfish.admingui.common.help.HelpTreeAdaptor"
+		treeAdaptorClass="com.astra.enterprise.admingui.common.help.HelpTreeAdaptor"
 		toc="$attribute{toc}">
 		    <ui:event type="beforeCreate">
                         setPageSessionAttribute(key="newVR" value="set");
@@ -53,7 +53,7 @@
 	    </dynamicTreeNode>
 
 	    <dynamicTreeNode id="indexTree" style="display: none"
-		treeAdaptorClass="org.glassfish.admingui.common.help.HelpTreeIndexAdaptor"
+		treeAdaptorClass="com.astra.enterprise.admingui.common.help.HelpTreeIndexAdaptor"
 		index="$attribute{index}">
 		    <ui:event type="beforeCreate">
                         setPageSessionAttribute(key="newVR" value="set");

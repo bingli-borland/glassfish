@@ -17,7 +17,7 @@
 -->
 
 <ui:event type="initPage">
-    setResourceBundle(key="i18nce" bundle="org.glassfish.admingui.community-theme.Strings");
+    setResourceBundle(key="i18nce" bundle="com.astra.enterprise.admingui.community-theme.Strings");
     setPageSessionAttribute(key="contentCSS" value="position:absolute; overflow:auto; top:0px; width:100%; height:auto; bottom:200px;");
 </ui:event>
 <f:verbatim>

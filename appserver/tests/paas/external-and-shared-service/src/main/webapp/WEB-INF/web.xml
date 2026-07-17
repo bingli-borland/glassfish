@@ -29,7 +29,7 @@
     </servlet>
     <servlet>
         <servlet-name>list</servlet-name>
-        <servlet-class>org.glassfish.tests.paas.external_and_shared_service.ExternalAndSharedServiceTestServlet</servlet-class>
+        <servlet-class>com.astra.enterprise.tests.paas.external_and_shared_service.ExternalAndSharedServiceTestServlet</servlet-class>
     </servlet>
     <servlet-mapping>
         <servlet-name>Faces Servlet</servlet-name>

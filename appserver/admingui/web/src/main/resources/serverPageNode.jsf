@@ -25,7 +25,7 @@
 <sun:property id="web-networkPorts"  labelAlign="left" noWrap="#{true}" overlapLabel="#{false}" label="$resource{i18n_web.serverPage.httpPorts}" >
     <sun:staticText id="ports" text="#{pageSession.httpPorts}"/>
     <!beforeCreate
-        setResourceBundle(key="i18n_web" bundle="org.glassfish.web.admingui.Strings")
+        setResourceBundle(key="i18n_web" bundle="com.astra.enterprise.web.admingui.Strings")
         gf.getEntityAttrs(endpoint="#{sessionScope.REST_URL}/servers/server/#{pageSession.instanceName}", valueMap="#{pageSession.vMap}");
         setPageSessionAttribute(key="httpListenerUrl", value="#{sessionScope.REST_URL}/configs/config/#{pageSession.vMap['configRef']}/network-config/network-listeners/network-listener");
         gf.getChildrenNamesList(endpoint="#{pageSession.httpListenerUrl}" result="#{pageSession.httpList}");

@@ -19,7 +19,7 @@
 <service-config>
 
     <config-bundle location="domain/resources" replace-if-exist="false">
-        <configuration-element config-bean-class-name="org.glassfish.concurrent.config.ManagedThreadFactory">
+        <configuration-element config-bean-class-name="com.astra.enterprise.concurrent.config.ManagedThreadFactory">
 <![CDATA[
     <managed-thread-factory jndi-name="concurrent/__defaultManagedThreadFactory" object-type="system-all">
     </managed-thread-factory>

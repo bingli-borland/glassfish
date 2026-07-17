@@ -20,10 +20,10 @@
 -exportcontents: com.sun.enterprise.server.logging.logviewer.backend, com.sun.enterprise.server.logging.diagnostics, com.sun.enterprise.server.logging
 
 DynamicImport-Package: \
-					org.glassfish.cluster.ssh.launcher, \
-                    org.glassfish.cluster.ssh.sftp, \
+					com.astra.enterprise.cluster.ssh.launcher, \
+                    com.astra.enterprise.cluster.ssh.sftp, \
 					com.jcraft.jsch, \
 					com.sun.enterprise.util.cluster.windows.io, \
 					com.sun.enterprise.util.cluster.windows.process, \
-					org.glassfish.cluster.ssh.util
+					com.astra.enterprise.cluster.ssh.util
 

@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.web;
 
@@ -23,8 +20,8 @@ import com.sun.appserv.web.cache.mapping.Field;
 import com.sun.appserv.web.cache.mapping.ValueConstraint;
 import com.sun.enterprise.config.serverbeans.ConfigBeansUtilities;
 import com.sun.enterprise.deployment.runtime.web.SunWebApp;
-import org.glassfish.web.LogFacade;
-import org.glassfish.web.deployment.runtime.*;
+import com.astra.enterprise.web.LogFacade;
+import com.astra.enterprise.web.deployment.runtime.*;
 import org.apache.catalina.deploy.FilterDef;
 import org.apache.catalina.deploy.FilterMap;
 
@@ -153,7 +150,7 @@ public final class CacheModule {
 
         // for each cache-mapping, create CacheMapping, setup the filter
         for (int i = 0; i < cacheConfig.sizeCacheMapping(); i++) {
-            org.glassfish.web.deployment.runtime.CacheMapping
+            com.astra.enterprise.web.deployment.runtime.CacheMapping
                             mapConfig = cacheConfig.getCacheMapping(i);
             
             CacheMapping mapping = new CacheMapping();
@@ -225,7 +222,7 @@ public final class CacheModule {
      *
      */
     private static void configureCacheMapping(
-            org.glassfish.web.deployment.runtime.CacheMapping mapConfig,
+            com.astra.enterprise.web.deployment.runtime.CacheMapping mapConfig,
             CacheMapping mapping,
             Logger logger) throws Exception {
         String name, scope, value, expr;
@@ -257,11 +254,11 @@ public final class CacheModule {
         } else {
             // XXX: get the timeout as a field?
             name = mapConfig.getAttributeValue(
-                    org.glassfish.web.deployment.runtime.CacheMapping.TIMEOUT,
-                    org.glassfish.web.deployment.runtime.CacheMapping.NAME);
+                    com.astra.enterprise.web.deployment.runtime.CacheMapping.TIMEOUT,
+                    com.astra.enterprise.web.deployment.runtime.CacheMapping.NAME);
             scope = mapConfig.getAttributeValue(
-                    org.glassfish.web.deployment.runtime.CacheMapping.TIMEOUT,
-                    org.glassfish.web.deployment.runtime.CacheMapping.SCOPE);
+                    com.astra.enterprise.web.deployment.runtime.CacheMapping.TIMEOUT,
+                    com.astra.enterprise.web.deployment.runtime.CacheMapping.SCOPE);
             if (name != null && scope != null)
                 mapping.setTimeoutField(new Field(name, scope));
         }
@@ -271,11 +268,11 @@ public final class CacheModule {
          */
 
         name = mapConfig.getAttributeValue(
-                org.glassfish.web.deployment.runtime.CacheMapping.REFRESH_FIELD,
-                org.glassfish.web.deployment.runtime.CacheMapping.NAME);
+                com.astra.enterprise.web.deployment.runtime.CacheMapping.REFRESH_FIELD,
+                com.astra.enterprise.web.deployment.runtime.CacheMapping.NAME);
         scope = mapConfig.getAttributeValue(
-                org.glassfish.web.deployment.runtime.CacheMapping.REFRESH_FIELD,
-                org.glassfish.web.deployment.runtime.CacheMapping.SCOPE);
+                com.astra.enterprise.web.deployment.runtime.CacheMapping.REFRESH_FIELD,
+                com.astra.enterprise.web.deployment.runtime.CacheMapping.SCOPE);
         if (name != null && scope != null) {
             Field refreshField = new Field(name, scope);
             mapping.setRefreshField(refreshField);
@@ -293,11 +290,11 @@ public final class CacheModule {
          */
         for (int i = 0; i < mapConfig.sizeKeyField(); i++) {
             name = mapConfig.getAttributeValue(
-                    org.glassfish.web.deployment.runtime.CacheMapping.KEY_FIELD,
-                i, org.glassfish.web.deployment.runtime.CacheMapping.NAME);
+                    com.astra.enterprise.web.deployment.runtime.CacheMapping.KEY_FIELD,
+                i, com.astra.enterprise.web.deployment.runtime.CacheMapping.NAME);
             scope = mapConfig.getAttributeValue(
-                    org.glassfish.web.deployment.runtime.CacheMapping.KEY_FIELD,
-                i, org.glassfish.web.deployment.runtime.CacheMapping.SCOPE);
+                    com.astra.enterprise.web.deployment.runtime.CacheMapping.KEY_FIELD,
+                i, com.astra.enterprise.web.deployment.runtime.CacheMapping.SCOPE);
             if (name != null && scope != null) {            
                 mapping.addKeyField(new Field(name, scope));
 
@@ -312,21 +309,21 @@ public final class CacheModule {
          *   <value match-expr="equals"> 200 </value>
          */
         for (int i = 0; i < mapConfig.sizeConstraintField(); i++) {
-            org.glassfish.web.deployment.runtime.ConstraintField
+            com.astra.enterprise.web.deployment.runtime.ConstraintField
                                 fieldConfig = mapConfig.getConstraintField(i);
 
             name = fieldConfig.getAttributeValue(
-                    org.glassfish.web.deployment.runtime.ConstraintField.NAME);
+                    com.astra.enterprise.web.deployment.runtime.ConstraintField.NAME);
             scope = fieldConfig.getAttributeValue(
-                    org.glassfish.web.deployment.runtime.ConstraintField.SCOPE);
+                    com.astra.enterprise.web.deployment.runtime.ConstraintField.SCOPE);
             ConstraintField constraintField = 
                                         new ConstraintField(name, scope);
 
-            value = fieldConfig.getAttributeValue(org.glassfish.web.deployment.runtime.ConstraintField.CACHE_ON_MATCH);
+            value = fieldConfig.getAttributeValue(com.astra.enterprise.web.deployment.runtime.ConstraintField.CACHE_ON_MATCH);
             if (value != null)
                 constraintField.setCacheOnMatch(ConfigBeansUtilities.toBoolean(value));
 
-            value = fieldConfig.getAttributeValue(org.glassfish.web.deployment.runtime.ConstraintField.CACHE_ON_MATCH_FAILURE);
+            value = fieldConfig.getAttributeValue(com.astra.enterprise.web.deployment.runtime.ConstraintField.CACHE_ON_MATCH_FAILURE);
             if (value != null)
                 constraintField.setCacheOnMatchFailure(
                                     ConfigBeansUtilities.toBoolean(value));
@@ -336,14 +333,14 @@ public final class CacheModule {
             for (int j = 0; j < fieldConfig.sizeValue(); j++) {
                 value = fieldConfig.getValue(j).trim();
                 expr = fieldConfig.getAttributeValue(
-                        org.glassfish.web.deployment.runtime.ConstraintField.VALUE, j, org.glassfish.web.deployment.runtime.ConstraintField.MATCH_EXPR);
+                        com.astra.enterprise.web.deployment.runtime.ConstraintField.VALUE, j, com.astra.enterprise.web.deployment.runtime.ConstraintField.MATCH_EXPR);
                 
                 ValueConstraint constraint = new ValueConstraint(value, expr);
-                value = fieldConfig.getAttributeValue(org.glassfish.web.deployment.runtime.ConstraintField.VALUE, j, org.glassfish.web.deployment.runtime.ConstraintField.CACHE_ON_MATCH);
+                value = fieldConfig.getAttributeValue(com.astra.enterprise.web.deployment.runtime.ConstraintField.VALUE, j, com.astra.enterprise.web.deployment.runtime.ConstraintField.CACHE_ON_MATCH);
                 if (value != null) {
                     constraint.setCacheOnMatch(ConfigBeansUtilities.toBoolean(value));
                 }
-                value = fieldConfig.getAttributeValue(org.glassfish.web.deployment.runtime.ConstraintField.VALUE, j, org.glassfish.web.deployment.runtime.ConstraintField.CACHE_ON_MATCH_FAILURE);
+                value = fieldConfig.getAttributeValue(com.astra.enterprise.web.deployment.runtime.ConstraintField.VALUE, j, com.astra.enterprise.web.deployment.runtime.ConstraintField.CACHE_ON_MATCH_FAILURE);
                 if (value != null) {
                     constraint.setCacheOnMatchFailure(
                                     ConfigBeansUtilities.toBoolean(value));

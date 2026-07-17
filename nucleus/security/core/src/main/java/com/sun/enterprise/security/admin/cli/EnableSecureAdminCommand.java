@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 2010, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.security.admin.cli;
 
@@ -31,14 +28,14 @@ import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
 import java.util.UUID;
-import org.glassfish.api.I18n;
-import org.glassfish.api.Param;
-import org.glassfish.api.admin.ExecuteOn;
-import org.glassfish.api.admin.RestEndpoint;
-import org.glassfish.api.admin.RestEndpoints;
-import org.glassfish.api.admin.RuntimeType;
+import com.astra.enterprise.api.I18n;
+import com.astra.enterprise.api.Param;
+import com.astra.enterprise.api.admin.ExecuteOn;
+import com.astra.enterprise.api.admin.RestEndpoint;
+import com.astra.enterprise.api.admin.RestEndpoints;
+import com.astra.enterprise.api.admin.RuntimeType;
 import javax.inject.Inject;
-import org.glassfish.api.admin.AccessRequired;
+import com.astra.enterprise.api.admin.AccessRequired;
 
 import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.PerLookup;
@@ -71,8 +68,8 @@ import org.jvnet.hk2.config.TransactionFailure;
 	asadmin create-http-redirect --secure-redirect true admin-http-redirect
 	#asadmin create-http-redirect --secure-redirect true --redirect-port 4849 admin-http-redirect
 	asadmin create-protocol --securityenabled=false pu-protocol
-	asadmin create-protocol-finder --protocol pu-protocol --targetprotocol sec-admin-listener --classname org.glassfish.grizzly.config.portunif.HttpProtocolFinder http-finder
-	asadmin create-protocol-finder --protocol pu-protocol --targetprotocol admin-http-redirect --classname org.glassfish.grizzly.config.portunif.HttpProtocolFinder admin-http-redirect
+	asadmin create-protocol-finder --protocol pu-protocol --targetprotocol sec-admin-listener --classname com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder http-finder
+	asadmin create-protocol-finder --protocol pu-protocol --targetprotocol admin-http-redirect --classname com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder admin-http-redirect
 
 	###
 	### update the admin listener

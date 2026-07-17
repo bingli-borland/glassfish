@@ -1,0 +1,156 @@
+/*
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
+ *
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
+ *
+ */
+
+
+/*
+* $Header: /cvs/glassfish/admin/mbeanapi-impl/tests/org.glassfish.admin.amxtest/config/StandaloneServerConfigTest.java,v 1.9 2007/05/05 05:23:55 tcfujii Exp $
+* $Revision: 1.9 $
+* $Date: 2007/05/05 05:23:55 $
+*/
+package com.astra.enterprise.admin.amxtest.config;
+
+import com.sun.appserv.management.DomainRoot;
+import com.sun.appserv.management.base.Util;
+import com.sun.appserv.management.config.ConfigConfig;
+import com.sun.appserv.management.config.NodeAgentConfig;
+import com.sun.appserv.management.config.StandaloneServerConfig;
+import com.sun.appserv.management.util.misc.ExceptionUtil;
+import com.astra.enterprise.admin.amxtest.AMXTestBase;
+import com.astra.enterprise.admin.amxtest.Capabilities;
+
+import java.util.Map;
+
+
+/**
+ */
+public final class StandaloneServerConfigTest
+        extends AMXTestBase {
+    public StandaloneServerConfigTest() {
+        if (checkNotOffline("ensureDefaultInstance")) {
+            ensureDefaultInstance(getDomainRoot());
+        }
+    }
+
+    public static String
+    getDefaultInstanceName() {
+        return "server";
+    }
+
+    /**
+     We want the default instance to be available on both PE and EE
+     so we have no choice but to use the DAS instance.
+     */
+    public static StandaloneServerConfig
+    ensureDefaultInstance(final DomainRoot domainRoot) {
+        final Map<String, StandaloneServerConfig> servers =
+                domainRoot.getDomainConfig().getServersConfig().getStandaloneServerConfigMap();
+
+        StandaloneServerConfig server = servers.get(getDefaultInstanceName());
+        assert (server != null);
+
+        return server;
+    }
+
+    public static Capabilities
+    getCapabilities() {
+        return getOfflineCapableCapabilities(false);
+    }
+
+
+    private void
+    _testCreateStandaloneServerConfig(
+            final String serverNameSuffix,
+            final int basePort) {
+        final ConfigSetup setup = new ConfigSetup(getDomainRoot());
+
+        final Map<String, NodeAgentConfig> nodeAgentConfigs = getDomainConfig().getNodeAgentsConfig().getNodeAgentConfigMap();
+
+        if (nodeAgentConfigs.keySet().size() == 0) {
+            warning("testCreateStandaloneServerConfig: No node agents available, skipping test.");
+        } else {
+            // create a server for each node agent
+            for (final String nodeAgentName : nodeAgentConfigs.keySet()) {
+                final String serverName = nodeAgentName + serverNameSuffix;
+                final String configName = serverName + "-config";
+
+                // in case a previous failed run left them around
+                setup.removeServer(serverName);
+                setup.removeConfig(configName);
+
+                final ConfigConfig config = setup.createConfig(configName);
+                assert (configName.equals(config.getName()));
+
+                // sanity check
+                final Map<String, Object> attrs = Util.getExtra(config).getAllAttributes();
+
+                try {
+                    final StandaloneServerConfig server =
+                            setup.createServer(serverName, basePort, nodeAgentName, config.getName());
+                    // it worked, get rid of it
+                    setup.removeServer(server.getName());
+                }
+                catch (Throwable t) {
+                    assert false : ExceptionUtil.toString(t);
+                }
+                finally {
+                    try {
+                        setup.removeConfig(config.getName());
+                    }
+                    catch (Exception ee) {
+                        // we wanted to get rid of it...oh well.
+                    }
+                }
+            }
+        }
+    }
+
+    public void
+    testCreateStandaloneServerConfigWithDefaults() {
+        final int basePort = 0; // use the defaults
+
+        _testCreateStandaloneServerConfig(".StandaloneServerConfigTestWithDefaults", basePort);
+    }
+
+
+    public void
+    testCreateStandaloneServerConfig() {
+        final int basePort = 52788;
+
+        _testCreateStandaloneServerConfig(".StandaloneServerConfigTest", basePort);
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

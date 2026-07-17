@@ -59,7 +59,7 @@
     </Match>
     
     <Match>
-        <Class name="org.glassfish.ejb.deployment.descriptor.IASEjbCMPEntityDescriptor"/>
+        <Class name="com.astra.enterprise.ejb.deployment.descriptor.IASEjbCMPEntityDescriptor"/>
         <Field name="finders"/>
         <Bug pattern="SE_TRANSIENT_FIELD_NOT_RESTORED"/>
     </Match>

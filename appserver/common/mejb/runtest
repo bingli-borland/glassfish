@@ -21,7 +21,7 @@ echo $OPTIONS
 echo ""
 
 export V3M=/v3/glassfish5/glassfish/modules
-export MAIN=org.glassfish.admin.mejb.test.MEJBTest
+export MAIN=com.astra.enterprise.admin.mejb.test.MEJBTest
 
 java $OPTIONS -cp $V3M/gf-client.jar:$V3M/javax.management.j2ee.jar:target/MEJB.jar:target/test-classes $MAIN
 

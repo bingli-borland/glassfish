@@ -1,18 +1,15 @@
 /*
- * Copyright (c) 1997, 2018 Oracle and/or its affiliates. All rights reserved.
+ * Copyright (c) 2026
+ * Beijing Baolande Software Corporation
  *
- * This program and the accompanying materials are made available under the
- * terms of the Eclipse Public License v. 2.0, which is available at
- * http://www.eclipse.org/legal/epl-2.0.
+ * Revision History:
+ *                                Modification       Tracking
+ * Author (Email ID)              Date               Number               Description
+ * -------------------------------------------------------------------------------------------
+ * jiangjun.guo                   2026-03-25                              Initial version
  *
- * This Source Code may also be made available under the following Secondary
- * Licenses when the conditions for such availability set forth in the
- * Eclipse Public License v. 2.0 are satisfied: GNU General Public License,
- * version 2 with the GNU Classpath Exception, which is available at
- * https://www.gnu.org/software/classpath/license.html.
- *
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
  */
+
 
 package com.sun.enterprise.admin.util;
 
@@ -34,11 +31,11 @@ import java.util.Map;
 import java.util.Set;
 import java.util.logging.Level;
 
-import org.glassfish.api.container.Sniffer;
-import org.glassfish.common.util.admin.AuthTokenManager;
+import com.astra.enterprise.api.container.Sniffer;
+import com.astra.enterprise.common.util.admin.AuthTokenManager;
 import org.glassfish.grizzly.http.server.Request;
 import org.glassfish.logging.annotation.LoggerInfo;
-import org.glassfish.security.services.api.authentication.AuthenticationService;
+import com.astra.enterprise.security.services.api.authentication.AuthenticationService;
 import org.jvnet.hk2.annotations.ContractsProvided;
 import org.jvnet.hk2.annotations.Optional;
 import org.jvnet.hk2.annotations.Service;
@@ -52,14 +49,14 @@ import java.util.logging.Logger;
 import java.io.IOException;
 import java.rmi.server.RemoteServer;
 import java.rmi.server.ServerNotActiveException;
-import org.glassfish.api.admin.ServerEnvironment;
-import org.glassfish.security.common.Group;
+import com.astra.enterprise.api.admin.ServerEnvironment;
+import com.astra.enterprise.security.common.Group;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.ServiceLocator;
-import org.glassfish.internal.api.AdminAccessController;
-import org.glassfish.internal.api.LocalPassword;
-import org.glassfish.internal.api.RemoteAdminAccessException;
-import org.glassfish.internal.api.ServerContext;
+import com.astra.enterprise.internal.api.AdminAccessController;
+import com.astra.enterprise.internal.api.LocalPassword;
+import com.astra.enterprise.internal.api.RemoteAdminAccessException;
+import com.astra.enterprise.internal.api.ServerContext;
 
 /** Implementation of {@link AdminAccessController} that delegates to LoginContextDriver.
  *  @author Kedar Mhaswade (km@dev.java.net)

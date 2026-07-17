@@ -56,7 +56,7 @@
 
     <target name="assemble-client" depends="init-common">
       <antcall target="compile-client">
-        <param name="test-wsdl-uri" value="${appname}/HelloîService?WSDL"/>
+        <param name="test-wsdl-uri" value="${appname}/Helloï¿½Service?WSDL"/>
         <param name="client-src" value="client"/>
       </antcall>
     </target>
