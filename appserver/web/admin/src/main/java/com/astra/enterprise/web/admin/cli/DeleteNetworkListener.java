@@ -17,14 +17,14 @@ import java.beans.PropertyVetoException;
 import java.text.MessageFormat;
 import java.util.ResourceBundle;
 
-import com.astra.enterprise.grizzly.config.dom.Protocol;
+import org.glassfish.grizzly.config.dom.Protocol;
 import com.astra.enterprise.internal.api.Target;
 import com.sun.enterprise.config.serverbeans.Config;
 import com.sun.enterprise.config.serverbeans.Domain;
 import com.sun.enterprise.config.serverbeans.VirtualServer;
 import com.sun.enterprise.util.SystemPropertyConstants;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
-import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
+import org.glassfish.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.NetworkListeners;
 import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.I18n;
 import com.astra.enterprise.api.Param;

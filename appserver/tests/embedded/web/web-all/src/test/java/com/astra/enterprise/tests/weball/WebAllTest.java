@@ -13,7 +13,7 @@
 
 package com.astra.enterprise.tests.weball;
 
-import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import org.glassfish.grizzly.config.dom.NetworkConfig;
 import com.astra.enterprise.api.deployment.DeployCommandParameters;
 import com.astra.enterprise.internal.embedded.*;
 import org.glassfish.api.embedded.web.*;

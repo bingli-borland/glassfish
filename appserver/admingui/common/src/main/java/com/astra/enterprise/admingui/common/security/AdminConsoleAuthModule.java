@@ -53,7 +53,7 @@ import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.admingui.common.util.GuiUtil;
 import com.astra.enterprise.admingui.common.util.RestResponse;
 import com.astra.enterprise.admingui.common.util.RestUtil;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.NetworkListener;
 
 import com.sun.enterprise.config.serverbeans.Domain;
 import com.sun.enterprise.config.serverbeans.SecureAdmin;

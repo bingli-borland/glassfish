@@ -25,8 +25,8 @@ import java.io.IOException;
 import java.util.*;
 import com.astra.enterprise.api.admin.ServerEnvironment;
 
-import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.NetworkConfig;
+import org.glassfish.grizzly.config.dom.NetworkListener;
 
 /**
  * @author Jerome Dochez

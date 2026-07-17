@@ -25,7 +25,7 @@ import com.sun.corba.ee.spi.transport.ORBSocketFactory;
 import com.sun.enterprise.config.serverbeans.Config;
 import com.astra.enterprise.orb.admin.config.IiopListener;
 import com.astra.enterprise.orb.admin.config.IiopService;
-import com.astra.enterprise.grizzly.config.dom.Ssl;
+import org.glassfish.grizzly.config.dom.Ssl;
 import com.sun.logging.LogDomains;
 import java.io.IOException;
 import java.net.InetSocketAddress;

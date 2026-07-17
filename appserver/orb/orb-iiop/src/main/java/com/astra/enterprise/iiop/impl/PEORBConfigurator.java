@@ -28,7 +28,7 @@ import com.sun.corba.ee.spi.transport.Acceptor;
 import com.sun.corba.ee.spi.transport.TransportDefault;
 import com.sun.logging.LogDomains;
 import com.astra.enterprise.orb.admin.config.IiopListener;
-import com.astra.enterprise.grizzly.config.dom.Ssl;
+import org.glassfish.grizzly.config.dom.Ssl;
 import java.util.logging.Logger;
 import com.astra.enterprise.iiop.api.IIOPConstants;
 import com.astra.enterprise.iiop.util.S1ASThreadPoolManager;

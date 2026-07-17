@@ -28,12 +28,12 @@ import com.sun.enterprise.v3.services.impl.monitor.GrizzlyMonitoring;
 import com.sun.enterprise.v3.services.impl.monitor.KeepAliveMonitor;
 import com.sun.enterprise.v3.services.impl.monitor.ThreadPoolMonitor;
 import org.glassfish.grizzly.Buffer;
-import com.astra.enterprise.grizzly.config.GenericGrizzlyListener;
-import com.astra.enterprise.grizzly.config.dom.Http;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
-import com.astra.enterprise.grizzly.config.dom.Protocol;
-import com.astra.enterprise.grizzly.config.dom.ThreadPool;
-import com.astra.enterprise.grizzly.config.dom.Transport;
+import org.glassfish.grizzly.config.GenericGrizzlyListener;
+import org.glassfish.grizzly.config.dom.Http;
+import org.glassfish.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.Protocol;
+import org.glassfish.grizzly.config.dom.ThreadPool;
+import org.glassfish.grizzly.config.dom.Transport;
 import org.glassfish.grizzly.filterchain.FilterChainBuilder;
 import org.glassfish.grizzly.filterchain.FilterChainContext;
 import org.glassfish.grizzly.http.HttpHeader;
@@ -214,7 +214,7 @@ public class GlassfishNetworkListener extends GenericGrizzlyListener {
     }
 
     @Override
-    protected FileCache configureHttpFileCache(com.astra.enterprise.grizzly.config.dom.FileCache cache) {
+    protected FileCache configureHttpFileCache(org.glassfish.grizzly.config.dom.FileCache cache) {
         
         final FileCache fileCache = super.configureHttpFileCache(cache);
         fileCache.getMonitoringConfig().addProbes(new FileCacheMonitor(

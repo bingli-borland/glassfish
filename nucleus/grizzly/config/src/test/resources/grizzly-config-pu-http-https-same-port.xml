@@ -23,8 +23,8 @@
     <protocols>
         <protocol name="pu-protocol">
             <port-unification>
-                <protocol-finder name="http-finder-1" classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder" protocol="http"/>
-                <protocol-finder name="http-finder-2" classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder" protocol="https"/>
+                <protocol-finder name="http-finder-1" classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder" protocol="http"/>
+                <protocol-finder name="http-finder-2" classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder" protocol="https"/>
             </port-unification>
         </protocol>
 

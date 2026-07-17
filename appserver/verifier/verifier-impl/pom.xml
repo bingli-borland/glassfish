@@ -43,7 +43,7 @@
             <archive>
               <manifest>
                 <addClasspath>false</addClasspath>
-                <mainClass>com.astra.enterprise.hk2.tools.verifier.VerifierMain</mainClass>
+                <mainClass>org.glassfish.hk2.tools.verifier.VerifierMain</mainClass>
               </manifest>
               <manifestEntries>
                 <!-- Don't add this, as we can't rely on Class-Path manifest because of some strange

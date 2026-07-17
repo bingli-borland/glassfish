@@ -42,7 +42,7 @@ import com.astra.enterprise.api.event.EventListener;
 import com.astra.enterprise.api.event.EventTypes;
 import com.astra.enterprise.api.event.Events;
 import com.astra.enterprise.api.event.RestrictTo;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.NetworkListener;
 import org.glassfish.grizzly.http.Method;
 import org.glassfish.grizzly.http.io.OutputBuffer;
 import org.glassfish.grizzly.http.server.HttpHandler;

@@ -22,7 +22,7 @@ import com.sun.enterprise.web.connector.MapperListener;
 import com.sun.enterprise.web.connector.extension.GrizzlyConfig;
 import com.sun.enterprise.web.connector.grizzly.DummyConnectorLauncher;
 import com.sun.enterprise.web.pwc.connector.coyote.PwcCoyoteRequest;
-import com.astra.enterprise.grizzly.config.dom.*;
+import org.glassfish.grizzly.config.dom.*;
 import com.astra.enterprise.web.util.IntrospectionUtils;
 import org.apache.catalina.*;
 import org.apache.catalina.connector.Connector;

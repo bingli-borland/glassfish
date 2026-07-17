@@ -365,7 +365,7 @@
                                 <include>jakarta.ws.rs</include>
                                 <include>javax.xml.registry</include>
                                 <include>jakarta.websocket</include>
-                                <include>com.astra.enterprise.jersey</include>
+                                <include>org.glassfish.jersey</include>
                             </includes>
                         </configuration>
                     </execution>

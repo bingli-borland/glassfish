@@ -23,7 +23,7 @@ import java.io.File;
 import java.util.Collection;
 
 import com.sun.enterprise.config.serverbeans.VirtualServer;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.NetworkListener;
 
 /**
  * @author Jerome Dochez

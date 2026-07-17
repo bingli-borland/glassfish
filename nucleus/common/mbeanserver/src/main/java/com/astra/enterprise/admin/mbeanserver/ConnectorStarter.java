@@ -13,7 +13,7 @@
 
 package com.astra.enterprise.admin.mbeanserver;
 
-import com.astra.enterprise.grizzly.config.dom.Ssl;
+import org.glassfish.grizzly.config.dom.Ssl;
 import org.glassfish.hk2.api.ServiceLocator;
 
 import javax.management.MBeanServer;

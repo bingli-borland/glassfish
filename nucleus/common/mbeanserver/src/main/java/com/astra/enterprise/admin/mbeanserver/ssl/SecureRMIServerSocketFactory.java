@@ -29,8 +29,8 @@ import javax.rmi.ssl.SslRMIServerSocketFactory;
 
 import com.astra.enterprise.admin.mbeanserver.JMXSslConfigHolder;
 import com.astra.enterprise.admin.mbeanserver.Util;
-import com.astra.enterprise.grizzly.config.SSLConfigurator;
-import com.astra.enterprise.grizzly.config.dom.Ssl;
+import org.glassfish.grizzly.config.SSLConfigurator;
+import org.glassfish.grizzly.config.dom.Ssl;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.logging.annotation.LogMessageInfo;
 

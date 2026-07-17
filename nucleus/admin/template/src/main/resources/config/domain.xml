@@ -338,8 +338,8 @@
                    </protocol>
                    <protocol name="pu-protocol">
                      <port-unification>
-                       <protocol-finder protocol="sec-admin-listener" name="http-finder" classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
-                       <protocol-finder protocol="admin-http-redirect" name="admin-http-redirect" classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
+                       <protocol-finder protocol="sec-admin-listener" name="http-finder" classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
+                       <protocol-finder protocol="admin-http-redirect" name="admin-http-redirect" classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
                      </port-unification>
                  </protocol>
                  <protocol security-enabled="true" name="http-listener-2">

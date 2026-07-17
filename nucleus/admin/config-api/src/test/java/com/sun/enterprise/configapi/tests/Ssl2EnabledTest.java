@@ -13,10 +13,10 @@
 
 package com.sun.enterprise.configapi.tests;
 
-import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
-import com.astra.enterprise.grizzly.config.dom.Ssl;
-import com.astra.enterprise.grizzly.config.GrizzlyConfig;
+import org.glassfish.grizzly.config.dom.NetworkConfig;
+import org.glassfish.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.Ssl;
+import org.glassfish.grizzly.config.GrizzlyConfig;
 import org.junit.Before;
 import org.junit.Test;
 import static org.junit.Assert.*;

@@ -26,7 +26,7 @@ import org.jvnet.hk2.config.types.Property;
 import org.jvnet.hk2.config.types.PropertyBag;
 import com.astra.enterprise.api.admin.RestRedirects;
 import com.astra.enterprise.api.admin.RestRedirect;
-import com.astra.enterprise.grizzly.config.dom.Ssl;
+import org.glassfish.grizzly.config.dom.Ssl;
 import static com.astra.enterprise.config.support.Constants.NAME_REGEX;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.astra.enterprise.quality.ToDo;

@@ -21,7 +21,7 @@ import com.sun.enterprise.config.serverbeans.SystemProperty;
 import com.sun.enterprise.config.serverbeans.VirtualServer;
 import com.sun.enterprise.v3.services.impl.MapperUpdateListener;
 import com.sun.enterprise.web.WebContainer;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.NetworkListener;
 import com.astra.enterprise.web.LogFacade;
 import com.astra.enterprise.web.config.serverbeans.ManagerProperties;
 import com.astra.enterprise.web.config.serverbeans.WebContainerAvailability;
@@ -38,8 +38,8 @@ import java.util.List;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
-import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
+import org.glassfish.grizzly.config.dom.NetworkConfig;
+import org.glassfish.grizzly.config.dom.NetworkListeners;
 import org.glassfish.grizzly.http.server.util.Mapper;
 
 

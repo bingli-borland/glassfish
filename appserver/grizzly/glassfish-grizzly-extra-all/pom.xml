@@ -83,11 +83,11 @@
                 <configuration>
                     <instructions>
                         <Export-Package>
-                            com.astra.enterprise.grizzly.comet.*;version=${grizzly.version},
-                            com.astra.enterprise.grizzly.websockets.*;version=${grizzly.version},
-                            com.astra.enterprise.grizzly.http.ajp.*;version=${grizzly.version},
-                            com.astra.enterprise.grizzly.servlet.*;version=${grizzly.version},
-                            com.astra.enterprise.grizzly.extras.*;version=${project.version},
+                            org.glassfish.grizzly.comet.*;version=${grizzly.version},
+                            org.glassfish.grizzly.websockets.*;version=${grizzly.version},
+                            org.glassfish.grizzly.http.ajp.*;version=${grizzly.version},
+                            org.glassfish.grizzly.servlet.*;version=${grizzly.version},
+                            org.glassfish.grizzly.extras.*;version=${project.version},
                             com.astra.enterprise.extras.grizzly.*;version=${project.version}
                         </Export-Package>
                         <Import-Package>*</Import-Package>

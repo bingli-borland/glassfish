@@ -18,7 +18,7 @@
 
 <network-config>
     <transports>
-        <selection-key-handler name="handler1" classname="com.astra.enterprise.grizzly.config.TestSelectionKeyHandler" />
+        <selection-key-handler name="handler1" classname="org.glassfish.grizzly.config.TestSelectionKeyHandler" />
         <transport name="tcp" selection-key-handler="handler1"/>
     </transports>
     <protocols>

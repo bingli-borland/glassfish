@@ -90,7 +90,7 @@ import com.astra.enterprise.connectors.config.ResourceAdapterConfig;
 import com.astra.enterprise.deployment.common.Descriptor;
 import com.astra.enterprise.deployment.common.JavaEEResourceType;
 import com.astra.enterprise.deployment.common.ModuleDescriptor;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.NetworkListener;
 import com.astra.enterprise.internal.api.Globals;
 import com.astra.enterprise.internal.api.ServerContext;
 import com.astra.enterprise.internal.data.ApplicationInfo;

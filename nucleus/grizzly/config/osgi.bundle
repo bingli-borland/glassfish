@@ -15,10 +15,10 @@
 #
 
 -exportcontents: \
-                        com.astra.enterprise.grizzly.config; \
-                        com.astra.enterprise.grizzly.config.dom; \
-                        com.astra.enterprise.grizzly.config.portunif; \
-                        com.astra.enterprise.grizzly.config.ssl; version=${project.version}
+                        org.glassfish.grizzly.config; \
+                        org.glassfish.grizzly.config.dom; \
+                        org.glassfish.grizzly.config.portunif; \
+                        org.glassfish.grizzly.config.ssl; version=${project.version}
 
 Import-Package: \
                         org.glassfish.grizzly*; version=${grizzly.version}, \

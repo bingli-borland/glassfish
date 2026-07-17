@@ -38,7 +38,7 @@ import com.sun.enterprise.connectors.jms.JMSLoggerInfo;
 import com.sun.enterprise.connectors.jms.util.JmsRaUtil;
 import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.api.logging.LogHelper;
-import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import org.glassfish.grizzly.config.dom.NetworkListener;
 
 @Service
 public class JMSConfigListener implements ConfigListener{

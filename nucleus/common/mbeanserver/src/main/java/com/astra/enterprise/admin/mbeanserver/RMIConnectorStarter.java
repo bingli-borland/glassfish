@@ -44,7 +44,7 @@ import com.astra.enterprise.admin.mbeanserver.ssl.JMXMasterPasswordImpl;
 import com.astra.enterprise.admin.mbeanserver.ssl.SSLClientConfigurator;
 import com.astra.enterprise.admin.mbeanserver.ssl.SSLParams;
 import com.astra.enterprise.admin.mbeanserver.ssl.SecureRMIServerSocketFactory;
-import com.astra.enterprise.grizzly.config.dom.Ssl;
+import org.glassfish.grizzly.config.dom.Ssl;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.glassfish.logging.annotation.LogMessageInfo;
 

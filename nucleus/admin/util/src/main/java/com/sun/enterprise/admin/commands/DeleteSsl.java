@@ -17,7 +17,7 @@ import com.astra.enterprise.internal.api.Target;
 import com.sun.enterprise.config.serverbeans.*;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.sun.enterprise.util.SystemPropertyConstants;
-import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
+import org.glassfish.grizzly.config.dom.NetworkListeners;
 
 import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.I18n;
