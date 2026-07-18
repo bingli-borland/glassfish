@@ -22,7 +22,7 @@
     <parent>
         <groupId>com.astra.enterprise.main.common</groupId>
         <artifactId>nucleus-common</artifactId>
-        <version>5.1.0</version>
+        <version>1.0</version>
         <relativePath>../../common/pom.xml</relativePath>
     </parent>
     <groupId>com.astra.enterprise.main.flashlight</groupId>

@@ -22,7 +22,7 @@
     <parent>
         <groupId>com.astra.enterprise.main.diagnostics</groupId>
         <artifactId>nucleus-diagnostics</artifactId>
-        <version>5.1.0</version>
+        <version>1.0</version>
     </parent>
     <artifactId>diagnostics-api</artifactId>
     <packaging>glassfish-jar</packaging>

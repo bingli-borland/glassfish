@@ -26,7 +26,7 @@
     <parent>
         <artifactId>com.astra.enterprise.quicklook</artifactId>
         <groupId>quicklook</groupId>
-        <version>5.1.0</version>
+        <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
     <description>Runs the tests on admin/asadmin code</description>
