@@ -20,12 +20,12 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.astra.enterprise.main.grizzly</groupId>
-        <artifactId>glassfish-grizzly</artifactId>
+        <artifactId>alx-grizzly</artifactId>
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>glassfish-grizzly-container</artifactId>
+    <artifactId>alx-grizzly-container</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>GlassFish Grizzly adapter container implementation</name>
@@ -49,7 +49,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

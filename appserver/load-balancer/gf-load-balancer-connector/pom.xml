@@ -25,7 +25,7 @@
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-    <artifactId>gf-load-balancer-connector</artifactId>
+    <artifactId>alx-load-balancer-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Load Balancer Internal API</name>

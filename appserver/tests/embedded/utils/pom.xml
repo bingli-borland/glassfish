@@ -32,7 +32,7 @@
     <dependencies>
         <dependency>
             <groupId>com.astra.enterprise.main.extras</groupId>
-            <artifactId>glassfish-embedded-shell</artifactId>
+            <artifactId>alx-embedded-shell</artifactId>
             <version>1.0</version>
         </dependency>
         <dependency>

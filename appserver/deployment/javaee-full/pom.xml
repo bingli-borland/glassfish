@@ -77,7 +77,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -107,17 +107,17 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.web</groupId>
-            <artifactId>gf-web-connector</artifactId>
+            <artifactId>alx-web-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.ejb</groupId>
-            <artifactId>gf-ejb-connector</artifactId>
+            <artifactId>alx-ejb-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.connectors</groupId>
-            <artifactId>gf-connectors-connector</artifactId>
+            <artifactId>alx-connectors-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

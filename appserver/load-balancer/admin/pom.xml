@@ -87,7 +87,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -118,7 +118,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.loadbalancer</groupId>
-            <artifactId>gf-load-balancer-connector</artifactId>
+            <artifactId>alx-load-balancer-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
     </dependencies>

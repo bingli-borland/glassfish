@@ -26,7 +26,7 @@
         <relativePath>../../../pom.xml</relativePath>
     </parent>
 
-    <artifactId>glassfish-embedded-shell-frag</artifactId>
+    <artifactId>alx-embedded-shell-frag</artifactId>
     <name>Embedded GlassFish Shell dist. fragment</name>
     <modelVersion>4.0.0</modelVersion>
 
@@ -76,7 +76,7 @@
                         <configuration>
                             <tasks>
                                 <!-- place the manifest-only jar into the location we want, relative to target/classes  -->
-                                <resolveArtifact artifactId="glassfish-embedded-shell" tofile="target/classes/as/lib/embedded/glassfish-embedded-shell.jar" />
+                                <resolveArtifact artifactId="alx-embedded-shell" tofile="target/classes/as/lib/embedded/alx-embedded-shell.jar" />
                             </tasks>
                         </configuration>
                         <goals>
@@ -92,7 +92,7 @@
     <dependencies>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>glassfish-embedded-shell</artifactId>
+            <artifactId>alx-embedded-shell</artifactId>
 	    <version>${project.version}</version>
 	    <optional>true</optional>
         </dependency>

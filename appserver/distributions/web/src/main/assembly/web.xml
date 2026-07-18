@@ -28,9 +28,9 @@
 
     <fileSets>
 
-        <!-- glassfish-common -->
+        <!-- alx-common -->
         <fileSet>
-            <directory>${temp.dir}/glassfish-common/${install.dir.name}</directory>
+            <directory>${temp.dir}/alx-common/${install.dir.name}</directory>
             <fileMode>755</fileMode>
             <includes>
                 <include>bin/**</include>
@@ -38,7 +38,7 @@
             <outputDirectory>${install.dir.name}</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/glassfish-common/${install.dir.name}</directory>
+            <directory>${temp.dir}/alx-common/${install.dir.name}</directory>
             <excludes>
                 <exclude>bin/**</exclude>
             </excludes>
@@ -160,8 +160,8 @@
         <fileSet>
             <directory>${temp.dir}</directory>
             <includes>
-                <include>glassfish-embedded-shell.jar</include>
-                <include>glassfish-embedded-static-shell.jar</include>
+                <include>alx-embedded-shell.jar</include>
+                <include>alx-embedded-static-shell.jar</include>
             </includes>
             <outputDirectory>${install.dir.name}/as/lib/embedded</outputDirectory>
         </fileSet>
@@ -256,8 +256,8 @@
                 <exclude>cli-optional.jar</exclude>
                 <exclude>appserver-cli.jar</exclude>
                 <exclude>cluster-cli.jar</exclude>
-                <exclude>glassfish-embedded-shell.jar</exclude>
-                <exclude>glassfish-embedded-static-shell.jar</exclude>
+                <exclude>alx-embedded-shell.jar</exclude>
+                <exclude>alx-embedded-static-shell.jar</exclude>
                 <exclude>javaee.jar</exclude>
                 <exclude>appserv-rt.jar</exclude>
                 <exclude>descriptors.jar</exclude>

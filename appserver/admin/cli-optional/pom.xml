@@ -81,7 +81,7 @@
                 <configuration>
                     <archive>
                         <manifestEntries>
-                               <Class-Path>../../modules/backup.jar ../../modules/common-util.jar ../../modules/glassfish-api.jar ../../modules/config-api.jar ../../modules/internal-api.jar ../../modules/config-types.jar ../../modules/grizzly-config.jar </Class-Path>
+                               <Class-Path>../../modules/backup.jar ../../modules/common-util.jar ../../modules/alx-api.jar ../../modules/config-api.jar ../../modules/internal-api.jar ../../modules/config-types.jar ../../modules/grizzly-config.jar </Class-Path>
                         </manifestEntries>
                     </archive>
                 </configuration>
@@ -111,7 +111,7 @@
             <version>${project.version}</version>
         </dependency>        <dependency>
             <groupId>com.astra.enterprise.main.core</groupId>
-            <artifactId>glassfish</artifactId>
+            <artifactId>alx</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -136,7 +136,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

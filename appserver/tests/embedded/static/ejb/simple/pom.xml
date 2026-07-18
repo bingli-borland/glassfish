@@ -43,7 +43,7 @@
         </dependency>
         <dependency>
             <groupId>org.glassfish.extras</groupId>
-            <artifactId>glassfish-embedded-web</artifactId>
+            <artifactId>alx-embedded-web</artifactId>
             <version>1.0</version>
             <scope>test</scope>
         </dependency>

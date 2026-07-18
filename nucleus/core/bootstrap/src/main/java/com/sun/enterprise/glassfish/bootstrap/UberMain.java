@@ -23,11 +23,11 @@ import java.io.BufferedReader;
 import java.io.InputStreamReader;
 
 /**
- * This is main class for the uber jars viz., glassfish-embedded-all.jar and
- * glassfish-embedded-web.jar, to be able to do:
+ * This is main class for the uber jars viz., alx-embedded-all.jar and
+ * alx-embedded-web.jar, to be able to do:
  * <p/>
- * <p/>java -jar glassfish-embedded-all.jar
- * <p/>java -jar glassfish-embedded-web.jar
+ * <p/>java -jar alx-embedded-all.jar
+ * <p/>java -jar alx-embedded-web.jar
  *
  * @author bhavanishankar@dev.java.net
  */

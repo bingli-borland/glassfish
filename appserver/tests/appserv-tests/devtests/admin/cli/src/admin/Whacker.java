@@ -26,7 +26,7 @@ public class Whacker extends AdminBaseDevTest {
 		ProcessUtils.killJvm("DerbyControl");
 		ProcessUtils.killJvm("admin-cli.jar");
 		ProcessUtils.killJvm("derbyrun.jar");
-		ProcessUtils.killJvm("glassfish.jar");
+		ProcessUtils.killJvm("alx.jar");
 		new Whacker().report("Killed old JVMs", true);
     }
 

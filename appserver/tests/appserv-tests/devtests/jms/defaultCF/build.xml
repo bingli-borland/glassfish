@@ -40,7 +40,7 @@
         <echo message="common.xml: Compiling test source files" level="verbose"/>
         <javac srcdir="ejb"
             destdir="${build.classes.dir}"
-            classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/gf-client.jar"
+            classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/alx-client.jar"
             debug="on"
             includeantruntime="false"
             failonerror="true">
@@ -80,7 +80,7 @@
     <target name="run" depends="init-common">
         <java fork="on" 
               failonerror="true"
-              classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/gf-client.jar:${assemble.dir}/${appname}-client.jar:${env.APS_HOME}/lib/reporter.jar"
+              classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/alx-client.jar:${assemble.dir}/${appname}-client.jar:${env.APS_HOME}/lib/reporter.jar"
               classname="org.glassfish.test.jms.defaultcf.client.Client">
             <sysproperty key="org.omg.CORBA.ORBInitialPort" value="${orb.port}"/>
         </java>

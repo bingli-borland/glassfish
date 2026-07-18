@@ -80,7 +80,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.appclient</groupId>
-            <artifactId>gf-client</artifactId>
+            <artifactId>alx-client</artifactId>
             <version>${project.version}</version>
         </dependency>
     </dependencies>

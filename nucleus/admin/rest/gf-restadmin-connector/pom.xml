@@ -24,7 +24,7 @@
         <version>1.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
-    <artifactId>gf-restadmin-connector</artifactId>
+    <artifactId>alx-restadmin-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Connector for GlassFish Admin REST Service</name>
@@ -32,7 +32,7 @@
     <dependencies>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

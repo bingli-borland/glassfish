@@ -75,4 +75,4 @@ esac
 
 chooseJava
 
-eval `"${ACCJava}" -Dcom.astra.enterprise.appclient.shell $cygwinProp -classpath "${_AS_INSTALL}/lib/gf-client.jar" com.astra.enterprise.appclient.client.CLIBootstrap "$@"`
+eval `"${ACCJava}" -Dcom.astra.enterprise.appclient.shell $cygwinProp -classpath "${_AS_INSTALL}/lib/alx-client.jar" com.astra.enterprise.appclient.client.CLIBootstrap "$@"`

@@ -181,12 +181,12 @@
                     <dependencies>
                         <dependency>
                             <groupId>com.astra.enterprise.main.common</groupId>
-                            <artifactId>simple-glassfish-api</artifactId>
+                            <artifactId>simple-alx-api</artifactId>
                             <version>${project.version}</version>
                         </dependency>                    
                         <dependency>
                             <groupId>com.astra.enterprise.main.extras</groupId>
-                            <artifactId>glassfish-embedded-all</artifactId>
+                            <artifactId>alx-embedded-all</artifactId>
                             <version>${project.version}</version>
                         </dependency>
                     </dependencies>
@@ -227,7 +227,7 @@
             </dependency>
             <dependency>
                 <groupId>com.astra.enterprise.main.extras</groupId>
-                <artifactId>glassfish-embedded-all</artifactId>
+                <artifactId>alx-embedded-all</artifactId>
                 <version>${project.version}</version>
                 <scope>test</scope>
             </dependency>

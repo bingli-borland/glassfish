@@ -28,4 +28,4 @@ goto run
 set JAVA=java
 :run
 set _AS_INSTALL_LIB=%_AS_INSTALL%\lib
-%JAVA% -classpath "%_AS_INSTALL_LIB%\gf-client.jar" com.astra.enterprise.appclient.client.packageappclient.PackageAppClient %*
+%JAVA% -classpath "%_AS_INSTALL_LIB%\alx-client.jar" com.astra.enterprise.appclient.client.packageappclient.PackageAppClient %*

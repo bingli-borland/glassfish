@@ -203,7 +203,7 @@ final class TestUtils {
         ProcessUtils.killJvm("DerbyControl");
         ProcessUtils.killJvm("admin-cli.jar");
         ProcessUtils.killJvm("derbyrun.jar");
-        ProcessUtils.killJvm("glassfish.jar");
+        ProcessUtils.killJvm("alx.jar");
         System.exit(1);
     }
     private final static String LOGFILE = System.getenv("AS_LOGFILE");

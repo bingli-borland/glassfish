@@ -25,7 +25,7 @@
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-    <artifactId>gf-weld-connector</artifactId>
+    <artifactId>alx-weld-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Weld connector for glassfish</name>
@@ -33,7 +33,7 @@
     <dependencies>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

@@ -21,7 +21,7 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>glassfish-parent</artifactId>
+        <artifactId>alx-parent</artifactId>
         <version>1.0</version>
     </parent>
     <groupId>com.astra.enterprise.main.persistence</groupId>

@@ -10,7 +10,7 @@ export CDITESTSUMMARY=$CDI_TESTHOME/cditests-summary.log
 
 Download ant-tasks.jar[1] and copy it under /tmp
 
-export CLASSPATH=/tmp/ant-tasks-3.1.1-SNAPSHOT.jar:$S1AS_HOME/lib/embedded/glassfish-embedded-static-shell.jar:$S1AS_HOME/lib/gf-client.jar:$CLASSPATH
+export CLASSPATH=/tmp/ant-tasks-3.1.1-SNAPSHOT.jar:$S1AS_HOME/lib/embedded/alx-embedded-static-shell.jar:$S1AS_HOME/lib/alx-client.jar:$CLASSPATH
 
 export GF_EMBEDDED_ENABLE_CLI=true
 

@@ -21,12 +21,12 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>glassfish-parent</artifactId>
+        <artifactId>alx-parent</artifactId>
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
     <groupId>com.astra.enterprise.main.grizzly</groupId>
-    <artifactId>glassfish-grizzly</artifactId>
+    <artifactId>alx-grizzly</artifactId>
     <packaging>pom</packaging>
     <name>Grizzly Glassfish Extra modules</name>  
     <modules>

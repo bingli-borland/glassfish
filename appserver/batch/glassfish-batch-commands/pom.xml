@@ -26,7 +26,7 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>glassfish-batch-commands</artifactId>
+    <artifactId>alx-batch-commands</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Batch Commands for Glassfish</name>
@@ -42,7 +42,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.batch</groupId>
-            <artifactId>glassfish-batch-connector</artifactId>
+            <artifactId>alx-batch-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

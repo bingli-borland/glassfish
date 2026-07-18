@@ -43,7 +43,7 @@ public class StaticGlassFishRuntimeBuilder implements RuntimeBuilder {
 
     private static Logger logger = Util.getLogger();
     private static final String JAR_EXT = ".jar";
-    final List<String> moduleExcludes = Arrays.asList("jsftemplating.jar", "gf-client-module.jar");
+    final List<String> moduleExcludes = Arrays.asList("jsftemplating.jar", "alx-client-module.jar");
 
     public GlassFishRuntime build(BootstrapProperties bsProps) throws GlassFishException {
         /* Step 1. Build the classloader. */
@@ -52,7 +52,7 @@ public class StaticGlassFishRuntimeBuilder implements RuntimeBuilder {
         if (installRoot != null) {
             System.setProperty("com.astra.enterprise.embeddable.installRoot", installRoot);
         }
-        // Required to add moduleJarURLs to support 'java -jar modules/glassfish.jar case'
+        // Required to add moduleJarURLs to support 'java -jar modules/alx.jar case'
         List<URL> moduleJarURLs = getModuleJarURLs(installRoot);
         ClassLoader cl = getClass().getClassLoader();
         if (!moduleJarURLs.isEmpty()) {

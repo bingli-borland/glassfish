@@ -23,6 +23,6 @@ echo ""
 export V3M=/v3/alx/as/modules
 export MAIN=com.astra.enterprise.admin.mejb.test.MEJBTest
 
-java $OPTIONS -cp $V3M/gf-client.jar:$V3M/javax.management.j2ee.jar:target/MEJB.jar:target/test-classes $MAIN
+java $OPTIONS -cp $V3M/alx-client.jar:$V3M/javax.management.j2ee.jar:target/MEJB.jar:target/test-classes $MAIN
 
 

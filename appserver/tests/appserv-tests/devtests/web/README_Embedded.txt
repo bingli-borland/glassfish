@@ -6,7 +6,7 @@ export ANT_OPTS="-Xss128k -Xmx2048m -XX:MaxPermSize=256m"
 
 Download ant-tasks.jar[1] and copy it under /tmp
 
-export CLASSPATH=/tmp/ant-tasks-3.1.1-SNAPSHOT.jar:$S1AS_HOME/lib/embedded/glassfish-embedded-static-shell.jar:$CLASSPATH
+export CLASSPATH=/tmp/ant-tasks-3.1.1-SNAPSHOT.jar:$S1AS_HOME/lib/embedded/alx-embedded-static-shell.jar:$CLASSPATH
 
 cp $APS_HOME/devtests/embedded/config/common.xml $APS_HOME/config
 cp $APS_HOME/devtests/embedded/config/run.xml $APS_HOME/config

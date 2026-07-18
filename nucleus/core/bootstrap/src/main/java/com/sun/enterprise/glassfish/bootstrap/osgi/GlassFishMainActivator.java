@@ -27,7 +27,7 @@ import static com.sun.enterprise.glassfish.bootstrap.osgi.Constants.AUTO_INSTALL
 import static com.sun.enterprise.glassfish.bootstrap.osgi.Constants.AUTO_START_PROP;
 
 /**
- * This activator is used when glassfish.jar is installed and started
+ * This activator is used when alx.jar is installed and started
  * in an existing OSGi runtime. It expects install root and instance root
  * to be set via framework context properties called com.sun.aas.installRoot and com.sun.aas.instanceRoot
  * respectively. The former one refers to the directory where glassfish is installed.
@@ -183,8 +183,8 @@ public class GlassFishMainActivator implements BundleActivator {
         try {
             final URI uri = URI.create(location);
             File f = new File(uri);
-            // We can't assume it is glassfish/modules/glassfish.jar.
-            // Bare nucleus is installed as nucleus/modules/glassfish.jar.
+            // We can't assume it is glassfish/modules/alx.jar.
+            // Bare nucleus is installed as nucleus/modules/alx.jar.
             if (f.exists() && f.isFile() && f.getParentFile().getCanonicalPath().endsWith("modules")) {
                 return f.getParentFile().getParentFile().getAbsolutePath();
             }

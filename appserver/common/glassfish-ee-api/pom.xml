@@ -24,7 +24,7 @@
         <artifactId>common</artifactId>
         <version>1.0</version>
     </parent>    
-    <artifactId>glassfish-ee-api</artifactId>
+    <artifactId>alx-ee-api</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Java EE dependent public APIs of Glassfish</name>
@@ -57,7 +57,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

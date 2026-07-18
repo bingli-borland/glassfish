@@ -24,7 +24,7 @@
 
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>glassfish-nucleus-parent</artifactId>
+        <artifactId>alx-nucleus-parent</artifactId>
         <version>1.0</version>
     </parent>
 

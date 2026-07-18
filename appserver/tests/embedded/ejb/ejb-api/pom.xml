@@ -58,7 +58,7 @@
             <dependencies>
                 <dependency>
                     <groupId>com.astra.enterprise.main.extras</groupId>
-                    <artifactId>glassfish-embedded-all</artifactId>
+                    <artifactId>alx-embedded-all</artifactId>
                     <version>1.0</version>
                 </dependency>
             </dependencies>
@@ -74,10 +74,10 @@
             <dependencies>
                 <dependency>
                     <groupId>com.astra.enterprise.main.extras</groupId>
-                    <artifactId>glassfish-embedded-static-shell</artifactId>
+                    <artifactId>alx-embedded-static-shell</artifactId>
                     <version>${project.version}</version>
                     <scope>system</scope>
-                    <systemPath>${env.S1AS_HOME}/lib/embedded/glassfish-embedded-static-shell.jar
+                    <systemPath>${env.S1AS_HOME}/lib/embedded/alx-embedded-static-shell.jar
                     </systemPath>
                 </dependency>
             </dependencies>

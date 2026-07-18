@@ -26,7 +26,7 @@
         <version>1.0</version>
     </parent>
 
-    <artifactId>glassfish-embedded-shell</artifactId>
+    <artifactId>alx-embedded-shell</artifactId>
     <version>1.0</version>
     <name>Embedded GlassFish Shell</name>
     <build>
@@ -64,12 +64,12 @@
         </dependency>
         <dependency>
             <groupId>org.glassfish.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>org.glassfish.core</groupId>
-            <artifactId>glassfish</artifactId>
+            <artifactId>alx</artifactId>
             <version>${project.version}</version>
         </dependency>
     </dependencies>

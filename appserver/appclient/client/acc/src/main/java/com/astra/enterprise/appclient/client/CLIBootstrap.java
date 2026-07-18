@@ -46,7 +46,7 @@ import com.astra.enterprise.appclient.client.acc.UserError;
  * java \
  *   (user-specified JVM options except -jar) \
  *   (settings for java.ext.dirs and java.endorsed.dirs) \
- *   -javaagent:(path-to-gf-client.jar)=(option string for our agent) \
+ *   -javaagent:(path-to-alx-client.jar)=(option string for our agent) \
  *   (main class setting: "-jar x.jar" or "a.b.Main" or "path-to-file.class")
  *   (arguments to be passed to the client)
  * }</pre>
@@ -1105,7 +1105,7 @@ public class CLIBootstrap {
         }
 
         String agentJarPath() {
-            return new File(lib, "gf-client.jar").getAbsolutePath();
+            return new File(lib, "alx-client.jar").getAbsolutePath();
         }
 
         File securityPolicy() {

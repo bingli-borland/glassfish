@@ -420,13 +420,13 @@
         <path id="run.testng.classpath">
             <fileset dir="${glassfish.home}/modules">
                <include name="**/hk2*.jar"/>
-               <include name="**/glassfish-api.jar"/>
+               <include name="**/alx-api.jar"/>
                <include name="**/amx-core.jar"/>
                <include name="**/amx-javaee.jar"/>
                <include name="**/management-api.jar"/>
             </fileset>
             <fileset dir="${glassfish.home}/lib">
-               <include name="**/gf-client.jar"/>
+               <include name="**/alx-client.jar"/>
             </fileset>
 	    <pathelement path="${plugin_classpath}"/>
 	    <pathelement location="${Java_SE}"/>
@@ -434,7 +434,7 @@
         </path>
         <path id="embedded.testng.classpath">
             <fileset dir="${glassfish.home}/lib/embedded">
-                <include name="**/glassfish-embedded-static-shell.jar"/>
+                <include name="**/alx-embedded-static-shell.jar"/>
             </fileset>
             <pathelement location="${build.class.dir}"/>
             <pathelement location="${build.class.dir}/../EJB_Embedded/app"/>

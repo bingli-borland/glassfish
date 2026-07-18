@@ -41,7 +41,7 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
     <modelVersion>4.0.0</modelVersion>
-    <artifactId>gf-client</artifactId>
+    <artifactId>alx-client</artifactId>
     <packaging>glassfish-jar</packaging>
     <name>Client library (including ACC)</name>
 
@@ -167,7 +167,7 @@ this or the downstream JARs and so attempts to find things fail.
         -->
         <dependency>
             <groupId>com.astra.enterprise.main.appclient</groupId>
-            <artifactId>gf-client-module</artifactId>
+            <artifactId>alx-client-module</artifactId>
             <version>${project.version}</version>
         </dependency>
    </dependencies>

@@ -26,7 +26,7 @@
         <version>1.0</version>
         <relativePath>../../../pom.xml</relativePath>
     </parent>
-    <artifactId>glassfish-embedded-shell</artifactId>
+    <artifactId>alx-embedded-shell</artifactId>
     <name>Embedded GlassFish Shell</name>
 
 
@@ -120,12 +120,12 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.core</groupId>
-            <artifactId>glassfish</artifactId>
+            <artifactId>alx</artifactId>
             <version>${project.version}</version>
         </dependency>
 

@@ -1,7 +1,7 @@
 To build:
 mvn clean install
 To run:
-java -jar $glassfish/modules/glassfish.jar or asadmin start-domain -v
+java -jar $glassfish/modules/alx.jar or asadmin start-domain -v
 
 asadmin deploy --type=osgi lib/osgi-servlet.jar
 

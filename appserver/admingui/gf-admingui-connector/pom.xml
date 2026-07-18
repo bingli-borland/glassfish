@@ -21,12 +21,12 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>glassfish-parent</artifactId>
+        <artifactId>alx-parent</artifactId>
         <version>1.0</version>
         <relativePath>../../pom.xml</relativePath>
     </parent>
     <groupId>com.astra.enterprise.main.admingui.connector</groupId>
-    <artifactId>gf-admingui-connector</artifactId>
+    <artifactId>alx-admingui-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console Integration</name>
@@ -48,7 +48,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         

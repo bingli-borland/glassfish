@@ -23,7 +23,7 @@
 
   <parent>
     <groupId>com.astra.enterprise.main.extras</groupId>
-    <artifactId>glassfish-embedded-common</artifactId>
+    <artifactId>alx-embedded-common</artifactId>
     <version>1.0</version>
     <relativePath>../pom.xml</relativePath>
   </parent>
@@ -40,7 +40,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.core</groupId>
-            <artifactId>glassfish</artifactId>
+            <artifactId>alx</artifactId>
             <version>1.0</version>
             <scope>provided</scope>
         </dependency>

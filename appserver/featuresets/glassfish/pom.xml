@@ -24,7 +24,7 @@
         <artifactId>featuresets</artifactId>
         <version>1.0</version>
     </parent>
-    <artifactId>glassfish</artifactId>
+    <artifactId>alx</artifactId>
     <name>Glassfish Featureset</name>
     <packaging>pom</packaging>
     <description>This pom defines the set of packages for GlassFish distribution</description>
@@ -75,7 +75,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.batch</groupId>
-            <artifactId>glassfish-batch-connector</artifactId>
+            <artifactId>alx-batch-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -86,7 +86,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.batch</groupId>
-            <artifactId>glassfish-batch-commands</artifactId>
+            <artifactId>alx-batch-commands</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -599,7 +599,7 @@
         <!-- glassfish-appclient -->
         <dependency>
             <groupId>com.astra.enterprise.main.appclient</groupId>
-            <artifactId>gf-client</artifactId>
+            <artifactId>alx-client</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -610,7 +610,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.appclient</groupId>
-            <artifactId>gf-client-module</artifactId>
+            <artifactId>alx-client-module</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -700,7 +700,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.jms</groupId>
-            <artifactId>gf-jms-injection</artifactId>
+            <artifactId>alx-jms-injection</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -722,7 +722,7 @@
        </dependency>
        <dependency>
            <groupId>com.astra.enterprise.main.jms</groupId>
-           <artifactId>gf-jms-connector</artifactId>
+           <artifactId>alx-jms-connector</artifactId>
            <version>${project.version}</version>
             <exclusions>
                 <exclusion>

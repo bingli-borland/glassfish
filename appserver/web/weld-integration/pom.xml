@@ -122,7 +122,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.web</groupId>
-            <artifactId>gf-weld-connector</artifactId>
+            <artifactId>alx-weld-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

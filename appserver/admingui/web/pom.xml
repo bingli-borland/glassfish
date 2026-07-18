@@ -54,7 +54,7 @@
     <dependencies>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
             <scope>provided</scope>
         </dependency>

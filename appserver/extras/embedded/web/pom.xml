@@ -27,7 +27,7 @@
     <relativePath>../../pom.xml</relativePath>
   </parent>
 
-  <artifactId>glassfish-embedded-web</artifactId>
+  <artifactId>alx-embedded-web</artifactId>
   <version>1.0</version>
   <name>Embedded GlassFish Web</name>
       <packaging>jar</packaging>
@@ -68,7 +68,7 @@
                     <tasks>
                         <ant dir="." antfile="../build.xml" target="create.distribution">
                             <property name="bundlename" value="com.astra.enterprise.main.embedded.web" />
-                            <property name="finaljar" value="${project.build.directory}/glassfish-embedded-web.jar" />
+                            <property name="finaljar" value="${project.build.directory}/alx-embedded-web.jar" />
                             <property name="install.dir.name" value="${install.dir.name}" />
                         </ant>
                     </tasks>
@@ -207,7 +207,7 @@
 	  <!-- additional grizzly modules package which includes websockets -->
     <dependency>
         <groupId>com.astra.enterprise.main.grizzly</groupId>
-        <artifactId>glassfish-grizzly-extra-all</artifactId>
+        <artifactId>alx-grizzly-extra-all</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -273,7 +273,7 @@
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.common</groupId>
-        <artifactId>glassfish-api</artifactId>
+        <artifactId>alx-api</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -297,7 +297,7 @@
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.common</groupId>
-        <artifactId>simple-glassfish-api</artifactId>
+        <artifactId>simple-alx-api</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -338,7 +338,7 @@
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.core</groupId>
-        <artifactId>glassfish</artifactId>
+        <artifactId>alx</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -390,7 +390,7 @@
     <!-- glassfish-common -->
     <dependency>
         <groupId>com.astra.enterprise.main.common</groupId>
-        <artifactId>glassfish-naming</artifactId>
+        <artifactId>alx-naming</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -464,7 +464,7 @@
     <!-- glassfish-management -->
     <dependency>
         <groupId>com.astra.enterprise.main.admin</groupId>
-        <artifactId>gf-restadmin-connector</artifactId>
+        <artifactId>alx-restadmin-connector</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -616,14 +616,14 @@
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.extras</groupId>
-        <artifactId>glassfish-embedded-shell-frag</artifactId>
+        <artifactId>alx-embedded-shell-frag</artifactId>
         <version>${project.version}</version>
         <type>zip</type>
         <optional>true</optional>
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.extras</groupId>
-        <artifactId>glassfish-embedded-static-shell-frag</artifactId>
+        <artifactId>alx-embedded-static-shell-frag</artifactId>
         <version>${project.version}</version>
         <type>zip</type>
         <optional>true</optional>
@@ -636,7 +636,7 @@
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.loadbalancer</groupId>
-        <artifactId>gf-load-balancer-connector</artifactId>
+        <artifactId>alx-load-balancer-connector</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -748,13 +748,13 @@
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.connectors</groupId>
-        <artifactId>gf-connectors-connector</artifactId>
+        <artifactId>alx-connectors-connector</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.common</groupId>
-        <artifactId>glassfish-ee-api</artifactId>
+        <artifactId>alx-ee-api</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -791,13 +791,13 @@
     <!-- glassfish-jpa -->
     <dependency>
         <groupId>com.astra.enterprise.main.persistence</groupId>
-        <artifactId>gf-jpa-connector</artifactId>
+        <artifactId>alx-jpa-connector</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.persistence</groupId>
-        <artifactId>glassfish-oracle-jdbc-driver-packages</artifactId>
+        <artifactId>alx-oracle-jdbc-driver-packages</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -937,7 +937,7 @@
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.ejb</groupId>
-        <artifactId>gf-ejb-connector</artifactId>
+        <artifactId>alx-ejb-connector</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -956,7 +956,7 @@
     <!-- glassfish-web -->
     <dependency>
         <groupId>com.astra.enterprise.main.web</groupId>
-        <artifactId>gf-web-connector</artifactId>
+        <artifactId>alx-web-connector</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>
@@ -1144,7 +1144,7 @@
     </dependency>
     <dependency>
         <groupId>com.astra.enterprise.main.web</groupId>
-        <artifactId>gf-weld-connector</artifactId>
+        <artifactId>alx-weld-connector</artifactId>
         <version>${project.version}</version>
         <optional>true</optional>
     </dependency>

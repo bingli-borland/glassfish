@@ -73,7 +73,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>simple-glassfish-api</artifactId>
+            <artifactId>simple-alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <!-- TangYong's contribution towards Glassfish-12975 ends -->

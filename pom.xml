@@ -27,7 +27,7 @@
     </parent>
     
     <groupId>com.astra.enterprise.main</groupId>
-    <artifactId>glassfish-main-aggregator</artifactId>
+    <artifactId>alx-main-aggregator</artifactId>
     <version>1.0</version>
     <packaging>pom</packaging>
     

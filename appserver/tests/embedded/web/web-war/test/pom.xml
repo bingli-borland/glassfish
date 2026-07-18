@@ -98,13 +98,13 @@
         </dependency>
         <dependency>
             <groupId>org.glassfish.extras</groupId>
-            <artifactId>glassfish-embedded-web</artifactId>
+            <artifactId>alx-embedded-web</artifactId>
             <version>${project.version}</version>
             <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>org.glassfish.extras</groupId>
-            <artifactId>glassfish-embedded-shell</artifactId>
+            <artifactId>alx-embedded-shell</artifactId>
             <version>${project.version}</version>
             <scope>provided</scope>
         </dependency>

@@ -25,7 +25,7 @@
         <version>1.0</version>
       <relativePath>../../admingui/pom.xml</relativePath>
     </parent>
-    <artifactId>glassfish-osgi-console-plugin</artifactId>
+    <artifactId>alx-osgi-console-plugin</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>GlassFish OSGi Console Plugin</name>

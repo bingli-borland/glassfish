@@ -26,7 +26,7 @@ import com.astra.enterprise.embeddable.GlassFishProperties;
 
 /**
  *
- * This is a main class for 'java -jar glassfish-uber.jar'
+ * This is a main class for 'java -jar alx-uber.jar'
  * 
  * @author bhavanishankar@dev.java.net
  */

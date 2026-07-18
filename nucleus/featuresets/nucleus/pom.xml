@@ -181,7 +181,7 @@
         <!-- nucleus-management -->
         <dependency>
             <groupId>com.astra.enterprise.main.admin</groupId>
-            <artifactId>gf-restadmin-connector</artifactId>
+            <artifactId>alx-restadmin-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>

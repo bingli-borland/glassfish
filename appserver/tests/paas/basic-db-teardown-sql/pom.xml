@@ -72,10 +72,10 @@
         </dependency>
         <dependency>
             <groupId>org.glassfish.extras</groupId>
-            <artifactId>glassfish-embedded-static-shell</artifactId>
+            <artifactId>alx-embedded-static-shell</artifactId>
             <version>${project.version}</version>
             <scope>system</scope>
-            <systemPath>${env.S1AS_HOME}/lib/embedded/glassfish-embedded-static-shell.jar
+            <systemPath>${env.S1AS_HOME}/lib/embedded/alx-embedded-static-shell.jar
             </systemPath>
         </dependency>
     </dependencies>

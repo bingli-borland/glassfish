@@ -25,7 +25,7 @@
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-    <artifactId>gf-ejb-connector</artifactId>
+    <artifactId>alx-ejb-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>EJB Container connector for Glassfish</name>
@@ -57,7 +57,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

@@ -21,7 +21,7 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>glassfish-parent</artifactId>
+        <artifactId>alx-parent</artifactId>
         <version>1.0</version>
         <relativePath>../../pom.xml</relativePath>
     </parent>
@@ -43,12 +43,12 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-api</artifactId>
+            <artifactId>alx-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.admingui.connector</groupId>
-            <artifactId>gf-admingui-connector</artifactId>
+            <artifactId>alx-admingui-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
     </dependencies>

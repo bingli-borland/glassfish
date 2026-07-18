@@ -52,7 +52,7 @@
         </dependency>
         <dependency> <!-- for FindBugs -->
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>simple-glassfish-api</artifactId>
+            <artifactId>simple-alx-api</artifactId>
             <version>${project.version}</version>
             <scope>provided</scope>
         </dependency>

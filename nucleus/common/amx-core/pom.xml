@@ -56,7 +56,7 @@
 
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>glassfish-mbeanserver</artifactId>
+            <artifactId>alx-mbeanserver</artifactId>
             <version>${project.version}</version>
         </dependency>
 

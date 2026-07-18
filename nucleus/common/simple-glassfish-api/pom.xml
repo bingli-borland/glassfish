@@ -24,7 +24,7 @@
         <artifactId>nucleus-common</artifactId>
         <version>1.0</version>
     </parent>  
-    <artifactId>simple-glassfish-api</artifactId>
+    <artifactId>simple-alx-api</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Simple Public APIs of Glassfish</name>
