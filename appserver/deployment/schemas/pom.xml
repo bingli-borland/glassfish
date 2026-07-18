@@ -69,7 +69,7 @@
                                 Extract orm*.xsd and persistence*.xsd into a temp location from jakarta.persistence.jar.
                                 The files would be extracted as javax/persistence/{file} under the location.
                                 It is not possible to specify to exclude javax/persistence prefix while extracting the file.
-                                The ant task below would copy the files under classes/glassfish/lib/schemas so that it
+                                The ant task below would copy the files under classes/as/lib/schemas so that it
                                 can be picked up in packaging phase.
                         -->
                         <configuration>
@@ -93,7 +93,7 @@
                         <phase>process-resources</phase>
                         <configuration>
                             <tasks>
-                              <copy todir="${project.build.outputDirectory}/glassfish/lib/schemas" flatten="true">
+                              <copy todir="${project.build.outputDirectory}/as/lib/schemas" flatten="true">
                                     <fileset dir="${jpa.schema.temp.location}/javax/persistence" />
                                 </copy>
                             </tasks>

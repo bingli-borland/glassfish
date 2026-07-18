@@ -94,7 +94,7 @@
                 which resolves entities via the class path.
             -->
             <resource>
-                <directory>target/dependency/glassfish/lib/</directory>
+                <directory>target/dependency/as/lib/</directory>
                 <includes>
                     <include>**/*.dtd</include>
                     <include>**/*.xsd</include>

@@ -42,13 +42,13 @@
                             <tasks>
                                 <resolveArtifact artifactId="mq-distribution" property="mq-distribution.zip" />
 				<mkdir dir="target/tmp" />
-				<mkdir dir="target/classes/glassfish/lib/install/applications/jmsra" />
+				<mkdir dir="target/classes/as/lib/install/applications/jmsra" />
 				<unzip src="${mq-distribution.zip}" dest="target/tmp">
                                     <patternset>
 					    <include name="mq/lib/imqjmsra.rar" />
 				    </patternset>
 			        </unzip>
-				<unzip src="target/tmp/mq/lib/imqjmsra.rar" dest="target/classes/glassfish/lib/install/applications/jmsra">
+				<unzip src="target/tmp/mq/lib/imqjmsra.rar" dest="target/classes/as/lib/install/applications/jmsra">
                                 </unzip>
                             </tasks>
                         </configuration>

@@ -28,7 +28,7 @@
     <property environment="env"/>
 
     <property name="install.dir" value="binaries/${TSTAMP}"/>
-    <property name="server.dir" value="${install.dir}/glassfish5"/>
+    <property name="server.dir" value="${install.dir}/alx"/>
     <property name="maven.dir" value="${install.dir}/${maven.version}"/>
     <property name="glassfish.download.dir" value="."/> 
     <property name="glassfish.download" value="${glassfish.download.dir}/glassfish.zip"/>
@@ -74,7 +74,7 @@
             </not>
             <then>
                 <chmod perm="a+x" file="${executable}"/>
-                <chmod perm="a+x" file="${server.dir}/glassfish/bin/asadmin"/>
+                <chmod perm="a+x" file="${server.dir}/as/bin/asadmin"/>
             </then>
         </if>
         <antcall target="shutdown-server"/>
@@ -120,7 +120,7 @@
             <arg value="${DOMAIN}"/>
         </exec>
 
-        <delete dir="${server.dir}/glassfish/domains/domain1" failonerror="false" deleteonexit="true"/>
+        <delete dir="${server.dir}/as/domains/domain1" failonerror="false" deleteonexit="true"/>
 
         <exec executable="${executable}">
             <arg value="--port"/>

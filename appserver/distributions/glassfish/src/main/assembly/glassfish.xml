@@ -47,27 +47,27 @@
 
         <!-- appclient-scripts -->
         <fileSet>
-            <directory>${temp.dir}/appclient-scripts/glassfish/bin</directory>
+            <directory>${temp.dir}/appclient-scripts/as/bin</directory>
             <fileMode>755</fileMode>
-            <outputDirectory>${install.dir.name}/glassfish/bin</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/bin</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}/appclient-scripts/config</directory>
-            <outputDirectory>${install.dir.name}/glassfish/config</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/config</outputDirectory>
         </fileSet>
 
         <!-- webservices-scripts -->
         <fileSet>
-            <directory>${temp.dir}/webservices-scripts/glassfish/bin</directory>
+            <directory>${temp.dir}/webservices-scripts/as/bin</directory>
             <fileMode>755</fileMode>
-            <outputDirectory>${install.dir.name}/glassfish/bin</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/bin</outputDirectory>
         </fileSet>
 
         <!-- cmp-scripts -->
         <fileSet>
-            <directory>${temp.dir}/cmp-scripts/glassfish/bin</directory>
+            <directory>${temp.dir}/cmp-scripts/as/bin</directory>
             <fileMode>755</fileMode>
-            <outputDirectory>${install.dir.name}/glassfish/bin</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/bin</outputDirectory>
         </fileSet>
 
         <!-- mq -->
@@ -90,54 +90,54 @@
 
         <!-- lib/dtds -->
        <fileSet>
-            <directory>${temp.dir}/appserver-dtds/glassfish/lib/dtds</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/dtds</outputDirectory>
+            <directory>${temp.dir}/appserver-dtds/as/lib/dtds</directory>
+            <outputDirectory>${install.dir.name}/as/lib/dtds</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}/nucleus-dtds/lib/dtds</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/dtds</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/dtds</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/descriptors/glassfish/lib/dtds</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/dtds</outputDirectory>
+            <directory>${temp.dir}/descriptors/as/lib/dtds</directory>
+            <outputDirectory>${install.dir.name}/as/lib/dtds</outputDirectory>
         </fileSet>
 
         <!-- lib/schemas -->
         <fileSet>
             <directory>${temp.dir}/nucleus-schemas/lib/schemas</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/schemas</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/schemas</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/appserver-schemas/glassfish/lib/schemas</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/schemas</outputDirectory>
+            <directory>${temp.dir}/appserver-schemas/as/lib/schemas</directory>
+            <outputDirectory>${install.dir.name}/as/lib/schemas</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/descriptors/glassfish/lib/schemas</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/schemas</outputDirectory>
+            <directory>${temp.dir}/descriptors/as/lib/schemas</directory>
+            <outputDirectory>${install.dir.name}/as/lib/schemas</outputDirectory>
         </fileSet>
 
         <!-- lib/install/ -->
         <fileSet>
-            <directory>${temp.dir}/jdbc-ra/glassfish/lib/install/applications</directory>
+            <directory>${temp.dir}/jdbc-ra/as/lib/install/applications</directory>
             <includes>
                 <include>__cp_jdbc_ra/**</include>
                 <include>__dm_jdbc_ra/**</include>
                 <include>__ds_jdbc_ra/**</include>
                 <include>__xa_jdbc_ra/**</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/applications</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/install/applications</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/templates/glassfish/lib/install/databases/dbvendormapping</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/databases/dbvendormapping</outputDirectory>
+            <directory>${temp.dir}/templates/as/lib/install/databases/dbvendormapping</directory>
+            <outputDirectory>${install.dir.name}/as/lib/install/databases/dbvendormapping</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/templates/glassfish/lib/install/templates/resources/jdbc</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/templates/resources/jdbc</outputDirectory>
+            <directory>${temp.dir}/templates/as/lib/install/templates/resources/jdbc</directory>
+            <outputDirectory>${install.dir.name}/as/lib/install/templates/resources/jdbc</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/descriptors/glassfish/lib/install/templates/resources/custom</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/templates/resources/custom</outputDirectory>
+            <directory>${temp.dir}/descriptors/as/lib/install/templates/resources/custom</directory>
+            <outputDirectory>${install.dir.name}/as/lib/install/templates/resources/custom</outputDirectory>
         </fileSet>
 
         <!-- lib/install/applications -->
@@ -147,36 +147,36 @@
                 <include>ejb-timer-service-app.war</include>
                 <include>mejb.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/applications</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/install/applications</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}/jaxr-ra-rar</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/applications/jaxr-ra</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/install/applications/jaxr-ra</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/jmsra/glassfish/lib/install/applications/jmsra</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/applications/jmsra</outputDirectory>
+            <directory>${temp.dir}/jmsra/as/lib/install/applications/jmsra</directory>
+            <outputDirectory>${install.dir.name}/as/lib/install/applications/jmsra</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}</directory>
             <includes>
                 <include>wstx-services.war</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/applications/metro</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/install/applications/metro</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}/war</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/applications/__admingui</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/install/applications/__admingui</outputDirectory>
         </fileSet>
 
         <!-- lib/install/databases -->
         <fileSet>
-            <directory>${temp.dir}/ejb-timer-databases/glassfish/lib/install/databases</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/databases</outputDirectory>
+            <directory>${temp.dir}/ejb-timer-databases/as/lib/install/databases</directory>
+            <outputDirectory>${install.dir.name}/as/lib/install/databases</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/batch-databases/glassfish/lib/install/databases</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib/install/databases</outputDirectory>
+            <directory>${temp.dir}/batch-databases/as/lib/install/databases</directory>
+            <outputDirectory>${install.dir.name}/as/lib/install/databases</outputDirectory>
         </fileSet>
 
         <!-- staging jars -->
@@ -187,7 +187,7 @@
                 <include>nucleus-domain.jar</include>
                 <include>appserver-domain.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/common/templates/gf</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/common/templates/gf</outputDirectory>
         </fileSet>
 
         <!-- lib/asadmin/ -->
@@ -199,7 +199,7 @@
                 <include>cluster-cli.jar</include>
                 <include>cli-optional.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib/asadmin</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/asadmin</outputDirectory>
         </fileSet>
 
         <!-- lib/client -->
@@ -208,7 +208,7 @@
             <includes>
                 <include>appserver-cli.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib/client</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/client</outputDirectory>
         </fileSet>
 
         <!-- lib/appclient -->
@@ -217,7 +217,7 @@
             <includes>
                 <include>weld-se-shaded.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib/appclient</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/appclient</outputDirectory>
         </fileSet>
 
         <!-- lib/monitor/ -->
@@ -226,7 +226,7 @@
             <includes>
                 <include>flashlight-agent.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib/monitor</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/monitor</outputDirectory>
         </fileSet>
 
         <!-- lib/embedded -->
@@ -236,7 +236,7 @@
                 <include>glassfish-embedded-shell.jar</include>
                 <include>glassfish-embedded-static-shell.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib/embedded</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/embedded</outputDirectory>
         </fileSet>
 
         <!-- lib/deployment -->
@@ -245,7 +245,7 @@
             <includes>
                 <include>sun-as-jsr88-dm.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib/deployment</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib/deployment</outputDirectory>
         </fileSet>
 
         <!-- lib/ -->
@@ -256,7 +256,7 @@
                 <include>appserv-rt.jar</include>
                 <include>gf-client.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib</outputDirectory>
         </fileSet>
 
         <!-- modules/endorsed -->
@@ -268,7 +268,7 @@
                 <include>webservices-api-osgi.jar</include>
                 <include>grizzly-npn-bootstrap.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/modules/endorsed</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/modules/endorsed</outputDirectory>
         </fileSet>
 
         <!-- felix -->
@@ -277,7 +277,7 @@
             <includes>
                 <include>felix.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/osgi/felix/bin</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/osgi/felix/bin</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}</directory>
@@ -287,7 +287,7 @@
             <excludes>
                 <exclude>org.apache.felix.bundlerepository.jar</exclude>
             </excludes>
-            <outputDirectory>${install.dir.name}/glassfish/modules/autostart</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/modules/autostart</outputDirectory>
         </fileSet>
 
         <!-- autostart -->
@@ -304,7 +304,7 @@
                 <include>osgi-jta.jar</include>
                 <include>osgi-web-container.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/modules/autostart</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/modules/autostart</outputDirectory>
         </fileSet>
 
         <!-- staging modules -->
@@ -355,7 +355,7 @@
                 <exclude>jakarta.xml.bind-api.jar</exclude>
                 <exclude>webservices-api-osgi.jar</exclude>
             </excludes>
-            <outputDirectory>${install.dir.name}/glassfish/modules</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/modules</outputDirectory>
         </fileSet>
     </fileSets>
 </assembly>

@@ -436,7 +436,7 @@ public class SecureAdminConfigUpgrade extends SecureAdminUpgradeHelper implement
     private static String CERTIFICATE_DN_PREFIX = "CN=";
 
     private static String CERTIFICATE_DN_SUFFIX =
-        ",OU=GlassFish,O=Oracle Corporation,L=Santa Clara,ST=California,C=US";
+        ",OU=AnLingXin Application Server,O=AnLingXin Corporation,L=Haidian,ST=Beijing,C=CN";
 
     private static final String INSTANCE_CN_SUFFIX = "-instance";
 

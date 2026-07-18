@@ -71,7 +71,7 @@
                         <configuration>
                             <tasks>
                                 <!-- place the jar into the location we want, relative to target/classes  -->
-                                <resolveArtifact artifactId="mejb" tofile="target/classes/glassfish/lib/install/applications/mejb.jar" />
+                                <resolveArtifact artifactId="mejb" tofile="target/classes/as/lib/install/applications/mejb.jar" />
                             </tasks>
                         </configuration>
                         <goals>

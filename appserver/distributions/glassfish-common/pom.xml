@@ -34,14 +34,14 @@
                 <directory>src/main/resources</directory>
                 <filtering>true</filtering>
                 <includes>
-                    <include>**/glassfish-version.properties</include>
+                    <include>**/alx-version.properties</include>
                 </includes>
             </resource>
             <resource>
                 <directory>src/main/resources</directory>
                 <filtering>false</filtering>
                 <excludes>
-                    <exclude>**/glassfish-version.properties</exclude>
+                    <exclude>**/alx-version.properties</exclude>
                 </excludes>
             </resource>
         </resources>

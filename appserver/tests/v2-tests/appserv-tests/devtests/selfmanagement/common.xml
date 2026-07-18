@@ -174,7 +174,7 @@
 
 <target name="delete-selfmanagement-jar" depends="init-common">
   <delete file="${assemble.dir}/${appclient.jar.name}"/>
-  <delete file="${env.APS_HOME}/../../publish/glassfish/lib/${appclient.jar.name}"/>
+  <delete file="${env.APS_HOME}/../../publish/as/lib/${appclient.jar.name}"/>
   <delete file="${app.lib}/reporter.jar"/>
   <!--<delete file="/space/selfmanagementResult.txt"/>-->
 </target>

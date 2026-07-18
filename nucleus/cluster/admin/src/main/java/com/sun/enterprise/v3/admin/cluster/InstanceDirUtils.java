@@ -47,7 +47,7 @@ final class InstanceDirUtils{
          *
          * If the configuration recorded an explicit directory for the node,
          * then use it.  Otherwise, use the default node directory of
-         * ${installDir}/glassfish/nodes/${nodeName}.
+         * ${installDir}/as/nodes/${nodeName}.
          */
         String nodeDir = node.getNodeDirAbsolute();
         final File nodeDirFile = (nodeDir != null ?

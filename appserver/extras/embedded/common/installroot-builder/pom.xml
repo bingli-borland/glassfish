@@ -51,7 +51,7 @@
                                     <type>zip</type>
                                     <overWrite>false</overWrite>
                                     <outputDirectory>${project.build.directory}/classes</outputDirectory>
-                                    <includes>**/glassfish/lib/**</includes>
+                                    <includes>**/as/lib/**</includes>
                                 </artifactItem>
                             </artifactItems>
                         </configuration>

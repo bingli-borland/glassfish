@@ -25,11 +25,11 @@ import java.io.IOException;
  * when working with invalid directories...
  *
  * Example:
- * new InstanceDirs(new File("/glassfish5/glassfish/nodes/mymachine/instance1"));
+ * new InstanceDirs(new File("/alx/as/nodes/mymachine/instance1"));
  *
- * getInstanceDir()   == /glassfish5/glassfish/nodes/mymachine/instance1
- * getNodeAgentDir()  == /glassfish5/glassfish/nodes/mymachine
- * getNodeAgentsDir() == /glassfish5/glassfish/nodes
+ * getInstanceDir()   == /alx/as/nodes/mymachine/instance1
+ * getNodeAgentDir()  == /alx/as/nodes/mymachine
+ * getNodeAgentsDir() == /alx/as/nodes
  * getInstanceName()  == instance1
  *
  *

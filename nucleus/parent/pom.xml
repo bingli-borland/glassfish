@@ -529,7 +529,7 @@
                 equivalent to maven version without qualifier and then use that
                 property in osgi.bundle while exporting. -->
                 <configuration>
-                    <dropVersionComponent>qualifier</dropVersionComponent>
+                    <dropVersionComponent>micro</dropVersionComponent>
                     <versionPropertyName>project.osgi.version</versionPropertyName>
                 </configuration>
             </plugin>

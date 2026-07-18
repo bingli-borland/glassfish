@@ -37,7 +37,7 @@
 
     <properties>
         <extracted-dtd-root>temp</extracted-dtd-root>
-        <extracted-dtd-top-level-directory>${extracted-dtd-root}/glassfish</extracted-dtd-top-level-directory>
+        <extracted-dtd-top-level-directory>${extracted-dtd-root}/as</extracted-dtd-top-level-directory>
         <extracted-dtd-directory>${extracted-dtd-top-level-directory}/lib/dtds</extracted-dtd-directory>
         <dtd-for-jaxb-compilation>glassfish-application-client-container_1_3.dtd</dtd-for-jaxb-compilation>
         <config-dtd-file>*-application-client-container*.dtd</config-dtd-file>

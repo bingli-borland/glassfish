@@ -151,7 +151,7 @@ public class InstallNodeTest extends SshBaseDevTest {
         report("install-same-host", !asadmin("install-node", INSTALL_DIR, "/tmp/b", LOCALHOST));
 
         //create a sample instance
-        asadmin("create-local-instance", "--nodedir", "/tmp/b/glassfish/nodes", "i1");
+        asadmin("create-local-instance", "--nodedir", "/tmp/b/as/nodes", "i1");
         asadmin("create-local-instance", "--nodedir", "/tmp/b/glassfish/servers", "i2");
     }
 
@@ -159,7 +159,7 @@ public class InstallNodeTest extends SshBaseDevTest {
 
         //delete the sample instances, nodedir will remain
         //this is to test JIRA-16889
-        asadmin("delete-local-instance", "--nodedir", "/tmp/b/glassfish/nodes", "i1");
+        asadmin("delete-local-instance", "--nodedir", "/tmp/b/as/nodes", "i1");
         asadmin("delete-local-instance", "--nodedir", "/tmp/b/glassfish/servers", "i2");
 
         //simple uninstall

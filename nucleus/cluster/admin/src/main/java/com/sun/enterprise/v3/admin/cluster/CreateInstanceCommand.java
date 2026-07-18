@@ -250,7 +250,7 @@ public class CreateInstanceCommand implements AdminCommand {
          *
          * If the configuration recorded an explicit directory for the node,
          * then use it.  Otherwise, use the default node directory of
-         * ${installDir}/glassfish/nodes/${nodeName}.
+         * ${installDir}/as/nodes/${nodeName}.
          */
         final File nodeDirFile = (nodeDir != null
                 ? new File(nodeDir)

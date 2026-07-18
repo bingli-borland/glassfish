@@ -161,7 +161,7 @@ public class Version {
      * Returns full version including build id
      */
     public static String getFullVersion() {
-        return (getVersion() + " (build " + getBuildVersion() + ")");
+        return (getVersion());
     }
 
     /**

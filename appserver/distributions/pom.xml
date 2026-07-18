@@ -55,7 +55,7 @@
         <stage.dir>${project.build.directory}/${stage.dir.name}</stage.dir>
         <temp.dir>${project.build.directory}/dependency</temp.dir>
         <include.group.ids>com.astra.enterprise.main.packager,com.astra.enterprise.main.registration</include.group.ids>
-        <template.jar>${stage.dir}/${install.dir.name}/glassfish/common/templates/gf/appserver-domain.jar</template.jar>
+        <template.jar>${stage.dir}/${install.dir.name}/as/common/templates/gf/appserver-domain.jar</template.jar>
         <create-domain.args>--user admin create-domain --template=${template.jar} --nopassword --savelogin=true --checkports=false --adminport 4848 --instanceport 8080 --keytooloptions CN=localhost domain1</create-domain.args>
     </properties>
 

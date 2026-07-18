@@ -20,7 +20,7 @@
 <domain-template-info xmlns="http://xmlns.oracle.com/cie/glassfish/domain-template"
     version="4.0.0.0"
     type="Domain Template"
-    name="Basic GlassFish Server Domain"
-    author="Oracle Corporation"
-    description="Create a basic GlassFish Server domain."
+    name="Basic AnLingXin Server Domain"
+    author="AnLingXin Corporation"
+    description="Create a basic AnLingXin Server domain."
 ></domain-template-info>

@@ -21,7 +21,7 @@
     <property name="rootdir" value="target"/>
     <property name="zipdir" value="${rootdir}/packager_zips"/>
     <property name="jardir" value="${rootdir}/packager_jars"/>
-    <property name="gfdir" value="${jardir}/${install.dir.name}/glassfish"/>
+    <property name="gfdir" value="${jardir}/${install.dir.name}/as"/>
     <property name="modulesdir" value="${gfdir}/modules"/>
     <property name="filedir" value="${rootdir}/packager_files"/>
 
@@ -89,8 +89,8 @@
 
     <target name="addDtds" unless="nucleus.distribution">
         <echo message="adding dtds"/>
-        <jar jarfile="${jardir}/dtds.jar" basedir="${jardir}/glassfish/lib" includes="dtds/**/*"/>
-	<jar jarfile="${jardir}/schemas.jar" basedir="${jardir}/glassfish/lib" includes="schemas/**/*"/>
+        <jar jarfile="${jardir}/dtds.jar" basedir="${jardir}/as/lib" includes="dtds/**/*"/>
+	<jar jarfile="${jardir}/schemas.jar" basedir="${jardir}/as/lib" includes="schemas/**/*"/>
         <jar jarfile="${jardir}/nucleus-dtds.jar" basedir="${jardir}/lib" includes="dtds/**/*"/>
 	<jar jarfile="${jardir}/nucleus-schemas.jar" basedir="${jardir}/lib" includes="schemas/**/*"/>
     </target>
@@ -126,19 +126,19 @@
                 <include name="**/props/broker/**"/>
             </patternset>
         </unzip>
-        <move file="${jardir}/mq/lib/props" tofile="${jardir}/glassfish/lib/install/applications/jmsra/props"/>
+        <move file="${jardir}/mq/lib/props" tofile="${jardir}/as/lib/install/applications/jmsra/props"/>
         <delete dir="${jardir}/mq"/>
 
-        <jar jarfile="${jardir}/jmsra.rar" basedir="${jardir}/glassfish" includes="lib/install/applications/jmsra/**/*"/>
+        <jar jarfile="${jardir}/jmsra.rar" basedir="${jardir}/as" includes="lib/install/applications/jmsra/**/*"/>
 
     </target>
 
     <target name="addRars" depends="addExtraRars" unless="nucleus.distribution">
         <echo message="adding rars"/>
-        <jar jarfile="${jardir}/__cp_jdbc_ra.rar" basedir="${jardir}/glassfish" includes="lib/install/applications/__cp_jdbc_ra/**/*"/>
-        <jar jarfile="${jardir}/__ds_jdbc_ra.rar" basedir="${jardir}/glassfish" includes="lib/install/applications/__ds_jdbc_ra/**/*"/>
-        <jar jarfile="${jardir}/__dm_jdbc_ra.rar" basedir="${jardir}/glassfish" includes="lib/install/applications/__dm_jdbc_ra/**/*"/>
-        <jar jarfile="${jardir}/__xa_jdbc_ra.rar" basedir="${jardir}/glassfish" includes="lib/install/applications/__xa_jdbc_ra/**/*"/>
+        <jar jarfile="${jardir}/__cp_jdbc_ra.rar" basedir="${jardir}/as" includes="lib/install/applications/__cp_jdbc_ra/**/*"/>
+        <jar jarfile="${jardir}/__ds_jdbc_ra.rar" basedir="${jardir}/as" includes="lib/install/applications/__ds_jdbc_ra/**/*"/>
+        <jar jarfile="${jardir}/__dm_jdbc_ra.rar" basedir="${jardir}/as" includes="lib/install/applications/__dm_jdbc_ra/**/*"/>
+        <jar jarfile="${jardir}/__xa_jdbc_ra.rar" basedir="${jardir}/as" includes="lib/install/applications/__xa_jdbc_ra/**/*"/>
 	<copy todir="${rootdir}/temp">
           <fileset dir="${jardir}">
     	    <include name="*.rar"/>
@@ -149,9 +149,9 @@
 
   <target name="addEjbTimer" if="full.distribution">
         <echo message="adding EJBTimer"/>
-	<copy file="${jardir}/glassfish/lib/install/applications/ejb-timer-service-app.war" todir= "${rootdir}/temp"/>
+	<copy file="${jardir}/as/lib/install/applications/ejb-timer-service-app.war" todir= "${rootdir}/temp"/>
 <!--
-        <jar jarfile="${finaljar}" update="true"  basedir="${jardir}/glassfish5/glassfish/lib/install/applications" includes="ejb-timer-service-app.war"/>
+        <jar jarfile="${finaljar}" update="true"  basedir="${jardir}/alx/as/lib/install/applications" includes="ejb-timer-service-app.war"/>
 -->
    </target>
 

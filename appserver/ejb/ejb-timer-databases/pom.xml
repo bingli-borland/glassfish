@@ -73,7 +73,7 @@
                         <configuration>
                             <tasks>
                                 <!-- place the ejb timer app jar into the location -->
-                                <resolveArtifact artifactId="ejb-timer-service-app" tofile="target/classes/glassfish/lib/install/applications/ejb-timer-service-app.war" />
+                                <resolveArtifact artifactId="ejb-timer-service-app" tofile="target/classes/as/lib/install/applications/ejb-timer-service-app.war" />
                             </tasks>
                         </configuration>
                         <goals>

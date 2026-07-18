@@ -224,7 +224,7 @@ public abstract class SecureAdminBootstrapHelper {
                 result = remoteNodeDir;
             }
             else {
-                result = new StringBuilder(ensureTrailingSlash(node.getInstallDirUnixStyle())).append("glassfish/nodes/").append(node.getName()).toString();
+                result = new StringBuilder(ensureTrailingSlash(node.getInstallDirUnixStyle())).append("as/nodes/").append(node.getName()).toString();
             }
 
             return ensureTrailingSlash(result.replaceAll("\\\\", "/"));

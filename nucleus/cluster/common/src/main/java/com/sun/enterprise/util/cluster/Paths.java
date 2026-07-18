@@ -33,7 +33,7 @@ public final class Paths {
         String nodesDir = node.getNodeDirAbsoluteUnixStyle();
 
         if (nodesDir == null)
-            nodesDir = node.getInstallDirUnixStyle() + "/glassfish/nodes";
+            nodesDir = node.getInstallDirUnixStyle() + "/as/nodes";
 
         return nodesDir;
     }

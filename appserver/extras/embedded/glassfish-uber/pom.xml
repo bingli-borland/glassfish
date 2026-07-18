@@ -52,7 +52,7 @@
                                     <type>zip</type>
                                     <overWrite>false</overWrite>
                                     <outputDirectory>${project.build.directory}/module_jars</outputDirectory>
-                                    <includes>**/glassfish/modules/**/*.jar</includes>
+                                    <includes>**/as/modules/**/*.jar</includes>
                                 </artifactItem>
                                 <artifactItem>
                                     <groupId>org.glassfish.extras</groupId>

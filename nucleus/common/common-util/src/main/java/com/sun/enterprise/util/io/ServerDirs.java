@@ -29,14 +29,14 @@ import com.sun.enterprise.util.ObjectAnalyzer;
  * 
  * examples:
  * DAS
- * domainDir = getServerDir() == C:/glassfish5/glassfish/domains/domain1
- * domainsDir = getServerParentDir() == C:/glassfish5/glassfish/domains
+ * domainDir = getServerDir() == C:/alx/as/domains/domain1
+ * domainsDir = getServerParentDir() == C:/alx/as/domains
  * grandparent-dir is meaningless
  * 
  * Instance
- * instanceDir = getServerDir() == C:/glassfish5/glassfish/nodes/mymachine/instance1
- * agentDir = getServerParentDir() == C:/glassfish5/glassfish/nodes/mymachine
- * agentsDir = getServerGrandParentDir() == C:/glassfish5/glassfish/nodes
+ * instanceDir = getServerDir() == C:/alx/as/nodes/mymachine/instance1
+ * agentDir = getServerParentDir() == C:/alx/as/nodes/mymachine
+ * agentsDir = getServerGrandParentDir() == C:/alx/as/nodes
  *
  * Currently in all cases the name of the serverDir is the name of the server --
  * by our definition.

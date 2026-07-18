@@ -63,17 +63,17 @@
         <jakarta.security.enterprise-api.version>1.0.1</jakarta.security.enterprise-api.version>
         <jakarta.security.enterprise.version>1.0.1</jakarta.security.enterprise.version>
 
-        <product.name>GlassFish Server Open Source Edition</product.name>
-        <brief_product_name>GlassFish Server</brief_product_name>
-        <abbrev_product_name>glassfish</abbrev_product_name>
+        <product.name>AnLingXin Application Server</product.name>
+        <brief_product_name>AnLingXin Server</brief_product_name>
+        <abbrev_product_name>alx</abbrev_product_name>
         <admin_client_command_name>asadmin</admin_client_command_name>
         <default_domain_template>appserver-domain.jar</default_domain_template>
         <version_prefix />
         <version_suffix />
         <major_version>1</major_version>
         <minor_version>0</minor_version>
-        <update_version>0</update_version>
-        <install.dir.name>glassfish5</install.dir.name>
+        <update_version>-1</update_version>
+        <install.dir.name>alx</install.dir.name>
 
         <javaee.major_version>8</javaee.major_version>
         <javaee.version_qualifier>-b${build.id}</javaee.version_qualifier>
@@ -163,7 +163,7 @@
                 <artifactId>spec-version-maven-plugin</artifactId>
                 <version>1.6</version>
                 <configuration>
-                    <dir>${stage.dir}/${install.dir.name}/glassfish/modules</dir>
+                    <dir>${stage.dir}/${install.dir.name}/as/modules</dir>
                     <excludes>jakarta.inject.jar,jakarta.servlet.jsp.jstl.jar,jakarta.servlet.jsp.jar,jakarta.enterprise.concurrent.jar, jakarta.persistence.jar</excludes>
                     <specs>
                         <spec>
@@ -481,8 +481,8 @@
                 <artifactId>glassfish-copyright-maven-plugin</artifactId>
                 <configuration>
                     <exclude combine.children="append">
-                         <pattern>connectors/descriptors/src/main/resources/glassfish/lib/dtds/</pattern>
-                         <pattern>connectors/descriptors/src/main/resources/glassfish/lib/schemas/</pattern>
+                         <pattern>connectors/descriptors/src/main/resources/as/lib/dtds/</pattern>
+                         <pattern>connectors/descriptors/src/main/resources/as/lib/schemas/</pattern>
                          <pattern>admingui/war/src/main/webapp/3rd-party-license</pattern>
                          <pattern>packager/legal/</pattern>
                          <pattern>common/annotation-framework/src/main/java/com/astra/enterprise/apf/skip-annotation-class-list</pattern>

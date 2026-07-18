@@ -145,10 +145,10 @@
 
 	<delete dir="${component.classes.dir}"/>
 
-	<unjar src="${component.lib.home}/__xa_jdbc_ra.rar" dest="${component.classes.dir}/glassfish/lib/install/applications/__xa_jdbc_ra"/>
-	<unjar src="${component.lib.home}/__ds_jdbc_ra.rar" dest="${component.classes.dir}/glassfish/lib/install/applications/__ds_jdbc_ra"/>
-	<unjar src="${component.lib.home}/__cp_jdbc_ra.rar" dest="${component.classes.dir}/glassfish/lib/install/applications/__cp_jdbc_ra"/>
-	<unjar src="${component.lib.home}/__dm_jdbc_ra.rar" dest="${component.classes.dir}/glassfish/lib/install/applications/__dm_jdbc_ra"/>
+	<unjar src="${component.lib.home}/__xa_jdbc_ra.rar" dest="${component.classes.dir}/as/lib/install/applications/__xa_jdbc_ra"/>
+	<unjar src="${component.lib.home}/__ds_jdbc_ra.rar" dest="${component.classes.dir}/as/lib/install/applications/__ds_jdbc_ra"/>
+	<unjar src="${component.lib.home}/__cp_jdbc_ra.rar" dest="${component.classes.dir}/as/lib/install/applications/__cp_jdbc_ra"/>
+	<unjar src="${component.lib.home}/__dm_jdbc_ra.rar" dest="${component.classes.dir}/as/lib/install/applications/__dm_jdbc_ra"/>
 	<unjar src="${component.lib.home}/templates.jar" dest="${component.classes.dir}"/>
 
         <zip basedir="${component.classes.dir}" file="${component.target.dir}/jdbc-ra.zip"/>

@@ -39,7 +39,7 @@
             <excludes>
                 <exclude>nadmin*</exclude>
             </excludes>
-            <outputDirectory>${install.dir.name}/glassfish/bin</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/bin</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}/nucleus-common/nucleus/bin</directory>
@@ -47,23 +47,23 @@
             <includes>
                 <include>nadmin*</include>
             </includes>
-            <outputDirectory>${install.dir.name}/glassfish/lib</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}/nucleus-common/nucleus/config</directory>
-            <outputDirectory>${install.dir.name}/glassfish/config</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/config</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}/nucleus-common/nucleus/docs</directory>
-            <outputDirectory>${install.dir.name}/glassfish/docs</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/docs</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}/nucleus-common/nucleus/domains</directory>
-            <outputDirectory>${install.dir.name}/glassfish/domains</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/domains</outputDirectory>
         </fileSet>
         <fileSet>
             <directory>${temp.dir}/nucleus-common/nucleus/lib</directory>
-            <outputDirectory>${install.dir.name}/glassfish/lib</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/lib</outputDirectory>
             <excludes>
                 <exclude>nadmin*</exclude>
             </excludes>

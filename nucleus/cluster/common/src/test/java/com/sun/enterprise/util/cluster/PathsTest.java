@@ -31,7 +31,7 @@ import org.jvnet.hk2.config.TransactionFailure;
  * @author wnevins
  */
 public class PathsTest {
-    private static String SPECIFIED_INSTALL_DIR = "D:/glassfish5";
+    private static String SPECIFIED_INSTALL_DIR = "D:/alx";
     private static String NODE_NAME = "thenode";
     private static String SPECIFIED_NODES_DIR = SPECIFIED_INSTALL_DIR + "/glassfish/mynodes";
     private static String SPECIFIED_NODE_DIR = SPECIFIED_NODES_DIR + "/" + NODE_NAME;
@@ -49,7 +49,7 @@ public class PathsTest {
         String nodedir2 = Paths.getNodeDir(new NodeWithoutNodeDir());
         System.out.println("User-specified Node Dir: " + nodedir1);
         System.out.println("Default Node Dir: " + nodedir2);
-        assertEquals(nodedir2, SPECIFIED_INSTALL_DIR + "/glassfish/nodes/" + NODE_NAME);
+        assertEquals(nodedir2, SPECIFIED_INSTALL_DIR + "/as/nodes/" + NODE_NAME);
         assertEquals(nodedir1, SPECIFIED_NODE_DIR);
     }
 
@@ -61,7 +61,7 @@ public class PathsTest {
         String d1 = Paths.getDasPropsPath(new NodeWithNodeDir());
         String d2 = Paths.getDasPropsPath(new NodeWithoutNodeDir());
         String d1expect = SPECIFIED_NODE_DIR + "/agent/config/das.properties";
-        String d2expect = SPECIFIED_INSTALL_DIR + "/glassfish/nodes/" + NODE_NAME + "/agent/config/das.properties";
+        String d2expect = SPECIFIED_INSTALL_DIR + "/as/nodes/" + NODE_NAME + "/agent/config/das.properties";
 
         System.out.println("User-specified das props: " + d1);
         System.out.println("Default das props: " + d2);
@@ -75,7 +75,7 @@ public class PathsTest {
         String d2 = Paths.getInstanceDirPath(new NodeWithoutNodeDir(), INSTANCE_NAME);
         System.out.println("User-specified Instance Dir: " + d1);
         System.out.println("Default Node Dir Instance Dir: " + d2);
-        assertEquals(d2, SPECIFIED_INSTALL_DIR + "/glassfish/nodes/" + NODE_NAME + "/" + INSTANCE_NAME);
+        assertEquals(d2, SPECIFIED_INSTALL_DIR + "/as/nodes/" + NODE_NAME + "/" + INSTANCE_NAME);
         assertEquals(d1, SPECIFIED_NODE_DIR + "/" + INSTANCE_NAME);
     }
 

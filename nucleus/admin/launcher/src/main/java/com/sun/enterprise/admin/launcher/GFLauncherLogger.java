@@ -145,7 +145,7 @@ public class GFLauncherLogger {
 
     @LogMessageInfo(
             message =
-    "Will copy glassfish/lib/templates/server.policy file to domain before upgrading.",
+    "Will copy as/lib/templates/server.policy file to domain before upgrading.",
     comment = "Upgrade Information",
     level = "INFO")
 

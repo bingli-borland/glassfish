@@ -51,7 +51,7 @@
                             <tasks>
                                 <!-- extract admin gui war file into the final location -->
                                 <resolveArtifact artifactId="war" property="war" />
-                                <unzip src="${war}" dest="target/classes/glassfish/lib/install/applications/__admingui" />
+                                <unzip src="${war}" dest="target/classes/as/lib/install/applications/__admingui" />
                             </tasks>
                         </configuration>
                         <goals>

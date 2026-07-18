@@ -16,7 +16,7 @@
 #
 
 # Always use JDK 1.6 or higher
-AS_INSTALL=`dirname "$0"`/../glassfish
+AS_INSTALL=`dirname "$0"`/../as
 AS_INSTALL_LIB="$AS_INSTALL/lib"
 . "${AS_INSTALL}/config/asenv.conf"
 JAVA=java

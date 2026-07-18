@@ -41,7 +41,7 @@ public class J2EEServerImpl extends J2EELogicalServerImplBase
     }
     /* The vendor information for this server. */
 
-    private static final String serverVendor = "Oracle Corporation";
+    private static final String serverVendor = "AnLingXin Corporation";
 
     public String[] getjavaVMs()
     {
