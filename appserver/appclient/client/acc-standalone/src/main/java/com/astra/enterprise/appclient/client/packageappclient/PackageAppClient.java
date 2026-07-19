@@ -75,7 +75,7 @@ public class PackageAppClient {
 
     private final static String INDENT = "  ";
 
-    private final static String ACC_CONFIG_FILE_DEFAULT = "/glassfish-acc.xml";
+    private final static String ACC_CONFIG_FILE_DEFAULT = "/alx-acc.xml";
     private final static String ACC_CONFIG_FILE_DEFAULT_OLD = "/sun-acc.xml";
 
 
@@ -212,7 +212,7 @@ public class PackageAppClient {
         }
 
         /*
-         * The glassfish-acc.xml file and sun-acc.xml files.
+         * The alx-acc.xml file and sun-acc.xml files.
          */
         for (File configFile : configFiles) {
             addFile(os, installDir.toURI(), configFile.toURI(), tempFile, "");

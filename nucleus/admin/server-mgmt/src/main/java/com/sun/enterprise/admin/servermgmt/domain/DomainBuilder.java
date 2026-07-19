@@ -62,7 +62,7 @@ public class DomainBuilder {
     /** The filename contains basic template information. */
     private final static String TEMPLATE_INFO_XML = "template-info.xml";
     private final static String META_DIR_NAME = "META-INF";
-    private final static String DEFUALT_TEMPLATE_RELATIVE_PATH = "common" + File.separator + "templates" + File.separator + "gf";
+    private final static String DEFUALT_TEMPLATE_RELATIVE_PATH = "common" + File.separator + "templates" + File.separator + "alx";
 
     private DomainConfig _domainConfig;
     private JarFile _templateJar;

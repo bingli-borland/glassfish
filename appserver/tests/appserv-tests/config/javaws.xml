@@ -165,7 +165,7 @@
               <arg line="-textauth"/>
               <arg line="-user ${acc.user}"/>
               <arg line="-password ${acc.password}"/>
-              <arg line="-xml &quot;${admin.domain.dir}/${admin.domain}/config/glassfish-acc.xml&quot;"/>
+              <arg line="-xml &quot;${admin.domain.dir}/${admin.domain}/config/alx-acc.xml&quot;"/>
               <arg line="${appclient.application.args}"/>
               <env key="APPCPATH" value="${appclient.classpath}"/>
               <env key="VMARGS" value="${appclient.vmargs}"/>

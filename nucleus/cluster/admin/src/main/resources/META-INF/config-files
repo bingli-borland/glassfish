@@ -23,7 +23,7 @@ cacerts.jks
 client-jnlp-config.properties
 default-web.xml
 domain-passwords
-glassfish-acc.xml
+alx-acc.xml
 keyfile
 keystore.jks
 login.conf

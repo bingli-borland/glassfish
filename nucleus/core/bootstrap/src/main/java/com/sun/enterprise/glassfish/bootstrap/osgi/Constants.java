@@ -17,7 +17,7 @@ package com.sun.enterprise.glassfish.bootstrap.osgi;
  * @author Sanjeeb.Sahoo@Sun.COM
  */
 public class Constants {
-    static final String BUNDLEIDS_FILENAME = "glassfish.bundleids";
+    static final String BUNDLEIDS_FILENAME = "alx.bundleids";
     static final String PROVISIONING_OPTIONS_FILENAME = "provisioning.properties";
     static final String PROVISIONING_OPTIONS_PREFIX = "glassfish.osgi";
     /**

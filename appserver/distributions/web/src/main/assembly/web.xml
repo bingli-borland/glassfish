@@ -123,7 +123,7 @@
                 <include>nucleus-domain.jar</include>
                 <include>appserver-domain.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/as/common/templates/gf</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/common/templates/alx</outputDirectory>
         </fileSet>
 
         <!-- lib/asadmin/ -->

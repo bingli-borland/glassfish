@@ -174,10 +174,10 @@ public class SaxParserHandler extends DefaultHandler {
             final String publicID = entry.getKey();
             final String dtd = entry.getValue();
             String systemIDResolution = resolvePublicID(publicID, dtd);
-            if (systemIDResolution == null)
-              _mappingStuff.mMapping.put(publicID, dtd.substring(dtd.lastIndexOf('/') + 1));
-            else
-              _mappingStuff.mMapping.put(publicID, systemIDResolution);
+            String localDTD = systemIDResolution == null
+                    ? dtd.substring(dtd.lastIndexOf('/') + 1)
+                    : systemIDResolution;
+            _mappingStuff.mMapping.put(publicID, localDTDFileName(localDTD));
         }
 
         /*
@@ -210,12 +210,20 @@ public class SaxParserHandler extends DefaultHandler {
             // In case invalid public ID is given (or) public ID is null, use system ID to resolve
             else {
                     // unspecified schema
-                    if (systemID==null || systemID.lastIndexOf('/')==systemID.length()) {
-                        return null;
-                    }
+                     if (systemID==null || systemID.lastIndexOf('/')==systemID.length()) {
+                         return null;
+                     }
 
-                    String fileName = null;
-                    String namespaceResolution = resolveSchemaNamespace(systemID);
+                     String systemFileName = systemID.substring(systemID.lastIndexOf('/') + 1);
+                     if (systemFileName.startsWith("glassfish-") && systemFileName.endsWith(".dtd")) {
+                         InputStream dtd = getDTDUrlFor(localDTDFileName(systemFileName));
+                         if (dtd != null) {
+                             return new InputSource(dtd);
+                         }
+                     }
+
+                     String fileName = null;
+                     String namespaceResolution = resolveSchemaNamespace(systemID);
                     if (namespaceResolution != null) {
                       fileName = getSchemaURLFor(namespaceResolution);
                     } else {
@@ -353,6 +361,13 @@ public class SaxParserHandler extends DefaultHandler {
         }
       }
       return null;
+    }
+
+    protected static String localDTDFileName(String dtdFileName) {
+      if (dtdFileName.startsWith("glassfish-")) {
+        return "alx-" + dtdFileName.substring("glassfish-".length());
+      }
+      return dtdFileName;
     }
 
     public void notationDecl(java.lang.String name,

@@ -141,7 +141,11 @@ public class SaxParserHandlerBundled extends SaxParserHandler {
     }
 
     private InputSource openInputSource(final String localRoot, final String systemID) {
-        String targetID = localRoot + "/" + systemID.substring(systemID.lastIndexOf("/") + 1);
+        String fileName = systemID.substring(systemID.lastIndexOf("/") + 1);
+        if (BUNDLED_DTD_ROOT.equals(localRoot)) {
+            fileName = localDTDFileName(fileName);
+        }
+        String targetID = localRoot + "/" + fileName;
         URL url = this.getClass().getResource(targetID);
         InputStream stream;
         try {

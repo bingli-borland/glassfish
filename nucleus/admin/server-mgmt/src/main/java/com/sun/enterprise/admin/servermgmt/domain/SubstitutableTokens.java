@@ -51,7 +51,7 @@ public class SubstitutableTokens {
     public static final String VERSION_TOKEN_NAME      = "VERSION";
     public static final String INSTALL_ROOT_TOKEN_NAME = "INSTALL_ROOT";
 
-    // Tokens for glassfish-acc.xml
+    // Tokens for alx-acc.xml
     public static final String SERVER_ROOT  = "SERVER_ROOT";
     public static final String SERVER_NAME  = "SERVER_NAME";
     public static final String ORB_LISTENER1_PORT = "ORB_LISTENER1_PORT"; 

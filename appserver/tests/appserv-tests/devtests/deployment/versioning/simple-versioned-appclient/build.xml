@@ -53,7 +53,7 @@
 
   <!-- some properties to build the jvm.arguments property -->
   <property name="gfClientJar" value="${inst}/lib/alx-client.jar"/>
-  <property name="sunAccXml" value="${inst}/domains/domain1/config/glassfish-acc.xml"/>
+  <property name="sunAccXml" value="${inst}/domains/domain1/config/alx-acc.xml"/>
   <property name="appClientStubsFile" value="${build}/${untaggedName}Client.jar"/>
 
   <!-- the jvm args used in the runclient target -->

@@ -45,7 +45,7 @@ import static org.junit.Assert.*;
  */
 public class XMLTest {
 
-    private static final String[] SAMPLE_XML_PATH = {"/sun-acc.xml", "/glassfish-acc.xml"};
+    private static final String[] SAMPLE_XML_PATH = {"/sun-acc.xml", "/alx-acc.xml"};
     
     private static final String FIRST_HOST = "glassfish.dev.java.net";
     private static final int FIRST_PORT = 3701;
@@ -150,7 +150,7 @@ public class XMLTest {
                 "dtds/sun-application-client-container_1_2.dtd"),
             GLASSFISH_ACC(
                 "-//GlassFish.org//DTD GlassFish Application Server 3.1 Application Client Container//EN",
-                "dtds/glassfish-application-client-container_1_3.dtd");
+                "dtds/alx-application-client-container_1_3.dtd");
             
             private static final String SYSTEM_ID_PREFIX = "http://glassfish.org/";
             
