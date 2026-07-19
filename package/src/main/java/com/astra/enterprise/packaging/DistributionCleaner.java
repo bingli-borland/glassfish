@@ -13,8 +13,11 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.nio.file.StandardCopyOption;
+import java.util.Arrays;
 import java.util.Enumeration;
+import java.util.HashSet;
 import java.util.Locale;
+import java.util.Set;
 import java.util.zip.CRC32;
 import java.util.zip.ZipEntry;
 
@@ -25,11 +28,19 @@ import org.apache.commons.compress.archivers.zip.ZipFile;
 import org.apache.commons.compress.archivers.zip.Zip64Mode;
 
 /**
- * Removes Maven metadata directories from every JAR in an ALX distribution.
+ * Removes unused distribution files and Maven metadata from an ALX distribution.
  */
 public final class DistributionCleaner {
 
     private static final String MAVEN_METADATA_PREFIX = "META-INF/maven/";
+    private static final Set<String> UNUSED_FILES = new HashSet<>(Arrays.asList(
+            "README.txt"));
+    private static final String[] UNUSED_DIRECTORIES = {
+        "META-INF/",
+        "as/docs/",
+        "mq/examples/",
+        "mq/javadoc/"
+    };
 
     private DistributionCleaner() {
     }
@@ -64,6 +75,8 @@ public final class DistributionCleaner {
         System.out.println("JAR files scanned: " + result.jarsScanned);
         System.out.println("JAR files changed: " + result.jarsChanged);
         System.out.println("META-INF/maven entries removed: " + result.entriesRemoved);
+        System.out.println("Unused distribution entries removed: "
+                + result.distributionEntriesRemoved);
     }
 
     static CleanResult cleanDistribution(Path input, Path output) throws IOException {
@@ -76,6 +89,11 @@ public final class DistributionCleaner {
             Enumeration<ZipArchiveEntry> entries = source.getEntries();
             while (entries.hasMoreElements()) {
                 ZipArchiveEntry sourceEntry = entries.nextElement();
+                if (isUnusedDistributionEntry(sourceEntry.getName())) {
+                    result.distributionEntriesRemoved++;
+                    continue;
+                }
+
                 byte[] content;
                 try (InputStream entryInput = source.getInputStream(sourceEntry)) {
                     content = readAllBytes(entryInput);
@@ -99,6 +117,25 @@ public final class DistributionCleaner {
             }
         }
         return result;
+    }
+
+    private static boolean isUnusedDistributionEntry(String entryName) {
+        String normalized = entryName.replace('\\', '/');
+        int firstSeparator = normalized.indexOf('/');
+        String relativeName = firstSeparator < 0
+                ? normalized
+                : normalized.substring(firstSeparator + 1);
+
+        if (UNUSED_FILES.contains(relativeName)) {
+            return true;
+        }
+        for (String directory : UNUSED_DIRECTORIES) {
+            if (relativeName.equals(directory.substring(0, directory.length() - 1))
+                    || relativeName.startsWith(directory)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private static JarCleanResult cleanJar(byte[] sourceJar) throws IOException {
@@ -139,7 +176,6 @@ public final class DistributionCleaner {
         ZipArchiveEntry target = new ZipArchiveEntry(source.getName());
         target.setTime(source.getTime());
         target.setComment(source.getComment());
-        target.setExtra(source.getExtra());
         target.setUnixMode(source.getUnixMode());
         target.setMethod(source.getMethod());
 
@@ -167,6 +203,7 @@ public final class DistributionCleaner {
         private int jarsScanned;
         private int jarsChanged;
         private int entriesRemoved;
+        private int distributionEntriesRemoved;
     }
 
     private static final class JarCleanResult {
