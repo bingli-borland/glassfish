@@ -145,14 +145,14 @@ Variables Used:
   <mkdir dir="${build.classes.dir}/tmp/WEB-INF/classes"/>
   <mkdir dir="${build.classes.dir}/tmp/WEB-INF/lib"/>
   <mkdir dir="lib"/>
-  <copy file="${glassfish-web.xml}" 
-      tofile="${build.classes.dir}/tmp/WEB-INF/glassfish-web.xml" failonerror="false"/>
+  <copy file="${alx-web.xml}"
+      tofile="${build.classes.dir}/tmp/WEB-INF/alx-web.xml" failonerror="false"/>
   <copy file="${sun-web.xml}" 
       tofile="${build.classes.dir}/tmp/WEB-INF/sun-web.xml" failonerror="false"/>
   <copy file="${weblogic.xml}" 
       tofile="${build.classes.dir}/tmp/WEB-INF/weblogic.xml" failonerror="false"/>
-  <copy file="${glassfish-resources.xml}" 
-      tofile="${build.classes.dir}/tmp/WEB-INF/glassfish-resources.xml" failonerror="false"/>
+  <copy file="${alx-resources.xml}"
+      tofile="${build.classes.dir}/tmp/WEB-INF/alx-resources.xml" failonerror="false"/>
   <copy todir="${build.classes.dir}/tmp/WEB-INF/lib" failonerror="false">
       <fileset dir="lib">
           <include name="**/*.jar"/>
@@ -212,8 +212,8 @@ Variables Used:
     </fileset>
     <fileset dir="${build.classes.dir}/tmp/" casesensitive="true">
       <include name="WEB-INF/web.xml"/>
-      <include name="WEB-INF/glassfish-web.xml"/>
-      <include name="WEB-INF/glassfish-resources.xml"/>
+      <include name="WEB-INF/alx-web.xml"/>
+      <include name="WEB-INF/alx-resources.xml"/>
       <include name="WEB-INF/sun-web.xml"/>
       <include name="WEB-INF/beans.xml"/>
       <include name="WEB-INF/weblogic.xml"/>
@@ -244,14 +244,14 @@ Variables Used:
   <mkdir dir="${build.classes.dir}/tmp/WEB-INF/lib"/>
   <mkdir dir="${build.classes.dir}/tmp/WEB-INF/META-INF"/>
   <mkdir dir="lib"/>
-  <copy file="${glassfish-web.xml}" 
-      tofile="${build.classes.dir}/tmp/WEB-INF/glassfish-web.xml" failonerror="false"/>
+  <copy file="${alx-web.xml}"
+      tofile="${build.classes.dir}/tmp/WEB-INF/alx-web.xml" failonerror="false"/>
   <copy file="${sun-web.xml}" 
       tofile="${build.classes.dir}/tmp/WEB-INF/sun-web.xml" failonerror="false"/>
   <copy file="${weblogic.xml}" 
       tofile="${build.classes.dir}/tmp/WEB-INF/weblogic.xml" failonerror="false"/>
-  <copy file="${glassfish-resources.xml}" 
-      tofile="${build.classes.dir}/tmp/WEB-INF/glassfish-resources.xml" failonerror="false"/>
+  <copy file="${alx-resources.xml}"
+      tofile="${build.classes.dir}/tmp/WEB-INF/alx-resources.xml" failonerror="false"/>
   <copy todir="${build.classes.dir}/tmp/WEB-INF/lib" failonerror="false">
       <fileset dir="lib">
           <include name="**/*.jar"/>
@@ -315,8 +315,8 @@ Variables Used:
     </fileset>
     <fileset dir="${build.classes.dir}/tmp/" casesensitive="true">
       <include name="WEB-INF/web.xml"/>
-      <include name="WEB-INF/glassfish-web.xml"/>
-      <include name="WEB-INF/glassfish-resources.xml"/>
+      <include name="WEB-INF/alx-web.xml"/>
+      <include name="WEB-INF/alx-resources.xml"/>
       <include name="WEB-INF/sun-web.xml"/>
       <include name="WEB-INF/beans.xml"/>
       <include name="WEB-INF/weblogic.xml"/>
@@ -358,7 +358,7 @@ Variables Used:
     ${beans.xml}
     ${persistence-orm.xml}    
     ${sun-ejb-jar.xml}    
-    ${glassfish-ejb-jar.xml}    
+    ${alx-ejb-jar.xml}
     ${sun-cmp-mappings.xml}    
     ${metainf.dir}    
     ${ejbjar.files}
@@ -382,11 +382,11 @@ Variables Used:
   <copy file="${sun-ejb-jar.xml}" 
     tofile="${build.classes.dir}/META-INF/sun-ejb-jar.xml"
     failonerror="false"/>
-  <copy file="${glassfish-ejb-jar.xml}" 
-    tofile="${build.classes.dir}/META-INF/glassfish-ejb-jar.xml"
+  <copy file="${alx-ejb-jar.xml}"
+    tofile="${build.classes.dir}/META-INF/alx-ejb-jar.xml"
     failonerror="false"/>
-  <copy file="${glassfish-resources.xml}"
-    tofile="${build.classes.dir}/META-INF/glassfish-resources.xml"
+  <copy file="${alx-resources.xml}"
+    tofile="${build.classes.dir}/META-INF/alx-resources.xml"
     failonerror="false"/>
   <copy file="${sun-cmp-mappings.xml}"
     tofile="${build.classes.dir}/META-INF/sun-cmp-mappings.xml"
@@ -402,8 +402,8 @@ Variables Used:
       <include name="persistence-orm.xml"/>
       <include name="webservices.xml"/>
       <include name="sun-ejb-jar.xml"/>
-      <include name="glassfish-resources.xml"/>
-      <include name="glassfish-ejb-jar.xml"/>
+      <include name="alx-resources.xml"/>
+      <include name="alx-ejb-jar.xml"/>
       <include name="sun-cmp-mappings.xml"/>
       <include name="beans.xml"/>
     </metainf>
@@ -495,7 +495,7 @@ Variables Used:
   <mkdir dir="${build.classes.dir}/META-INF"/>   
   <copy file="${sun-application.xml}" tofile="${build.classes.dir}/META-INF/sun-application.xml"  	failonerror="false"/> 
   <copy file="${application.xml}" tofile="${build.classes.dir}/META-INF/application.xml"  	failonerror="false"/> 
-  <copy file="${glassfish-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/glassfish-resources.xml" failonerror="false"  filtering="true"/>
+  <copy file="${glassfish-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
   <jar jarfile="${assemble.dir}/${appname}App.ear"> 
     <fileset dir="${assemble.dir}">
       <include name="*.jar"/>
@@ -504,7 +504,7 @@ Variables Used:
     <fileset dir="${build.classes.dir}">
 	<include name="META-INF/sun-application.xml"/>
 	<include name="META-INF/application.xml"/>
-        <include name="META-INF/glassfish-resources.xml"/>
+        <include name="META-INF/alx-resources.xml"/>
     </fileset>
     <fileset dir="${env.APS_HOME}" includes="lib/reporter.jar"/>
   </jar>        
@@ -519,7 +519,7 @@ Variables Used:
   <mkdir dir="${assemble.dir}"/>
   <mkdir dir="${build.classes.dir}/META-INF"/>    
   <copy file="${sun-application.xml}" tofile="${build.classes.dir}/META-INF/sun-application.xml"  	failonerror="false"/> 
-  <copy file="${glassfish-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/glassfish-resources.xml" failonerror="false"  filtering="true"/>
+  <copy file="${glassfish-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
   <ear earfile="${assemble.dir}/${appname}App.ear" 
     appxml="${application.xml}">
     <fileset dir="${assemble.dir}">
@@ -528,7 +528,7 @@ Variables Used:
     </fileset>
     <fileset dir="${build.classes.dir}">
 	<include name="META-INF/sun-application.xml"/>
-        <include name="META-INF/glassfish-resources.xml"/>
+        <include name="META-INF/alx-resources.xml"/>
     </fileset>
     <fileset dir="${env.APS_HOME}" includes="lib/reporter.jar"/>
   </ear>        

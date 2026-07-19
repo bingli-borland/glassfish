@@ -37,7 +37,7 @@
     -->
     <property name="versionInfos" value="version-infos.properties"/>
     <property name="testPackage" value="versionedservlet"/>
-    <property name="gfDDFile" value="glassfish-web.xml"/>
+    <property name="gfDDFile" value="alx-web.xml"/>
     <property name="gfDDDir" value="WEB-INF"/>
     <!-- untaggedName: the name of the application, its the version's prefix -->
     <property name="untaggedName" value="simple-versioned-servlet"/>
@@ -76,7 +76,7 @@
     <!-- assemble: package the war archive -->
     <target name="assemble" depends="compile">        
         <war destfile="${archiveFile}" webxml="WEB-INF/web.xml" manifest="META-INF/MANIFEST.MF">
-            <webinf dir="WEB-INF" includes="glassfish-web.xml"/>
+            <webinf dir="WEB-INF" includes="alx-web.xml"/>
             <classes dir="${classPath}" includes="**/*.class, **/*.properties">
                 <exclude name="**/${classClient}.class"/>
                 <exclude name="**/${classClient}$TestResponse.class"/>

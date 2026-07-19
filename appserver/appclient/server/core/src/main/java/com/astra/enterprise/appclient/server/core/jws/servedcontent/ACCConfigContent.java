@@ -43,7 +43,7 @@ public class ACCConfigContent {
 
         sunACC = SunACCPairedFiles.newSunACCPairedFiles(
                 new File(domainConfig, "alx-acc.xml"),
-                new File(domainConfig, "glassfish-acc.jws.xml"));
+                new File(domainConfig, "alx-acc.jws.xml"));
 
         appClientLogin = PairedFiles.newPairedFiles(
                 new File(installLibAppclient, "appclientlogin.conf"),

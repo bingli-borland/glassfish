@@ -66,19 +66,19 @@ public interface ResourceConstants {
     public static final String RES_TYPE_MAIL = "mail";
 
     /**
-     * Represents the glassfish-resources.xml handling module name / type for .ear
+     * Represents the alx-resources.xml handling module name / type for .ear
      */
     public static final String GF_RESOURCES_MODULE_EAR = "resources_ear";
 
     /**
-     * Represents the glassfish-resources.xml handling module name / type for standalone application
+     * Represents the alx-resources.xml handling module name / type for standalone application
      */
     public static final String GF_RESOURCES_MODULE = "resources";
 
     /**
-     * Represents the location where glassfish-resources.xml will be present in an archive
+     * Represents the location where alx-resources.xml will be present in an archive
      */
-    public static final String GF_RESOURCES_LOCATION ="META-INF/glassfish-resources.xml";
+    public static final String GF_RESOURCES_LOCATION ="META-INF/alx-resources.xml";
 
     /** resource type residing in an external JNDI repository */
     public static final String EXT_JNDI_RES_TYPE = "external-jndi-resource";

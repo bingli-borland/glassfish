@@ -291,7 +291,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
             String compatProp = context.getAppProps().getProperty(
                 DeploymentProperties.COMPATIBILITY);
             // if user does not specify the compatibility property
-            // let's see if it's defined in glassfish-application.xml
+            // let's see if it's defined in alx-application.xml
             if (compatProp == null) {
                 GFApplicationXmlParser gfApplicationXmlParser =
                     new GFApplicationXmlParser(context.getSource());
@@ -594,7 +594,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
                 DOLUtils.validateRuntimeAltDDPath(runtimeAltDDFile.getPath());
                 input = new FileInputStream(runtimeAltDDFile);
             } else {
-                input = archive.getEntry("META-INF/glassfish-application.xml");
+                input = archive.getEntry("META-INF/alx-application.xml");
             }
 
             if (input != null) {
@@ -633,7 +633,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
                     DOLUtils.validateRuntimeAltDDPath(runtimeAltDDFile.getPath());
                     input = new FileInputStream(runtimeAltDDFile);
                 } else {
-                    input = archive.getEntry("META-INF/glassfish-application.xml");
+                    input = archive.getEntry("META-INF/alx-application.xml");
                 }
 
                 if (input != null) {
@@ -730,7 +730,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
                 try {
                     read(input);
                 } catch (Throwable t) {
-                    String msg = localStrings.getLocalString("exception_parsing_sunapplicationxml", "Error in parsing glassfish-application.xml for archive [{0}]: {1}", baseDir.getPath(), t.getMessage());
+                    String msg = localStrings.getLocalString("exception_parsing_sunapplicationxml", "Error in parsing alx-application.xml for archive [{0}]: {1}", baseDir.getPath(), t.getMessage());
                     throw new RuntimeException(msg);
                 } finally {
                     if (parser != null) {

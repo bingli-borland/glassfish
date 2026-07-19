@@ -53,7 +53,7 @@ public final class CoffeeServlet extends HttpServlet {
 
         writer.println("<html>");
         writer.println("<head>");
-        writer.println("<title>Appscoped Db service with glassfish-resources.xml PaaS Application</title>");
+        writer.println("<title>Appscoped Db service with alx-resources.xml PaaS Application</title>");
         writer.println("</head>");
         writer.println("<body bgcolor=white>");
 
@@ -63,7 +63,7 @@ public final class CoffeeServlet extends HttpServlet {
         writer.println("<img height=\"200\" width=\"200\" src=\"images/Coffee.jpg\">");
         writer.println("</td>");
         writer.println("<td>");
-        writer.println("<h1>Appscoped Db service with glassfish-resources.xml PaaS Application</h1>");
+        writer.println("<h1>Appscoped Db service with alx-resources.xml PaaS Application</h1>");
         writer.println("</td>");
         writer.println("</tr>");
         writer.println("</table>");

@@ -52,7 +52,7 @@
                    value="**/*.class"/>
             <param name="appclientjar.classes"
                    value="**/SimpleBMP.class, **/SimpleBMPHome.class,**/*Client*.class"/>
-            <param name="glassfish-resources-ear.xml" value="descriptor/glassfish-resources.xml"/>
+            <param name="glassfish-resources-ear.xml" value="descriptor/alx-resources.xml"/>
         </antcall>
     </target>
 

@@ -1,4 +1,4 @@
-This test is same as "beanvalidation-simple", but using glassfish-resources.xml to define the resources
+This test is same as "beanvalidation-simple", but using alx-resources.xml to define the resources
 
 Refer @Readme across the test for comments
 

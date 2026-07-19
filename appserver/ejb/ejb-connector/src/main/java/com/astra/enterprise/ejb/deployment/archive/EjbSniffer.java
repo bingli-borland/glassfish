@@ -81,7 +81,7 @@ public class EjbSniffer  extends GenericSniffer {
         if (result == false) {
             try {
                 result = location.exists("META-INF/sun-ejb-jar.xml") || 
-                    location.exists("META-INF/glassfish-ejb-jar.xml"); 
+                    location.exists("META-INF/alx-ejb-jar.xml");
             } catch (IOException ioe) {
                 // Ignore
             }
@@ -157,7 +157,7 @@ public class EjbSniffer  extends GenericSniffer {
         final List<String> result = new ArrayList<String>();
         result.add("META-INF/ejb-jar.xml");
         result.add("META-INF/sun-ejb-jar.xml");
-        result.add("META-INF/glassfish-ejb-jar.xml");
+        result.add("META-INF/alx-ejb-jar.xml");
         result.add("META-INF/weblogic-ejb-jar.xml");
         return result;
     }

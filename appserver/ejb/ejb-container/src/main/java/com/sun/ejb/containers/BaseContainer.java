@@ -1233,7 +1233,7 @@ public abstract class BaseContainer
         if (isRemote) {
             boolean disableNonPortableJndiName = false;
             Boolean disableInDD = ejbDescriptor.getEjbBundleDescriptor().getDisableNonportableJndiNames();
-            if(disableInDD != null) {  // explicitly set in glassfish-ejb-jar.xml
+            if(disableInDD != null) {  // explicitly set in alx-ejb-jar.xml
                 disableNonPortableJndiName = disableInDD;
             } else {
                 String disableInServer = ejbContainerUtilImpl.getEjbContainer().

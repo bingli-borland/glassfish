@@ -66,19 +66,19 @@
             <classes dir="${build}" excludes="justclient/**,justbean/JustSessionBean.class,**/*.*ar"/>
         </war>
         <war destfile="${all.war}" webxml="web.xml">
-            <webinf file="glassfish-web.xml"/>
+            <webinf file="alx-web.xml"/>
             <classes dir="${build}" excludes="justclient/**,justbean/JustSessionBean.class,**.*ar"/>
         </war>
         <war destfile="${A.war}" webxml="weba/web.xml">
-            <webinf file="weba/glassfish-web.xml"/>
+            <webinf file="weba/alx-web.xml"/>
             <classes dir="${build}" excludes="justclient/**,justbean/JustSessionBean.class,**.*ar"/>
         </war>
         <war destfile="${B.war}" webxml="webb/web.xml">
-            <webinf file="webb/glassfish-web.xml"/>
+            <webinf file="webb/alx-web.xml"/>
             <classes dir="${build}" excludes="justclient/**,justbean/JustSessionBean.class,**.*ar"/>
         </war>
         <war destfile="${C.war}" webxml="webc/web.xml">
-            <webinf file="webc/glassfish-web.xml"/>
+            <webinf file="webc/alx-web.xml"/>
             <classes dir="${build}" excludes="justclient/**,justbean/JustSessionBean.class,**.*ar"/>
         </war>
 
@@ -87,7 +87,7 @@
             <fileset dir="${build}" excludes="justclient/**,justweb/**,**.*ar"/>
         </jar>
         <jar destfile="${all.jar}">
-            <metainf dir="${basedir}" includes="ejb-jar.xml,glassfish-ejb-jar.xml"/>
+            <metainf dir="${basedir}" includes="ejb-jar.xml,alx-ejb-jar.xml"/>
             <fileset dir="${build}" excludes="justclient/**,justweb/**,**.*ar"/>
         </jar>
 
@@ -95,16 +95,16 @@
             <fileset dir="${build}" includes="**-portable.war,**-portable.jar"/>
         </ear>
         <ear destfile="${all.ear}" appxml="application.xml">
-            <metainf file="glassfish-application.xml"/>
+            <metainf file="alx-application.xml"/>
             <fileset dir="${build}" includes="${testName}.jar,${testName}.war"/>
         </ear>
 
         <copy file="${all.war}" tofile="${testWar}"/>
         <copy file="${all.jar}" tofile="${testEjb}"/>
 
-        <copy file="glassfish-web.xml" tofile="${portable.war}.glassfish-web.xml"/>
-        <copy file="glassfish-ejb-jar.xml" tofile="${portable.jar}.glassfish-ejb-jar.xml"/>
-        <copy file="glassfish-application.xml" tofile="${build}/glassfish-application.xml"/>
+        <copy file="alx-web.xml" tofile="${portable.war}.alx-web.xml"/>
+        <copy file="alx-ejb-jar.xml" tofile="${portable.jar}.alx-ejb-jar.xml"/>
+        <copy file="alx-application.xml" tofile="${build}/alx-application.xml"/>
         <jar destfile="${deployplan.jar}"
              basedir="${build}" includes="**.xml"/>
     </target>

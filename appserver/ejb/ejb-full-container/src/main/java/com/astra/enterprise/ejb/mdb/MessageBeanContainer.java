@@ -318,7 +318,7 @@ public final class MessageBeanContainer extends BaseContainer implements
         beanPoolDesc_.setPoolResizeQuantity(value);
 
                 //if ejb pool idle-timeout-in-seconds is not explicitly set in
-                //glassfish-ejb-jar.xml, returned value is -1
+                //alx-ejb-jar.xml, returned value is -1
         value = beanPoolDesc_.getPoolIdleTimeoutInSeconds();
         if (value < MIN_IDLE_TIMEOUT) {
             value = stringToInt(mdbc.getIdleTimeoutInSeconds(), appEJBName_,

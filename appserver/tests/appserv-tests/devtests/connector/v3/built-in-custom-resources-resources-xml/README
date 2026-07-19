@@ -4,5 +4,5 @@ Built in custom resource factories test for
 3) URL
 4) JavaBean
 
-@Test : bundles resource configuration as part of glassfish-resources.xml (.ear) level
+@Test : bundles resource configuration as part of alx-resources.xml (.ear) level
 and hence tests java:app scoped resources (custom-resources)

@@ -28,7 +28,7 @@ import java.util.List;
 
 
 /**
- * Sniffer to detect glassfish-resources.xml(s) in composite archives
+ * Sniffer to detect alx-resources.xml(s) in composite archives
  * @author Jagadish Ramu
  */
 @Service(name = ResourceConstants.GF_RESOURCES_MODULE_EAR)

@@ -28,7 +28,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Sniffer to detect glassfish-resources.xml in standalone archives
+ * Sniffer to detect alx-resources.xml in standalone archives
  * @author Jagadish Ramu
  */
 @Service(name = ResourceConstants.GF_RESOURCES_MODULE)

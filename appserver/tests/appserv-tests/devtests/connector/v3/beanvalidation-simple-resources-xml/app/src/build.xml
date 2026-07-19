@@ -76,7 +76,7 @@
         <param name="application-client.xml" value="META-INF/application-client.xml" />
         <param name="appclientjar.classes" value="mdb/*.class, beans/*.class, connector/*.class, client/Client.class" />
         <param name="sun-application-client.xml" value="META-INF/sun-application-client.xml" />
-<!--        <param name="glassfish-application-client.xml" value="META-INF/glassfish-application-client.xml" />-->
+<!--        <param name="alx-application-client.xml" value="META-INF/alx-application-client.xml" />-->
     </antcall>
 
 <!--

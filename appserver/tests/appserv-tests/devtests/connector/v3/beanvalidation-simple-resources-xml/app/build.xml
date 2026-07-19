@@ -38,7 +38,7 @@
         <antcall target="ear-common">
             <param name="appname" value="simple-connector-bean-validation"/>
             <param name="application.xml" value="META-INF/standalone-application.xml"/>
-            <param name="glassfish-resources-ear.xml" value="META-INF/glassfish-resources.xml"/>
+            <param name="glassfish-resources-ear.xml" value="META-INF/alx-resources.xml"/>
         </antcall>
     </target>
 
@@ -46,7 +46,7 @@
         <ant dir="src" inheritAll="false" target="all"/>
         <antcall  target="build-ear">
             <param name="application.xml" value="META-INF/embedded-application.xml"/>
-            <param name="glassfish-resources-ear.xml" value="META-INF/glassfish-resources.xml"/>
+            <param name="glassfish-resources-ear.xml" value="META-INF/alx-resources.xml"/>
         </antcall>
 
     </target>
@@ -55,7 +55,7 @@
          <delete file="${assemble.dir}/${appname}.ear"/>
          <mkdir dir="${assemble.dir}"/>
          <mkdir dir="${build.classes.dir}/META-INF"/>
-          <copy file="${glassfish-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/glassfish-resources.xml" failonerror="true"  filtering="true">
+          <copy file="${glassfish-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="true"  filtering="true">
           </copy>
          <ear earfile="${assemble.dir}/${appname}.ear"
            appxml="${application.xml}">

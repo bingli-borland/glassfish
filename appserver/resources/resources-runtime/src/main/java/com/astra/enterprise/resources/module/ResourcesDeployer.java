@@ -64,7 +64,7 @@ import static com.astra.enterprise.resources.api.Resource.*;
 import static com.astra.enterprise.resourcebase.resources.api.ResourceConstants.*;
 
 /**
- * ResourcesDeployer to handle "glassfish-resources.xml(s)" bundled in the application.
+ * ResourcesDeployer to handle "alx-resources.xml(s)" bundled in the application.
  *
  * @author Jagadish Ramu
  */
@@ -103,8 +103,8 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
 
     private final static Logger _logger = LogDomains.getLogger(ResourcesDeployer.class, LogDomains.RSR_LOGGER);
 
-    private static final String RESOURCES_XML_META_INF = "META-INF/glassfish-resources.xml";
-    private static final String RESOURCES_XML_WEB_INF = "WEB-INF/glassfish-resources.xml";
+    private static final String RESOURCES_XML_META_INF = "META-INF/alx-resources.xml";
+    private static final String RESOURCES_XML_WEB_INF = "WEB-INF/alx-resources.xml";
 
     @Inject
     public ResourcesDeployer(com.astra.enterprise.resources.admin.cli.ResourceFactory resourceFactoryParam,
@@ -211,7 +211,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
         } catch (Exception e) {
             // only DeploymentExceptions are propagated and result in deployment failure
             // in the event notification infrastructure
-            throw new DeploymentException("Failue while processing glassfish-resources.xml(s) in the archive ", e);
+            throw new DeploymentException("Failue while processing alx-resources.xml(s) in the archive ", e);
         }
     }
     
@@ -295,7 +295,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
         } catch (Exception e) {
             // only DeploymentExceptions are propagated and result in deployment failure
             // in the event notification infrastructure
-            throw new DeploymentException("Failue while processing glassfish-resources.xml(s) in the archive ", e);
+            throw new DeploymentException("Failue while processing alx-resources.xml(s) in the archive ", e);
         }
     }
 
@@ -673,7 +673,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
                                          String actualArchiveName) throws IOException {
 
         if(DeploymentUtils.isArchiveOfType(archive, DOLUtils.earType(), locator)){
-            //Look for top-level META-INF/glassfish-resources.xml
+            //Look for top-level META-INF/alx-resources.xml
             if(archive.exists(RESOURCES_XML_META_INF)){
                 String archivePath = archive.getURI().getPath();
                 String fileName = archivePath + RESOURCES_XML_META_INF;
@@ -684,7 +684,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
                 fileNames.put(actualArchiveName, fileName);
             }
 
-            //Lok for sub-module level META-INF/glassfish-resources.xml and WEB-INF/glassfish-resources.xml
+            //Lok for sub-module level META-INF/alx-resources.xml and WEB-INF/alx-resources.xml
             Enumeration<String> entries = archive.entries();
             while(entries.hasMoreElements()){
                 String element = entries.nextElement();
@@ -697,7 +697,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
                 }
             }
         }else{
-            //Look for standalone archive's META-INF/glassfish-resources.xml and WEB-INF/glassfish-resources.xml
+            //Look for standalone archive's META-INF/alx-resources.xml and WEB-INF/alx-resources.xml
             retrieveResourcesXMLFromArchive(fileNames, archive, actualArchiveName);
         }
     }

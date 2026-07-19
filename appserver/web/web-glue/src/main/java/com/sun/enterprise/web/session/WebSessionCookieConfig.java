@@ -18,18 +18,18 @@ import org.apache.catalina.core.StandardContext;
 
 /**
  * This class extends SessionCookieConfigImpl to handle additional
- * secure cookie functionality from glassfish-web.xml
+ * secure cookie functionality from alx-web.xml
  *
  * @author  Shing Wai Chan
  */
 public final class WebSessionCookieConfig extends SessionCookieConfigImpl {
 
-    // the following enum match cookieSecure property value in glassfish-web.xml
+    // the following enum match cookieSecure property value in alx-web.xml
     public enum CookieSecureType {
         TRUE, FALSE, DYNAMIC
     };
 
-    // default web.xml(secure=false) = glassfish-web.xml(cookieSecure=dynamic)
+    // default web.xml(secure=false) = alx-web.xml(cookieSecure=dynamic)
     private CookieSecureType secureCookieType = CookieSecureType.DYNAMIC;
 
     public WebSessionCookieConfig(StandardContext context) {

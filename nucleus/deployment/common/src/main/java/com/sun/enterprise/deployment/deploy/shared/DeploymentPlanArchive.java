@@ -157,9 +157,9 @@ public class DeploymentPlanArchive extends JarArchive implements ReadableArchive
             ArchiveType warType = locator.getService(ArchiveType.class, "war");
             boolean isWar = DeploymentUtils.isArchiveOfType(getParentArchive(), warType, locator);
             if (entryName.indexOf("sun-web.xml")!=-1 || 
-                entryName.indexOf("glassfish-web.xml")!=-1) {
+                entryName.indexOf("alx-web.xml")!=-1) {
                 prefix = "WEB-INF/";
-            } else if (entryName.indexOf("glassfish-resources.xml")!=-1 && isWar) {
+            } else if (entryName.indexOf("alx-resources.xml")!=-1 && isWar) {
                 prefix = "WEB-INF/";
             } else if (entryName.indexOf("glassfish-services.xml")!=-1 && isWar) {
                 prefix = "WEB-INF/";

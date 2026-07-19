@@ -55,7 +55,7 @@ public class CarDetector implements ArchiveDetector {
 
     private static final String APPLICATION_CLIENT_XML = "META-INF/application-client.xml";
     private static final String SUN_APPLICATION_CLIENT_XML = "META-INF/sun-application-client.xml";
-    private static final String GF_APPLICATION_CLIENT_XML = "META-INF/glassfish-application-client.xml";
+    private static final String GF_APPLICATION_CLIENT_XML = "META-INF/alx-application-client.xml";
 
     @Override
     public int rank() {

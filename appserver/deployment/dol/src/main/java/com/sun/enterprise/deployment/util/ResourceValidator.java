@@ -148,7 +148,7 @@ public class ResourceValidator implements EventListener, ResourceValidatorVisito
         boolean disableNonPortableJndiName = false;
         // TODO: Need to get the value of system-property server.ejb-container.property.disable-nonportable-jndi-names
         Boolean disableInDD = ejb.getEjbBundleDescriptor().getDisableNonportableJndiNames();
-        if(disableInDD != null) {  // explicitly set in glassfish-ejb-jar.xml
+        if(disableInDD != null) {  // explicitly set in alx-ejb-jar.xml
             disableNonPortableJndiName = disableInDD;
         }
 

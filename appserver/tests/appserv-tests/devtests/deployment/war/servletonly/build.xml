@@ -63,7 +63,7 @@ public class ChangeableClass {
             <classes dir="${build}"/>
         </war>
         <jar destfile="${deployplan.jar}">
-            <fileset dir="${basedir}" includes="glassfish-web.xml,sun-web.xml"/>
+            <fileset dir="${basedir}" includes="alx-web.xml,sun-web.xml"/>
         </jar>
         
         <!-- 
@@ -72,10 +72,10 @@ public class ChangeableClass {
              module simply because it has a Main-Class setting.
         -->
         <war destfile="${all.war}" webxml="web.xml" manifest="META-INF/MANIFEST.MF">
-            <webinf dir="." includes="glassfish-web.xml, sun-web.xml"/>
+            <webinf dir="." includes="alx-web.xml, sun-web.xml"/>
             <classes dir="${build}" excludes="**-portable.war, **-deployplan.jar"/>
         </war>
-        <copy file="alt-glassfish-web.xml" tofile="${build}/archive/alt-glassfish-web.xml"/>
+        <copy file="alt-alx-web.xml" tofile="${build}/archive/alt-alx-web.xml"/>
     </target>
 
     <target name="deploy.asadmin" depends="prepare">
@@ -87,7 +87,7 @@ public class ChangeableClass {
 
     <target name="deploy.asadmin.altdd" depends="prepare">
         <antcall target="common.deploy.asadmin">
-            <param name="arg.list" value="--runtimealtdd ${build}/archive/alt-glassfish-web.xml ${all.war}"/>
+            <param name="arg.list" value="--runtimealtdd ${build}/archive/alt-alx-web.xml ${all.war}"/>
             <param name="testName" value="${testName}"/>
         </antcall>
     </target>

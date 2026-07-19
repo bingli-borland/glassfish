@@ -116,9 +116,9 @@ OPTIONS
            created. Supported values include db2, mssql, mysql, oracle, derby,
            javadb, postgresql, and sybase. These values are case-insensitive.
            If not specified, the value of the database-vendor-name attribute
-           in glassfish-ejb-jar.xml is used. If no value is specified, a
+           in alx-ejb-jar.xml is used. If no value is specified, a
            connection is made to the resource specified by the jndi-name
-           subelement of the cmp-resource element in the glassfish-ejb-jar.xml
+           subelement of the cmp-resource element in the alx-ejb-jar.xml
            file, and the database vendor name is read. If the connection
            cannot be established, or if the value is not recognized, SQL-92
            compliance is presumed.
@@ -128,7 +128,7 @@ OPTIONS
            application with unmapped CMP beans. If specified as false, tables
            are not created. If not specified, the value of the
            create-tables-at-deploy entry in the cmp-resource element of the
-           glassfish-ejb-jar.xml file determines whether or not tables are
+           alx-ejb-jar.xml file determines whether or not tables are
            created. No unique constraints are created for the tables.
 
        --dropandcreatetables
@@ -140,9 +140,9 @@ OPTIONS
            explicit undeploy. If specified as false, tables are neither
            dropped nor created. If not specified, the tables are dropped if
            the drop-tables-at-undeploy entry in the cmp-resource element of
-           the glassfish-ejb-jar.xml file is set to true, and the new tables
+           the alx-ejb-jar.xml file is set to true, and the new tables
            are created if the create-tables-at-deploy entry in the
-           cmp-resource element of the glassfish-ejb-jar.xml file is set to
+           cmp-resource element of the alx-ejb-jar.xml file is set to
            true.
 
        --uniquetablenames
@@ -174,9 +174,9 @@ OPTIONS
            descriptor file. The alternate deployment descriptor overrides the
            top-level deployment descriptor packaged in the archive. For
            example, for an EAR, the --runtimealtdd option overrides
-           glassfish-application.xml. For a standalone module, the
+           alx-application.xml. For a standalone module, the
            --runtimealtdd option overrides the top-level module descriptor
-           such as glassfish-web.xml. Applies to GlassFish Server deployment
+           such as alx-web.xml. Applies to GlassFish Server deployment
            descriptors only (glassfish-*.xml); the name of the alternate
            deployment descriptor file must begin with glassfish-. Does not
            apply to sun-*.xml deployment descriptors, which are deprecated.

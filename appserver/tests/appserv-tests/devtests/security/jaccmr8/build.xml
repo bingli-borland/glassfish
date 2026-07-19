@@ -93,7 +93,7 @@
 
     <mkdir dir="${build.classes.dir}/META-INF"/> 
     <copy file="${application.xml}" tofile="${build.classes.dir}/META-INF/application.xml" failonerror="false"/> 
-    <copy file="${glassfish-application.xml}" tofile="${build.classes.dir}/META-INF/glassfish-application.xml" failonerror="false"/> 
+    <copy file="${alx-application.xml}" tofile="${build.classes.dir}/META-INF/alx-application.xml" failonerror="false"/>
     <jar jarfile="${assemble.dir}/${appname}App.ear"> 
       <fileset dir="${assemble.dir}">
         <include name="*.jar"/>
@@ -101,7 +101,7 @@
       </fileset>
       <fileset dir="${build.classes.dir}">
         <include name="META-INF/application.xml"/>
-        <include name="META-INF/glassfish-application.xml"/>
+        <include name="META-INF/alx-application.xml"/>
       </fileset>
     </jar>   
 

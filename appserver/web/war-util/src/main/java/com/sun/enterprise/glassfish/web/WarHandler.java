@@ -65,7 +65,7 @@ import static javax.xml.stream.XMLStreamConstants.*;
 @Service(name= WarDetector.ARCHIVE_TYPE)
 public class WarHandler extends AbstractArchiveHandler {
 
-    private static final String GLASSFISH_WEB_XML = "WEB-INF/glassfish-web.xml";
+    private static final String GLASSFISH_WEB_XML = "WEB-INF/alx-web.xml";
     private static final String SUN_WEB_XML = "WEB-INF/sun-web.xml";
     private static final String WEBLOGIC_XML = "WEB-INF/weblogic.xml";
     private static final String WAR_CONTEXT_XML = "META-INF/context.xml";
@@ -183,7 +183,7 @@ public class WarHandler extends AbstractArchiveHandler {
         File runtimeAltDDFile = archive.getArchiveMetaData(
                     DeploymentProperties.RUNTIME_ALT_DD, File.class);
         if (runtimeAltDDFile != null &&
-                "glassfish-web.xml".equals(runtimeAltDDFile.getPath()) &&
+                "alx-web.xml".equals(runtimeAltDDFile.getPath()) &&
                 runtimeAltDDFile.isFile()) {
             webXmlParser = new GlassFishWebXmlParser(archive);
         } else if (!gfDDOverWLSDD && !ignoreWLSDD && hasWSLDD) {

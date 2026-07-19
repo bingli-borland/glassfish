@@ -1,1 +1,1 @@
-@test : glassfish-resources.xml test for embedded RAR 
+@test : alx-resources.xml test for embedded RAR

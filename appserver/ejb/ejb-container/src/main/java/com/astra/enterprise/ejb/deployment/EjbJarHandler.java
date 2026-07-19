@@ -94,7 +94,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
             String compatProp = context.getAppProps().getProperty(
                     DeploymentProperties.COMPATIBILITY);
             // if user does not specify the compatibility property
-            // let's see if it's defined in glassfish-ejb-jar.xml
+            // let's see if it's defined in alx-ejb-jar.xml
             if (compatProp == null) {
                 GFEjbJarXMLParser gfEjbJarXMLParser =
                         new GFEjbJarXMLParser(context.getSource());
@@ -167,7 +167,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
                 DOLUtils.validateRuntimeAltDDPath(runtimeAltDDFile.getPath());
                 input = new FileInputStream(runtimeAltDDFile);
             } else {
-                input = archive.getEntry("META-INF/glassfish-ejb-jar.xml");
+                input = archive.getEntry("META-INF/alx-ejb-jar.xml");
             }
 
             if (input != null) {
@@ -175,7 +175,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
                     read(input);
                 } catch (Throwable t) {
                     String msg = localStrings.getLocalString("ejb.deployment.exception_parsing_glassfishejbjarxml", 
-                            "Error in parsing glassfish-ejb-jar.xml for archive [{0}]: {1}", 
+                            "Error in parsing alx-ejb-jar.xml for archive [{0}]: {1}",
                             archive.getURI(), t.getMessage());
                     throw new RuntimeException(msg);
                 }
@@ -209,7 +209,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
                     DOLUtils.validateRuntimeAltDDPath(runtimeAltDDFile.getPath());
                     input = new FileInputStream(runtimeAltDDFile);
                 } else {
-                    input = archive.getEntry("META-INF/glassfish-ejb-jar.xml");
+                    input = archive.getEntry("META-INF/alx-ejb-jar.xml");
                 }
 
                 rootElement = "glassfish-ejb-jar";

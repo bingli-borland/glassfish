@@ -61,7 +61,7 @@
     </target>
 
     <target name="build" depends="compile">
-          <copy file="descriptor/glassfish-resources.xml" tofile="${build.classes.dir}/META-INF/glassfish-resources.xml" failonerror="true"  filtering="true">
+          <copy file="descriptor/alx-resources.xml" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="true"  filtering="true">
           </copy>
 
         <antcall target="build-ear-common">
@@ -72,7 +72,7 @@
             <param name="war.classes"
                    value="**/servlet/*.class"/>
             <param  name="hasWebclient" value="true"/>
-            <param name="glassfish-resources-ear.xml" value="descriptor/glassfish-resources.xml"/>
+            <param name="glassfish-resources-ear.xml" value="descriptor/alx-resources.xml"/>
 
         </antcall>
 

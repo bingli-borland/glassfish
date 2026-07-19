@@ -1,6 +1,6 @@
 Test for transparent dynamic reconfiguration of jdbc-connection-pool :
 
-[Same as 'transparent-pool-reconfig' test, but uses glassfish-resources.xml, 
+[Same as 'transparent-pool-reconfig' test, but uses alx-resources.xml,
 appropriate dotted-names-get/set for reconfiguration]
 
 * Tests whether the connection-factory (DataSource) remains valid even after

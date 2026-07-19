@@ -123,7 +123,7 @@ public class JavaWebStartInfo implements ConfigListener {
 
     @LogMessageInfo(
             message = "Java Web Start services not started for the app client {0}; its developer has marked it as ineligible",
-            cause = "The developer's glassfish-application-client.xml file marks the app client as ineligible for Java Web Start support.",
+            cause = "The developer's alx-application-client.xml file marks the app client as ineligible for Java Web Start support.",
             action = "If users should be able to launch this client using Java Web Start, change the <java-web-start-support> 'enabled' attribute.")
     public static final String JWS_INELIGIBLE = "AS_ACDEPL-00101";
 

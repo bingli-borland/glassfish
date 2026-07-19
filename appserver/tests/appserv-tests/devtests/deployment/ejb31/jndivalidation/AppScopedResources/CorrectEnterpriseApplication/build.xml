@@ -61,7 +61,7 @@
         <ear destfile="${all.ear}" basedir="${archivedir}"
             appxml="descriptor/application.xml" includes="*.jar, *.war">
             <metainf dir="descriptor">
-                <include name="glassfish-resources.xml"/>
+                <include name="alx-resources.xml"/>
             </metainf>
         </ear>
     </target>

@@ -450,7 +450,7 @@ public class TomcatDeploymentConfig {
                 sessionConfig.getTrackingModes());
         }
 
-        // glassfish-web.xml override the web.xml
+        // alx-web.xml override the web.xml
         com.sun.enterprise.web.session.SessionCookieConfig gfSessionCookieConfig =
                 webModule.getSessionCookieConfigFromSunWebXml();
         if (gfSessionCookieConfig != null) {

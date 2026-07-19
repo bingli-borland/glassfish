@@ -121,7 +121,7 @@ public class CarHandler extends AbstractArchiveHandler {
 
             try {
                 rootElement = "glassfish-application-client";
-                input = archive.getEntry("META-INF/glassfish-application-client.xml");
+                input = archive.getEntry("META-INF/alx-application-client.xml");
                 if (input != null) {
                     parser = getXMLInputFactory().createXMLStreamReader(input);
 

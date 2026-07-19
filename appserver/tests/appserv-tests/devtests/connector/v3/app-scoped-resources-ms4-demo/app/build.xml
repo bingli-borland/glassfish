@@ -39,7 +39,7 @@
             <param name="appname" value="app-scoped-resources"/>
             <param name="application.xml" value="META-INF/application.xml"/>
             <param name="sun-application.xml" value="META-INF/sun-application.xml"/>
-            <param name="glassfish-resources-ear.xml" value="META-INF/glassfish-resources.xml"/>
+            <param name="glassfish-resources-ear.xml" value="META-INF/alx-resources.xml"/>
         </antcall>
     </target>
 

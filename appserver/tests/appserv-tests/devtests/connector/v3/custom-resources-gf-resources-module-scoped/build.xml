@@ -74,7 +74,7 @@
                    value="**/SimpleBMP.class, **/SimpleBMPHome.class, **/SimpleBMPBean.class"/>
             <param name="appclientjar.classes"
                    value="**/SimpleBMP.class, **/SimpleBMPHome.class,**/*Client*.class"/>
-             <param name="glassfish-resources.xml" value="descriptor/glassfish-resources.xml"/>
+             <param name="alx-resources.xml" value="descriptor/alx-resources.xml"/>
         </antcall>
     </target>
 

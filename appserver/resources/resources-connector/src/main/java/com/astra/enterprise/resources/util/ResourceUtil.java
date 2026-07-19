@@ -26,20 +26,20 @@ import java.util.Enumeration;
  */
 public class ResourceUtil {
 
-    private static final String RESOURCES_XML_META_INF = "META-INF/glassfish-resources.xml";
-    private static final String RESOURCES_XML_WEB_INF = "WEB-INF/glassfish-resources.xml";
+    private static final String RESOURCES_XML_META_INF = "META-INF/alx-resources.xml";
+    private static final String RESOURCES_XML_WEB_INF = "WEB-INF/alx-resources.xml";
 
 
     public static boolean hasResourcesXML(ReadableArchive archive, ServiceLocator locator){
         boolean hasResourcesXML = false;
         try{
             if(DeploymentUtils.isArchiveOfType(archive, DOLUtils.earType(), locator)){
-                //handle top-level META-INF/glassfish-resources.xml
+                //handle top-level META-INF/alx-resources.xml
                 if(archive.exists(RESOURCES_XML_META_INF)){
                     return true;
                 }
 
-                //check sub-module level META-INF/glassfish-resources.xml and WEB-INF/glassfish-resources.xml
+                //check sub-module level META-INF/alx-resources.xml and WEB-INF/alx-resources.xml
                 Enumeration<String> entries = archive.entries();
                 while(entries.hasMoreElements()){
                     String element = entries.nextElement();
