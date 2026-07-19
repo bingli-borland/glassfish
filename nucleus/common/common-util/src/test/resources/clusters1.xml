@@ -161,7 +161,7 @@
           </provider-config>
         </message-security-config>
         <message-security-config auth-layer="HttpServlet">
-          <provider-config provider-type="server" provider-id="GFConsoleAuthModule" class-name="com.astra.enterprise.admingui.common.security.AdminConsoleAuthModule">
+          <provider-config provider-type="server" provider-id="ALXConsoleAuthModule" class-name="com.astra.enterprise.admingui.common.security.AdminConsoleAuthModule">
             <request-policy auth-source="sender"></request-policy>
             <response-policy></response-policy>
             <property name="loginPage" value="/login.jsf"></property>

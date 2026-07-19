@@ -481,7 +481,7 @@ public abstract class SecureAdminCommand implements AdminCommand {
         private static final String ASADMIN_VIRTUAL_SERVER_NAME = "__asadmin";
 
         private static final String AUTH_LAYER_NAME = "HttpServlet";
-        private static final String PROVIDER_ID_VALUE = "GFConsoleAuthModule";
+        private static final String PROVIDER_ID_VALUE = "ALXConsoleAuthModule";
 
         private Http writeableHttpWithFileCacheChild(final Transaction t,
                 final Protocol secAdminListenerProtocol_w) throws TransactionFailure {

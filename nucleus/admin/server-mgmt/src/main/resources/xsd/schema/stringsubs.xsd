@@ -20,7 +20,7 @@
 <xsd:schema
   xmlns:xsd="http://www.w3.org/2001/XMLSchema"
   elementFormDefault="qualified"
-  targetNamespace="http://xmlns.oracle.com/cie/glassfish/stringsubs">
+  targetNamespace="http://xmlns.anlingxin.com/cie/alx/stringsubs">
 
   <xsd:include schemaLocation="nons_stringsubs.xsd"/>
 

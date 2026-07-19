@@ -17,7 +17,7 @@
 -->
 
 <!--
-  XML DTD for Glassfish Application Server specific Java EE web
+  XML DTD for AnLingXin Application Server specific Java EE web
   deployment descriptor. This is a companion DTD to web-app_3_0.xsd
   and web-common_3_0.xsd.
 

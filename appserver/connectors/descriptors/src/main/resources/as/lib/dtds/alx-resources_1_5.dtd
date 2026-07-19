@@ -492,7 +492,7 @@
         Specifies the custom validation implementation class name to be used
 	for validation. This parameter is mandatory if the 
 	connection-validation-type is set to custom-validation. The specified
-	class must implement the org.glassfish.api.jdbc.ConnectionValidation
+	class must implement the com.astra.enterprise.api.jdbc.ConnectionValidation
 	interface and must be accessible by the application server.
     validation-table-name                                                      
         specifies the table name to be used to perform a query to     

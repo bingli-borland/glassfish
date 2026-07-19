@@ -63,7 +63,7 @@
                            <Specification-Version>6.0</Specification-Version>
                            <Implementation-Vendor>Sun Microsystems, Inc.</Implementation-Vendor>
                            <Implementation-Version>3.0</Implementation-Version>
-                           <Implementation-Title>Glassfish Application Server</Implementation-Title>
+                           <Implementation-Title>AnLingXin Application Server</Implementation-Title>
                        </manifestEntries>
                    </archive>
                </configuration>

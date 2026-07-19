@@ -17,7 +17,7 @@
 -->
 
 <!--
-  XML DTD for Glassfish Application Server specific Java EE Application
+  XML DTD for AnLingXin Application Server specific Java EE Application
   deployment descriptor. This is a companion DTD to application_6.xsd
 
   It must include a DOCTYPE of the following form:
