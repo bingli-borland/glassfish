@@ -40,7 +40,7 @@ import com.sun.enterprise.config.serverbeans.AdminService;
 import com.sun.enterprise.config.serverbeans.JmxConnector;
 import com.sun.enterprise.config.serverbeans.Domain;
 
-import org.glassfish.grizzly.config.dom.Ssl;
+import com.astra.enterprise.grizzly.config.dom.Ssl;
 
 import javax.management.remote.JMXConnectorServer;
 import javax.management.remote.JMXServiceURL;

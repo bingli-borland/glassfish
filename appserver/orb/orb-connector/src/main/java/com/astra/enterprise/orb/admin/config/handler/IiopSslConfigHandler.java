@@ -19,7 +19,7 @@ import com.astra.enterprise.orb.admin.config.IiopListener;
 import com.astra.enterprise.orb.admin.config.IiopService;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.astra.enterprise.api.ActionReport;
-import org.glassfish.grizzly.config.dom.Ssl;
+import com.astra.enterprise.grizzly.config.dom.Ssl;
 import org.jvnet.hk2.annotations.Service;
 import com.sun.enterprise.admin.commands.SslConfigHandler;
 import org.jvnet.hk2.config.ConfigSupport;

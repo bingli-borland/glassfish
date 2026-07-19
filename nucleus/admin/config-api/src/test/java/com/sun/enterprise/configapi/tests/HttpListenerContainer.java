@@ -15,7 +15,7 @@ package com.sun.enterprise.configapi.tests;
 
 import java.beans.PropertyChangeEvent;
 
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import org.glassfish.hk2.api.PerLookup;
 
 import static org.junit.Assert.assertEquals;

@@ -14,9 +14,9 @@
 package com.sun.enterprise.configapi.tests;
 
 import com.sun.enterprise.config.serverbeans.JavaConfig;
-import org.glassfish.grizzly.config.dom.Http;
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.Http;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.tests.utils.Utils;
 import org.jvnet.hk2.config.ConfigBean;

@@ -30,8 +30,8 @@ import org.glassfish.gmbal.Description;
 import org.glassfish.gmbal.AMXMetadata;
 import org.glassfish.gmbal.ManagedAttribute;
 import org.glassfish.gmbal.ManagedObject;
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import org.glassfish.hk2.api.PostConstruct;
 import com.astra.enterprise.web.admin.LogFacade;
 

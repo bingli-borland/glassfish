@@ -59,7 +59,7 @@ public class ExistingConfigurationTest {
                 System.out.println("Virtual Server " + id);
                 Assert.assertNotNull("Got a null virtual server ID", id);
             }
-            Collection<ServiceHandle<?>> nls = habitat.getAllServiceHandles(org.glassfish.grizzly.config.dom.NetworkListener.class);
+            Collection<ServiceHandle<?>> nls = habitat.getAllServiceHandles(com.astra.enterprise.grizzly.config.dom.NetworkListener.class);
             Assert.assertTrue(nls.size()>1);
             for (ServiceHandle<?> nl : nls) {
                 Object networkListener = nl.getService();

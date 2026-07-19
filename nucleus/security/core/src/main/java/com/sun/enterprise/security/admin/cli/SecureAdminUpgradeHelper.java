@@ -28,8 +28,8 @@ import java.security.KeyStoreException;
 import java.util.Iterator;
 import java.util.Properties;
 import java.util.UUID;
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
 import javax.inject.Inject;
 
 import org.jvnet.hk2.annotations.Service;

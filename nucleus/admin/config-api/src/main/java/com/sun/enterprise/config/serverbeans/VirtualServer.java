@@ -21,8 +21,8 @@ import java.util.TreeSet;
 import javax.validation.constraints.NotNull;
 import javax.validation.constraints.Pattern;
 
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import com.astra.enterprise.api.admin.RestRedirect;
 import com.astra.enterprise.api.admin.RestRedirects;
 import com.astra.enterprise.api.admin.config.PropertiesDesc;

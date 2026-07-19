@@ -13,8 +13,8 @@
 
 package com.sun.enterprise.configapi.tests;
 
-import org.glassfish.grizzly.config.dom.NetworkListener;
-import org.glassfish.grizzly.config.dom.NetworkListeners;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
 import org.glassfish.hk2.api.ServiceHandle;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.tests.utils.Utils;

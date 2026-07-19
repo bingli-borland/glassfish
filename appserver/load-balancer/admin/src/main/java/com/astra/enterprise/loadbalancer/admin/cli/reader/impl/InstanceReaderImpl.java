@@ -26,11 +26,11 @@ import com.sun.enterprise.config.serverbeans.Domain;
 import com.sun.enterprise.config.serverbeans.Node;
 import com.sun.enterprise.config.serverbeans.ServerTags;
 
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.NetworkListener;
-import org.glassfish.grizzly.config.dom.NetworkListeners;
-import org.glassfish.grizzly.config.dom.Protocol;
-import org.glassfish.grizzly.config.dom.Protocols;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.Protocols;
 import java.net.InetAddress;
 import java.util.Iterator;
 import com.astra.enterprise.config.support.AnLingXinConfigBean;

@@ -25,7 +25,7 @@ import javax.validation.Payload;
 import org.jvnet.hk2.config.types.Property;
 import org.jvnet.hk2.config.types.PropertyBag;
 import com.astra.enterprise.api.admin.config.Named;
-import org.glassfish.grizzly.config.dom.Ssl;
+import com.astra.enterprise.grizzly.config.dom.Ssl;
 import static com.astra.enterprise.config.support.Constants.NAME_REGEX;
 import com.astra.enterprise.api.admin.config.PropertiesDesc;
 import com.astra.enterprise.quality.ToDo;

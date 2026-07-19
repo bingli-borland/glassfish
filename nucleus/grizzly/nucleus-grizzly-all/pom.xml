@@ -71,7 +71,7 @@
                 <configuration>
                     <instructions>
                         <Export-Package>
-                            org.glassfish.grizzly.config.*;version=${project.version},
+                            com.astra.enterprise.grizzly.config.*;version=${project.version},
                             org.glassfish.grizzly.*;version=${grizzly.version},
                             maskedclasses.*;version=${grizzly.version}
                         </Export-Package>

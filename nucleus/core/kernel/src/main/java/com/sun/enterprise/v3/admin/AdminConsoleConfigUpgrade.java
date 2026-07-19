@@ -15,7 +15,7 @@ package com.sun.enterprise.v3.admin;
 
 import com.sun.enterprise.config.serverbeans.*;
 import com.sun.enterprise.module.bootstrap.EarlyLogHandler;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import com.astra.enterprise.api.admin.config.ConfigurationUpgrade;
 import javax.inject.Inject;
 import javax.inject.Named;

@@ -22,7 +22,7 @@ import com.sun.enterprise.config.serverbeans.Applications;
 import com.sun.enterprise.config.serverbeans.Domain;
 import com.sun.enterprise.config.serverbeans.Module;
 import com.sun.enterprise.config.serverbeans.Config;
-import org.glassfish.grizzly.config.dom.ThreadPool;
+import com.astra.enterprise.grizzly.config.dom.ThreadPool;
 import com.astra.enterprise.api.admin.config.ConfigurationUpgrade;
 import static org.junit.Assert.assertTrue;
 import org.junit.Before;

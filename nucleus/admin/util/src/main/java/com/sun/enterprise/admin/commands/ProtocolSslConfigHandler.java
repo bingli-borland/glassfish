@@ -15,9 +15,9 @@ package com.sun.enterprise.admin.commands;
 
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.astra.enterprise.api.ActionReport;
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.Protocol;
-import org.glassfish.grizzly.config.dom.Ssl;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.Ssl;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.ConfigSupport;
 import org.jvnet.hk2.config.SingleConfigCode;

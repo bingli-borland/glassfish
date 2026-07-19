@@ -31,7 +31,7 @@ import com.astra.enterprise.orb.admin.config.Orb;
 import com.astra.enterprise.orb.admin.config.IiopService;
 import com.sun.enterprise.config.serverbeans.SslClientConfig;
 
-import org.glassfish.grizzly.config.dom.Ssl;
+import com.astra.enterprise.grizzly.config.dom.Ssl;
 import org.glassfish.hk2.api.ServiceLocator;
 
 import java.util.Arrays;

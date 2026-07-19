@@ -15,7 +15,7 @@ package com.sun.enterprise.config.serverbeans;
 
 import java.util.List;
 
-import org.glassfish.grizzly.config.dom.ThreadPool;
+import com.astra.enterprise.grizzly.config.dom.ThreadPool;
 import org.jvnet.hk2.config.ConfigBeanProxy;
 import org.jvnet.hk2.config.Configured;
 import org.jvnet.hk2.config.Element;

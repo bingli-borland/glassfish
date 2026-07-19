@@ -19,7 +19,7 @@ import java.util.logging.Level;
 import javax.net.ssl.KeyManager;
 import javax.net.ssl.X509KeyManager;
 
-import org.glassfish.grizzly.config.ssl.JSSE14SocketFactory;
+import com.astra.enterprise.grizzly.config.ssl.JSSE14SocketFactory;
 import com.astra.enterprise.internal.api.Globals;
 
 /**

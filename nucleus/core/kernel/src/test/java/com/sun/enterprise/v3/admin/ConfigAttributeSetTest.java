@@ -14,8 +14,8 @@
 package com.sun.enterprise.v3.admin;
 
 import com.sun.enterprise.v3.common.HTMLActionReporter;
-import org.glassfish.grizzly.config.dom.NetworkListener;
-import org.glassfish.grizzly.config.dom.NetworkListeners;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.api.admin.*;
 import com.astra.enterprise.tests.utils.ConfigApiTest;

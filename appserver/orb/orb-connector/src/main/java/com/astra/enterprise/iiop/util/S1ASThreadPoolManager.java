@@ -52,8 +52,8 @@ public class S1ASThreadPoolManager implements ThreadPoolManager {
     static {
         try {
             _iiopUtils = Globals.getDefaultHabitat().getService(IIOPUtils.class);
-            Collection<org.glassfish.grizzly.config.dom.ThreadPool> tpCol = _iiopUtils.getAllThreadPools();
-            org.glassfish.grizzly.config.dom.ThreadPool[] allThreadPools = tpCol.toArray(new org.glassfish.grizzly.config.dom.ThreadPool[tpCol.size()]);
+            Collection<com.astra.enterprise.grizzly.config.dom.ThreadPool> tpCol = _iiopUtils.getAllThreadPools();
+            com.astra.enterprise.grizzly.config.dom.ThreadPool[] allThreadPools = tpCol.toArray(new com.astra.enterprise.grizzly.config.dom.ThreadPool[tpCol.size()]);
             for (int i = 0; i < allThreadPools.length; i++) {
                 createThreadPools(allThreadPools[i], i);
             }
@@ -69,7 +69,7 @@ public class S1ASThreadPoolManager implements ThreadPoolManager {
     }
 
 
-    private static void createThreadPools(org.glassfish.grizzly.config.dom.ThreadPool
+    private static void createThreadPools(com.astra.enterprise.grizzly.config.dom.ThreadPool
             threadpoolBean, int index) {
         String threadpoolId = null;
         String minThreadsValue, maxThreadsValue, timeoutValue;//, numberOfQueuesValue;

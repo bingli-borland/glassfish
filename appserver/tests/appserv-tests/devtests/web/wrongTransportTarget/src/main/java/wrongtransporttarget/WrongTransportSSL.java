@@ -29,7 +29,7 @@ import javax.net.ssl.TrustManager;
 import javax.net.ssl.TrustManagerFactory;
 
 import com.sun.appserv.test.BaseDevTest;
-import org.glassfish.grizzly.config.portunif.HttpProtocolFinder;
+import com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder;
 
 public class WrongTransportSSL extends BaseDevTest {
     private static final String TEST_NAME = "wrongTransportSSL";
@@ -82,7 +82,7 @@ public class WrongTransportSSL extends BaseDevTest {
         report("create-protocol-filter-redirect", asadmin("create-protocol-filter",
             "--target", clusterName,
             "--protocol", "https-redirect",
-            "--classname", "org.glassfish.grizzly.config.portunif.HttpRedirectFilter",
+            "--classname", "com.astra.enterprise.grizzly.config.portunif.HttpRedirectFilter",
             "redirect-filter"));
         report("create-https-redirect-ssl", asadmin("create-ssl",
             "--target", clusterName,

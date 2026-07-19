@@ -19,7 +19,7 @@ import com.sun.enterprise.config.serverbeans.Config;
 import com.sun.enterprise.config.serverbeans.Domain;
 import com.sun.enterprise.config.serverbeans.HttpService;
 import com.sun.enterprise.util.SystemPropertyConstants;
-import org.glassfish.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
 import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.I18n;
 import com.astra.enterprise.api.Param;

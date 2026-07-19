@@ -13,11 +13,11 @@
 
 package com.sun.enterprise.v3.services.impl;
 
-import org.glassfish.grizzly.config.dom.NetworkListener;
-import org.glassfish.grizzly.config.dom.NetworkListeners;
-import org.glassfish.grizzly.config.dom.Protocol;
-import org.glassfish.grizzly.config.dom.ThreadPool;
-import org.glassfish.grizzly.config.dom.Transport;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.ThreadPool;
+import com.astra.enterprise.grizzly.config.dom.Transport;
 import java.util.ArrayList;
 import java.util.List;
 import org.jvnet.hk2.config.ConfigBeanProxy;

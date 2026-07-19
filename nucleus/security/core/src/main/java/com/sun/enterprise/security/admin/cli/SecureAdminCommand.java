@@ -22,16 +22,16 @@ import com.sun.enterprise.config.serverbeans.SecureAdmin;
 import com.sun.enterprise.config.serverbeans.SecureAdminHelper.SecureAdminCommandException;
 import com.sun.enterprise.security.SecurityLoggerInfo;
 
-import org.glassfish.grizzly.config.dom.FileCache;
-import org.glassfish.grizzly.config.dom.Http;
-import org.glassfish.grizzly.config.dom.HttpRedirect;
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.NetworkListener;
-import org.glassfish.grizzly.config.dom.PortUnification;
-import org.glassfish.grizzly.config.dom.Protocol;
-import org.glassfish.grizzly.config.dom.ProtocolFinder;
-import org.glassfish.grizzly.config.dom.Protocols;
-import org.glassfish.grizzly.config.dom.Ssl;
+import com.astra.enterprise.grizzly.config.dom.FileCache;
+import com.astra.enterprise.grizzly.config.dom.Http;
+import com.astra.enterprise.grizzly.config.dom.HttpRedirect;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.PortUnification;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.ProtocolFinder;
+import com.astra.enterprise.grizzly.config.dom.Protocols;
+import com.astra.enterprise.grizzly.config.dom.Ssl;
 import java.beans.PropertyVetoException;
 import java.util.HashMap;
 import java.util.Iterator;
@@ -587,7 +587,7 @@ public abstract class SecureAdminCommand implements AdminCommand {
 
         private final String name;
         private final String protocolName;
-        private final String classname = "org.glassfish.grizzly.config.portunif.HttpProtocolFinder";
+        private final String classname = "com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder";
 
         private ProtocolFinderInfo(final String name, final String protocolName) {
             this.name = name;
@@ -604,7 +604,7 @@ public abstract class SecureAdminCommand implements AdminCommand {
         private final static String HTTP_FINDER_PROTOCOL_FINDER_NAME = "http-finder";
         private final static String ADMIN_HTTP_REDIRECT_FINDER_NAME = "admin-http-redirect";
 
-        private final static String PROTOCOL_FINDER_CLASSNAME = "org.glassfish.grizzly.config.portunif.HttpProtocolFinder";
+        private final static String PROTOCOL_FINDER_CLASSNAME = "com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder";
 
 
         private HttpRedirect writeableHttpRedirect(

@@ -19,7 +19,7 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 
 import com.sun.appserv.test.BaseDevTest;
-import org.glassfish.grizzly.config.portunif.HttpProtocolFinder;
+import com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder;
 
 public class WrongTransport extends BaseDevTest {
     private static final String TEST_NAME = "wrongTransportTarget";
@@ -67,7 +67,7 @@ public class WrongTransport extends BaseDevTest {
         report("create-protocol-filter-redirect", asadmin("create-protocol-filter",
             "--target", clusterName,
             "--protocol", "http-redirect",
-            "--classname", "org.glassfish.grizzly.config.portunif.HttpRedirectFilter",
+            "--classname", "com.astra.enterprise.grizzly.config.portunif.HttpRedirectFilter",
             "redirect-filter"));
 
         //  pu-protocol

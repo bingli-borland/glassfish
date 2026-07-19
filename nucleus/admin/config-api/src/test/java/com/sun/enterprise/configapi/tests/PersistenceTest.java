@@ -13,8 +13,8 @@
 
 package com.sun.enterprise.configapi.tests;
 
-import org.glassfish.grizzly.config.dom.NetworkListeners;
-import org.glassfish.grizzly.config.dom.Transport;
+import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
+import com.astra.enterprise.grizzly.config.dom.Transport;
 import org.jvnet.hk2.config.ConfigSupport;
 import org.jvnet.hk2.config.SingleConfigCode;
 import org.jvnet.hk2.config.TransactionFailure;

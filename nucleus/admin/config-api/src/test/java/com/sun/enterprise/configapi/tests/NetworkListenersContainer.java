@@ -16,7 +16,7 @@ package com.sun.enterprise.configapi.tests;
 import java.beans.PropertyChangeEvent;
 import java.util.logging.Logger;
 
-import org.glassfish.grizzly.config.dom.NetworkListeners;
+import com.astra.enterprise.grizzly.config.dom.NetworkListeners;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.Changed;
 import org.jvnet.hk2.config.ConfigBeanProxy;

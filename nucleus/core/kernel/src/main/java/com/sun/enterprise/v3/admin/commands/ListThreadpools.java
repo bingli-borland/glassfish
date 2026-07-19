@@ -38,7 +38,7 @@ import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.PerLookup;
 import org.glassfish.hk2.api.ServiceLocator;
 
-import org.glassfish.grizzly.config.dom.ThreadPool;
+import com.astra.enterprise.grizzly.config.dom.ThreadPool;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.astra.enterprise.api.admin.*;
 

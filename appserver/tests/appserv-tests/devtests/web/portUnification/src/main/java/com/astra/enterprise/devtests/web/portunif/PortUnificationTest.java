@@ -24,7 +24,7 @@ import java.net.URL;
 import java.net.URLConnection;
 
 import com.sun.appserv.test.BaseDevTest;
-import org.glassfish.grizzly.config.portunif.HttpProtocolFinder;
+import com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder;
 
 /*
  * Unit test for port unification

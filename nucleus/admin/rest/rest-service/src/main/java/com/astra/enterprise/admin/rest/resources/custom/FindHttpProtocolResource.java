@@ -13,8 +13,8 @@
 
 package com.astra.enterprise.admin.rest.resources.custom;
 
-import org.glassfish.grizzly.config.dom.NetworkListener;
-import org.glassfish.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
 import org.glassfish.hk2.api.ServiceLocator;
 
 import javax.ws.rs.Consumes;

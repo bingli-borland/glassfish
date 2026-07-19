@@ -16,8 +16,8 @@ package com.sun.enterprise.configapi.tests;
 import java.beans.PropertyChangeEvent;
 import java.util.List;
 
-import org.glassfish.grizzly.config.dom.NetworkConfig;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.tests.utils.Utils;
 import static org.junit.Assert.assertEquals;

@@ -14,9 +14,9 @@
 package org.glassfish.grizzly.extras.addons;
 
 import java.io.IOException;
-import org.glassfish.grizzly.config.ConfigAwareElement;
-import org.glassfish.grizzly.config.dom.Http;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.ConfigAwareElement;
+import com.astra.enterprise.grizzly.config.dom.Http;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import org.glassfish.grizzly.filterchain.FilterChainContext;
 import org.glassfish.grizzly.http.HttpContent;
 import org.glassfish.grizzly.http.server.AddOn;

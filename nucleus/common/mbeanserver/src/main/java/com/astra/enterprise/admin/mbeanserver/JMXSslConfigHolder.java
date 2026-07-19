@@ -13,7 +13,7 @@
 
 package com.astra.enterprise.admin.mbeanserver;
 
-import org.glassfish.grizzly.config.dom.Ssl;
+import com.astra.enterprise.grizzly.config.dom.Ssl;
 import java.io.IOException;
 import java.net.InetAddress;
 import java.net.Socket;
@@ -23,7 +23,7 @@ import javax.net.ssl.SSLContext;
 import javax.net.ssl.SSLException;
 import javax.net.ssl.SSLSocketFactory;
 import javax.net.ssl.X509KeyManager;
-import org.glassfish.grizzly.config.SSLConfigurator;
+import com.astra.enterprise.grizzly.config.SSLConfigurator;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.internal.api.Globals;
 

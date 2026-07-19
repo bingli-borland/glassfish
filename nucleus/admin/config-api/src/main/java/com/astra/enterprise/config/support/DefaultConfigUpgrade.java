@@ -33,7 +33,7 @@ import java.io.InputStreamReader;
 import com.sun.enterprise.config.serverbeans.*;
 import com.sun.enterprise.config.util.ConfigApiLoggerInfo;
 import com.sun.enterprise.util.LocalStringManagerImpl;
-import org.glassfish.grizzly.config.dom.*;
+import com.astra.enterprise.grizzly.config.dom.*;
 import com.astra.enterprise.api.admin.config.ConfigurationUpgrade;
 import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.PostConstruct;
@@ -1253,8 +1253,8 @@ public class DefaultConfigUpgrade implements ConfigurationUpgrade, PostConstruct
         }
     
     /* <port-unification>
-     *       <protocol-finder protocol="sec-admin-listener" name="http-finder" classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
-     *       <protocol-finder protocol="admin-http-redirect" name="admin-http-redirect" classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
+     *       <protocol-finder protocol="sec-admin-listener" name="http-finder" classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
+     *       <protocol-finder protocol="admin-http-redirect" name="admin-http-redirect" classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder"></protocol-finder>
      * </port-unification> */
     private void createPortUnification(Protocol p) throws PropertyVetoException {
             try {

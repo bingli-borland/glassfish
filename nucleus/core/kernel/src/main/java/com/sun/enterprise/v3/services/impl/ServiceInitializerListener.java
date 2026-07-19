@@ -14,11 +14,11 @@
 package com.sun.enterprise.v3.services.impl;
 
 import java.util.logging.Logger;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 
-import org.glassfish.grizzly.config.dom.Protocol;
-import org.glassfish.grizzly.config.dom.ThreadPool;
-import org.glassfish.grizzly.config.dom.Transport;
+import com.astra.enterprise.grizzly.config.dom.Protocol;
+import com.astra.enterprise.grizzly.config.dom.ThreadPool;
+import com.astra.enterprise.grizzly.config.dom.Transport;
 import org.glassfish.grizzly.filterchain.FilterChainBuilder;
 import org.glassfish.grizzly.nio.transport.TCPNIOTransportBuilder;
 import org.glassfish.grizzly.strategies.SameThreadIOStrategy;
@@ -33,7 +33,7 @@ import org.glassfish.hk2.api.ServiceLocator;
  * @author Vijay Ramachandran
  * @author Alexey Stashok
  */
-public class ServiceInitializerListener extends org.glassfish.grizzly.config.GenericGrizzlyListener {
+public class ServiceInitializerListener extends com.astra.enterprise.grizzly.config.GenericGrizzlyListener {
     private final Logger logger;
     private final GrizzlyService grizzlyService;
     private final NetworkListener networkListener;

@@ -51,7 +51,7 @@ public class ExistingDomainTest {
 
         ServiceLocator habitat = server.getHabitat();
         System.out.println("Process type is " + habitat.<ProcessEnvironment>getService(ProcessEnvironment.class).getProcessType());
-        Collection<ServiceHandle<?>> listeners = habitat.getAllServiceHandles(org.glassfish.grizzly.config.dom.NetworkListener.class);
+        Collection<ServiceHandle<?>> listeners = habitat.getAllServiceHandles(com.astra.enterprise.grizzly.config.dom.NetworkListener.class);
         Assert.assertTrue(listeners.size()>1);
         for (ServiceHandle<?> s : listeners) {
             Object networkListener = s.getService();

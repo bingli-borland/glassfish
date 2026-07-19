@@ -22,10 +22,10 @@
         <protocol name="listener">
             <port-unification>
                 <protocol-finder protocol="listener-http"
-                                 classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder"
+                                 classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder"
                                  name="http-finder"/>
                 <protocol-finder protocol="https-redirect"
-                                 classname="org.glassfish.grizzly.config.portunif.HttpProtocolFinder"
+                                 classname="com.astra.enterprise.grizzly.config.portunif.HttpProtocolFinder"
                                  name="http-redirect"/>
             </port-unification>
         </protocol>

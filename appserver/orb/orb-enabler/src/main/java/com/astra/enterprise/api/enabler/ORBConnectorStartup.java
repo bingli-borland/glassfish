@@ -20,7 +20,7 @@ import javax.inject.Named;
 
 import com.astra.enterprise.api.StartupRunLevel;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import org.glassfish.grizzly.config.dom.NetworkListener;
+import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.runlevel.RunLevel;
 import com.astra.enterprise.orb.admin.config.IiopListener;
