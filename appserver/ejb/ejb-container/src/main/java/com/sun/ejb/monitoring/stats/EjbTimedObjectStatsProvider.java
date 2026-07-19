@@ -73,19 +73,19 @@ public class EjbTimedObjectStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:ejb:timers:timerCreatedEvent")
+    @ProbeListener("alx:ejb:timers:timerCreatedEvent")
     public void ejbTimerCreatedEvent() {
         _logger.fine("=== timerCreatedEvent");
         timerCreateStat.increment();
     }
 
-    @ProbeListener("glassfish:ejb:timers:timerRemovedEvent")
+    @ProbeListener("alx:ejb:timers:timerRemovedEvent")
     public void ejbTimerRemovedEvent() {
         _logger.fine("=== timerRemovedEvent");
         timerRemoveStat.increment();
     }
 
-    @ProbeListener("glassfish:ejb:timers:timerDeliveredEvent")
+    @ProbeListener("alx:ejb:timers:timerDeliveredEvent")
     public void ejbTimerDeliveredEvent() {
         _logger.fine("=== timerDeliveredEvent");
         timerDeliveredStat.increment();

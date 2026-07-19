@@ -298,7 +298,7 @@ public class ConcurrentRuntime implements PostConstruct, PreDestroy {
 
     private void scheduleInternalTimer() {
         if (internalScheduler == null) {
-            String name = "glassfish-internal";
+            String name = "alx-internal";
             ManagedThreadFactoryImpl managedThreadFactory = new ManagedThreadFactoryImpl(
                     name + "-managedThreadFactory",
                     null,

@@ -39,7 +39,7 @@ import org.jvnet.hk2.config.DomDocument;
 public class GeneratorResource {
 
     private static final String DEFAULT_OUTPUT_DIR = System.getProperty("user.home") +
-            "/tmp/glassfish";
+            "/tmp/alx";
     @Context
     protected ServiceLocator habitat;
 

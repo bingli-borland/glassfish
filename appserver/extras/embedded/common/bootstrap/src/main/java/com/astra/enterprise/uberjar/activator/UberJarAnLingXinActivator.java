@@ -35,7 +35,7 @@ import java.util.logging.Logger;
 
 public class UberJarAnLingXinActivator implements BundleActivator {
 
-    private static Logger logger = Logger.getLogger("embedded-glassfish");
+    private static Logger logger = Logger.getLogger("embedded-alx");
 
     private static final String UBER_JAR_URI = "com.astra.enterprise.embedded.osgimain.jarURI";
 

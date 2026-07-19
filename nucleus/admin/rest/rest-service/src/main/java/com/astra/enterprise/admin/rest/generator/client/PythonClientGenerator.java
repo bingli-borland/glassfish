@@ -51,8 +51,8 @@ public class PythonClientGenerator extends ClientGenerator {
         ZipOutputStream zip = null;
         Map<String, URI> artifacts = new HashMap<String, URI>();
         try {
-            String ZIP_BASE_DIR = "glassfish-rest-client-VERSION".replace("VERSION", Version.getVersionNumber());
-            String ZIP_GF_PACKAGE_DIR = ZIP_BASE_DIR + "/glassfish";
+            String ZIP_BASE_DIR = "alx-rest-client-VERSION".replace("VERSION", Version.getVersionNumber());
+            String ZIP_GF_PACKAGE_DIR = ZIP_BASE_DIR + "/alx";
             String ZIP_REST_PACKAGE_DIR = ZIP_GF_PACKAGE_DIR + "/rest";
 
             File zipDir = Util.createTempDirectory();

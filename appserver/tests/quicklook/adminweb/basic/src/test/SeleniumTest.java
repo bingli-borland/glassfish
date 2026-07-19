@@ -58,7 +58,7 @@ public class SeleniumTest {
         selenium.click("//a/b[2]");*/
         selenium.waitForPageToLoad("30000");
         //verifyTrue(selenium.isTextPresent("JRuby"));
-        //verifyEquals("glassfish: AnLingXin Community", selenium.getTitle());
+        //verifyEquals("alx: AnLingXin Community", selenium.getTitle());
         
         
         //Assert.assertEquals("", selenium.getText("//img[@alt='AnLingXin V2']"));

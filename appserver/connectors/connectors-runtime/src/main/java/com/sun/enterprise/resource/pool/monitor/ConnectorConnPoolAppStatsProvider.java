@@ -54,7 +54,7 @@ public class ConnectorConnPoolAppStatsProvider {
     private CountStatisticImpl numConnReleased = new CountStatisticImpl(
             "NumConnReleased", StatisticImpl.UNIT_COUNT, "Number of logical " +
             "connections released to the pool.");
-    private static final String JCA_APP_PROBE_LISTENER = "glassfish:connector-pool:applications:";
+    private static final String JCA_APP_PROBE_LISTENER = "alx:connector-pool:applications:";
 
     private String poolName;
     private String appName;

@@ -115,7 +115,7 @@ public class RequestStatsProvider {
         return processingTime;
     }
 
-    @ProbeListener("glassfish:web:http-service:requestStartEvent")
+    @ProbeListener("alx:web:http-service:requestStartEvent")
     public void requestStartEvent(
             @ProbeParam("appName") String appName,
             @ProbeParam("hostName") String hostName,
@@ -160,7 +160,7 @@ public class RequestStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:web:http-service:requestEndEvent")
+    @ProbeListener("alx:web:http-service:requestEndEvent")
     public void requestEndEvent(
             @ProbeParam("appName") String appName,
             @ProbeParam("hostName") String hostName,

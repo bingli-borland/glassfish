@@ -24,7 +24,7 @@ import com.sun.enterprise.resource.pool.monitor.*;
  *
  * @author Shalini M
  */
-@ProbeProvider(moduleProviderName="glassfish", moduleName="jdbc-pool", probeProviderName="applications")
+@ProbeProvider(moduleProviderName="alx", moduleName="jdbc-pool", probeProviderName="applications")
 public class JdbcConnPoolAppProbeProvider extends ConnectionPoolAppProbeProvider {
 
     /**

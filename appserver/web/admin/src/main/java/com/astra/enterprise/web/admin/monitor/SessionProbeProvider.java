@@ -20,7 +20,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
 /**
  * Provider interface for HTTP session related probes.
  */
-@ProbeProvider(moduleProviderName="glassfish", moduleName="web", probeProviderName="session")
+@ProbeProvider(moduleProviderName="alx", moduleName="web", probeProviderName="session")
 public class SessionProbeProvider {
 
     @Probe(name="sessionCreatedEvent")

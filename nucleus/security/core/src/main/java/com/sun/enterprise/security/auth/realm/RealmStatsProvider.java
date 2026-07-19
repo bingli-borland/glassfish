@@ -42,12 +42,12 @@ public class RealmStatsProvider {
         return realmCount;
     }
     
-    @ProbeListener("glassfish:security:realm:realmAddedEvent")
+    @ProbeListener("alx:security:realm:realmAddedEvent")
     public void realmAddedEvent(@ProbeParam("realmName")String realmName){
        realmCount.increment();
     }
     
-   @ProbeListener("glassfish:security:realm:realmRemovedEvent")
+   @ProbeListener("alx:security:realm:realmRemovedEvent")
     public void realmRemovedEvent(@ProbeParam("realmName")String realmName){
        realmCount.decrement();
     }

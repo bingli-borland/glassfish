@@ -30,7 +30,7 @@ import java.util.logging.Logger;
 
 public class InstallRootBuilderUtil {
 
-    private static final Logger logger = Logger.getLogger("embedded-glassfish");
+    private static final Logger logger = Logger.getLogger("embedded-alx");
     private static String resourceroot = "glassfish5/glassfish/";
 
     public static void buildInstallRoot(String installRoot) throws Exception {

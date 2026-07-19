@@ -101,7 +101,7 @@ public class DefaultConfigUpgrade implements ConfigurationUpgrade, PostConstruct
         ZipFile templatezip = null;
         String templatefilename = Version.getDefaultDomainTemplate();
         File templatefile = new File(new File(new File(
-                new File(installRoot, "common"), "templates"), "gf"), templatefilename);    
+                new File(installRoot, "common"), "templates"), "alx"), templatefilename);
         try {
             templatezip = new ZipFile(templatefile);
             ZipEntry domEnt = templatezip.getEntry("config/domain.xml");

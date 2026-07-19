@@ -22,7 +22,7 @@ import org.glassfish.gmbal.Description;
  *
  * @author Marina Vatkina
  */
-@ProbeProvider(moduleProviderName="glassfish", moduleName="ejb", probeProviderName="cache")
+@ProbeProvider(moduleProviderName="alx", moduleName="ejb", probeProviderName="cache")
 public class EjbCacheProbeProvider {
 
     @Probe(name="beanPassivatedEvent")

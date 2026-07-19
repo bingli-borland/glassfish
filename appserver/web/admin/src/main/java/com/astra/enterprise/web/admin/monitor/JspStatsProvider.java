@@ -95,7 +95,7 @@ public class JspStatsProvider {
         return jspErrorCount;
     }
     
-    @ProbeListener("glassfish:web:jsp:jspLoadedEvent")
+    @ProbeListener("alx:web:jsp:jspLoadedEvent")
     public void jspLoadedEvent(
             @ProbeParam("jspUri") String jspUri,
             @ProbeParam("appName") String appName,
@@ -109,7 +109,7 @@ public class JspStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:web:jsp:jspReloadedEvent")
+    @ProbeListener("alx:web:jsp:jspReloadedEvent")
     public void jspReloadedEvent(
             @ProbeParam("jspUri") String jspUri,
             @ProbeParam("appName") String appName,
@@ -119,7 +119,7 @@ public class JspStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:web:jsp:jspDestroyedEvent")
+    @ProbeListener("alx:web:jsp:jspDestroyedEvent")
     public void jspDestroyedEvent(
             @ProbeParam("jspUri") String jspUri,
             @ProbeParam("appName") String appName,
@@ -132,7 +132,7 @@ public class JspStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:web:jsp:jspErrorEvent")
+    @ProbeListener("alx:web:jsp:jspErrorEvent")
     public void jspErrorEvent(
             @ProbeParam("jspUri") String jspUri,
             @ProbeParam("appName") String appName,

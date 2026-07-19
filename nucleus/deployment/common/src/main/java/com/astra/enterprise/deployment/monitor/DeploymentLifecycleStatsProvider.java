@@ -125,7 +125,7 @@ public class DeploymentLifecycleStatsProvider {
         return appsInfoStat;
     }
 
-    @ProbeListener("glassfish:deployment:lifecycle:applicationDeployedEvent")
+    @ProbeListener("alx:deployment:lifecycle:applicationDeployedEvent")
     public void applicationDeployedEvent(
                     @ProbeParam("appName") String appName,
                     @ProbeParam("appType") String appType,
@@ -147,7 +147,7 @@ public class DeploymentLifecycleStatsProvider {
         totalApplicationsDeployedCount.increment();
     }
    
-    @ProbeListener("glassfish:deployment:lifecycle:applicationUndeployedEvent")
+    @ProbeListener("alx:deployment:lifecycle:applicationUndeployedEvent")
     public void applicationUndeployedEvent(
                     @ProbeParam("appName") String appName,
                     @ProbeParam("appType") String appType) {

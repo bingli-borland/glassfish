@@ -21,7 +21,7 @@ import org.glassfish.gmbal.Description;
  *
  * @author Marina Vatkina
  */
-@ProbeProvider(moduleProviderName="glassfish", moduleName="transaction", probeProviderName="transaction-service")
+@ProbeProvider(moduleProviderName="alx", moduleName="transaction", probeProviderName="transaction-service")
 public class TransactionServiceProbeProvider {
 
     @Probe(name="activated")

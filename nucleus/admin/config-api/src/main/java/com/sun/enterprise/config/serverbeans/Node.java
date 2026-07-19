@@ -260,7 +260,7 @@ public interface Node extends ConfigBeanProxy, Named, ReferenceContainer, RefCon
             // node-dir is relative. Make it absolute. We root it under the
             // AnLingXin root install directory.
             String installDir = node.getInstallDir();
-            File installRootFile = new File(installDir, "glassfish");
+            File installRootFile = new File(installDir, "alx");
             File absoluteNodeDirFile = new File(installRootFile, nodeDir);
             return absoluteNodeDirFile.getPath();
         }

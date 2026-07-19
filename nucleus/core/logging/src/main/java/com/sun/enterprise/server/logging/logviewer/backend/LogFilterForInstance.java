@@ -348,7 +348,7 @@ public class LogFilterForInstance {
             loggingDir = node.getNodeDir() + File.separator + sNode
                     + File.separator + instanceName + File.separator + "logs";
         } else if (instanceLogFileDirectory.contains("${com.sun.aas.instanceRoot}/logs") && node.getInstallDir() != null) {
-            loggingDir = node.getInstallDir() + File.separator + "glassfish" + File.separator + "nodes"
+            loggingDir = node.getInstallDir() + File.separator + "alx" + File.separator + "nodes"
                     + File.separator + sNode + File.separator + instanceName + File.separator + "logs";
         } else {
             // this code is used when user changes the attributes value(com.sun.enterprise.server.logging.ALXFileHandler.file) in
@@ -367,7 +367,7 @@ public class LogFilterForInstance {
             loggingDir = node.getNodeDir() + File.separator + sNode
                     + File.separator + instanceName + File.separator + "logs";
         } else if (node.getInstallDir() != null) {
-            loggingDir = node.getInstallDir() + File.separator + "glassfish" + File.separator + "nodes"
+            loggingDir = node.getInstallDir() + File.separator + "alx" + File.separator + "nodes"
                     + File.separator + sNode + File.separator + instanceName + File.separator + "logs";
         } else {
             // this code is used when user changes the attributes value(com.sun.enterprise.server.logging.ALXFileHandler.file) in

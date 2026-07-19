@@ -159,33 +159,33 @@ public class TransactionServiceStatsProvider {
         return inflightTransactions;
     }
     
-    @ProbeListener("glassfish:transaction:transaction-service:activated")
+    @ProbeListener("alx:transaction:transaction-service:activated")
     public void transactionActivatedEvent() {
         _logger.fine("=== transaction-service active ++");
         activeCount.increment();
     }
 
-    @ProbeListener("glassfish:transaction:transaction-service:deactivated")
+    @ProbeListener("alx:transaction:transaction-service:deactivated")
     public void transactionDeactivatedEvent() {
         _logger.fine("=== transaction-service active --");
         activeCount.decrement();
     }
 
-    @ProbeListener("glassfish:transaction:transaction-service:committed")
+    @ProbeListener("alx:transaction:transaction-service:committed")
     public void transactionCommittedEvent() {
         _logger.fine("=== transaction-service committed ++");
         committedCount.increment();
         activeCount.decrement();
     }
 
-    @ProbeListener("glassfish:transaction:transaction-service:rolledback")
+    @ProbeListener("alx:transaction:transaction-service:rolledback")
     public void transactionRolledbackEvent() {
         _logger.fine("=== transaction-service rolledback ++");
         rolledbackCount.increment();
         activeCount.decrement();
     }
 
-    @ProbeListener("glassfish:transaction:transaction-service:freeze")
+    @ProbeListener("alx:transaction:transaction-service:freeze")
     public void freezeEvent(@ProbeParam("isFrozen") boolean b) {
         isFrozen = b;
     }

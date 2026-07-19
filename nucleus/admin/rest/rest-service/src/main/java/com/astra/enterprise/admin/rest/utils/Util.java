@@ -474,7 +474,7 @@ public class Util {
                 //String prefix = fileName.substring(0, fileName.indexOf("."));
                 // String suffix = fileName.substring(fileName.indexOf("."), fileName.length());
                 //if (prefix.length() < 3) {
-                //    prefix = "glassfish" + prefix;
+                //    prefix = "alx" + prefix;
                 //}
                 f = new File(new File(System.getProperty("java.io.tmpdir")), fileName);
             }

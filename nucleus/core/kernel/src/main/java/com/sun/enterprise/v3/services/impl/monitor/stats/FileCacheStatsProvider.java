@@ -150,63 +150,63 @@ public class FileCacheStatsProvider implements StatsProvider {
         return stats;
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:countHitEvent")
+    @ProbeListener("alx:kernel:file-cache:countHitEvent")
     public void countHitEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         if (name.equals(fileCacheName)) {
             hitsCount.increment();
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:countMissEvent")
+    @ProbeListener("alx:kernel:file-cache:countMissEvent")
     public void countMissEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         if (name.equals(fileCacheName)) {
             missesCount.increment();
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:countInfoHitEvent")
+    @ProbeListener("alx:kernel:file-cache:countInfoHitEvent")
     public void countInfoHitEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         if (name.equals(fileCacheName)) {
             infoHitsCount.increment();
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:countInfoMissEvent")
+    @ProbeListener("alx:kernel:file-cache:countInfoMissEvent")
     public void countInfoMissEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         if (name.equals(fileCacheName)) {
             infoMissesCount.increment();
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:countContentHitEvent")
+    @ProbeListener("alx:kernel:file-cache:countContentHitEvent")
     public void countContentHitEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         if (name.equals(fileCacheName)) {
             contentHitsCount.increment();
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:countContentMissEvent")
+    @ProbeListener("alx:kernel:file-cache:countContentMissEvent")
     public void countContentMissEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         if (name.equals(fileCacheName)) {
             contentMissesCount.increment();
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:incOpenCacheEntriesEvent")
+    @ProbeListener("alx:kernel:file-cache:incOpenCacheEntriesEvent")
     public void incOpenCacheEntriesEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         if (name.equals(fileCacheName)) {
             openCacheEntriesCount.increment();
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:decOpenCacheEntriesEvent")
+    @ProbeListener("alx:kernel:file-cache:decOpenCacheEntriesEvent")
     public void decOpenCacheEntriesEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         if (name.equals(fileCacheName)) {
             openCacheEntriesCount.decrement();
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:addHeapSizeEvent")
+    @ProbeListener("alx:kernel:file-cache:addHeapSizeEvent")
     public void addHeapSizeEvent(@ProbeParam("fileCacheName") String fileCacheName,
             @ProbeParam("size") long size) {
         if (name.equals(fileCacheName)) {
@@ -224,7 +224,7 @@ public class FileCacheStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:subHeapSizeEvent")
+    @ProbeListener("alx:kernel:file-cache:subHeapSizeEvent")
     public void subHeapSizeEvent(@ProbeParam("fileCacheName") String fileCacheName,
             @ProbeParam("size") long size) {
         if (name.equals(fileCacheName)) {
@@ -232,7 +232,7 @@ public class FileCacheStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:addMappedMemorySizeEvent")
+    @ProbeListener("alx:kernel:file-cache:addMappedMemorySizeEvent")
     public void addMappedMemorySizeEvent(
             @ProbeParam("fileCacheName") String fileCacheName,
             @ProbeParam("size") long size) {
@@ -251,7 +251,7 @@ public class FileCacheStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:kernel:file-cache:subMappedMemorySizeEvent")
+    @ProbeListener("alx:kernel:file-cache:subMappedMemorySizeEvent")
     public void subMappedMemorySizeEvent(
             @ProbeParam("fileCacheName") String fileCacheName,
             @ProbeParam("size") long size) {

@@ -44,7 +44,7 @@ public interface AttributeResolver
     <p>
     Examples:</br>
     <pre>
-    "${com.sun.aas.installRoot}" => "/glassfish"
+    "${com.sun.aas.installRoot}" => "/alx"
     "${does-not-exist}" => null
     "${com.myco.moonIsBlue}" => "true"
     "8080" => "8080"

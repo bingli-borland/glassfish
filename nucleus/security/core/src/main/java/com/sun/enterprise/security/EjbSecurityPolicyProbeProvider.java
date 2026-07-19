@@ -18,7 +18,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeParam;
 import org.glassfish.external.probe.provider.annotations.ProbeProvider;
 
 
-@ProbeProvider(moduleProviderName="glassfish",moduleName="security", probeProviderName="ejbpolicy")
+@ProbeProvider(moduleProviderName="alx",moduleName="security", probeProviderName="ejbpolicy")
 public class EjbSecurityPolicyProbeProvider {
 
     @Probe(name="policyCreationEvent")

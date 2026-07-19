@@ -82,7 +82,7 @@ public class UberJarOSGiAnLingXinRuntimeBuilder implements RuntimeBuilder {
         }
     }
 
-    private static Logger logger = Logger.getLogger("embedded-glassfish");
+    private static Logger logger = Logger.getLogger("embedded-alx");
 
     public static final String AUTO_START_BUNDLES_PROP =
             "com.astra.enterprise.embedded.osgimain.autostartBundles";

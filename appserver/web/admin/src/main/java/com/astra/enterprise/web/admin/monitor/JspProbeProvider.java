@@ -21,7 +21,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
 /**
  * Provider interface for JSP related probes.
  */
-@ProbeProvider(moduleProviderName="glassfish", moduleName="web", probeProviderName="jsp")
+@ProbeProvider(moduleProviderName="alx", moduleName="web", probeProviderName="jsp")
 public class JspProbeProvider {
 
     /**

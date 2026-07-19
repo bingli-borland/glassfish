@@ -92,7 +92,7 @@ public class ThreadPoolStatsProvider implements StatsProvider {
         return currentThreadsBusy;
     }
 
-    @ProbeListener("glassfish:kernel:thread-pool:setMaxThreadsEvent")
+    @ProbeListener("alx:kernel:thread-pool:setMaxThreadsEvent")
     public void setMaxThreadsEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -103,7 +103,7 @@ public class ThreadPoolStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:kernel:thread-pool:setCoreThreadsEvent")
+    @ProbeListener("alx:kernel:thread-pool:setCoreThreadsEvent")
     public void setCoreThreadsEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -114,7 +114,7 @@ public class ThreadPoolStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:kernel:thread-pool:threadAllocatedEvent")
+    @ProbeListener("alx:kernel:thread-pool:threadAllocatedEvent")
     public void threadAllocatedEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -125,7 +125,7 @@ public class ThreadPoolStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:kernel:thread-pool:threadReleasedEvent")
+    @ProbeListener("alx:kernel:thread-pool:threadReleasedEvent")
     public void threadReleasedEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -136,7 +136,7 @@ public class ThreadPoolStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:kernel:thread-pool:threadDispatchedFromPoolEvent")
+    @ProbeListener("alx:kernel:thread-pool:threadDispatchedFromPoolEvent")
     public void threadDispatchedFromPoolEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -147,7 +147,7 @@ public class ThreadPoolStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:kernel:thread-pool:threadReturnedToPoolEvent")
+    @ProbeListener("alx:kernel:thread-pool:threadReturnedToPoolEvent")
     public void threadReturnedToPoolEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,

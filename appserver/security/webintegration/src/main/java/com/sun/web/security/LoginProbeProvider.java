@@ -21,7 +21,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
  *
  * @author nithyasubramanian
  */
-@ProbeProvider(moduleProviderName="glassfish",moduleName="security",probeProviderName="login" )
+@ProbeProvider(moduleProviderName="alx",moduleName="security",probeProviderName="login" )
 public class LoginProbeProvider {
     
     @Probe(name="loginSuccessfulEvent")

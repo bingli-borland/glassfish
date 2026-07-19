@@ -172,7 +172,7 @@ public abstract class BaseContainer
     private static final String PORTABLE_JNDI_NAMES = "AS-EJB-00054";
 
     @LogMessageInfo(
-        message = "Glassfish-specific (Non-portable) JNDI names for EJB {0}: {1}",
+        message = "ALX-specific (Non-portable) JNDI names for EJB {0}: {1}",
         level = "INFO")
     private static final String GLASSFISH_SPECIFIC_JNDI_NAMES = "AS-EJB-00055";
 

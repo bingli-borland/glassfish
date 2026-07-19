@@ -34,8 +34,8 @@ import com.astra.enterprise.api.admin.ParameterMap;
  *
  * <div class="codeblock">
  * $ curl --user admin:admin123 -v \
- *   -H Accept:application/vnd.oracle.glassfish+json \
- *   -H Content-Type:application/vnd.oracle.glassfish+json \
+ *   -H Accept:application/vnd.alx+json \
+ *   -H Content-Type:application/vnd.alx+json \
  *   -H X-Requested-By:MyClient \
  *   http://localhost:4848/management/jobs/id/1
  *

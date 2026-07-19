@@ -44,12 +44,12 @@ public class LoginStatsProvider {
         return failedLoginCount;
     }
     
-    @ProbeListener("glassfish:security:login:loginSuccessfulEvent")
+    @ProbeListener("alx:security:login:loginSuccessfulEvent")
     public void loginSuccessfulEvent(@ProbeParam("username")String userName){
        successLoginCount.increment();
     }
         
-    @ProbeListener("glassfish:security:login:loginFailedEvent")
+    @ProbeListener("alx:security:login:loginFailedEvent")
     public void loginFailedEvent(@ProbeParam("username")String userName){
        failedLoginCount.increment();
     }

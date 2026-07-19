@@ -182,7 +182,7 @@ public abstract class DeleteNodeRemoteCommand implements AdminCommand {
         int exit = -1;
 
         List<String> fullcommand = new ArrayList<String>();
-        String installDir = nodes.getDefaultLocalNode().getInstallDirUnixStyle() + "/glassfish";
+        String installDir = nodes.getDefaultLocalNode().getInstallDirUnixStyle() + "/alx";
         if (!StringUtils.ok(installDir)) {
             throw new IllegalArgumentException(Strings.get("create.node.ssh.no.installdir"));
         }

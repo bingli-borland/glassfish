@@ -22,7 +22,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
  * 
  * @author Alexey Stashok
  */
-@ProbeProvider (moduleProviderName="glassfish", moduleName="kernel", probeProviderName="file-cache")
+@ProbeProvider (moduleProviderName="alx", moduleName="kernel", probeProviderName="file-cache")
 public class FileCacheProbeProvider {
     @Probe(name="countHitEvent")
     public void countHitEvent(@ProbeParam("fileCacheName") String fileCacheName) {}

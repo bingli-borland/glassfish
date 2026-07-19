@@ -133,7 +133,7 @@ public class SessionStatsProvider{
         return activatedSessionsTotal;
     }
     
-    @ProbeListener("glassfish:web:session:sessionCreatedEvent")
+    @ProbeListener("alx:web:session:sessionCreatedEvent")
     public void sessionCreatedEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -150,7 +150,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("glassfish:web:session:sessionDestroyedEvent")
+    @ProbeListener("alx:web:session:sessionDestroyedEvent")
     public void sessionDestroyedEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -166,7 +166,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("glassfish:web:session:sessionRejectedEvent")
+    @ProbeListener("alx:web:session:sessionRejectedEvent")
     public void sessionRejectedEvent(
         @ProbeParam("maxThresholdSize") int maxSessions,
         @ProbeParam("appName") String appName,
@@ -182,7 +182,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("glassfish:web:session:sessionExpiredEvent")
+    @ProbeListener("alx:web:session:sessionExpiredEvent")
     public void sessionExpiredEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -198,7 +198,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("glassfish:web:session:sessionPersistedStartEvent")
+    @ProbeListener("alx:web:session:sessionPersistedStartEvent")
     public void sessionPersistedStartEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -211,7 +211,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("glassfish:web:session:sessionPersistedEndEvent")
+    @ProbeListener("alx:web:session:sessionPersistedEndEvent")
     public void sessionPersistedEndEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -227,7 +227,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("glassfish:web:session:sessionActivatedStartEvent")
+    @ProbeListener("alx:web:session:sessionActivatedStartEvent")
     public void sessionActivatedStartEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -240,7 +240,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("glassfish:web:session:sessionActivatedEndEvent")
+    @ProbeListener("alx:web:session:sessionActivatedEndEvent")
     public void sessionActivatedEndEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -257,7 +257,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("glassfish:web:session:sessionPassivatedStartEvent")
+    @ProbeListener("alx:web:session:sessionPassivatedStartEvent")
     public void sessionPassivatedStartEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -270,7 +270,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("glassfish:web:session:sessionPassivatedEndEvent")
+    @ProbeListener("alx:web:session:sessionPassivatedEndEvent")
     public void sessionPassivatedEndEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,

@@ -22,7 +22,7 @@ import org.glassfish.gmbal.Description;
  *
  * @author Marina Vatkina
  */
-@ProbeProvider(moduleProviderName="glassfish", moduleName="ejb", probeProviderName="pool")
+@ProbeProvider(moduleProviderName="alx", moduleName="ejb", probeProviderName="pool")
 public class EjbPoolProbeProvider {
 
     @Probe(name="objectAddedEvent")

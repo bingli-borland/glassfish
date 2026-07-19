@@ -37,7 +37,7 @@ import java.util.logging.Logger;
 
 public class Util {
 
-    private static Logger logger = Logger.getLogger("embedded-glassfish");
+    private static Logger logger = Logger.getLogger("embedded-alx");
 
     public static Logger getLogger() {
         return logger;

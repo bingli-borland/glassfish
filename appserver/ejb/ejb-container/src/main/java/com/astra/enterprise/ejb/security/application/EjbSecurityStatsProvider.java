@@ -56,26 +56,26 @@ public class EjbSecurityStatsProvider {
 
 
 
-   @ProbeListener("glassfish:security:ejb:securityManagerCreationEvent")
+   @ProbeListener("alx:security:ejb:securityManagerCreationEvent")
     public void securityManagerCreationEvent(@ProbeParam("appName")String appName){
        //deploymentTime.setStartTime(System.currentTimeMillis());
        ejbSMCount.increment();
     }
 
-    @ProbeListener("glassfish:security:ejb:securityManagerDestructionEvent")
+    @ProbeListener("alx:security:ejb:securityManagerDestructionEvent")
     public void securityManagerDestructionEvent(@ProbeParam("appName")String appName){
       ejbSMCount.decrement();
     }
 
 
 
-    @ProbeListener("glassfish:security:ejbpolicy:policyCreationEvent")
+    @ProbeListener("alx:security:ejbpolicy:policyCreationEvent")
     public void policyCreationEvent(@ProbeParam("contextId")String contextId){
         ejbPCCount.increment();
 
     }
 
-    @ProbeListener("glassfish:security:ejb:policyDestructionEvent")
+    @ProbeListener("alx:security:ejb:policyDestructionEvent")
     public void policyDestructionEvent(@ProbeParam("contextId")String contextId){
        ejbPCCount.decrement();
     }

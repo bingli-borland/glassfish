@@ -318,7 +318,7 @@ public class HttpServiceStatsProvider implements PostConstruct {
         return this.countOther;
     }
 
-    @ProbeListener("glassfish:web:http-service:dataReceivedEvent")
+    @ProbeListener("alx:web:http-service:dataReceivedEvent")
     public void dataReceivedEvent(
         @ProbeParam("size") int size,
         @ProbeParam("hostName") String hostName) {
@@ -327,7 +327,7 @@ public class HttpServiceStatsProvider implements PostConstruct {
         }
     }
 
-    @ProbeListener("glassfish:web:http-service:dataSentEvent")
+    @ProbeListener("alx:web:http-service:dataSentEvent")
     public void dataSentEvent(
         @ProbeParam("size") long size,
         @ProbeParam("hostName") String hostName) {
@@ -336,7 +336,7 @@ public class HttpServiceStatsProvider implements PostConstruct {
         }
     }
 
-    @ProbeListener("glassfish:web:http-service:requestStartEvent")
+    @ProbeListener("alx:web:http-service:requestStartEvent")
     public void requestStartEvent(
             @ProbeParam("appName") String appName,
             @ProbeParam("hostName") String hostName,
@@ -355,7 +355,7 @@ public class HttpServiceStatsProvider implements PostConstruct {
         }
     }
 
-    @ProbeListener("glassfish:web:http-service:requestEndEvent")
+    @ProbeListener("alx:web:http-service:requestEndEvent")
     public void requestEndEvent(
             @ProbeParam("appName") String appName,
             @ProbeParam("hostName") String hostName,
@@ -386,7 +386,7 @@ public class HttpServiceStatsProvider implements PostConstruct {
     }
 
     // ---------------- Connection related listeners -----------
-    @ProbeListener("glassfish:kernel:connection-queue:connectionAcceptedEvent")
+    @ProbeListener("alx:kernel:connection-queue:connectionAcceptedEvent")
     public void connectionAcceptedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("connection") int connectionId,
@@ -415,7 +415,7 @@ public class HttpServiceStatsProvider implements PostConstruct {
         }
     }
 
-    @ProbeListener("glassfish:kernel:connection-queue:connectionClosedEvent")
+    @ProbeListener("alx:kernel:connection-queue:connectionClosedEvent")
     public void connectionClosedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("connection") int connectionId) {

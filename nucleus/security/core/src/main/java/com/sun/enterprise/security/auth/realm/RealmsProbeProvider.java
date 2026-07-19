@@ -20,7 +20,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeParam;
  *
  * @author nithyasubramanian
  */
-@ProbeProvider(moduleProviderName="glassfish",moduleName="security",probeProviderName="realm")
+@ProbeProvider(moduleProviderName="alx",moduleName="security",probeProviderName="realm")
 public class RealmsProbeProvider {
     
     @Probe(name="realmAddedEvent")

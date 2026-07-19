@@ -19,8 +19,6 @@ import com.astra.enterprise.embeddable.BootstrapProperties;
 import com.astra.enterprise.embeddable.AnLingXinException;
 import com.astra.enterprise.embeddable.AnLingXinRuntime;
 import com.astra.enterprise.embeddable.spi.RuntimeBuilder;
-import org.osgi.framework.Bundle;
-import org.osgi.framework.BundleException;
 import org.osgi.framework.ServiceReference;
 import org.osgi.framework.launch.Framework;
 
@@ -138,7 +136,7 @@ public final class OSGiAnLingXinRuntimeBuilder implements RuntimeBuilder {
             printStats(bundleProvisioner, t0, t1, t2, t3);
 
             // Step 4: Obtain reference to AnLingXinRuntime and return the same
-            return getGlassFishRuntime();
+            return getAnLingXinRuntime();
         } catch (Exception e) {
             throw new AnLingXinException(e);
         }
@@ -171,7 +169,7 @@ public final class OSGiAnLingXinRuntimeBuilder implements RuntimeBuilder {
         return false;
     }
 
-    private AnLingXinRuntime getGlassFishRuntime() throws AnLingXinException {
+    private AnLingXinRuntime getAnLingXinRuntime() throws AnLingXinException {
         final ServiceReference reference =
                 framework.getBundleContext().getServiceReference(AnLingXinRuntime.class.getName());
         if (reference != null) {

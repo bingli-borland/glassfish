@@ -47,7 +47,7 @@ public class WebServiceStatsProvider {
             new HashMap<String, List<DeployedEndpointData>>();
 
     // sun-jaxws.xml deployment
-    @ProbeListener("glassfish:webservices:deployment-ri:deploy")
+    @ProbeListener("alx:webservices:deployment-ri:deploy")
     public synchronized void riDeploy(@ProbeParam("adapter")ServletAdapter adapter) {
         String contextPath = adapter.getServletContext().getContextPath();
         String path = contextPath+adapter.getValidPath();
@@ -66,7 +66,7 @@ public class WebServiceStatsProvider {
     }
 
     // sun-jaxws.xml undeployment
-    @ProbeListener("glassfish:webservices:deployment-ri:undeploy")
+    @ProbeListener("alx:webservices:deployment-ri:undeploy")
     public synchronized void riUndeploy(@ProbeParam("adapter")ServletAdapter adapter) {
         ServletContext ctxt = adapter.getServletContext();
         String name = ctxt.getContextPath()+adapter.getValidPath();

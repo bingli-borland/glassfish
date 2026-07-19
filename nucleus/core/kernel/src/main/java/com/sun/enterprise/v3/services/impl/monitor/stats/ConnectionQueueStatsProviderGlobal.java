@@ -34,7 +34,7 @@ public class ConnectionQueueStatsProviderGlobal extends ConnectionQueueStatsProv
     }
 
     // ---------------- Connection related listeners -----------
-    @ProbeListener("glassfish:kernel:connection-queue:connectionAcceptedEvent")
+    @ProbeListener("alx:kernel:connection-queue:connectionAcceptedEvent")
     public void connectionAcceptedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("connection") int connectionId,
@@ -43,7 +43,7 @@ public class ConnectionQueueStatsProviderGlobal extends ConnectionQueueStatsProv
         openConnectionsCount.put(connectionId, System.currentTimeMillis());
     }
 
-    @ProbeListener("glassfish:kernel:connection-queue:connectionClosedEvent")
+    @ProbeListener("alx:kernel:connection-queue:connectionClosedEvent")
     public void connectionClosedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("connection") int connectionId) {
@@ -52,14 +52,14 @@ public class ConnectionQueueStatsProviderGlobal extends ConnectionQueueStatsProv
 
     // -----------------------------------------------------------------------
 
-    @ProbeListener("glassfish:kernel:connection-queue:setMaxTaskQueueSizeEvent")
+    @ProbeListener("alx:kernel:connection-queue:setMaxTaskQueueSizeEvent")
     public void setMaxTaskQueueSizeEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("size") int size) {
         maxQueued.setCount(size);
     }
 
-    @ProbeListener("glassfish:kernel:connection-queue:onTaskQueuedEvent")
+    @ProbeListener("alx:kernel:connection-queue:onTaskQueuedEvent")
     public void onTaskQueuedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("task") String taskId) {
@@ -81,14 +81,14 @@ public class ConnectionQueueStatsProviderGlobal extends ConnectionQueueStatsProv
         incAverageMinute();
     }
 
-    @ProbeListener("glassfish:kernel:connection-queue:onTaskDequeuedEvent")
+    @ProbeListener("alx:kernel:connection-queue:onTaskDequeuedEvent")
     public void onTaskDequeuedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("task") String taskId) {
         countQueued.setCount(countQueuedAtomic.decrementAndGet());
     }
 
-    @ProbeListener("glassfish:kernel:connection-queue:onTaskQueueOverflowEvent")
+    @ProbeListener("alx:kernel:connection-queue:onTaskQueueOverflowEvent")
     public void onTaskQueueOverflowEvent(
             @ProbeParam("listenerName") String listenerName) {
         countOverflows.increment();

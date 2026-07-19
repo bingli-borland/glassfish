@@ -73,7 +73,7 @@ final class InstanceDirUtils{
         final File nodeParentDir = (
                 installDir == null
                     ? serverContext.getInstallRoot()
-                    : new File(installDir, "glassfish"));
+                    : new File(installDir, "alx"));
         return new File(nodeParentDir, "nodes");
     }
 }

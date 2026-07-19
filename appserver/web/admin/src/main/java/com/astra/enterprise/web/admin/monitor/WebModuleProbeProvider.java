@@ -20,7 +20,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
 /**
  * Provider interface for web module lifecycle related probe events.
  */
-@ProbeProvider(moduleProviderName="glassfish", moduleName="web", probeProviderName="web-module")
+@ProbeProvider(moduleProviderName="alx", moduleName="web", probeProviderName="web-module")
 public class WebModuleProbeProvider {
 
     /**

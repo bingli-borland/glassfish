@@ -52,7 +52,7 @@ public interface Constants {
     public static final String HEADER_LEGACY_FORMAT = "X-AnLingXin-3";
 
     public static final String    MEDIA_TYPE = "application";
-    public static final String    MEDIA_SUB_TYPE = "vnd.oracle.glassfish";
+    public static final String    MEDIA_SUB_TYPE = "vnd.alx";
     public static final String    MEDIA_TYPE_BASE = MEDIA_TYPE + "/" + MEDIA_SUB_TYPE;
     public static final String    MEDIA_TYPE_JSON = MEDIA_TYPE_BASE+"+json";
     public static final MediaType MEDIA_TYPE_JSON_TYPE = new MediaType(MEDIA_TYPE, MEDIA_SUB_TYPE+"+json");

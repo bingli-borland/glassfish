@@ -40,7 +40,7 @@ import org.glassfish.grizzly.utils.Charsets;
  * @author <a href="mailto:martinc@apache.org">Martin Cooper</a>
  * @author Sean C. Sullivan
  *
- * Adopted for glassfish:
+ * Adopted for alx:
  * @author Kin-man Chung
  */
 class RequestItemIterator {

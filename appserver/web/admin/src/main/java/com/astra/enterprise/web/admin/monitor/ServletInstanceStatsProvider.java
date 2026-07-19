@@ -145,7 +145,7 @@ public class ServletInstanceStatsProvider {
         return requestCount;
     }
 
-    @ProbeListener("glassfish:web:servlet:beforeServiceEvent")
+    @ProbeListener("alx:web:servlet:beforeServiceEvent")
     public void beforeServiceEvent(
                     @ProbeParam("servletName") String servletName,
                     @ProbeParam("appName") String appName,
@@ -161,7 +161,7 @@ public class ServletInstanceStatsProvider {
         }   
     }
 
-    @ProbeListener("glassfish:web:servlet:afterServiceEvent")
+    @ProbeListener("alx:web:servlet:afterServiceEvent")
     public void afterServiceEvent(
                     @ProbeParam("servletName") String servletName,
                     @ProbeParam("responseStatus") int responseStatus,

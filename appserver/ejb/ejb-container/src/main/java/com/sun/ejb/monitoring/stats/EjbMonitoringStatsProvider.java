@@ -126,7 +126,7 @@ public abstract class EjbMonitoringStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:ejb:bean:methodStartEvent")
+    @ProbeListener("alx:ejb:bean:methodStartEvent")
     public void ejbMethodStartEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -142,7 +142,7 @@ public abstract class EjbMonitoringStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:ejb:bean:methodEndEvent")
+    @ProbeListener("alx:ejb:bean:methodEndEvent")
     public void ejbMethodEndEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -159,7 +159,7 @@ public abstract class EjbMonitoringStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:ejb:bean:beanCreatedEvent")
+    @ProbeListener("alx:ejb:bean:beanCreatedEvent")
     public void ejbBeanCreatedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -171,7 +171,7 @@ public abstract class EjbMonitoringStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:ejb:bean:beanDestroyedEvent")
+    @ProbeListener("alx:ejb:bean:beanDestroyedEvent")
     public void ejbBeanDestroyedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,

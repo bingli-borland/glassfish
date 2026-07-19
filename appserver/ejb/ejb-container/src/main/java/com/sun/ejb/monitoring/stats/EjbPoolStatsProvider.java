@@ -131,7 +131,7 @@ public class EjbPoolStatsProvider {
         return jmsStat;
     }
 
-    @ProbeListener("glassfish:ejb:pool:objectAddedEvent")
+    @ProbeListener("alx:ejb:pool:objectAddedEvent")
     public void ejbObjectAddedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -144,7 +144,7 @@ public class EjbPoolStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:ejb:pool:objectAddFailedEvent")
+    @ProbeListener("alx:ejb:pool:objectAddFailedEvent")
     public void ejbObjectAddFailedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -157,7 +157,7 @@ public class EjbPoolStatsProvider {
         }
     }
 
-    @ProbeListener("glassfish:ejb:pool:objectDestroyedEvent")
+    @ProbeListener("alx:ejb:pool:objectDestroyedEvent")
     public void ejbObjectDestroyedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,

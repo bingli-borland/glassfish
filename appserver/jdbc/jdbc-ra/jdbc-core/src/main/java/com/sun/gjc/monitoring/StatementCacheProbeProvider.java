@@ -22,7 +22,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
  *
  * @author Shalini M
  */
-@ProbeProvider(moduleProviderName=JdbcRAConstants.GLASSFISH,
+@ProbeProvider(moduleProviderName=JdbcRAConstants.ALX,
 moduleName=JdbcRAConstants.JDBCRA, probeProviderName=JdbcRAConstants.STATEMENT_CACHE_PROBE)
 public class StatementCacheProbeProvider {
 

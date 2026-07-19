@@ -318,7 +318,7 @@ public class SystemPropertyConstants
 
     /** Returns the component identifier associated with the INSTALL_ROOT.
      *  For example if INSTALL_ROOT is /home/alx/as the
-     *  component name will "glassfish".
+     *  component name will "alx".
      * @return String representing the component identifier.
      */
     public static final String getComponentName() {

@@ -87,7 +87,7 @@ public class ServletStatsProvider {
         return servletProcessingTimes;
     }
     
-    @ProbeListener("glassfish:web:servlet:servletInitializedEvent")
+    @ProbeListener("alx:web:servlet:servletInitializedEvent")
     public void servletInitializedEvent(
                     @ProbeParam("servletName") String servletName,
                     @ProbeParam("appName") String appName,
@@ -107,7 +107,7 @@ public class ServletStatsProvider {
         }   
     }
 
-    @ProbeListener("glassfish:web:servlet:servletDestroyedEvent")
+    @ProbeListener("alx:web:servlet:servletDestroyedEvent")
     public void servletDestroyedEvent(
                     @ProbeParam("servletName") String servletName,
                     @ProbeParam("appName") String appName,

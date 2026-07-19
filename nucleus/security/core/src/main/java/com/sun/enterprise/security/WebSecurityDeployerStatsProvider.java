@@ -76,35 +76,35 @@ public class WebSecurityDeployerStatsProvider {
     public CountStatistic getPCCount() {
         return policyConfCount;
     }
-/*   @ProbeListener("glassfish:core:web:webDeploymentStartedEvent")
+/*   @ProbeListener("alx:core:web:webDeploymentStartedEvent")
     public void webDeploymentStartedEvent(@ProbeParam("appName")String appName){
        deploymentTime.setStartTime(System.currentTimeMillis());
     }
 
-    @ProbeListener("glassfish:core:web:webDeploymentEndedEvent")
+    @ProbeListener("alx:core:web:webDeploymentEndedEvent")
     public void webDeploymentEndedEvent(@ProbeParam("appName")String appName){
 
     }*/
 
-    @ProbeListener("glassfish:security:web:securityManagerCreationEvent")
+    @ProbeListener("alx:security:web:securityManagerCreationEvent")
     public void securityManagerCreationEvent(
             @ProbeParam("appName") String appName) {
         secMgrCount.increment();
     }
 
-    @ProbeListener("glassfish:security:web:securityManagerDestructionEvent")
+    @ProbeListener("alx:security:web:securityManagerDestructionEvent")
     public void securityManagerDestructionEvent(
             @ProbeParam("appName") String appName) {
         secMgrCount.decrement();
     }
 
-    @ProbeListener("glassfish:security:web:policyCreationEvent")
+    @ProbeListener("alx:security:web:policyCreationEvent")
     public void policyConfigurationCreationEvent(
             @ProbeParam("contextId") String contextId) {
         policyConfCount.increment();
     }
 
-    @ProbeListener("glassfish:security:web:policyDestructionEvent")
+    @ProbeListener("alx:security:web:policyDestructionEvent")
     public void policyConfigurationDestructionEvent(
             @ProbeParam("contextId") String contextId) {
         policyConfCount.decrement();

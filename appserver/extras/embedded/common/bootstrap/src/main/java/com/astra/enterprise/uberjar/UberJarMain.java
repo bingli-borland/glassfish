@@ -33,7 +33,7 @@ import com.astra.enterprise.embeddable.AnLingXinProperties;
 
 public class UberJarMain {
 
-    private static Logger logger = Logger.getLogger("embedded-glassfish");
+    private static Logger logger = Logger.getLogger("embedded-alx");
 
     public static void main(String... args) throws Exception {
         new UberJarMain().start();

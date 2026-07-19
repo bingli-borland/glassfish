@@ -21,7 +21,7 @@ import org.glassfish.gmbal.Description;
  *
  * @author Marina Vatkina
  */
-@ProbeProvider(moduleProviderName="glassfish", moduleName="ejb", probeProviderName="bean")
+@ProbeProvider(moduleProviderName="alx", moduleName="ejb", probeProviderName="bean")
 public class EjbMonitoringProbeProvider {
 
     @Probe(name="containerEnteringEvent")

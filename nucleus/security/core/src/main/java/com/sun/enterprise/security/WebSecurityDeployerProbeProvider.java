@@ -18,7 +18,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeParam;
 import org.glassfish.external.probe.provider.annotations.ProbeProvider;
 
 
-@ProbeProvider(moduleProviderName = "glassfish", moduleName = "security", probeProviderName = "web")
+@ProbeProvider(moduleProviderName="alx", moduleName = "security", probeProviderName = "web")
 public class WebSecurityDeployerProbeProvider {
 
 
