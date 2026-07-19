@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,9 +20,9 @@ import com.astra.enterprise.api.admin.ParameterMap;
 import com.astra.enterprise.embeddable.CommandResult;
 import com.astra.enterprise.embeddable.CommandRunner;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishProperties;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 import com.astra.enterprise.internal.api.Globals;
 import org.junit.Test;
 import org.glassfish.hk2.api.ServiceLocator;
@@ -46,15 +46,15 @@ public class BasicbookstoreDnsPaasTest {
 	@Test
 	public void test() throws Exception {
 
-		// Bootstrap GlassFish DAS in embedded mode.
-		GlassFish glassfish = bootstrap();
+		// Bootstrap AnLingXin DAS in embedded mode.
+		AnLingXin glassfish = bootstrap();
 
 		// Deploy the Basic and bookstore  app and verify it.
 		runTests(glassfish);
 
 		
 
-		// 5. Stop the GlassFish DAS
+		// 5. Stop the AnLingXin DAS
 		glassfish.dispose();
 	}
 
@@ -76,7 +76,7 @@ public class BasicbookstoreDnsPaasTest {
 				+ "] in the response.*****\n");
 	}
 
-	private void runTests(GlassFish glassfish) throws Exception {
+	private void runTests(AnLingXin glassfish) throws Exception {
 		// 2. Deploy the PaaS application.
 		File basicArchive = new File(System.getProperty("basedir")
 				+ "/basic_paas_sample.war"); // TODO :: use mvn apis to
@@ -172,12 +172,12 @@ public class BasicbookstoreDnsPaasTest {
 
 	}
 
-	private GlassFish bootstrap() throws Exception {
-		GlassFishProperties glassFishProperties = new GlassFishProperties();
+	private AnLingXin bootstrap() throws Exception {
+		AnLingXinProperties glassFishProperties = new AnLingXinProperties();
 		glassFishProperties.setInstanceRoot(System.getenv("S1AS_HOME")
 				+ "/domains/domain1");
 		glassFishProperties.setConfigFileReadOnly(false);
-		GlassFish glassfish = GlassFishRuntime.bootstrap().newGlassFish(
+		AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish(
 				glassFishProperties);
 		PrintStream sysout = System.out;
 		glassfish.start();
@@ -186,7 +186,7 @@ public class BasicbookstoreDnsPaasTest {
 	}
 
     /* Creates LB as a shared service */
-    public void CreateLbSharedService(GlassFish glassfish) throws Exception {
+    public void CreateLbSharedService(AnLingXin glassfish) throws Exception {
 	ServiceLocator habitat = Globals.getDefaultHabitat();
 	com.astra.enterprise.api.admin.CommandRunner commandRunner = habitat
 		.getService(com.astra.enterprise.api.admin.CommandRunner.class);
@@ -235,7 +235,7 @@ public class BasicbookstoreDnsPaasTest {
     }
     
     /* Check the mode of test execution */
-    public String checkMode(GlassFish glassfish) throws Exception {
+    public String checkMode(AnLingXin glassfish) throws Exception {
 	ArrayList params = new ArrayList();
 	CommandResult result = null;
 	CommandRunner commandRunner = glassfish.getCommandRunner();

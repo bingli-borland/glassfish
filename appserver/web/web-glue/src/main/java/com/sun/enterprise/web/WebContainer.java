@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -95,7 +95,7 @@ import com.astra.enterprise.web.config.serverbeans.SessionProperties;
 import com.astra.enterprise.web.deployment.archivist.WebArchivist;
 import com.astra.enterprise.web.deployment.runtime.SunWebAppImpl;
 import com.astra.enterprise.web.deployment.util.WebValidatorWithoutCL;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 import org.jvnet.hk2.annotations.Optional;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.ConfigSupport;
@@ -1204,7 +1204,7 @@ public class WebContainer implements com.astra.enterprise.api.container.Containe
                 globalAccessLogBufferSize, globalAccessLogWriteInterval);
         if (startAccessLog
                 && vs.isAccessLoggingEnabled(globalAccessLoggingEnabled)) {
-            vs.addValve((GlassFishValve) accessLogValve);
+            vs.addValve((AnLingXinValve) accessLogValve);
         }
 
         if (logger.isLoggable(Level.FINEST)) {
@@ -2211,7 +2211,7 @@ public class WebContainer implements com.astra.enterprise.api.container.Containe
                         wm.addAdHocPaths(context.getAdHocPaths());
                         wm.addAdHocSubtrees(context.getAdHocSubtrees());
                     }
-                    // START GlassFish 141
+                    // START AnLingXin 141
                     if (!dummy && !isShutdown) {
                         WebModuleConfig wmInfo =
                                 host.createSystemDefaultWebModuleIfNecessary(
@@ -2221,7 +2221,7 @@ public class WebContainer implements com.astra.enterprise.api.container.Containe
                             loadStandaloneWebModule(host, wmInfo);
                         }
                     }
-                    // END GlassFish 141
+                    // END AnLingXin 141
                 }
             }
         }
@@ -3056,7 +3056,7 @@ public class WebContainer implements com.astra.enterprise.api.container.Containe
         synchronized (mapperUpdateSync) {
             // Disable dynamic reconfiguration of the http listener at which
             // the admin related webapps (including the admingui) are accessible.
-            // Notice that in GlassFish v3, we support a domain.xml configuration
+            // Notice that in AnLingXin v3, we support a domain.xml configuration
             // that does not declare any admin-listener, in which case the
             // admin-related webapps are accessible on http-listener-1.
             if (networkListener.findHttpProtocol().getHttp().getDefaultVirtualServer().equals(

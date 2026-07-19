@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.webservices</groupId>
     <artifactId>webservices</artifactId>
     <packaging>pom</packaging>
-    <name>GlassFish Web Services related modules</name>  
+    <name>AnLingXin Web Services related modules</name>  
     <modules>
         <module>metro-fragments</module>
         <module>metro-glue</module>

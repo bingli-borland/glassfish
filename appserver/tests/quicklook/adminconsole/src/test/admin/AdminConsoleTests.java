@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,7 +19,7 @@ import org.testng.annotations.Test;
 /** Supposed to have JDBC connection pool and resource tests.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since GlassFish v3 Prelude
+ * @since AnLingXin v3 Prelude
  */
 @Test(groups = {"adminconsole"}, description = "Admin Console tests")
 public class AdminConsoleTests extends BaseAdminConsoleTest {

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -188,23 +188,23 @@ public final class Globals {
         (System.getSecurityManager() != null);
 
 
-    // START GlassFish 740
+    // START AnLingXin 740
     public static final String JSP_PROPERTY_GROUPS_CONTEXT_ATTRIBUTE =
         "com.sun.jsp.propertyGroups";
 
     public static final String WEB_XML_VERSION_CONTEXT_ATTRIBUTE =
         "com.sun.servlet.webxml.version";
-    // END GlassFish 740
+    // END AnLingXin 740
 
-    // START GlassFish 747
+    // START AnLingXin 747
     public static final String JSP_TLD_URI_TO_LOCATION_MAP =
         "com.sun.jsp.tldUriToLocationMap";
-    // END GlassFish 747
+    // END AnLingXin 747
 
-    // START GlassFish 896
+    // START AnLingXin 896
     public static final String SESSION_TRACKER =
         "com.sun.enterprise.http.sessionTracker";    
-    // END GlassFish 896
+    // END AnLingXin 896
 
     public static final String REQUEST_FACADE_HELPER =
         "com.astra.enterprise.web.RequestFacadeHelper";

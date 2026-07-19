@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -24,7 +24,7 @@ public class ASMain {
      */
 
     public static void main(final String args[]) throws Exception {
-        GlassFishMain.main(args);
+        AnLingXinMain.main(args);
     }
 
 }

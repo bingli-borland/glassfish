@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -77,7 +77,7 @@ public class CommandExecutorImpl implements com.astra.enterprise.embeddable.Comm
         }
 
         // Filter out the global options.
-        // We are interested only in --passwordfile option. No other options are relevant when GlassFish is running in embedded mode.
+        // We are interested only in --passwordfile option. No other options are relevant when AnLingXin is running in embedded mode.
         Parser parser = new Parser(args, 0, ProgramOptions.getValidOptions(), true);
         ParameterMap globalOptions = parser.getOptions();
         List<String> operands = parser.getOperands();

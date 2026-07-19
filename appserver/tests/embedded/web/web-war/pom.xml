@@ -30,7 +30,7 @@
     <groupId>org.glassfish.tests</groupId>
     <artifactId>embedded-web-war</artifactId>
     <packaging>pom</packaging>
-    <name>GlassFish Embedded Web war test</name>
+    <name>AnLingXin Embedded Web war test</name>
 
     <modules>
         <module>web-fragment1</module>

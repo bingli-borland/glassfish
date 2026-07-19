@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -28,7 +28,7 @@ import static com.sun.enterprise.util.StringUtils.ok;
  */
 class JvmOptions {
 
-    JvmOptions(List<String> options) throws GFLauncherException {
+    JvmOptions(List<String> options) throws ALXLauncherException {
         // We get them from domain.xml as a list of Strings
         // -Dx=y   -Dxx  -XXfoo -XXgoo=zzz -client  -server
         // Issue 4434 -- we might get a jvm-option like this:
@@ -51,7 +51,7 @@ class JvmOptions {
             }
             else // TODO i18n
             {
-                throw new GFLauncherException("UnknownJvmOptionFormat", s);
+                throw new ALXLauncherException("UnknownJvmOptionFormat", s);
             }
         }
         filter(); // get rid of forbidden stuff

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -34,7 +34,7 @@ import com.astra.enterprise.kernel.KernelLoggerInfo;
 /** Makes various decisions about the admin adapters.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352; (km@dev.java.net)
- * @since GlassFish V3 (March 2008)
+ * @since AnLingXin V3 (March 2008)
  */
 public final class AdminEndpointDecider {
 

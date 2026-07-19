@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -95,7 +95,7 @@ public class ProxyServicesImpl implements ProxyServices {
 
     /**
      * Check if the ClassLoader of the Bean type being proxied is a 
-     * GlassFish application ClassLoader. The current logic checks if
+     * AnLingXin application ClassLoader. The current logic checks if
      * the common classloader appears as a parent in the classloader hierarchy
      * of the Bean's classloader.
      */

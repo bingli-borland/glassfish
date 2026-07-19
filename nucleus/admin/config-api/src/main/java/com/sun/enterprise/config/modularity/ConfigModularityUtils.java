@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -38,7 +38,7 @@ import com.astra.enterprise.api.admin.RuntimeType;
 import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.api.admin.config.Named;
 import com.astra.enterprise.api.logging.LogHelper;
-import com.astra.enterprise.config.support.GlassFishConfigBean;
+import com.astra.enterprise.config.support.AnLingXinConfigBean;
 import com.astra.enterprise.config.support.Singleton;
 import org.glassfish.hk2.api.ActiveDescriptor;
 import org.glassfish.hk2.api.ServiceLocator;
@@ -540,13 +540,13 @@ public final class ConfigModularityUtils {
         Method m = findSuitableCollectionGetter(parentClass, configBeanClass);
         if (m != null) {
             ConfigParser configParser = new ConfigParser(serviceLocator);
-            // I don't use the GlassFish document here as I don't need persistence
-            final DomDocument doc = new DomDocument<GlassFishConfigBean>(serviceLocator) {
+            // I don't use the AnLingXin document here as I don't need persistence
+            final DomDocument doc = new DomDocument<AnLingXinConfigBean>(serviceLocator) {
                 @Override
-                public Dom make(final ServiceLocator serviceLocator, XMLStreamReader xmlStreamReader, GlassFishConfigBean dom,
+                public Dom make(final ServiceLocator serviceLocator, XMLStreamReader xmlStreamReader, AnLingXinConfigBean dom,
                                 ConfigModel configModel) {
                     // by default, people get the translated view.
-                    return new GlassFishConfigBean(serviceLocator, this, dom, configModel, xmlStreamReader);
+                    return new AnLingXinConfigBean(serviceLocator, this, dom, configModel, xmlStreamReader);
                 }
             };
 

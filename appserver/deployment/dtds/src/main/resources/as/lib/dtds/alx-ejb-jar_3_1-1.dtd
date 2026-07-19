@@ -1134,7 +1134,7 @@ Used in: message-security
 <!--
 Specifies the Enterprise Server release with which to be backward compatible
 in terms of JAR visibility requirements for applications.
-The current allowed value is v2, which refers to GlassFish version 2 or
+The current allowed value is v2, which refers to AnLingXin version 2 or
 Enterprise Server version 9.1 or 9.1.1. The Java EE 6 platform specification
 imposes stricter requirements than Java EE 5 did on which JAR files can be 
 visible to various modules. Setting this element to v2
@@ -1143,7 +1143,7 @@ removes these Java EE 6 restrictions.
 <!ELEMENT compatibility (#PCDATA)>
 
 <!--
-The disable-nonportable-jndi-names element indicates whether the GlassFish-
+The disable-nonportable-jndi-names element indicates whether the AnLingXin-
 specific, nonportable jndi names for EJB are disabled.  Acceptable values
 are true and false.  The default value is false.
 -->

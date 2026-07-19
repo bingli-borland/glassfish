@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.astra.enterprise.embeddable.web.config;
 
 import java.util.Set;
-import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.AnLingXinException;
 
 /**
  * This class represents a list of URL patterns and HTTP
@@ -87,12 +87,12 @@ public class WebResourceCollection {
      *
      * @param httpMethods the HTTP methods
      *
-     * @throws GlassFishException if HttpMethodOmissions is already defined
+     * @throws AnLingXinException if HttpMethodOmissions is already defined
      */
     public void setHttpMethods(Set<String> httpMethods)
-            throws GlassFishException {
+            throws AnLingXinException {
         if (httpMethodOmissions != null) {
-            throw new GlassFishException(
+            throw new AnLingXinException(
                     "Invalid content was found starting with element 'http-method'. " +
                             "One of 'http-method' or 'http-method-omission' is expected.");
         }
@@ -114,12 +114,12 @@ public class WebResourceCollection {
      * @param httpMethodOmissions the HTTP methods to be 
      * omitted from protection
      *
-     * @throws GlassFishException if HttpMethods is already defined
+     * @throws AnLingXinException if HttpMethods is already defined
      */
     public void setHttpMethodOmissions(Set<String> httpMethodOmissions)
-            throws GlassFishException {
+            throws AnLingXinException {
         if (httpMethods != null) {
-            throw new GlassFishException(
+            throw new AnLingXinException(
                     "Invalid content was found starting with element 'http-method-omission'. " +
                             "One of 'http-method' or 'http-method-omission' is expected.");
         }

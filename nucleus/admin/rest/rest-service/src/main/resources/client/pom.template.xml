@@ -25,7 +25,7 @@
     <version>{{glassfish.version}}</version>
     <packaging>jar</packaging>
 
-    <name>GlassFish Admin REST Service Client</name>
+    <name>AnLingXin Admin REST Service Client</name>
 
     <dependencies>
         <dependency>

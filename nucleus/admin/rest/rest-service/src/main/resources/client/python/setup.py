@@ -19,11 +19,11 @@ from distutils.core import setup
 setup(
     name='glassfish-rest-client',
     version='VERSION',
-    description='Python client for the RESTful GlassFish Administration interface',
+    description='Python client for the RESTful AnLingXin Administration interface',
     author='Oracle',
     author_email='dev@glassfish.java.net',
     url='http://glassfish.org',
-    long_description="Python client for the RESTful GlassFish Administration interface",
+    long_description="Python client for the RESTful AnLingXin Administration interface",
     license='CDDL+GPLv2 w/CPE',
     packages=['glassfish', 'glassfish.rest'],
 )

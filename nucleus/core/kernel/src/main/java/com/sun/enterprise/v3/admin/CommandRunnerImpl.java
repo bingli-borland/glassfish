@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -1115,7 +1115,7 @@ public class CommandRunnerImpl implements CommandRunner {
             doReplication = true;
         } else {
             logger.fine(adminStrings.getLocalString("dynamicreconfiguration.diagnostics.devmode",
-                    "The GlassFish environment does not have any clusters or instances present; Replication is turned off"));
+                    "The AnLingXin environment does not have any clusters or instances present; Replication is turned off"));
         }
         try {
             //Get list of suplemental commands
@@ -1539,7 +1539,7 @@ public class CommandRunnerImpl implements CommandRunner {
                     if (model.getClusteringAttributes() != null && model.getClusteringAttributes().executor() != null) {
                         executor = habitat.getService(model.getClusteringAttributes().executor());
                     } else {
-                        executor = habitat.getService(ClusterExecutor.class, "GlassFishClusterExecutor");
+                        executor = habitat.getService(ClusterExecutor.class, "AnLingXinClusterExecutor");
                     }
                 } catch (UnsatisfiedDependencyException usdepex) {
                     logger.log(Level.WARNING, KernelLoggerInfo.cantGetClusterExecutor, usdepex);

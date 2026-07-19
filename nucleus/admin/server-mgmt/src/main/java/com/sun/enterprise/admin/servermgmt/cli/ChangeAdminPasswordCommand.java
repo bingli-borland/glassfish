@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,10 +14,10 @@
 package com.sun.enterprise.admin.servermgmt.cli;
 
 import com.sun.enterprise.admin.cli.ProgramOptions;
-import com.sun.enterprise.admin.launcher.GFLauncher;
-import com.sun.enterprise.admin.launcher.GFLauncherException;
-import com.sun.enterprise.admin.launcher.GFLauncherFactory;
-import com.sun.enterprise.admin.launcher.GFLauncherInfo;
+import com.sun.enterprise.admin.launcher.ALXLauncher;
+import com.sun.enterprise.admin.launcher.ALXLauncherException;
+import com.sun.enterprise.admin.launcher.ALXLauncherFactory;
+import com.sun.enterprise.admin.launcher.ALXLauncherInfo;
 import com.sun.enterprise.admin.remote.RemoteRestAdminCommand;
 import java.io.Console;
 import org.jvnet.hk2.annotations.*;
@@ -183,10 +183,10 @@ public class ChangeAdminPasswordCommand extends LocalDomainCommand {
             throw new CommandException(strings.get("CannotExecuteLocally"));
         }  
         
-        GFLauncher launcher = null;
+        ALXLauncher launcher = null;
         try {
-            launcher = GFLauncherFactory.getInstance(RuntimeType.DAS);
-            GFLauncherInfo info = launcher.getInfo();
+            launcher = ALXLauncherFactory.getInstance(RuntimeType.DAS);
+            ALXLauncherInfo info = launcher.getInfo();
             info.setDomainName(domainName);
             info.setDomainParentDir(domainDir);
             launcher.setup();
@@ -222,7 +222,7 @@ public class ChangeAdminPasswordCommand extends LocalDomainCommand {
 
         } catch (MiniXmlParserException ex) {
             throw new CommandException(ex);
-        } catch (GFLauncherException ex) {
+        } catch (ALXLauncherException ex) {
             throw new CommandException(ex);
         } catch (IOException ex) {
             throw new CommandException(ex);

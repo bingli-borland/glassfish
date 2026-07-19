@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ import java.net.URL;
 
 /**
  *  <p>	This interface exists to provide a marker for locating modules which
- *	provide GUI features to be displayed in the GlassFish admin console.
+ *	provide GUI features to be displayed in the AnLingXin admin console.
  *	The {@link #getConfiguration()} method should either return (null), or
  *	a <code>URL</code> to the console-config.xml file.</p>
  *

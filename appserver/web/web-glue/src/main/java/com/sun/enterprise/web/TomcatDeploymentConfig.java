@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -285,7 +285,7 @@ public class TomcatDeploymentConfig {
         for (ContextParameter ctxParam : wmd.getContextParametersSet()) {
             if ("com.sun.faces.injectionProvider".equals(
                             ctxParam.getName()) && 
-                    "com.sun.faces.vendor.GlassFishInjectionProvider".equals(
+                    "com.sun.faces.vendor.AnLingXinInjectionProvider".equals(
                             ctxParam.getValue())) {
                 // Ignore, see IT 9641
                 continue;

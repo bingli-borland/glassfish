@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -258,7 +258,7 @@ public class SingleSignOn
         throws IOException, ServletException {
 
         // If this is not an HTTP request and response, just pass them on
-        /* GlassFish 6386229
+        /* AnLingXin 6386229
         if (!(request instanceof HttpRequest) ||
             !(response instanceof HttpResponse)) {
             return INVOKE_NEXT;

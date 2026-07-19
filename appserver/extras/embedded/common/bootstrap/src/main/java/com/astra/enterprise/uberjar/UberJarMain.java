@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,15 +14,15 @@
 package com.astra.enterprise.uberjar;
 
 import com.astra.enterprise.embeddable.BootstrapProperties;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 
 import java.security.AccessController;
 import java.security.PrivilegedAction;
 import java.util.Properties;
 import java.util.logging.Logger;
 
-import com.astra.enterprise.embeddable.GlassFishProperties;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
 
 /**
  *
@@ -48,14 +48,14 @@ public class UberJarMain {
 
         long startTime = System.currentTimeMillis();
 
-        GlassFishRuntime gfr = GlassFishRuntime.bootstrap(
+        AnLingXinRuntime gfr = AnLingXinRuntime.bootstrap(
                 props, getClass().getClassLoader());  // don't use thread context classloader, otherwise the META-INF/services will not be found.
         long timeTaken = System.currentTimeMillis() - startTime;
 
         logger.info("created gfr = " + gfr + ", timeTaken = " + timeTaken);
 
         startTime = System.currentTimeMillis();
-        GlassFish gf = gfr.newGlassFish(props);
+        AnLingXin gf = gfr.newGlassFish(props);
         timeTaken = System.currentTimeMillis() - startTime;
         System.out.println("created gf = " + gf + ", timeTaken = " + timeTaken);
 
@@ -78,14 +78,14 @@ public class UberJarMain {
 
                     long startTime = System.currentTimeMillis();
 
-                    GlassFishRuntime gfr = GlassFishRuntime.bootstrap(
+                    AnLingXinRuntime gfr = AnLingXinRuntime.bootstrap(
                             new BootstrapProperties(props), getClass().getClassLoader());  // don't use thread context classloader, otherwise the META-INF/services will not be found.
                     long timeTaken = System.currentTimeMillis() - startTime;
 
                     logger.info("created gfr = " + gfr + ", timeTaken = " + timeTaken);
 
                     startTime = System.currentTimeMillis();
-                    GlassFish gf = gfr.newGlassFish(new GlassFishProperties(props));
+                    AnLingXin gf = gfr.newGlassFish(new AnLingXinProperties(props));
                     timeTaken = System.currentTimeMillis() - startTime;
                     System.out.println("created gf = " + gf + ", timeTaken = " + timeTaken);
 

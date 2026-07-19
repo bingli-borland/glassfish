@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -35,7 +35,7 @@ import com.sun.enterprise.deployment.runtime.web.SunWebApp;
 import com.sun.enterprise.security.common.AppservAccessController;
 import com.sun.enterprise.security.jmac.config.HttpServletConstants;
 import com.astra.enterprise.internal.api.Globals;
-import static com.sun.enterprise.security.jmac.config.GFServerConfigProvider.SOAP;
+import static com.sun.enterprise.security.jmac.config.ALXServerConfigProvider.SOAP;
 //V3:Commented webservices support
 //import com.sun.xml.ws.api.model.wsdl.WSDLPort;
 

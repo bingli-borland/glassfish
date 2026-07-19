@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -29,7 +29,7 @@ import org.glassfish.grizzly.config.dom.ThreadPool;
 import com.astra.enterprise.api.admin.ProcessEnvironment;
 import com.astra.enterprise.api.admin.ProcessEnvironment.ProcessType;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import com.astra.enterprise.iiop.api.GlassFishORBLifeCycleListener;
+import com.astra.enterprise.iiop.api.AnLingXinORBLifeCycleListener;
 import com.astra.enterprise.iiop.api.IIOPInterceptorFactory;
 import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
 import javax.inject.Inject;
@@ -66,7 +66,7 @@ public class IIOPUtils implements PostConstruct {
     // Set during init
     private ORB defaultORB;
 
-    //private GlassFishORBManager gfORBMgr;
+    //private AnLingXinORBManager gfORBMgr;
 
     public void postConstruct() {
 
@@ -110,11 +110,11 @@ public class IIOPUtils implements PostConstruct {
     }
 
     /*
-    void setGlassFishORBManager(GlassFishORBManager orbMgr) {
+    void setGlassFishORBManager(AnLingXinORBManager orbMgr) {
         gfORBMgr = orbMgr;
     }
 
-    GlassFishORBManager getGlassFishORBManager() {
+    AnLingXinORBManager getGlassFishORBManager() {
         return gfORBMgr;
     }
     */
@@ -153,8 +153,8 @@ public class IIOPUtils implements PostConstruct {
         return allByContract(IIOPInterceptorFactory.class);
     }
 
-    public Collection<GlassFishORBLifeCycleListener> getGlassFishORBLifeCycleListeners() {
-        return allByContract(GlassFishORBLifeCycleListener.class);
+    public Collection<AnLingXinORBLifeCycleListener> getGlassFishORBLifeCycleListeners() {
+        return allByContract(AnLingXinORBLifeCycleListener.class);
     }
 
     public ProcessType getProcessType() {
@@ -170,7 +170,7 @@ public class IIOPUtils implements PostConstruct {
     }
 
     // For internal use only.  All other modules should use orb-connector
-    // GlassFishORBHelper to acquire default ORB.
+    // AnLingXinORBHelper to acquire default ORB.
     public ORB getORB() {
         return defaultORB;
     }

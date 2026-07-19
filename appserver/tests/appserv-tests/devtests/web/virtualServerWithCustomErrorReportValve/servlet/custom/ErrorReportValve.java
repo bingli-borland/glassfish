@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -17,9 +17,9 @@ import java.io.IOException;
 import javax.servlet.ServletException;
 import org.apache.catalina.Request;
 import org.apache.catalina.Response;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
-public class ErrorReportValve implements GlassFishValve {
+public class ErrorReportValve implements AnLingXinValve {
 
     public String getInfo() {
         return getClass().getName();

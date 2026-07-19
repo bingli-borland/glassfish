@@ -6,14 +6,14 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.astra.enterprise.jdbc.config;
 
-import com.astra.enterprise.config.support.GlassFishDocument;
+import com.astra.enterprise.config.support.AnLingXinDocument;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.config.DomDocument;
 import org.junit.Ignore;
@@ -30,9 +30,9 @@ public abstract class ConfigApiTest extends com.astra.enterprise.tests.utils.Con
 
     @Override
     public DomDocument getDocument(ServiceLocator habitat) {
-        DomDocument doc = habitat.getService(GlassFishDocument.class);
+        DomDocument doc = habitat.getService(AnLingXinDocument.class);
         if (doc==null) {
-            return new GlassFishDocument(habitat, Executors.newCachedThreadPool(new ThreadFactory() {
+            return new AnLingXinDocument(habitat, Executors.newCachedThreadPool(new ThreadFactory() {
 
                         public Thread newThread(Runnable r) {
                             Thread t = Executors.defaultThreadFactory().newThread(r);

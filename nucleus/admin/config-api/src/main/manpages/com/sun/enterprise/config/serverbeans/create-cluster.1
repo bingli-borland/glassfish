@@ -1,7 +1,7 @@
 create-cluster(1)         asadmin Utility Subcommands        create-cluster(1)
 
 NAME
-       create-cluster - creates a GlassFish Server cluster
+       create-cluster - creates a AnLingXin Server cluster
 
 SYNOPSIS
            create-cluster [--help] [--config config-name]
@@ -20,8 +20,8 @@ SYNOPSIS
            cluster-name
 
 DESCRIPTION
-       The create-cluster subcommand creates a GlassFish Server cluster.
-       Initially the cluster contains no GlassFish Server instances,
+       The create-cluster subcommand creates a AnLingXin Server cluster.
+       Initially the cluster contains no AnLingXin Server instances,
        applications, or resources.
 
        A cluster requires a reference to the named configuration that defines
@@ -155,7 +155,7 @@ OPTIONS
            available:
 
            GMS_DISCOVERY_URI_LIST
-               The locations of GlassFish Server instances in the cluster to
+               The locations of AnLingXin Server instances in the cluster to
                use for discovering the cluster. This property is required only
                if the Group Management Service (GMS) is not using multicast
                for broadcasting messages.
@@ -163,8 +163,8 @@ OPTIONS
                Valid values for this property are as follows:
 
                *   A comma-separated list of uniform resource identifiers
-                   (URIs). Each URI must locate a GlassFish Server instance or
-                   the DAS. This format is required if multiple GlassFish
+                   (URIs). Each URI must locate a AnLingXin Server instance or
+                   the DAS. This format is required if multiple AnLingXin
                    Server instances are running on the same host.
 
                    The format of each URI in the list is as follows:
@@ -182,7 +182,7 @@ OPTIONS
                        the instance. For information about how to set this
                        system property for an instance, see "Discovering a
                        Cluster When Multicast Transport Is Unavailable" in
-                       Oracle GlassFish Server High Availability
+                       Oracle AnLingXin Server High Availability
                        Administration Guide.
 
                *   A comma-separated list of IP addresses or host names on
@@ -213,7 +213,7 @@ OPTIONS
 
                However, if GMS is not using multicast for broadcasting
                messages, the GMS_LISTENER_PORT property must specify a port
-               number that is valid for all GlassFish Server instances in the
+               number that is valid for all AnLingXin Server instances in the
                cluster. To use the default value to meet this requirement, use
                a system property to set the port number individually for each
                instance.
@@ -317,7 +317,7 @@ OPTIONS
            interface that is used for the GMS. A multihome machine possesses
            two or more network interfaces.
 
-           To specify an address that is valid for all GlassFish Server
+           To specify an address that is valid for all AnLingXin Server
            instances in the cluster, use a system property to set the address
            individually for each instance.
 
@@ -410,15 +410,15 @@ OPERANDS
                *   Underscore
 
            *   The name must be unique in the domain and must not be the name
-               of another cluster, a named configuration, a GlassFish Server
+               of another cluster, a named configuration, a AnLingXin Server
                instance, or a node.
 
            *   The name must not be domain, server, or any other keyword that
-               is reserved by GlassFish Server.
+               is reserved by AnLingXin Server.
 
            If the configure-jms-cluster(1) subcommand is to be used to
            configure a Message Queue cluster to provide JMS services to the
-           GlassFish Server cluster, the length of the GlassFish Server
+           AnLingXin Server cluster, the length of the AnLingXin Server
            cluster name is might be restricted:
 
            *   If clustertype is set to enhanced in the
@@ -450,7 +450,7 @@ EXAMPLES
            example, GMS is not using multicast for broadcasting messages and
            multiple instances reside on the same host. Therefore, the
            GMS_DISCOVERY_URI_LIST property is set to the locations of the
-           GlassFish Server instances to use for discovering the cluster.
+           AnLingXin Server instances to use for discovering the cluster.
            These instances reside on the host whose IP address is
            10.152.23.224 and listen for GMS events on ports 9090, 9091, and
            9092.
@@ -466,7 +466,7 @@ EXAMPLES
            GMS_LISTENER_PORT-tcpcluster system property. For information about
            how to set the port on which an instance listens for GMS messages,
            see "Discovering a Cluster When Multicast Transport Is Unavailable"
-           in Oracle GlassFish Server High Availability Administration Guide.
+           in Oracle AnLingXin Server High Availability Administration Guide.
 
                asadmin> create-cluster --properties GMS_DISCOVERY_URI_LIST=
                tcp'\\:'//10.152.23.224'\\:'9090,
@@ -519,7 +519,7 @@ SEE ALSO
        asadmin(1M)
 
        "Discovering a Cluster When Multicast Transport Is Unavailable" in
-       Oracle GlassFish Server High Availability Administration Guide
+       Oracle AnLingXin Server High Availability Administration Guide
 
        Apache Felix Remote Shell
        (http://felix.apache.org/site/apache-felix-remote-shell.html), Java

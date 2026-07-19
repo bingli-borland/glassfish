@@ -1,4 +1,4 @@
-This is a simple Hello World application actually picked up from quicklook helloworld cluster test and cloud-enabled to run on a 2 instance GlassFish cluster.
+This is a simple Hello World application actually picked up from quicklook helloworld cluster test and cloud-enabled to run on a 2 instance AnLingXin cluster.
 The application has been tested on OVM, KVM and native mode.
 
 Tests Setup commands:

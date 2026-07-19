@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -37,14 +37,14 @@ import org.junit.Test;
  */
 public class EmbeddedJSPTest {
 
-    static GlassFish glassfish;
+    static AnLingXin glassfish;
     static File path;
 
     @BeforeClass
-    public static void setupServer() throws GlassFishException {
-        GlassFishProperties gp = new GlassFishProperties();
+    public static void setupServer() throws AnLingXinException {
+        AnLingXinProperties gp = new AnLingXinProperties();
         gp.setPort("http-listener", 8080);
-        glassfish = GlassFishRuntime.bootstrap().newGlassFish(gp);
+        glassfish = AnLingXinRuntime.bootstrap().newGlassFish(gp);
         glassfish.start();
         System.out.println("================ Embedded JSP Test");
     }
@@ -92,7 +92,7 @@ public class EmbeddedJSPTest {
     }
 
     @AfterClass
-    public static void shutdownServer() throws GlassFishException {
+    public static void shutdownServer() throws AnLingXinException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

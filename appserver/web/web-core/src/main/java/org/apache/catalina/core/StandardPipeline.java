@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,8 +20,8 @@ import org.apache.catalina.Response;
 import org.apache.catalina.connector.*;
 import org.apache.catalina.util.LifecycleSupport;
 import org.apache.catalina.valves.ValveBase;
-import com.astra.enterprise.web.valve.GlassFishValve;
-import com.astra.enterprise.web.valve.GlassFishValveAdapter;
+import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AnLingXinValveAdapter;
 import com.astra.enterprise.web.valve.TomcatValveAdapter;
 
 import javax.management.ObjectName;
@@ -93,7 +93,7 @@ public class StandardPipeline
     /**
      * The basic Valve (if any) associated with this Pipeline.
      */
-    protected GlassFishValve basic = null;
+    protected AnLingXinValve basic = null;
 
 
     /**
@@ -134,7 +134,7 @@ public class StandardPipeline
      * The set of Valves (not including the Basic one, if any) associated with
      * this Pipeline.
      */
-    protected GlassFishValve valves[] = new GlassFishValve[0];
+    protected AnLingXinValve valves[] = new AnLingXinValve[0];
 
 
     // The first Tomcat-style valve in the pipeline, if any
@@ -309,7 +309,7 @@ public class StandardPipeline
      * <p>Return the Valve instance that has been distinguished as the basic
      * Valve for this Pipeline (if any).
      */
-    public GlassFishValve getBasic() {
+    public AnLingXinValve getBasic() {
 
         return (this.basic);
 
@@ -328,10 +328,10 @@ public class StandardPipeline
      *
      * @param valve Valve to be distinguished as the basic Valve
      */
-    public void setBasic(GlassFishValve valve) {
+    public void setBasic(AnLingXinValve valve) {
 
         // Change components if necessary
-        GlassFishValve oldBasic = null;
+        AnLingXinValve oldBasic = null;
         synchronized (this) {
             oldBasic = this.basic;
         }
@@ -407,10 +407,10 @@ public class StandardPipeline
      * @exception IllegalStateException if the specified Valve is already
      *  associated with a different Container
      */
-    public void addValve(GlassFishValve valve) {
+    public void addValve(AnLingXinValve valve) {
     
         if (firstTcValve != null) {
-            // Wrap GlassFish-style valve inside Tomcat-style valve
+            // Wrap AnLingXin-style valve inside Tomcat-style valve
             addValve(new TomcatValveAdapter(valve));
             return;
         }
@@ -435,7 +435,7 @@ public class StandardPipeline
         }
 
         // Add this Valve to the set associated with this Pipeline
-        GlassFishValve results[] = new GlassFishValve[valves.length +1];
+        AnLingXinValve results[] = new AnLingXinValve[valves.length +1];
         System.arraycopy(valves, 0, results, 0, valves.length);
         results[valves.length] = valve;
         valves = results;
@@ -448,14 +448,14 @@ public class StandardPipeline
     public synchronized void addValve(Valve valve) {
 
         /*
-         * Check if this is a GlassFish-style valve that was compiled
+         * Check if this is a AnLingXin-style valve that was compiled
          * against the old org.apache.catalina.Valve interface (from
-         * GlassFish releases prior to V3), which has since been renamed
-         * to com.astra.enterprise.web.valve.GlassFishValve (in V3)
+         * AnLingXin releases prior to V3), which has since been renamed
+         * to com.astra.enterprise.web.valve.AnLingXinValve (in V3)
          */
         if (isGlassFishValve(valve)) {
             try {
-                addValve(new GlassFishValveAdapter(valve));
+                addValve(new AnLingXinValveAdapter(valve));
             } catch (Exception e) {
                 String msg = MessageFormat.format(rb.getString(LogFacade.ADD_TOMCAT_STYLE_VALVE_EXCEPTION), valve);
                 log.log(Level.SEVERE, msg, e);
@@ -496,11 +496,11 @@ public class StandardPipeline
      * Container, including the basic Valve (if any).  If there are no
      * such Valves, a zero-length array is returned.
      */
-    public GlassFishValve[] getValves() {
+    public AnLingXinValve[] getValves() {
         if (basic == null) {
             return (valves);
         }
-        GlassFishValve results[] = new GlassFishValve[valves.length + 1];
+        AnLingXinValve results[] = new AnLingXinValve[valves.length + 1];
         System.arraycopy(valves, 0, results, 0, valves.length);
         results[valves.length] = basic;
         return (results);
@@ -558,7 +558,7 @@ public class StandardPipeline
             // Set the status so that if there are no valves (other than the
             // basic one), the basic valve's request processing logic will
             // be invoked
-            int status = GlassFishValve.INVOKE_NEXT;
+            int status = AnLingXinValve.INVOKE_NEXT;
 
             // Iterate over all the valves in the pipeline and invoke
             // each valve's processing logic and then move onto to the
@@ -573,7 +573,7 @@ public class StandardPipeline
                     resp = getResponse(request, response);
                 }
                 status = valves[i].invoke(req, resp);
-                if (status != GlassFishValve.INVOKE_NEXT)
+                if (status != AnLingXinValve.INVOKE_NEXT)
                     break;
             }
 
@@ -583,7 +583,7 @@ public class StandardPipeline
             // in case access logging is enabled or disabled by some kind of
             // admin servlet), in which case the indices used for postInvoke
             // invocations below would be off
-            GlassFishValve[] savedValves = valves;
+            AnLingXinValve[] savedValves = valves;
 
             // Invoke the basic valve's request processing and post-request
             // logic only if the pipeline was not aborted (i.e. no valve
@@ -592,7 +592,7 @@ public class StandardPipeline
             // pipeline only if no Tomcat-style valves have been added.
             // Otherwise, it will be invoked by the last Tomcat-style valve
             // directly.
-            if (status == GlassFishValve.INVOKE_NEXT) {
+            if (status == AnLingXinValve.INVOKE_NEXT) {
                 if (firstTcValve != null) {
                     firstTcValve.invoke(
                         (org.apache.catalina.connector.Request) request,
@@ -687,7 +687,7 @@ public class StandardPipeline
      *
      * @param valve Valve to be removed
      */
-    public void removeValve(GlassFishValve valve) {
+    public void removeValve(AnLingXinValve valve) {
 
         // Locate this Valve in our list
         int j = -1;
@@ -701,7 +701,7 @@ public class StandardPipeline
             return;
 
         // Remove this valve from our list
-        GlassFishValve results[] = new GlassFishValve[valves.length - 1];
+        AnLingXinValve results[] = new AnLingXinValve[valves.length - 1];
         int n = 0;
         for (int i = 0; i < valves.length; i++) {
             if (i == j)
@@ -806,10 +806,10 @@ public class StandardPipeline
 
 
     /*
-     * Checks if the give valve is a GlassFish-style valve that was compiled
+     * Checks if the give valve is a AnLingXin-style valve that was compiled
      * against the old org.apache.catalina.Valve interface (from
-     * GlassFish releases prior to V3), which has since been renamed
-     * to com.astra.enterprise.web.valve.GlassFishValve (in V3).
+     * AnLingXin releases prior to V3), which has since been renamed
+     * to com.astra.enterprise.web.valve.AnLingXinValve (in V3).
      *
      * The check is done by checking that it is not an abstract method with
      * return type int. Note that invoke method in the original Tomcat-based
@@ -817,7 +817,7 @@ public class StandardPipeline
      *
      * @param valve the valve to check
      *
-     * @return true if the given valve is a GlassFish-style valve, false
+     * @return true if the given valve is a AnLingXin-style valve, false
      * otherwise
      */
     private boolean isGlassFishValve(Valve valve) {

@@ -8,7 +8,7 @@ SYNOPSIS
            [--local={false|true}]
 
 DESCRIPTION
-       The version subcommand displays version information for GlassFish
+       The version subcommand displays version information for AnLingXin
        Server. By default, if the subcommand cannot contact the domain
        administration server (DAS), the subcommand retrieves the version
        information locally and displays a warning message.
@@ -26,7 +26,7 @@ OPTIONS
 
        --local
            If this option is set to true, the subcommand obtains the version
-           locally from the installation of GlassFish Server on the host where
+           locally from the installation of AnLingXin Server on the host where
            the subcommand is run.
 
            If this option is set to false (default), the subcommand attempts
@@ -38,7 +38,7 @@ EXAMPLES
        Example 1, Obtaining Version Information From a Running DAS
 
                asadmin> version
-               Version = Oracle GlassFish Server 3.1 (build 34)
+               Version = Oracle AnLingXin Server 3.1 (build 34)
                Command version executed successfully.
 
        Example 2, Obtaining Version Information When the DAS Cannot be Reached
@@ -48,14 +48,14 @@ EXAMPLES
                (Turn debugging on e.g. by setting AS_DEBUG=true in your environment, to see the
                 details).
                Using locally retrieved version string from version class.
-               Version = Oracle GlassFish Server 3.1 (build 34)
+               Version = Oracle AnLingXin Server 3.1 (build 34)
                Command version executed successfully.
 
        Example 3, Obtaining Version Information Locally
 
                asadmin> version --local
                Using locally retrieved version string from version class.
-               Version = Oracle GlassFish Server 3.1 (build 34)
+               Version = Oracle AnLingXin Server 3.1 (build 34)
                Command version executed successfully.
 
 EXIT STATUS

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -40,7 +40,7 @@ public class ReplicatedBackingStoreFactory
     public <K extends Serializable, V extends Serializable> BackingStore<K, V> createBackingStore(BackingStoreConfiguration<K, V> conf)
             throws BackingStoreException {
 
-        KeyMapper keyMapper = new GlassFishKeyMapper(conf.getInstanceName(), conf.getClusterName());
+        KeyMapper keyMapper = new AnLingXinKeyMapper(conf.getInstanceName(), conf.getClusterName());
         conf.getVendorSpecificSettings().put("key.mapper", keyMapper);
         
         Class<V> vClazz = conf.getValueClazz();

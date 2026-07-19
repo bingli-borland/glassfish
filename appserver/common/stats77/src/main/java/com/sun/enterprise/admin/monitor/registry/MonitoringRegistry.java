@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -369,7 +369,7 @@ public interface MonitoringRegistry {
      * in monitoring level. 
      * @throws MonitoringRegistrationException
      */
-    public void registerJTAStats(GFJTAStats jtaStats, MonitoringLevelListener listener) 
+    public void registerJTAStats(ALXJTAStats jtaStats, MonitoringLevelListener listener) 
     throws MonitoringRegistrationException;
 
     /**

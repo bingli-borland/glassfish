@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -28,7 +28,7 @@ public class PECoyoteResponse extends Response {
         return new PECoyoteWriter(outbuf);
     }
 
-    // START GlassFish 898
+    // START AnLingXin 898
     /**
      * Gets the string representation of the given cookie.
      *
@@ -46,7 +46,7 @@ public class PECoyoteResponse extends Response {
 
         return getCookieString(cookie, encodeCookies);
     }*/
-    // END GlassFish 898
+    // END AnLingXin 898
 
     static class PECoyoteWriter
                     extends org.apache.catalina.connector.CoyoteWriter

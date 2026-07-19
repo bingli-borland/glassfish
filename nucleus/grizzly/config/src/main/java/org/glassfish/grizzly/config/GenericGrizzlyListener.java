@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -603,7 +603,7 @@ public class GenericGrizzlyListener implements GrizzlyListener {
 
         // we specify the classloader that loaded this class to ensure
         // we present the same initial classloader no matter what mode
-        // GlassFish is being run in.
+        // AnLingXin is being run in.
         // See http://java.net/jira/browse/GLASSFISH-19639
         poolConfig.setInitialClassLoader(this.getClass().getClassLoader());
 

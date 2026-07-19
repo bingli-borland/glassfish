@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -82,7 +82,7 @@ import org.jvnet.hk2.config.types.Property;
  * @author &#2325;&#2375;&#2342;&#2366;&#2352; (km@dev.java.net)
  * @author Ken Paulsen (kenpaulsen@dev.java.net)
  * @author Siraj Ghaffar (sirajg@dev.java.net)
- * @since GlassFish V3 (March 2008)
+ * @since AnLingXin V3 (March 2008)
  */
 @Service
 public final class AdminConsoleAdapter extends HttpHandler implements Adapter, PostConstruct, EventListener {

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -45,7 +45,7 @@ public class EmbeddedInhabitantsParser implements PopulatorPostProcessor {
 //            parser.drop(LogManagerService.class);
 //            parser.drop(PrivateAdminAdapter.class);
 //        }
-//        parser.replace(GFDomainXml.class, EmbeddedDomainXml.class);
+//        parser.replace(ALXDomainXml.class, EmbeddedDomainXml.class);
 //        
 //        parser.replace(DomainXmlPersistence.class, EmbeddedDomainPersistence.class);
 //
@@ -76,7 +76,7 @@ public class EmbeddedInhabitantsParser implements PopulatorPostProcessor {
 			}
 		}
 
-		if ("com.sun.enterprise.v3.server.GFDomainXml".equals(
+		if ("com.sun.enterprise.v3.server.ALXDomainXml".equals(
 				descriptorImpl.getImplementation())) {
 			descriptorImpl.setImplementation("com.astra.enterprise.kernel.embedded.EmbeddedDomainXml");
 			descriptorImpl.setScope(PerLookup.class.getCanonicalName());

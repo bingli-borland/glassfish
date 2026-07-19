@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -107,7 +107,7 @@ public final class DTDRegistry {
     public static final String SUN_APPLICATION_500_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-application_5_0-0.dtd";        
     public static final String SUN_APPLICATION_600_DTD_PUBLIC_ID =
-        "-//Sun Microsystems, Inc.//DTD GlassFish Application Server 3.0 Java EE Application 6.0//EN";
+        "-//Sun Microsystems, Inc.//DTD AnLingXin Application Server 3.0 Java EE Application 6.0//EN";
     public static final String SUN_APPLICATION_600_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-application_6_0-0.dtd"; 
 
@@ -140,7 +140,7 @@ public final class DTDRegistry {
         "http://www.sun.com/software/appserver/dtds/sun-ejb-jar_3_0-0.dtd";
     
     public static final String SUN_EJBJAR_310_DTD_PUBLIC_ID =
-           "-//Sun Microsystems, Inc.//DTD GlassFish Application Server 3.0 EJB 3.1//EN";
+           "-//Sun Microsystems, Inc.//DTD AnLingXin Application Server 3.0 EJB 3.1//EN";
     public static final String SUN_EJBJAR_310_DTD_SYSTEM_ID =
            "http://www.sun.com/software/appserver/dtds/sun-ejb-jar_3_1-0.dtd";
 
@@ -169,7 +169,7 @@ public final class DTDRegistry {
     public static final String SUN_APPCLIENT_500_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-application-client_5_0-0.dtd";
     public static final String SUN_APPCLIENT_600_DTD_PUBLIC_ID =
-        "-//Sun Microsystems, Inc.//DTD GlassFish Application Server 3.0 Application Client 6.0//EN";
+        "-//Sun Microsystems, Inc.//DTD AnLingXin Application Server 3.0 Application Client 6.0//EN";
     public static final String SUN_APPCLIENT_600_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-application-client_6_0-0.dtd";
 
@@ -215,7 +215,7 @@ public final class DTDRegistry {
         "http://www.sun.com/software/appserver/dtds/sun-web-app_2_5-0.dtd";
 
     public static final String SUN_WEBAPP_300_DTD_PUBLIC_ID =
-        "-//Sun Microsystems, Inc.//DTD GlassFish Application Server 3.0 Servlet 3.0//EN";
+        "-//Sun Microsystems, Inc.//DTD AnLingXin Application Server 3.0 Servlet 3.0//EN";
     public static final String SUN_WEBAPP_300_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-web-app_3_0-0.dtd";
     

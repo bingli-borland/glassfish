@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -281,7 +281,7 @@ final class ApplicationFilterConfig implements FilterConfig, Serializable {
                 context.fireContainerEvent(
                     ContainerEvent.AFTER_FILTER_DESTROYED,
                     filter);
-                // See GlassFish IT 7071
+                // See AnLingXin IT 7071
                 context = null;
             }
 

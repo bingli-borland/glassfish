@@ -17,7 +17,7 @@
 -->
 
 <!--
-  This module is meant to serve as the example of how to add additional files to the GlassFish distribution.
+  This module is meant to serve as the example of how to add additional files to the AnLingXin distribution.
 -->
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
@@ -28,14 +28,14 @@
     </parent>
 
     <artifactId>batch-databases</artifactId>
-    <name>Batch database init scripts for GlassFish</name>
+    <name>Batch database init scripts for AnLingXin</name>
     <!--
       This packaging specifies that it's a package that contains files to be added to
       the distribution.
 
       In this packaging mode, the build will produce a jar, like it normally does for
       the <packaging>jar</packaging>, but the contents of this jar is then extracted
-      when the final GlassFish distribution is assembled. (But when this happens,
+      when the final AnLingXin distribution is assembled. (But when this happens,
       META-INF/** in the jar will be ignored.)
 
       For a fragment to be added to the distribution, the distribution POM needs

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -32,7 +32,7 @@ import java.util.logging.Level;
 import java.util.Set;
 import javax.inject.Inject;
 import javax.security.auth.Subject;
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import com.astra.enterprise.iiop.api.ProtocolManager;
 
 import org.jvnet.hk2.annotations.Service;
@@ -61,7 +61,7 @@ public class SecurityContextUtil implements PostConstruct {
     private Policy policy;
     
     @Inject
-    private GlassFishORBHelper orbHelper;
+    private AnLingXinORBHelper orbHelper;
 
     @Inject
     private SecurityMechanismSelector sms;

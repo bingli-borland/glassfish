@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -178,7 +178,7 @@ public class WindowsService extends NonSMFServiceAdapter {
     @Override
     public final void initializeInternal() {
         try {
-            getTokenMap().put(DISPLAY_NAME_TN, info.serverDirs.getServerName() + " GlassFish Server");
+            getTokenMap().put(DISPLAY_NAME_TN, info.serverDirs.getServerName() + " AnLingXin Server");
             setTemplateFile(TEMPLATE_FILE_NAME);
             setSourceWin32Exe();
             targetDir = new File(getServerDirs().getServerDir(), TARGET_DIR);

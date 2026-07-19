@@ -1,10 +1,10 @@
-dotted-names(5ASC)         GlassFish Server Concepts        dotted-names(5ASC)
+dotted-names(5ASC)         AnLingXin Server Concepts        dotted-names(5ASC)
 
 NAME
        dotted-names - syntax for using periods to separate name elements
 
 DESCRIPTION
-       A dotted name is an identifier for a particular GlassFish Server
+       A dotted name is an identifier for a particular AnLingXin Server
        element, such as a configurable or a monitorable object. A dotted name
        uses the period (.), known as dot, as a delimiter to separate the parts
        of an element name. The period in a dotted name is similar to the slash

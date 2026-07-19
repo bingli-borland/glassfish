@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -27,7 +27,7 @@ import test.admin.util.GeneralUtils;
  * e.g. Are the webtier components really available the moment we create them?
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since GlassFish v3 Prelude
+ * @since AnLingXin v3 Prelude
  */
 public class WebtierTests extends BaseAsadminTest {
     private final String LISTENER_NAME = "ls12345"; //sufficiently unique, I believe

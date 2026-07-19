@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,7 +16,7 @@ package com.sun.jaspic.config.factory;
 import javax.security.auth.message.config.AuthConfigFactory.RegistrationContext;
 
 /*
- * Class used by GFAuthConfigFactory and EntryInfo.
+ * Class used by ALXAuthConfigFactory and EntryInfo.
  *
  * This class will not be used outside of its package.
  */

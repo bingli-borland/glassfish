@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -57,7 +57,7 @@ public class AppClientGroupFacadeGenerator {
     private static final String GLASSFISH_APPCLIENT_GROUP_FACADE_CLASS_NAME =
             "com.astra.enterprise.appclient.client.AppClientGroupFacade";
     
-    private static final Attributes.Name GLASSFISH_APPCLIENT_GROUP = new Attributes.Name("GlassFish-AppClient-Group");
+    private static final Attributes.Name GLASSFISH_APPCLIENT_GROUP = new Attributes.Name("AnLingXin-AppClient-Group");
     private static final String GF_CLIENT_MODULE_NAME = "com.astra.enterprise.main.appclient.gf-client-module";
 
     private static final String GROUP_FACADE_ALREADY_GENERATED = "groupFacadeAlreadyGenerated";

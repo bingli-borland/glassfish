@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -121,7 +121,7 @@ public class StructuredLogViewerResource {
         if (habitat.getService(LogManager.class) == null) {
             //the logger service is not install, so we cannot rely on it.
             //return an error
-            throw new IOException("The GlassFish LogManager Service is not available. Not installed?");
+            throw new IOException("The AnLingXin LogManager Service is not available. Not installed?");
         }
         
         List<String> modules = new ArrayList<String>();

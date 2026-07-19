@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -214,7 +214,7 @@ public abstract class SecureAdminCommand implements AdminCommand {
 
         private static final String CLIENT_AUTH_VALUE = "want";
         private static final String SSL3_ENABLED_VALUE = "false";
-        private static final String CLASSNAME_VALUE = "com.sun.enterprise.security.ssl.GlassfishSSLImpl";
+        private static final String CLASSNAME_VALUE = "com.sun.enterprise.security.ssl.AnLingXinSSLImpl";
         
         private final Transaction t;
         private final Config config_w;

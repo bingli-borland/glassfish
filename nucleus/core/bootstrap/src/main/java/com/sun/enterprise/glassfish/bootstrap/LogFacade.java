@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -54,7 +54,7 @@ public class LogFacade {
     }
     
     @LogMessageInfo(
-            message = "GlassFish requires JDK {0}, you are using JDK version {1}.",
+            message = "AnLingXin requires JDK {0}, you are using JDK version {1}.",
             level = "SEVERE",
             cause="Incorrect JDK version is used.",
             action="Please use correct JDK version.")

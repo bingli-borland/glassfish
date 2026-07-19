@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ import java.util.logging.Logger;
 
 public class LogFacade {
 
-    @LoggerInfo(subsystem = "GlassFish-Concurrency", description = "GlassFish Concurrency Logger", publish = true)
+    @LoggerInfo(subsystem = "AnLingXin-Concurrency", description = "AnLingXin Concurrency Logger", publish = true)
     private static final String LOGGER_NAME = "javax.enterprise.concurrent";
 
     @LogMessagesResourceBundle

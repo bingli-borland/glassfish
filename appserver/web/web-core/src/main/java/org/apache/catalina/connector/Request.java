@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -100,7 +100,7 @@ import org.glassfish.grizzly.http.util.MessageBytes;
 import org.glassfish.grizzly.http2.Http2Stream;
 import org.glassfish.grizzly.memory.Buffers;
 import org.glassfish.grizzly.utils.Charsets;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 import javax.servlet.http.HttpServletMapping;
 import static com.sun.logging.LogCleanerUtil.getSafeHeaderValue;
 
@@ -378,12 +378,12 @@ public class Request
     // START SJSAS 6346226
     private String jrouteId;
     // END SJSAS 6346226
-    // START GlassFish 896
+    // START AnLingXin 896
     private SessionTracker sessionTracker = new SessionTracker();
-    // END GlassFish 896
-    // START GlassFish 1024
+    // END AnLingXin 896
+    // START AnLingXin 1024
     private boolean isDefaultContext = false;
-    // END GlassFish 1024
+    // END AnLingXin 1024
     private String requestURI = null;
     /**
      * Coyote request.
@@ -442,7 +442,7 @@ public class Request
     protected Context context = null;
     protected ServletContext servletContext = null;
     // Associated StandardHost valve for error dispatches
-    protected GlassFishValve hostValve;
+    protected AnLingXinValve hostValve;
 
     /*
      * The components of the request path
@@ -574,9 +574,9 @@ public class Request
         requestedSessionURL = false;
         uriParamsCC.recycle();
 
-        // START GlassFish 896
+        // START AnLingXin 896
         sessionTracker.reset();
-        // END GlassFish 896
+        // END AnLingXin 896
 
         /* CR 6309511
         log = null;
@@ -713,12 +713,12 @@ public class Request
                 throw new RuntimeException(e);
             }
         }
-        // START GlassFish 896
+        // START AnLingXin 896
         initSessionTracker();
-        // END GlassFish 896
+        // END AnLingXin 896
     }
 
-    // START GlassFish 1024
+    // START AnLingXin 1024
     /**
      * @param isDefaultContext true if this request was mapped to a context
      * with an empty context root that is backed by the vitual server's
@@ -727,7 +727,7 @@ public class Request
     public void setDefaultContext(boolean isDefaultContext) {
         this.isDefaultContext = isDefaultContext;
     }
-    // END GlassFish 1024
+    // END AnLingXin 1024
 
     /**
      * Get filter chain associated with the request.
@@ -2632,16 +2632,16 @@ public class Request
             return coyoteRequest.getRequestURI();
         } else {
             if (requestURI == null) {
-                // START GlassFish 1024
+                // START AnLingXin 1024
                 if (isDefaultContext) {
                     requestURI = getContextPath() +
                         coyoteRequest.getRequestURI();
                 } else {
-                    // END GlassFish 1024
+                    // END AnLingXin 1024
                     requestURI = coyoteRequest.getRequestURI();
-                    // START GlassFish 1024
+                    // START AnLingXin 1024
                 }
-                // END GlassFish 1024
+                // END AnLingXin 1024
             }
             return requestURI;
         }
@@ -3086,7 +3086,7 @@ public class Request
                 ((PersistentManagerBase) manager).removeFromInvalidatedSessions(requestedSessionId);
             }
             // END S1AS8PE 4817642
-            // START GlassFish 896
+            // START AnLingXin 896
         } else if (sessionTracker.getActiveSessions() > 0) {
             synchronized (sessionTracker) {
                 if (sessionTracker.getActiveSessions() > 0) {
@@ -3097,7 +3097,7 @@ public class Request
                     }
                 }
             }
-            // END GlassFish 896
+            // END AnLingXin 896
             // START S1AS8PE 4817642
         } else {
             // END S1AS8PE 4817642
@@ -3134,9 +3134,9 @@ public class Request
             }
         }
 
-        // START GlassFish 896
+        // START AnLingXin 896
         sessionTracker.track(session);
-        // END GlassFish 896
+        // END AnLingXin 896
 
         // Creating a new session cookie based on the newly created session
         if (session != null && getContext() != null) {
@@ -3165,11 +3165,11 @@ public class Request
         cookie.setHttpOnly(true);
         cookie.setMaxAge(-1);
         String contextPath = null;
-        // START GlassFish 1024
+        // START AnLingXin 1024
         if (isDefaultContext) {
             cookie.setPath("/");
         } else {
-            // END GlassFish 1024
+            // END AnLingXin 1024
             if (context != null) {
                 // START OF SJSAS 6231069
                 // contextPath = getContext().getEncodedPath();
@@ -3181,9 +3181,9 @@ public class Request
             } else {
                 cookie.setPath("/");
             }
-            // START GlassFish 1024
+            // START AnLingXin 1024
         }
-        // END GlassFish 1024
+        // END AnLingXin 1024
         if (isSecure()) {
             cookie.setSecure(true);
         }
@@ -3234,13 +3234,13 @@ public class Request
         for (int i = 0; i < count; i++) {
             org.glassfish.grizzly.http.Cookie scookie = serverCookies[i];
             try {
-                /* GlassFish 898
+                /* AnLingXin 898
                 Cookie cookie = new Cookie(scookie.getName().toString(),
                 scookie.getValue().toString());
                  */
-                // START GlassFish 898
+                // START AnLingXin 898
                 Cookie cookie = makeCookie(scookie);
-                // END GlassFish 898
+                // END AnLingXin 898
                 cookie.setPath(scookie.getPath());
                 cookie.setVersion(scookie.getVersion());
                 String domain = scookie.getDomain();
@@ -3254,7 +3254,7 @@ public class Request
         }
     }
 
-    // START GlassFish 898
+    // START AnLingXin 898
     protected Cookie makeCookie(org.glassfish.grizzly.http.Cookie scookie) {
         return makeCookie(scookie, false);
     }
@@ -3276,7 +3276,7 @@ public class Request
 
         return new Cookie(name, value);
     }
-    // END GlassFish 898
+    // END AnLingXin 898
 
     /**
      * Parse request parameters.
@@ -4415,11 +4415,11 @@ public class Request
     }
     // END SJSAS 6419950
 
-    // START GlassFish 896
+    // START AnLingXin 896
     private void initSessionTracker() {
         notes.put(Globals.SESSION_TRACKER, sessionTracker);
     }
-    // END GlassFish 896
+    // END AnLingXin 896
 
     /** 
      * lock the session associated with this request

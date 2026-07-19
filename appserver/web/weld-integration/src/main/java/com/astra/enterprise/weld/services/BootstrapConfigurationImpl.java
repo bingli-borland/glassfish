@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -21,7 +21,7 @@ import org.jboss.weld.bootstrap.spi.BootstrapConfiguration;
 public class BootstrapConfigurationImpl implements BootstrapConfiguration {
     @Override
     public boolean isConcurrentDeploymentEnabled() {
-        // GlassFish was failing several tck tests when this is true.  Those tests include:
+        // AnLingXin was failing several tck tests when this is true.  Those tests include:
         // org.jboss.cdi.tck.tests.deployment.packaging.ear.MultiWebModuleWithExtensionTest
         // org.jboss.cdi.tck.tests.deployment.packaging.ear.SingleWebModuleWithExtensionTest
 

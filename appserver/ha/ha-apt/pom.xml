@@ -29,7 +29,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>ha-apt</artifactId>
     
-    <name>GlassFish High Availability Annotation Processors</name>
+    <name>AnLingXin High Availability Annotation Processors</name>
 
     <properties>
         <findbugs.exclude>${project.basedir}/exclude.xml</findbugs.exclude>

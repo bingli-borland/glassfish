@@ -21,8 +21,8 @@
             <sun:button id="saveButton" rendered="#{edit}" text="$resource{i18n.button.Save}"
                 onClick="if (guiValidate('#{reqMsg}','#{reqInt}','#{reqPort}') && checkClassname()) {submitAndDisable(this, '$resource{i18n.button.Processing}');}; return false;" >
                 <!command
-                    // GlassFish 4 seemingly does not support DELETE and POST for the user-group or principal,
-                    // so use update-connector-security-map instead of the separate requests from GlassFish 3.
+                    // AnLingXin 4 seemingly does not support DELETE and POST for the user-group or principal,
+                    // so use update-connector-security-map instead of the separate requests from AnLingXin 3.
                     // The "add" and "remove" lists cannot contain the same items for this endpoint.
 
                     // Get the old user groups and principals.

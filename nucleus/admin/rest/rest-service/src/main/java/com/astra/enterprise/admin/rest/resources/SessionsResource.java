@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -42,7 +42,7 @@ import com.astra.enterprise.internal.api.RemoteAdminAccessException;
 import org.glassfish.jersey.internal.util.collection.Ref;
 
 /**
- * Represents sessions with GlassFish Rest service
+ * Represents sessions with AnLingXin Rest service
  * @author Mitesh Meswani
  */
 @Path("/sessions")
@@ -54,9 +54,9 @@ public class SessionsResource extends AbstractResource {
     private Ref<Request> request;
 
     /**
-     * Get a new session with GlassFish Rest service
+     * Get a new session with AnLingXin Rest service
      * If a request lands here when authentication has been turned on => it has been authenticated.
-     * @return a new session with GlassFish Rest service
+     * @return a new session with AnLingXin Rest service
      */
     @POST
     @Consumes({MediaType.APPLICATION_JSON, MediaType.APPLICATION_XML, MediaType.APPLICATION_FORM_URLENCODED})

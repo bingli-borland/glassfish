@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -18,8 +18,8 @@ import java.util.*;
 import java.security.*;
 
 import com.sun.enterprise.util.i18n.StringManager;
-import com.sun.enterprise.universal.GFBase64Decoder;
-import com.sun.enterprise.universal.GFBase64Encoder;
+import com.sun.enterprise.universal.ALXBase64Decoder;
+import com.sun.enterprise.universal.ALXBase64Encoder;
 
 /**
  * Util class for salted SHA processing.
@@ -150,7 +150,7 @@ public class SSHA
         System.arraycopy(hash, 0, res, 0, resultLength);
         System.arraycopy(salt, 0, res, resultLength, salt.length);
 
-        GFBase64Encoder encoder = new GFBase64Encoder();
+        ALXBase64Encoder encoder = new ALXBase64Encoder();
         String encoded = encoder.encode(res);
 
         String out = SSHA_256_TAG + encoded;
@@ -289,7 +289,7 @@ public class SSHA
             ssha = encoded.substring(SSHA_TAG.length());
         }
                
-        GFBase64Decoder decoder = new GFBase64Decoder();
+        ALXBase64Decoder decoder = new ALXBase64Decoder();
         byte[] result = null;
       
         try {

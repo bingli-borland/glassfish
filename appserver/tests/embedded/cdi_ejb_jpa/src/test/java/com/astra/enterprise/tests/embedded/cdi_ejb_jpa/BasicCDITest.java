@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -15,9 +15,9 @@ package com.astra.enterprise.tests.embedded.cdi_ejb_jpa;
 
 import junit.framework.Assert;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishProperties;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 import com.astra.enterprise.embeddable.archive.ScatteredArchive;
 import com.astra.enterprise.embeddable.archive.ScatteredEnterpriseArchive;
 import com.astra.enterprise.embeddable.web.HttpListener;
@@ -45,9 +45,9 @@ public class BasicCDITest{
     @Test
     public void test() throws Exception {
 
-        GlassFishProperties props = new GlassFishProperties();
+        AnLingXinProperties props = new AnLingXinProperties();
         props.setPort("http-listener", 8080);
-        GlassFish glassfish = GlassFishRuntime.bootstrap().newGlassFish(props);
+        AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish(props);
         glassfish.start();
 
         // Test Scattered Web Archive

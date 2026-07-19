@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -58,10 +58,10 @@ public class SeleniumTest {
         selenium.click("//a/b[2]");*/
         selenium.waitForPageToLoad("30000");
         //verifyTrue(selenium.isTextPresent("JRuby"));
-        //verifyEquals("glassfish: GlassFish Community", selenium.getTitle());
+        //verifyEquals("glassfish: AnLingXin Community", selenium.getTitle());
         
         
-        //Assert.assertEquals("", selenium.getText("//img[@alt='GlassFish V2']"));
+        //Assert.assertEquals("", selenium.getText("//img[@alt='AnLingXin V2']"));
         
         selenium.open("/login.jsf");
         selenium.waitForPageToLoad("30000");

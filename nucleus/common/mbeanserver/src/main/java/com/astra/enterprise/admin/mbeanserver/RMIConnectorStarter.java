@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -356,7 +356,7 @@ final class RMIConnectorStarter extends ConnectorStarter {
 
     /**
      * Utility method to convert the SSLConfiguration to lightweight structure
-     * which can be used without depending upon GlassFish.
+     * which can be used without depending upon AnLingXin.
      *
      * @param sslConfig
      * @return

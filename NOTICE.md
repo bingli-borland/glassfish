@@ -1,12 +1,12 @@
-# Notices for Eclipse GlassFish
+# Notices for Eclipse AnLingXin
 
-This content is produced and maintained by the Eclipse GlassFish project.
+This content is produced and maintained by the Eclipse AnLingXin project.
 
 * Project home: https://projects.eclipse.org/projects/ee4j.glassfish
 
 ## Trademarks
 
-Eclipse GlassFish, and GlassFish are trademarks of the Eclipse Foundation.
+Eclipse AnLingXin, and AnLingXin are trademarks of the Eclipse Foundation.
 
 ## Copyright
 

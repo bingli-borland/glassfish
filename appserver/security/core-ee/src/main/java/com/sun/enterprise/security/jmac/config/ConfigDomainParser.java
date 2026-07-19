@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -137,8 +137,8 @@ public class ConfigDomainParser implements ConfigParser {
             layersWithDefault.add(intercept);
         }
 
-        GFServerConfigProvider.InterceptEntry intEntry =
-            (GFServerConfigProvider.InterceptEntry)newConfig.get(intercept);
+        ALXServerConfigProvider.InterceptEntry intEntry =
+            (ALXServerConfigProvider.InterceptEntry)newConfig.get(intercept);
 
         if (intEntry != null) {
             throw new IOException("found multiple MessageSecurityConfig " +
@@ -146,7 +146,7 @@ public class ConfigDomainParser implements ConfigParser {
         }
 
         // create new intercept entry
-        intEntry = new GFServerConfigProvider.InterceptEntry(defaultClientID,
+        intEntry = new ALXServerConfigProvider.InterceptEntry(defaultClientID,
                 defaultServerID, null);
         newConfig.put(intercept, intEntry);
         return intercept;
@@ -206,12 +206,12 @@ public class ConfigDomainParser implements ConfigParser {
         }
 
         // create ID entry
-        GFServerConfigProvider.IDEntry idEntry =
-                new GFServerConfigProvider.IDEntry(type, moduleClass,
+        ALXServerConfigProvider.IDEntry idEntry =
+                new ALXServerConfigProvider.IDEntry(type, moduleClass,
                 requestPolicy, responsePolicy, options);
 
-        GFServerConfigProvider.InterceptEntry intEntry =
-                (GFServerConfigProvider.InterceptEntry)newConfig.get(intercept);
+        ALXServerConfigProvider.InterceptEntry intEntry =
+                (ALXServerConfigProvider.InterceptEntry)newConfig.get(intercept);
         if (intEntry == null) {
             throw new IOException
                 ("intercept entry for " + intercept +

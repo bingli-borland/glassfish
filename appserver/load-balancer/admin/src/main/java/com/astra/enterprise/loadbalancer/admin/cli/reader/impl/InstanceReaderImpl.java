@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -33,7 +33,7 @@ import org.glassfish.grizzly.config.dom.Protocol;
 import org.glassfish.grizzly.config.dom.Protocols;
 import java.net.InetAddress;
 import java.util.Iterator;
-import com.astra.enterprise.config.support.GlassFishConfigBean;
+import com.astra.enterprise.config.support.AnLingXinConfigBean;
 import com.astra.enterprise.config.support.PropertyResolver;
 import com.astra.enterprise.loadbalancer.admin.cli.LbLogUtil;
 import com.astra.enterprise.loadbalancer.admin.cli.reader.api.LoadbalancerReader;
@@ -126,7 +126,7 @@ public class InstanceReaderImpl implements InstanceReader {
         PropertyResolver resolver = new PropertyResolver(_domain, _server.getName());
         while (listenerIter.hasNext()) {
             NetworkListener listener = listenerIter.next();
-            NetworkListener rawListener = GlassFishConfigBean.getRawView(listener);
+            NetworkListener rawListener = AnLingXinConfigBean.getRawView(listener);
             if (rawListener.getName().equals(ADMIN_LISTENER)) {
                 continue;
             }

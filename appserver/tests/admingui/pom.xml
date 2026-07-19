@@ -24,7 +24,7 @@
     <artifactId>admingui</artifactId>
     <version>1.0</version>
     <packaging>pom</packaging>
-    <name>GlassFish admingui Tests</name>  
+    <name>AnLingXin admingui Tests</name>  
 
     <modules>
     	<module>auto-test</module>

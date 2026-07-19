@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,7 +19,7 @@ import com.sun.enterprise.glassfish.bootstrap.StartupContextUtil;
 import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
 import com.astra.enterprise.internal.api.ServerContext;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import javax.inject.Inject;
 
 import org.jvnet.hk2.annotations.Service;
@@ -91,8 +91,8 @@ public class ServerContextImpl implements ServerContext, PostConstruct {
     }
 
     public InitialContext getInitialContext() {
-        GlassfishNamingManager gfNamingManager = 
-            services.getService(GlassfishNamingManager.class);
+        AnLingXinNamingManager gfNamingManager = 
+            services.getService(AnLingXinNamingManager.class);
         return (InitialContext)gfNamingManager.getInitialContext();
     }
 

@@ -32,7 +32,7 @@
     <packaging>pom</packaging>
     <version>1.0</version>
 
-    <name>GlassFish HK2 Isolation WebApps</name>  
+    <name>AnLingXin HK2 Isolation WebApps</name>  
     <modules>
         <module>iso1</module>
         <module>iso2</module>

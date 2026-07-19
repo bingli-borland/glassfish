@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -185,18 +185,18 @@ public class WarHandler extends AbstractArchiveHandler {
         if (runtimeAltDDFile != null &&
                 "alx-web.xml".equals(runtimeAltDDFile.getPath()) &&
                 runtimeAltDDFile.isFile()) {
-            webXmlParser = new GlassFishWebXmlParser(archive);
+            webXmlParser = new AnLingXinWebXmlParser(archive);
         } else if (!gfDDOverWLSDD && !ignoreWLSDD && hasWSLDD) {
             webXmlParser = new WeblogicXmlParser(archive);
         } else if (archive.exists(GLASSFISH_WEB_XML)) {
-            webXmlParser = new GlassFishWebXmlParser(archive);
+            webXmlParser = new AnLingXinWebXmlParser(archive);
         } else if (archive.exists(SUN_WEB_XML)) {
             webXmlParser = new SunWebXmlParser(archive);
         } else if (gfDDOverWLSDD && !ignoreWLSDD && hasWSLDD) {
             webXmlParser = new WeblogicXmlParser(archive);
         } else { // default
             if (gfDDOverWLSDD || ignoreWLSDD) {
-                webXmlParser = new GlassFishWebXmlParser(archive);
+                webXmlParser = new AnLingXinWebXmlParser(archive);
             } else {
                 webXmlParser = new WeblogicXmlParser(archive);
             }
@@ -234,13 +234,13 @@ public class WarHandler extends AbstractArchiveHandler {
                 } catch (MalformedURLException mue1) {
                     // Not a URL, interpret as file
                     File file = new File(path);
-                    // START GlassFish 904
+                    // START AnLingXin 904
                     if (!file.isAbsolute()) {
                         // Resolve relative extra class path to the
                         // context's docroot
                         file = new File(base.getPath(), path);
                     }
-                    // END GlassFish 904
+                    // END AnLingXin 904
 
                     try {
                         URL url = file.toURI().toURL();
@@ -588,9 +588,9 @@ public class WarHandler extends AbstractArchiveHandler {
         }
     }
 
-    protected class GlassFishWebXmlParser extends SunWebXmlParser {
+    protected class AnLingXinWebXmlParser extends SunWebXmlParser {
 
-        GlassFishWebXmlParser(ReadableArchive archive)
+        AnLingXinWebXmlParser(ReadableArchive archive)
                 throws XMLStreamException, IOException {
 
             super(archive);

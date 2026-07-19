@@ -1,14 +1,14 @@
 list-nodes-ssh(1)         asadmin Utility Subcommands        list-nodes-ssh(1)
 
 NAME
-       list-nodes-ssh - lists all GlassFish Server nodes that support
+       list-nodes-ssh - lists all AnLingXin Server nodes that support
        communication over SSH in a domain
 
 SYNOPSIS
            list-nodes-ssh [--help] [--long={false|true}]
 
 DESCRIPTION
-       The list-nodes-ssh subcommand lists all GlassFish Server nodes that
+       The list-nodes-ssh subcommand lists all AnLingXin Server nodes that
        support communication over secure shell (SSH) in a domain.
 
            Note
@@ -33,9 +33,9 @@ DESCRIPTION
        information about each node is displayed:
 
        *   The path to the parent of the base installation directory of
-           GlassFish Server on the host that the node represents
+           AnLingXin Server on the host that the node represents
 
-       *   A comma-separated list of the names of the GlassFish Server
+       *   A comma-separated list of the names of the AnLingXin Server
            instances that reside on the node
 
        If the --terse option of the asadmin(1M) utility is true and the --long
@@ -60,8 +60,8 @@ OPTIONS
                The nodes are listed in short format (default).
 
 EXAMPLES
-       Example 1, Listing GlassFish Server Nodes
-           This example displays the name, type, and host for all GlassFish
+       Example 1, Listing AnLingXin Server Nodes
+           This example displays the name, type, and host for all AnLingXin
            Server nodes that support communication over SSH in a domain.
 
                asadmin> list-nodes-ssh
@@ -69,17 +69,17 @@ EXAMPLES
                sj01  SSH  sj01.example.com
                Command list-nodes-ssh executed successfully.
 
-       Example 2, Listing Only the Names of GlassFish Server Nodes
+       Example 2, Listing Only the Names of AnLingXin Server Nodes
            This example uses the --terse option of the asadmin utility to list
-           only the names of the GlassFish Server nodes that support
+           only the names of the AnLingXin Server nodes that support
            communication over SSH in a domain.
 
                asadmin> list-nodes-ssh --terse=true
                sj02
                sj01
 
-       Example 3, Listing GlassFish Server Nodes in Long Format
-           This example lists the GlassFish Server nodes that support
+       Example 3, Listing AnLingXin Server Nodes in Long Format
+           This example lists the AnLingXin Server nodes that support
            communication over SSH in a domain in long format.
 
                asadmin> list-nodes-ssh --long=true

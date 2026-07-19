@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -122,7 +122,7 @@ public class TokenResolver {
         String resolved = s;
 
         for (Token token : tokens) {
-            resolved = GFLauncherUtils.replace(resolved, token.token, token.value);
+            resolved = ALXLauncherUtils.replace(resolved, token.token, token.value);
         }
 
         return resolved;
@@ -141,8 +141,8 @@ public class TokenResolver {
                 break;
             }
 
-            replaced = GFLauncherUtils.replace(replaced, "%", "${");
-            replaced = GFLauncherUtils.replace(replaced, "%", "}");
+            replaced = ALXLauncherUtils.replace(replaced, "%", "${");
+            replaced = ALXLauncherUtils.replace(replaced, "%", "}");
         }
         if (replaced == null) {
             return s;
@@ -216,7 +216,7 @@ public class TokenResolver {
         if (s == null) {
             return false;
         }
-        if (GFLauncherUtils.isWindows() && hasWindowsToken(s)) {
+        if (ALXLauncherUtils.isWindows() && hasWindowsToken(s)) {
             return true;
         }
         if (s.indexOf(Token.TOKEN_START) >= 0) {

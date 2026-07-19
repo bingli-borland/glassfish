@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -63,7 +63,7 @@ public class JobsResource extends CompositeResource {
 
     /**
      * The GET method on this resource returns a list of Job entities that represent
-     * each recent or current job known to this GlassFish instance.
+     * each recent or current job known to this AnLingXin instance.
      * <p>
      * Roles: PaasAdmin, TenantAdmin
      * <p>

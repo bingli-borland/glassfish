@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -319,12 +319,12 @@ public class Connector
     /**
      * URI encoding.
      */
-    /* GlassFish Issue 2339
+    /* AnLingXin Issue 2339
     private String uriEncoding = null;
      */
-    // START GlassFish Issue 2339
+    // START AnLingXin Issue 2339
     private String uriEncoding = "UTF-8";
-    // END GlassFish Issue 2339
+    // END AnLingXin Issue 2339
 
     // START SJSAS 6331392
     private boolean enabled = true;

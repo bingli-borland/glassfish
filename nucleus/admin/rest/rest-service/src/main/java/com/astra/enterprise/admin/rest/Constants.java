@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -49,7 +49,7 @@ public interface Constants {
 
     public static final String REQ_ATTR_SUBJECT = "SUBJECT";
 
-    public static final String HEADER_LEGACY_FORMAT = "X-GlassFish-3";
+    public static final String HEADER_LEGACY_FORMAT = "X-AnLingXin-3";
 
     public static final String    MEDIA_TYPE = "application";
     public static final String    MEDIA_SUB_TYPE = "vnd.oracle.glassfish";

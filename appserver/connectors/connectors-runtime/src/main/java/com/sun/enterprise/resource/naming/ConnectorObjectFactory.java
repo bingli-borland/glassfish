@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -26,7 +26,7 @@ import com.sun.enterprise.deployment.ConnectorDescriptor;
 import com.sun.enterprise.resource.DynamicallyReconfigurableResource;
 import com.sun.enterprise.util.i18n.StringManager;
 import com.sun.logging.LogDomains;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import com.astra.enterprise.resourcebase.resources.api.PoolInfo;
 import com.astra.enterprise.resourcebase.resources.api.ResourceDeployer;
 import com.astra.enterprise.resourcebase.resources.api.ResourceInfo;
@@ -119,7 +119,7 @@ public class ConnectorObjectFactory implements ObjectFactory {
             mgr.setJndiName(derivedJndiName);
             mgr.setRarName(moduleName);
 
-            String logicalName = (String)env.get(GlassfishNamingManager.LOGICAL_NAME);
+            String logicalName = (String)env.get(AnLingXinNamingManager.LOGICAL_NAME);
             if(logicalName != null){
                 mgr.setLogicalName(logicalName);
             }

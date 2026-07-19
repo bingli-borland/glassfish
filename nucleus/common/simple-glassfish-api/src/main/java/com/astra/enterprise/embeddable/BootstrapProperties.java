@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,9 +16,9 @@ package com.astra.enterprise.embeddable;
 import java.util.Properties;
 
 /**
- * Encapsulates the set of properties required to bootstrap GlassFishRuntime.
+ * Encapsulates the set of properties required to bootstrap AnLingXinRuntime.
  * <p/>
- * <p/>Eg.., GlassFishRuntime.bootstrap(new BootstrapProperties());
+ * <p/>Eg.., AnLingXinRuntime.bootstrap(new BootstrapProperties());
  *
  * @author bhavanishankar@dev.java.net
  * @author Prasad.Subramanian@Sun.COM
@@ -85,7 +85,7 @@ public class BootstrapProperties {
     }
     
     /**
-     * Optionally set the installation root using which the GlassFish should run.
+     * Optionally set the installation root using which the AnLingXin should run.
      *
      * @param installRoot Location of installation root.
      * @return This object after setting the installation root.
@@ -103,6 +103,6 @@ public class BootstrapProperties {
         return properties.getProperty(INSTALL_ROOT_PROP_NAME);
     }
 
-    // Key for specifying which installation root the GlassFish should run with.
+    // Key for specifying which installation root the AnLingXin should run with.
     private static final String INSTALL_ROOT_PROP_NAME = "com.sun.aas.installRoot";
 }

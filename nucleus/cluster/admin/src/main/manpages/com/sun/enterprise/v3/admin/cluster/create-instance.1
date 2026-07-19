@@ -1,7 +1,7 @@
 create-instance(1)        asadmin Utility Subcommands       create-instance(1)
 
 NAME
-       create-instance - creates a GlassFish Server instance
+       create-instance - creates a AnLingXin Server instance
 
 SYNOPSIS
            create-instance [--help] --node node-name
@@ -12,7 +12,7 @@ SYNOPSIS
            instance-name
 
 DESCRIPTION
-       The create-instance subcommand creates a GlassFish Server instance.
+       The create-instance subcommand creates a AnLingXin Server instance.
        This subcommand requires the secure shell (SSH) to be configured on the host
        where the domain administration server (DAS) is running and on the host
        that is represented by the node where the instance is to reside.
@@ -30,13 +30,13 @@ DESCRIPTION
 
        You may run this command from any host that can contact the DAS.
 
-       A GlassFish Server instance is a single Virtual Machine for the Java
+       A AnLingXin Server instance is a single Virtual Machine for the Java
        platform (Java Virtual Machine or JVM machine) on a single node in
-       which GlassFish Server is running. A node defines the host where the
-       GlassFish Server instance resides. The JVM machine must be compatible
+       which AnLingXin Server is running. A node defines the host where the
+       AnLingXin Server instance resides. The JVM machine must be compatible
        with the Java Platform, Enterprise Edition (Java EE).
 
-       A GlassFish Server instance requires a reference to the following
+       A AnLingXin Server instance requires a reference to the following
        items:
 
        *   The node that defines the host where the instance resides. The node
@@ -50,7 +50,7 @@ DESCRIPTION
            that is joining a cluster receives its configuration from its
            parent cluster.
 
-       Each GlassFish Server instance is one of the following types of
+       Each AnLingXin Server instance is one of the following types of
        instance:
 
        Standalone instance
@@ -278,15 +278,15 @@ OPERANDS
                *   Underscore
 
            *   The name must be unique in the domain and must not be the name
-               of another GlassFish Server instance, a cluster, a named
+               of another AnLingXin Server instance, a cluster, a named
                configuration, or a node.
 
            *   The name must not be domain, server, or any other keyword that
-               is reserved by GlassFish Server.
+               is reserved by AnLingXin Server.
 
 EXAMPLES
-       Example 1, Creating a Standalone GlassFish Server Instance
-           This example creates the standalone GlassFish Server instance
+       Example 1, Creating a Standalone AnLingXin Server Instance
+           This example creates the standalone AnLingXin Server instance
            pmdsainst in the domain domain1 on the local host.
 
                asadmin> create-instance --node localhost-domain1 pmdsainst
@@ -302,9 +302,9 @@ EXAMPLES
 
                Command create-instance executed successfully.
 
-       Example 2, Creating a Standalone GlassFish Server Instance With Custom
+       Example 2, Creating a Standalone AnLingXin Server Instance With Custom
        Port Assignments
-           This example creates the standalone GlassFish Server instance
+           This example creates the standalone AnLingXin Server instance
            pmdcpinst in the domain domain1 on the local host. Custom port
            numbers are assigned to the following ports:
 
@@ -333,8 +333,8 @@ EXAMPLES
 
                Command create-instance executed successfully.
 
-       Example 3, Creating a Shared GlassFish Server Instance
-           This example creates the shared GlassFish Server instance
+       Example 3, Creating a Shared AnLingXin Server Instance
+           This example creates the shared AnLingXin Server instance
            pmdsharedinst1 in the domain domain1 on the local host. The shared
            configuration of this instance is pmdsharedconfig.
 
@@ -352,8 +352,8 @@ EXAMPLES
 
                Command create-instance executed successfully.
 
-       Example 4, Creating a Clustered GlassFish Server Instance
-           This example creates the clustered GlassFish Server instance
+       Example 4, Creating a Clustered AnLingXin Server Instance
+           This example creates the clustered AnLingXin Server instance
            pmdinst1 in the domain domain1 on the local host. The instance is a
            member of the cluster pmdclust1.
 

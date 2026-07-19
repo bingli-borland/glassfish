@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -44,7 +44,7 @@ import java.io.Serializable;
  * Handles work contexts submitted as part of the work instance
  *
  * @author Jagadish Ramu
- * @since GlassFish v3
+ * @since AnLingXin v3
  */
 @Service
 @PerLookup
@@ -326,7 +326,7 @@ public class WorkContextHandlerImpl implements WorkContextHandler {
                 }
                 setupCustomWorkContext(ic, listener, claz);
 
-                //Handle custom work contexts, if any, supported by GlassFish
+                //Handle custom work contexts, if any, supported by AnLingXin
             }
         }
 

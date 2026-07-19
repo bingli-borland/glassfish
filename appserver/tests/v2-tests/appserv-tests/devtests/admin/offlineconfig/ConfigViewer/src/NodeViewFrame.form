@@ -24,7 +24,7 @@
   </NonVisualComponents>
   <Properties>
     <Property name="defaultCloseOperation" type="int" value="3"/>
-    <Property name="title" type="java.lang.String" value="GlassFish Configuration Viewer"/>
+    <Property name="title" type="java.lang.String" value="AnLingXin Configuration Viewer"/>
     <Property name="focusable" type="boolean" value="false"/>
     <Property name="locationByPlatform" type="boolean" value="true"/>
   </Properties>

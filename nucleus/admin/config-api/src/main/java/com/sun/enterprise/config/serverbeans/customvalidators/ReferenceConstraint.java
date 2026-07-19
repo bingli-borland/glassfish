@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -41,7 +41,7 @@ public @interface ReferenceConstraint {
     Class<?>[] groups() default {};
     Class<? extends Payload>[] payload() default {};
     
-    /** In GlassFish a lot of configurations are made in batch and its references
+    /** In AnLingXin a lot of configurations are made in batch and its references
      * could not be fulfilled during creation process.
      */
     boolean skipDuringCreation();

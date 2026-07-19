@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -38,7 +38,7 @@ import java.security.Principal;
  * in order to map the security credentials between container and EIS domain
  *
  * @author Jagadish Ramu
- * @since GlassFish v3
+ * @since AnLingXin v3
  */
 //TODO V3 need contract based handlers for individual callbacks ?
 public class ConnectorCallbackHandler implements CallbackHandler {

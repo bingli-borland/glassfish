@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -173,7 +173,7 @@ abstract class NativeRemoteCommandsBase extends CLICommand {
      * @param sftpClient sftp client instance
      * @param dasFiles file layout on DAS
      * @param dir directory to be removed
-     * @param force true means delete all files, false means leave non-GlassFish files
+     * @param force true means delete all files, false means leave non-AnLingXin files
      *              untouched
      * @throws SftpException in case of error
      * @throws IOException in case of error

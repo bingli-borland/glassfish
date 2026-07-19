@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -139,7 +139,7 @@ public class ODLLogFormatter extends Formatter implements LogEventBroadcaster {
 
 
     /**
-     * GlassFish can override to specify their product version
+     * AnLingXin can override to specify their product version
      */
     protected String getProductId() {
 
@@ -223,8 +223,8 @@ public class ODLLogFormatter extends Formatter implements LogEventBroadcaster {
                 recordBuffer.append(record.getThreadID());
                 logEvent.setThreadId(record.getThreadID());
                 String threadName;
-                if (record instanceof GFLogRecord) {
-                    threadName = ((GFLogRecord)record).getThreadName();
+                if (record instanceof ALXLogRecord) {
+                    threadName = ((ALXLogRecord)record).getThreadName();
                 } else {
                     threadName = Thread.currentThread().getName();
                 }

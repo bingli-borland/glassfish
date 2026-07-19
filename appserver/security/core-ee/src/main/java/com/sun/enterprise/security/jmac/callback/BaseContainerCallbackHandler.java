@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -67,7 +67,7 @@ import com.sun.enterprise.security.auth.login.DistinguishedPrincipalCredential;
 import com.sun.enterprise.security.auth.login.common.LoginException;
 import com.sun.enterprise.security.auth.realm.certificate.CertificateRealm;
 import com.sun.enterprise.security.jmac.config.CallbackHandlerConfig;
-import com.sun.enterprise.security.jmac.config.GFServerConfigProvider;
+import com.sun.enterprise.security.jmac.config.ALXServerConfigProvider;
 import com.sun.enterprise.security.jmac.config.HandlerContext;
 import com.astra.enterprise.security.common.MasterPassword;
 import com.sun.enterprise.security.store.PasswordAdapter;
@@ -474,7 +474,7 @@ abstract class BaseContainerCallbackHandler
             }
             Subject s = LoginContextDriver.jmacLogin(pwdCallback.getSubject(),
                     username, passwd, realmName);
-            GFServerConfigProvider.setValidateRequestSubject(s);
+            ALXServerConfigProvider.setValidateRequestSubject(s);
             if(_logger.isLoggable(Level.FINE)){
                 _logger.log(Level.FINE, 
                     "JMAC: authentication succeeded for user = ", 

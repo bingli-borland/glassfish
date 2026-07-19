@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ import com.sun.enterprise.config.util.ConfigApiLoggerInfo;
 import com.sun.enterprise.util.LocalStringManager;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 
-import com.astra.enterprise.config.support.GlassFishConfigBean;
+import com.astra.enterprise.config.support.AnLingXinConfigBean;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.ConfigBeanProxy;
@@ -66,11 +66,11 @@ public class ConfigurationParser<C extends ConfigLoader> {
     public <T extends ConfigBeanProxy> void parseAndSetConfigBean(List<ConfigBeanDefaultValue> values) {
 
         ConfigParser configParser = new ConfigParser(serviceLocator);
-        // I don't use the GlassFish document here as I don't need persistence
-        final DomDocument doc = new DomDocument<GlassFishConfigBean>(serviceLocator) {
+        // I don't use the AnLingXin document here as I don't need persistence
+        final DomDocument doc = new DomDocument<AnLingXinConfigBean>(serviceLocator) {
             @Override
-            public Dom make(final ServiceLocator serviceLocator, XMLStreamReader xmlStreamReader, GlassFishConfigBean dom, ConfigModel configModel) {
-                return new GlassFishConfigBean(serviceLocator, this, dom, configModel, xmlStreamReader);
+            public Dom make(final ServiceLocator serviceLocator, XMLStreamReader xmlStreamReader, AnLingXinConfigBean dom, ConfigModel configModel) {
+                return new AnLingXinConfigBean(serviceLocator, this, dom, configModel, xmlStreamReader);
             }
         };
 

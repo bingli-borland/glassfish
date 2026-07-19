@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -32,7 +32,7 @@ import javax.sql.DataSource;
 //import com.sun.enterprise.connectors.ConnectorRuntime;
 import com.sun.appserv.connectors.internal.api.ConnectorRuntime;
 
-import com.sun.enterprise.universal.GFBase64Encoder;
+import com.sun.enterprise.universal.ALXBase64Encoder;
 
 import javax.security.auth.login.LoginException;
 import com.sun.enterprise.security.auth.realm.IASRealm;
@@ -466,7 +466,7 @@ public final class JDBCRealm extends DigestRealmBase {
     }
 
     private String base64Encode(byte[] bytes) {
-        GFBase64Encoder encoder = new GFBase64Encoder();
+        ALXBase64Encoder encoder = new ALXBase64Encoder();
         return encoder.encode(bytes);
 
         

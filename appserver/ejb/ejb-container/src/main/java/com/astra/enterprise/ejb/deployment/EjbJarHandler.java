@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -72,7 +72,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
     public String getVersionIdentifier(ReadableArchive archive) {
         String versionIdentifier = null;
         try {
-            GFEjbJarXMLParser gfXMLParser = new GFEjbJarXMLParser(archive);
+            ALXEjbJarXMLParser gfXMLParser = new ALXEjbJarXMLParser(archive);
             versionIdentifier = gfXMLParser.extractVersionIdentifierValue(archive);
         } catch (XMLStreamException e) {
             _logger.log(Level.SEVERE, e.getMessage());
@@ -96,8 +96,8 @@ public class EjbJarHandler extends AbstractArchiveHandler {
             // if user does not specify the compatibility property
             // let's see if it's defined in alx-ejb-jar.xml
             if (compatProp == null) {
-                GFEjbJarXMLParser gfEjbJarXMLParser =
-                        new GFEjbJarXMLParser(context.getSource());
+                ALXEjbJarXMLParser gfEjbJarXMLParser =
+                        new ALXEjbJarXMLParser(context.getSource());
                 compatProp = gfEjbJarXMLParser.getCompatibilityValue();
                 if (compatProp != null) {
                     context.getAppProps().put(
@@ -155,11 +155,11 @@ public class EjbJarHandler extends AbstractArchiveHandler {
         return cloader;
     }
 
-    private static class GFEjbJarXMLParser {
+    private static class ALXEjbJarXMLParser {
         private XMLStreamReader parser = null;
         private String compatValue = null;
 
-        GFEjbJarXMLParser(ReadableArchive archive) throws XMLStreamException, FileNotFoundException, IOException {
+        ALXEjbJarXMLParser(ReadableArchive archive) throws XMLStreamException, FileNotFoundException, IOException {
             InputStream input = null;
             File runtimeAltDDFile = archive.getArchiveMetaData(
                 DeploymentProperties.RUNTIME_ALT_DD, File.class);

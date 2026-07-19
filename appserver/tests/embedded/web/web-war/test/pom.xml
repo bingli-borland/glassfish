@@ -29,7 +29,7 @@
 
     <groupId>org.glassfish.tests.embedded-web-war</groupId>
     <artifactId>test</artifactId>
-    <name>GlassFish Embedded Web war test: test</name>
+    <name>AnLingXin Embedded Web war test: test</name>
 
     <build>
         <plugins>

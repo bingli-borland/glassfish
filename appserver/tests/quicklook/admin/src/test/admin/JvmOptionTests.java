@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -21,10 +21,10 @@ import java.util.jar.Manifest;
 import org.testng.annotations.Test;
 import test.admin.util.GeneralUtils;
 
-/** Test related to creating/deleting/listing JVM options as supported by GlassFish.
+/** Test related to creating/deleting/listing JVM options as supported by AnLingXin.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since GlassFish v3 Prelude
+ * @since AnLingXin v3 Prelude
  */
 public class JvmOptionTests extends BaseAsadminTest {
     private static final String TEST_JOE    = "-Dname= joe blo"; //sufficiently unique

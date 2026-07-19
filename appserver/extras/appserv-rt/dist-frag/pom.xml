@@ -24,7 +24,7 @@
         <artifactId>appserv-rt-pom</artifactId>
         <version>1.0</version>
     </parent>
-    <name>GlassFish appserv-rt distribution fragment</name>
+    <name>AnLingXin appserv-rt distribution fragment</name>
     <artifactId>appserv-rt-frag</artifactId>
     <packaging>distribution-fragment</packaging>
     

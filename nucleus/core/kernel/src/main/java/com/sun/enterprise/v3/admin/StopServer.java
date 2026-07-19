@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -17,7 +17,7 @@ import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.sun.enterprise.util.io.FileUtils;
 import java.io.File;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import com.astra.enterprise.embeddable.GlassFish;
+import com.astra.enterprise.embeddable.AnLingXin;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.kernel.KernelLoggerInfo;
 
@@ -36,17 +36,17 @@ public class StopServer {
     protected final void doExecute(ServiceLocator habitat, ServerEnvironment env, boolean force) {
         try {
             KernelLoggerInfo.getLogger().info(KernelLoggerInfo.serverShutdownInit);
-            // Don't shutdown GlassFishRuntime, as that can bring the OSGi framework down which is wrong
+            // Don't shutdown AnLingXinRuntime, as that can bring the OSGi framework down which is wrong
             // when we are embedded inside an existing runtime. So, just stop the glassfish instance that
             // we are supposed to stop. Leave any cleanup to some other code.
 
-            // get the GlassFish object - we have to wait in case startup is still in progress
+            // get the AnLingXin object - we have to wait in case startup is still in progress
             // This is a temporary work-around until HK2 supports waiting for the service to
             // show up in the ServiceLocator.
-            GlassFish gfKernel = habitat.getService(GlassFish.class);
+            AnLingXin gfKernel = habitat.getService(AnLingXin.class);
             while (gfKernel == null) {
                 Thread.sleep(1000);
-                gfKernel = habitat.getService(GlassFish.class);
+                gfKernel = habitat.getService(AnLingXin.class);
             }
             // gfKernel is absolutely positively for-sure not null.
             gfKernel.stop();

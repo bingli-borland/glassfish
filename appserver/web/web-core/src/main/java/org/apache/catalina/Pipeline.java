@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package org.apache.catalina;
 
 
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
 import javax.servlet.ServletException;
 import java.io.IOException;
@@ -49,7 +49,7 @@ public interface Pipeline {
      * <p>Return the Valve instance that has been distinguished as the basic
      * Valve for this Pipeline (if any).
      */
-    public GlassFishValve getBasic();
+    public AnLingXinValve getBasic();
 
 
     /**
@@ -64,7 +64,7 @@ public interface Pipeline {
      *
      * @param valve Valve to be distinguished as the basic Valve
      */
-    public void setBasic(GlassFishValve valve);
+    public void setBasic(AnLingXinValve valve);
 
 
     /**
@@ -96,7 +96,7 @@ public interface Pipeline {
      * @exception IllegalStateException if the specified Valve is already
      *  associated with a different Container
      */
-    public void addValve(GlassFishValve valve);
+    public void addValve(AnLingXinValve valve);
 
 
     /**
@@ -112,7 +112,7 @@ public interface Pipeline {
      * Container, including the basic Valve (if any).  If there are no
      * such Valves, a zero-length array is returned.
      */
-    public GlassFishValve[] getValves();
+    public AnLingXinValve[] getValves();
 
 
     /**
@@ -141,7 +141,7 @@ public interface Pipeline {
      *
      * @param valve Valve to be removed
      */
-    public void removeValve(GlassFishValve valve);
+    public void removeValve(AnLingXinValve valve);
 
 
 }

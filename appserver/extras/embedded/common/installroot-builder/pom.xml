@@ -29,7 +29,7 @@
 
     <artifactId>installroot-builder</artifactId>
     
-    <name>GlassFish UberJar InstallRoot Builder Module</name>
+    <name>AnLingXin UberJar InstallRoot Builder Module</name>
 
     <build>
         <plugins>

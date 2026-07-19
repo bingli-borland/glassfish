@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -18,7 +18,7 @@ import org.apache.catalina.connector.ClientAbortException;
 import org.apache.catalina.deploy.ErrorPage;
 import org.apache.catalina.util.ResponseUtil;
 import org.apache.catalina.valves.ValveBase;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
 
 import javax.servlet.*;
@@ -64,7 +64,7 @@ final class StandardHostValve
 
 
     // START SJSAS 6374691
-    private GlassFishValve errorReportValve;
+    private AnLingXinValve errorReportValve;
     // END SJSAS 6374691
 
 
@@ -251,7 +251,7 @@ final class StandardHostValve
             // send that page back as the response.
             ServletResponse sresp = (ServletResponse) response;
 
-            /* GlassFish 6386229
+            /* AnLingXin 6386229
             if (sresp instanceof HttpServletResponse) {
                 ((HttpServletResponse) sresp).setStatus(
                     HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
@@ -261,14 +261,14 @@ final class StandardHostValve
                 status(request, response);
             }
             */
-            // START GlassFish 6386229
+            // START AnLingXin 6386229
             ((HttpServletResponse) sresp).setStatus(
                 HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
             // The response is an error
             response.setError();
 
             status(request, response);
-            // END GlassFish 6386229
+            // END AnLingXin 6386229
         }
             
 
@@ -395,7 +395,7 @@ final class StandardHostValve
             log("Processing " + errorPage);
 
         // Validate our current environment
-        /* GlassFish 6386229
+        /* AnLingXin 6386229
         if (!(request instanceof HttpRequest)) {
             if (debug >= 1)
                 log(" Not processing an HTTP request --> default handling");
@@ -404,7 +404,7 @@ final class StandardHostValve
         */
         HttpServletRequest hreq =
             (HttpServletRequest) request.getRequest();
-        /* GlassFish 6386229
+        /* AnLingXin 6386229
         if (!(response instanceof HttpResponse)) {
             if (debug >= 1)
                 log("Not processing an HTTP response --> default handling");
@@ -554,7 +554,7 @@ final class StandardHostValve
 
 
     // START SJSAS 6374691
-    void setErrorReportValve(GlassFishValve errorReportValve) {
+    void setErrorReportValve(AnLingXinValve errorReportValve) {
         this.errorReportValve = errorReportValve;
     }
     // END SJSAS 6374691
@@ -582,11 +582,11 @@ final class StandardHostValve
                     (context.getLoader().getClassLoader());
         }
                  
-        // START GlassFish Issue 1057
+        // START AnLingXin Issue 1057
         // Update the session last access time for our session (if any)
         HttpServletRequest hreq = (HttpServletRequest) request.getRequest();
         hreq.getSession(false);
-        // END GlassFish Issue 1057
+        // END AnLingXin Issue 1057
 
         context.fireRequestInitializedEvent(hreq);
 

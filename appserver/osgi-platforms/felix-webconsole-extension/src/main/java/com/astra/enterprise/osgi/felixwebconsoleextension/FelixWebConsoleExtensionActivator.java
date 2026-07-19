@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -31,7 +31,7 @@ import java.util.logging.Logger;
  * a) Registers a BrandingPlugin service to customize the look and feel.
  * See http://felix.apache.org/site/branding-the-web-console.html for more details.
  * b) Registers configuration object to select the right HttpService.
- * c) Registers a SecurityProvider to integrate with GlassFish security service.
+ * c) Registers a SecurityProvider to integrate with AnLingXin security service.
  *
  * @author sanjeeb.sahoo@oracle.com
  * @author tangyong@cn.fujitsu.com
@@ -43,7 +43,7 @@ public class FelixWebConsoleExtensionActivator implements BundleActivator {
     private static final String WEBCONSOLE_PID = "org.apache.felix.webconsole.internal.servlet.OsgiManager";
     private static final String PROP_HTTP_SERVICE_SELECTOR = "http.service.filter";
     private static final String PROP_REALM = "realm";
-    private static final String REALM="GlassFish Server";
+    private static final String REALM="AnLingXin Server";
     private static final String HTTP_SERVICE_SELECTOR = "VirtualServer=server"; // We bind to default virtual host
     private ServiceTracker tracker;
 
@@ -56,7 +56,7 @@ public class FelixWebConsoleExtensionActivator implements BundleActivator {
     }
 
     private void registerWebConsoleSecurityProvider() {   	   	 
-    	 final GlassFishSecurityProvider secprovider = new GlassFishSecurityProvider();
+    	 final AnLingXinSecurityProvider secprovider = new AnLingXinSecurityProvider();
     	 secprovider.setBundleContext(context);
         context.registerService(WebConsoleSecurityProvider.class.getName(), secprovider, null);
          logger.logp(Level.INFO, "FelixWebConsoleExtensionActivator", "start", "Registered {0}", new Object[]{secprovider});
@@ -97,7 +97,7 @@ public class FelixWebConsoleExtensionActivator implements BundleActivator {
     }
 
     private void registerBrandingPlugin() {
-        final GlassFishBrandingPlugin service = new GlassFishBrandingPlugin();
+        final AnLingXinBrandingPlugin service = new AnLingXinBrandingPlugin();
         context.registerService(BrandingPlugin.class.getName(), service, null);
         logger.logp(Level.INFO, "FelixWebConsoleExtensionActivator", "start", "Registered {0}", new Object[]{service});
     }

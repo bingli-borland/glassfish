@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -49,7 +49,7 @@ public final class JDK {
         }
     }
     /**
-     * See if the current JDK is legal for running GlassFish
+     * See if the current JDK is legal for running AnLingXin
      * @return true if the JDK is >= 1.6.0
      */
     public static boolean ok() {

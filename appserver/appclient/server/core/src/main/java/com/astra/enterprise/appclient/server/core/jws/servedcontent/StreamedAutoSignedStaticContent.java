@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -43,7 +43,7 @@ import org.glassfish.grizzly.http.util.MimeType;
  * the JNLP delivered is the correct document (as compared to the copy in the
  * signed JAR delivered to the client).
  * <p>
- * Most signed JARs served by the Java Web Start support in GlassFish are
+ * Most signed JARs served by the Java Web Start support in AnLingXin are
  * created on-disk by signing their unsigned counterparts once.  Then the on-disk
  * signed JAR is served when the client asks for the JAR.  The main JAR has to
  * be handled differently to meet the Java Web start security requirements.  

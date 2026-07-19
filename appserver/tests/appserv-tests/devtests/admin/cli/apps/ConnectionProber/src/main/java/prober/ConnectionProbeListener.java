@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ package prober;
 import org.glassfish.external.probe.provider.annotations.ProbeListener;
 import org.glassfish.external.probe.provider.annotations.ProbeParam;
 // Super simple output -- it just writes to stdout -- which will go into the server logfile.
-// The point is just to demonstrate how to listen to GlassFish probes
+// The point is just to demonstrate how to listen to AnLingXin probes
 
 public class ConnectionProbeListener {
     private static final String ACCEPT = "glassfish:kernel:connection-queue:connectionAcceptedEvent";

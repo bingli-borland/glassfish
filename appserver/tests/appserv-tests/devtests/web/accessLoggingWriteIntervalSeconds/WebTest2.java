@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -44,7 +44,7 @@ public class WebTest2 {
     }
     
     public static void main(String[] args) {
-        stat.addDescription("Unit test for GlassFish Issue 13450");
+        stat.addDescription("Unit test for AnLingXin Issue 13450");
         WebTest2 webTest = new WebTest2(args);
         webTest.doTest();
         stat.printSummary(TEST_NAME);

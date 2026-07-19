@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ import com.sun.enterprise.security.auth.login.LoginContextDriver;
 import com.sun.enterprise.security.common.ClientSecurityContext;
 import com.sun.enterprise.security.common.SecurityConstants;
 import com.sun.enterprise.security.common.Util;
-import com.sun.enterprise.security.jmac.config.GFAuthConfigFactory;
+import com.sun.enterprise.security.jmac.config.ALXAuthConfigFactory;
 import com.sun.enterprise.security.integration.AppClientSSL;
 import com.sun.enterprise.security.ssl.SSLUtils;
 import com.sun.logging.LogDomains;
@@ -119,7 +119,7 @@ public class AppClientSecurityInfoImpl implements AppClientSecurityInfo {
 	    if (defaultFactory == null) {
 		java.security.Security.setProperty
 		    (AuthConfigFactory.DEFAULT_FACTORY_SECURITY_PROPERTY,
-		     GFAuthConfigFactory.class.getName());
+		     ALXAuthConfigFactory.class.getName());
 	    }
 
 	} catch (Exception e) {

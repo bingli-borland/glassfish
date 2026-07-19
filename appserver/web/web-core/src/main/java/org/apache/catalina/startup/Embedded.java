@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ import org.apache.catalina.net.ServerSocketFactory;
 import org.apache.catalina.security.SecurityConfig;
 import org.apache.catalina.util.LifecycleSupport;
 import org.apache.catalina.util.ServerInfo;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
 import java.io.File;
 import java.io.IOException;
@@ -790,7 +790,7 @@ public class Embedded  extends StandardService {
      */
     public synchronized void addAuthenticator(Authenticator authenticator,
                                  String loginMethod) {
-        if ((authenticator != null) && !(authenticator instanceof GlassFishValve)) {
+        if ((authenticator != null) && !(authenticator instanceof AnLingXinValve)) {
             throw new IllegalArgumentException(rb.getString(LogFacade.AUTH_IS_NOT_VALVE_EXCEPTION));
         }
         if (authenticators == null) {

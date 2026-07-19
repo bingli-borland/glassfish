@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -38,7 +38,7 @@ import java.nio.channels.SocketChannel;
 import java.net.Socket;
 import java.util.List;
 
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 
 import com.sun.corba.ee.impl.naming.cosnaming.TransientNameService;
 
@@ -78,10 +78,10 @@ public class PEORBConfigurator implements ORBConfigurator {
         // TODO tsIdent = new TSIdentificationImpl();
     }
 
-    private GlassFishORBHelper getHelper() {
+    private AnLingXinORBHelper getHelper() {
         IIOPUtils iiopUtils = IIOPUtils.getInstance();
         return iiopUtils.getHabitat().getService(
-            GlassFishORBHelper.class);
+            AnLingXinORBHelper.class);
     }
 
     public void configure(DataCollector dc, ORB orb) {
@@ -136,9 +136,9 @@ public class PEORBConfigurator implements ORBConfigurator {
                 // in the ORB's local resolver.
                 new TransientNameService(orb);
             }
-            // Publish the ORB reference back to GlassFishORBHelper, so that
+            // Publish the ORB reference back to AnLingXinORBHelper, so that
             // subsequent calls from interceptor ORBInitializers can call
-            // GlassFishORBHelper.getORB() without problems.  This is
+            // AnLingXinORBHelper.getORB() without problems.  This is
             // especially important for code running in the service initializer
             // thread.
             getHelper().setORB(orb);
@@ -164,7 +164,7 @@ public class PEORBConfigurator implements ORBConfigurator {
         cpm.setDefaultId( IIOPConstants.PASS_BY_VALUE_ID ) ;
     }
 
-    // Called from GlassFishORBManager only when the ORB is running on server side
+    // Called from AnLingXinORBManager only when the ORB is running on server side
     public static void setThreadPoolManager() {
         threadpoolMgr = S1ASThreadPoolManager.getThreadPoolManager();
     }
@@ -284,7 +284,7 @@ public class PEORBConfigurator implements ORBConfigurator {
     }
 
     private static class AcceptorDelegateImpl 
-        implements GlassFishORBHelper.SelectableChannelDelegate {
+        implements AnLingXinORBHelper.SelectableChannelDelegate {
 
         private Acceptor acceptor;
 

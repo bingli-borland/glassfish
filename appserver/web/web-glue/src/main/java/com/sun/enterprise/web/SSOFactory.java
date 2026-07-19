@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,7 +19,7 @@
 
 package com.sun.enterprise.web;
 
-import com.sun.enterprise.security.web.GlassFishSingleSignOn;
+import com.sun.enterprise.security.web.AnLingXinSingleSignOn;
 
 /**
  * @author lwhite
@@ -30,6 +30,6 @@ public interface SSOFactory {
      * Creates a SingleSignOn valve
      * @param virtualServerName name of virtual server
      */
-    public GlassFishSingleSignOn createSingleSignOnValve(
+    public AnLingXinSingleSignOn createSingleSignOnValve(
         String virtualServerName);
 }

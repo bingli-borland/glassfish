@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -25,7 +25,7 @@ import org.jvnet.hk2.config.Configured;
 public interface AuthenticationService extends SecurityConfiguration {
     /**
      * Determines if the Authentication Service instance should use
-     * a GlassFish AuthRealm PasswordCredential with the LoginModule(s).
+     * a AnLingXin AuthRealm PasswordCredential with the LoginModule(s).
      */
     @Attribute(defaultValue = "false")
     boolean getUsePasswordCredential();

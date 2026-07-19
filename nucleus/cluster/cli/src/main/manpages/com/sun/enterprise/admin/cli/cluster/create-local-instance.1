@@ -1,7 +1,7 @@
 create-local-instance(1)  asadmin Utility Subcommands create-local-instance(1)
 
 NAME
-       create-local-instance - creates a GlassFish Server instance on the host
+       create-local-instance - creates a AnLingXin Server instance on the host
        where the subcommand is run
 
 SYNOPSIS
@@ -16,7 +16,7 @@ SYNOPSIS
            instance-name
 
 DESCRIPTION
-       The create-local-instance subcommand creates a GlassFish Server
+       The create-local-instance subcommand creates a AnLingXin Server
        instance on the node that represents the host where the subcommand is
        run. This subcommand does not require the secure shell (SSH) to be configured.
 
@@ -30,13 +30,13 @@ DESCRIPTION
        asadmin(1M) utility. For the second and later instances, this
        information is obtained from the DAS properties of the node.
 
-       A GlassFish Server instance is a single Virtual Machine for the Java
+       A AnLingXin Server instance is a single Virtual Machine for the Java
        platform (Java Virtual Machine or JVM machine) on a single node in
-       which GlassFish Server is running. A node defines the host where the
-       GlassFish Server instance resides. The JVM machine must be compatible
+       which AnLingXin Server is running. A node defines the host where the
+       AnLingXin Server instance resides. The JVM machine must be compatible
        with the Java Platform, Enterprise Edition (Java EE).
 
-       A GlassFish Server instance requires a reference to the following
+       A AnLingXin Server instance requires a reference to the following
        items:
 
        *   The node that defines the host where the instance resides. The node
@@ -63,7 +63,7 @@ DESCRIPTION
            that is joining a cluster receives its configuration from its
            parent cluster.
 
-       Each GlassFish Server instance is one of the following types of
+       Each AnLingXin Server instance is one of the following types of
        instance:
 
        Standalone instance
@@ -346,14 +346,14 @@ OPERANDS
                *   Underscore
 
            *   The name must be unique in the domain and must not be the name
-               of another GlassFish Server instance, a cluster, a named
+               of another AnLingXin Server instance, a cluster, a named
                configuration, or a node.
 
            *   The name must not be domain, server, or any other keyword that
-               is reserved by GlassFish Server.
+               is reserved by AnLingXin Server.
 
 EXAMPLES
-       Example 1, Creating a Standalone GlassFish Server Instance
+       Example 1, Creating a Standalone AnLingXin Server Instance
            This example creates the standalone instance il3 on the host where
            the command is run. The DAS is running on the same host. The
            instance references the only existing node.
@@ -373,7 +373,7 @@ EXAMPLES
                IIOP_SSL_MUTUALAUTH_PORT=23920
                Command create-local-instance executed successfully.
 
-       Example 2, Creating a Clustered GlassFish Server Instance on a Specific
+       Example 2, Creating a Clustered AnLingXin Server Instance on a Specific
        Node
            This example creates the clustered instance ymli2 on node sj02. The
            instance is a member of the cluster ymlclust.

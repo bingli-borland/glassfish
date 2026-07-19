@@ -30,7 +30,7 @@
     <artifactId>dataprovider</artifactId>
     <name>DataProvider</name>
     <modelVersion>4.0.0</modelVersion>
-    <description>DataProvider Repackaged as OSGi bundle for GlassFish</description>
+    <description>DataProvider Repackaged as OSGi bundle for AnLingXin</description>
 
     <properties>
         <!--
@@ -76,7 +76,7 @@
                     </supportedProjectTypes>
                     <instructions>
                         <Embed-Dependency>artifactId=dataprovider;inline=true;</Embed-Dependency>
-                        <Export-Package>com.sun.data.*; password="GlassFish"; mandatory:=password</Export-Package>
+                        <Export-Package>com.sun.data.*; password="AnLingXin"; mandatory:=password</Export-Package>
                         <Import-Package>com.sun.sql.*;resolution:=optional,*</Import-Package>
                     </instructions>
                     <unpackBundle>true</unpackBundle>

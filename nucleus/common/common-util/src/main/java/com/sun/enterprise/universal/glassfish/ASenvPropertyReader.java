@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -39,7 +39,7 @@ public class ASenvPropertyReader {
      * <p>To use the class, create an instance and then call getProps().
      */
     public ASenvPropertyReader() {
-        this(GFLauncherUtils.getInstallDir());
+        this(ALXLauncherUtils.getInstallDir());
     }   
     
     /**
@@ -190,7 +190,7 @@ public class ASenvPropertyReader {
 
             for (String key : keys) {
                 String value = super.get(key);
-                if (GFLauncherUtils.isRelativePath(value)) {
+                if (ALXLauncherUtils.isRelativePath(value)) {
                     // we have to handle both of these:
                     // /x/y/../z
                     // ../x/y/../z
@@ -211,7 +211,7 @@ public class ASenvPropertyReader {
         private void setProperties(File configDir) {
             //Read in asenv.conf/bat and set system properties accordingly
             File asenv = new File(configDir,
-                    GFLauncherUtils.isWindows() ?
+                    ALXLauncherUtils.isWindows() ?
                         WINDOWS_ASENV_FILENAME : UNIX_ASENV_FILENAME);
 
             BufferedReader reader = null;
@@ -253,7 +253,7 @@ public class ASenvPropertyReader {
                 String lhs = (line.substring(0, pos)).trim();
                 String rhs = (line.substring(pos + 1)).trim();
 
-                if (GFLauncherUtils.isWindows()) {    //trim off the "set "
+                if (ALXLauncherUtils.isWindows()) {    //trim off the "set "
                     lhs = (lhs.substring(3)).trim();
                 }
                 else {      // take the quotes out
@@ -336,13 +336,13 @@ public class ASenvPropertyReader {
         }
 
         static private boolean isValidJavaRoot(String javaRootName) {
-            if (!GFLauncherUtils.ok(javaRootName))
+            if (!ALXLauncherUtils.ok(javaRootName))
                 return false;
 
             // look for ${javaRootName}/bin/java[.exe]
             File f = new File(javaRootName);
 
-            if (GFLauncherUtils.isWindows())
+            if (ALXLauncherUtils.isWindows())
                 f = new File(f, "bin/java.exe");
             else
                 f = new File(f, "bin/java");

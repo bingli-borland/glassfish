@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -109,7 +109,7 @@ public class ClassLoaderHierarchyImpl implements ClassLoaderHierarchy {
      * Application class loader are under the control of the ArchiveHandler since
      * a special archive file format will require a specific class loader.
      *
-     * However GlassFish needs to be able to add capabilities to the application
+     * However AnLingXin needs to be able to add capabilities to the application
      * like adding APIs accessibility, this is done through its parent class loader
      * which we create and maintain.
      *

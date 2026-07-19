@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -161,7 +161,7 @@ public interface JmxConnector extends ConfigBeanProxy, Named, PropertyBag, Paylo
      * special administrative realm. All authentication (from administraive GUI
      * and CLI) will be handled by this realm.
      *
-     * Note: This is deprecated since GlassFish v3 FCS. Use similarly named attribute on admin-service. This will
+     * Note: This is deprecated since AnLingXin v3 FCS. Use similarly named attribute on admin-service. This will
      * be used only when the admin-service attribute in missing.
      * @return String representing the name of auth realm
      */

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -61,7 +61,7 @@ import org.jvnet.hk2.config.TransactionFailure;
 /**
  * Upgrades older config to current.
  * 
- * In 3.1.2 GlassFish uses SSL for DAS-to-instance traffic regardless of 
+ * In 3.1.2 AnLingXin uses SSL for DAS-to-instance traffic regardless of 
  * whether the user enables secure admin.  This means that the upgrade must
  * always:
  * <ol>

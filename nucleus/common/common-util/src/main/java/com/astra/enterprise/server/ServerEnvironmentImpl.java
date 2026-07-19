@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -28,7 +28,7 @@ import com.astra.enterprise.api.admin.ServerEnvironment;
 import javax.inject.Inject;
 
 /**
- * Defines various global configuration for the running GlassFish instance.
+ * Defines various global configuration for the running AnLingXin instance.
  *
  * <p>
  * This primarily replaces all the system variables in V2.
@@ -198,7 +198,7 @@ public class ServerEnvironmentImpl implements ServerEnvironment, PostConstruct {
 
     /**
      * @return the instance root
-     * @deprecated  As of GlassFish 3.1 replaced with {@link #getInstanceRoot() }
+     * @deprecated  As of AnLingXin 3.1 replaced with {@link #getInstanceRoot() }
      */
     @Deprecated
     @Override
@@ -383,7 +383,7 @@ public class ServerEnvironmentImpl implements ServerEnvironment, PostConstruct {
     }
 
     /**
-     * Am I a running GlassFish server instance?
+     * Am I a running AnLingXin server instance?
      * @return true if we are an instance
      */
     @Override
@@ -392,7 +392,7 @@ public class ServerEnvironmentImpl implements ServerEnvironment, PostConstruct {
     }
 
     /**
-     * Am I a running GlassFish DAS server?
+     * Am I a running AnLingXin DAS server?
      * @return true if we are a DAS
      */
     @Override

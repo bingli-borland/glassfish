@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -17,7 +17,7 @@ import com.sun.enterprise.admin.remote.RemoteRestAdminCommand;
 import com.sun.enterprise.config.serverbeans.*;
 import com.sun.enterprise.module.ModulesRegistry;
 import com.sun.enterprise.module.common_impl.LogHelper;
-import com.sun.enterprise.universal.GFBase64Decoder;
+import com.sun.enterprise.universal.ALXBase64Decoder;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.sun.enterprise.util.SystemPropertyConstants;
 import com.sun.enterprise.util.uuid.UuidGenerator;
@@ -70,7 +70,7 @@ public abstract class AdminAdapter extends StaticHttpHandler implements Adapter,
     public final static String PREFIX_URI = "/" + VS_NAME;
     private final static LocalStringManagerImpl adminStrings = new LocalStringManagerImpl(AdminAdapter.class);
     private final static Logger aalogger = KernelLoggerInfo.getLogger();
-    private static final GFBase64Decoder decoder = new GFBase64Decoder();
+    private static final ALXBase64Decoder decoder = new ALXBase64Decoder();
     private static final String BASIC = "Basic ";
 
     private static final String SET_COOKIE_HEADER = "Set-Cookie";

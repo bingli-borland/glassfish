@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -28,18 +28,18 @@ public class RollbackTest {
             + "/target/rollback-test-sample.war"); // TODO :: use mvn apis
     // to get the archive
     // location.
-    private GlassFish glassfish = null;
+    private AnLingXin glassfish = null;
     String appName = "rollback-test";
     boolean initialized = false;
 
     public void initialize() throws Exception {
         if (!initialized) {
-            // 1. Bootstrap GlassFish DAS in embedded mode.
-            GlassFishProperties glassFishProperties = new GlassFishProperties();
+            // 1. Bootstrap AnLingXin DAS in embedded mode.
+            AnLingXinProperties glassFishProperties = new AnLingXinProperties();
             glassFishProperties.setInstanceRoot(System.getenv("S1AS_HOME")
                     + "/domains/domain1");
             glassFishProperties.setConfigFileReadOnly(false);
-            glassfish = GlassFishRuntime.bootstrap().newGlassFish(
+            glassfish = AnLingXinRuntime.bootstrap().newGlassFish(
                     glassFishProperties);
             Assert.assertNotNull(glassfish);
             PrintStream sysout = System.out;
@@ -189,7 +189,7 @@ public class RollbackTest {
     }
 
 
-    private void testRollback(GlassFish glassfish, File archive, String appName, Class state) throws GlassFishException {
+    private void testRollback(AnLingXin glassfish, File archive, String appName, Class state) throws AnLingXinException {
 
         CommandRunner commandRunner = glassfish.getCommandRunner();
         try {

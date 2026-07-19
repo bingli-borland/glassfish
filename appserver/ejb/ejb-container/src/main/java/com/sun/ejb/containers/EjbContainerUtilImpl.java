@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -33,8 +33,8 @@ import com.astra.enterprise.api.admin.ProcessEnvironment;
 import com.astra.enterprise.api.admin.config.ReferenceContainer;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import com.astra.enterprise.internal.api.ServerContext;
 import com.astra.enterprise.internal.api.Globals;
 import com.astra.enterprise.internal.deployment.Deployment;
@@ -108,7 +108,7 @@ public class EjbContainerUtilImpl
     private  InjectionManager _injectionManager;
 
     @Inject
-    private  GlassfishNamingManager _gfNamingManager;
+    private  AnLingXinNamingManager _gfNamingManager;
 
     @Inject
     private  ComponentEnvManager _compEnvManager;
@@ -122,7 +122,7 @@ public class EjbContainerUtilImpl
     private EjbContainer ejbContainer;
 
     @Inject
-    private GlassFishORBHelper orbHelper;
+    private AnLingXinORBHelper orbHelper;
 
     @Inject
     private ServerEnvironmentImpl env;
@@ -194,7 +194,7 @@ public class EjbContainerUtilImpl
         EJBTimerService.unsetEJBTimerService();
     }
 
-    public GlassFishORBHelper getORBHelper() {
+    public AnLingXinORBHelper getORBHelper() {
         return orbHelper;
     }
 
@@ -267,7 +267,7 @@ public class EjbContainerUtilImpl
         return _injectionManager;
     }
 
-    public  GlassfishNamingManager getGlassfishNamingManager() {
+    public  AnLingXinNamingManager getGlassfishNamingManager() {
         return _gfNamingManager;
     }
 

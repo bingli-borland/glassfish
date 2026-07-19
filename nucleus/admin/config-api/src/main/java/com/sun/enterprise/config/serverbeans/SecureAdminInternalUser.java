@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -30,7 +30,7 @@ import javax.inject.Inject;
 @Configured
 /**
  * Records information about a username/password-alias pair to be
- * used for authentication internally among GlassFish processes (DAS to instance, for
+ * used for authentication internally among AnLingXin processes (DAS to instance, for
  * example).
  * 
  * @author Tim Quinn

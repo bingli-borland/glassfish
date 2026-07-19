@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -30,7 +30,7 @@ import java.util.logging.Level;
  * The DTDs and schemas are assumed to be in the classpath so that
  * schemas are at /schemas/<schema-name> and DTDs at /dtds/<dtd-name>
  *
- * This ParserHandler is used by Embedded GlassFish as well.
+ * This ParserHandler is used by Embedded AnLingXin as well.
  * 
  * @author tjquinn
  */

@@ -28,9 +28,9 @@
     <artifactId>felix-webconsole-extension</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>Felix Web Console Extension for GlassFish</name>
+    <name>Felix Web Console Extension for AnLingXin</name>
     <description>
-        Felix Web Console Extension for GlassFish. 
+        Felix Web Console Extension for AnLingXin. 
         This custoimizes branding, HttpService selection and provides security integration.
     </description>
     

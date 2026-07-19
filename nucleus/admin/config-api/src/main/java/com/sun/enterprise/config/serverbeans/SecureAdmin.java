@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -126,9 +126,9 @@ public interface SecureAdmin extends ConfigBeanProxy {
     
     public static class Util {
         
-        public static final String ADMIN_INDICATOR_HEADER_NAME = "X-GlassFish-admin";
+        public static final String ADMIN_INDICATOR_HEADER_NAME = "X-AnLingXin-admin";
         public   static final String ADMIN_INDICATOR_DEFAULT_VALUE = "true";
-        public static final String ADMIN_ONE_TIME_AUTH_TOKEN_HEADER_NAME = "X-GlassFish-authToken";
+        public static final String ADMIN_ONE_TIME_AUTH_TOKEN_HEADER_NAME = "X-AnLingXin-authToken";
         
         private static volatile SecureAdminHelper _secureAdminHelper = null;
 

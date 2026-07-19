@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -33,7 +33,7 @@ import com.astra.enterprise.config.support.TargetType;
 /** Implements the front end for generating the JVM report. Sends back a String
  * to the asadmin console based on server's locale.
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since GlassFish V3
+ * @since AnLingXin V3
  */
 @Service(name="generate-jvm-report")
 @PerLookup

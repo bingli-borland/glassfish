@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -1551,7 +1551,7 @@ public class LogFacade {
     public static final String PIPLINE_NOT_STARTED = prefix + "00233";
 
     @LogMessageInfo(
-        message = "Exception occurred when stopping GlassFishValve in StandardPipeline.setBasic",
+        message = "Exception occurred when stopping AnLingXinValve in StandardPipeline.setBasic",
         level = "SEVERE",
         cause = "Could not terminate the active use of the public methods of this component",
         action = "Verify if stop() is the last one called on a given instance of this component, " +
@@ -1560,7 +1560,7 @@ public class LogFacade {
     public static final String SET_BASIC_STOP_EXCEPTION = prefix + "00234";
 
     @LogMessageInfo(
-        message = "Exception occurred when starting GlassFishValve in StandardPipeline.setBasic",
+        message = "Exception occurred when starting AnLingXinValve in StandardPipeline.setBasic",
         level = "SEVERE",
         cause = "Could not prepare for the beginning of active use of the public methods of this component",
         action = "Verify if start() is called before any of the public " +
@@ -1570,7 +1570,7 @@ public class LogFacade {
     public static final String SET_BASIC_START_EXCEPTION = prefix + "00235";
 
     @LogMessageInfo(
-        message = "Exception occurred when starting GlassFishValve in StandardPipline.addValve",
+        message = "Exception occurred when starting AnLingXinValve in StandardPipline.addValve",
         level = "SEVERE",
         cause = "Specific valve could not be associated with current container",
         action = "Verify the availability of current valve"
@@ -1581,7 +1581,7 @@ public class LogFacade {
         message = "Unable to add valve {0}",
         level = "SEVERE",
         cause = "Could not add tomcat-style valve",
-        action = "Verify if this is a GlassFish-style valve that was compiled against" +
+        action = "Verify if this is a AnLingXin-style valve that was compiled against" +
                  " the old org.apache.catalina.Valve interface"
     )
     public static final String ADD_TOMCAT_STYLE_VALVE_EXCEPTION = prefix + "00237";
@@ -1599,7 +1599,7 @@ public class LogFacade {
     public static final String PROTOCOL_HANDLER_REQUIRED_EXCEPTION = prefix + "00239";
 
     @LogMessageInfo(
-        message = "Exception occurred when stopping GlassFishValve in StandardPipeline.removeValve",
+        message = "Exception occurred when stopping AnLingXinValve in StandardPipeline.removeValve",
         level = "SEVERE",
         cause = "Could not terminate the active use of the public methods of this component",
         action = "Verify if stop() is the last one called on a given instance of this component, " +

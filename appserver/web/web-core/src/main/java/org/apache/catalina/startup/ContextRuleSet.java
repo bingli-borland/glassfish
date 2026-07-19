@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -38,12 +38,12 @@ public class ContextRuleSet extends RuleSetBase {
 
     // ----------------------------------------------------- Instance Variables
 
-    // START GlassFish 2439
+    // START AnLingXin 2439
     /**
      * Should the context be created.
      */
     protected boolean create = true;
-    // END GlassFish 2439
+    // END AnLingXin 2439
 
     /**
      * The matching pattern prefix to use for recognizing our elements.
@@ -80,7 +80,7 @@ public class ContextRuleSet extends RuleSetBase {
     }
 
 
-    // START GlassFish 2439
+    // START AnLingXin 2439
     /**
      * Construct an instance of this <code>RuleSet</code> with the specified
      * matching pattern prefix.
@@ -95,7 +95,7 @@ public class ContextRuleSet extends RuleSetBase {
         this.create = create;
 
     }
-    // END GlassFish 2439
+    // END AnLingXin 2439
 
 
     // --------------------------------------------------------- Public Methods
@@ -201,7 +201,7 @@ public class ContextRuleSet extends RuleSetBase {
         digester.addSetProperties(prefix + "Context/Valve");
         digester.addSetNext(prefix + "Context/Valve",
                             "addValve",
-                            "com.astra.enterprise.web.valve.GlassFishValve");
+                            "com.astra.enterprise.web.valve.AnLingXinValve");
 
         digester.addCallMethod(prefix + "Context/WatchedResource",
                                "addWatchedResource", 0);

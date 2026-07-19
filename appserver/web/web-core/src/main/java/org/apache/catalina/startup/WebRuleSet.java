@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -413,12 +413,12 @@ public class WebRuleSet extends RuleSetBase {
         digester.addCallParam(prefix + "web-app/locale-encoding-mapping-list/locale-encoding-mapping/locale", 0);
         digester.addCallParam(prefix + "web-app/locale-encoding-mapping-list/locale-encoding-mapping/encoding", 1);
 
-        // START GlassFish 747
+        // START AnLingXin 747
         digester.addCallMethod(prefix + "web-app/jsp-config/taglib",
                                "addTaglib", 2);
         digester.addCallParam(prefix + "web-app/jsp-config/taglib/taglib-uri", 0);
         digester.addCallParam(prefix + "web-app/jsp-config/taglib/taglib-location", 1);
-        // END GlassFish 747
+        // END AnLingXin 747
     }
 
     /**

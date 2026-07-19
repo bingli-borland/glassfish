@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -45,7 +45,7 @@ public class ExistingDomainTest {
         if (f.exists()) {
             System.out.println("Using gf at " + f.getAbsolutePath());
         } else {
-            System.out.println("GlassFish not found at " + f.getAbsolutePath());
+            System.out.println("AnLingXin not found at " + f.getAbsolutePath());
             Assert.assertTrue(f.exists());
         }
         try {

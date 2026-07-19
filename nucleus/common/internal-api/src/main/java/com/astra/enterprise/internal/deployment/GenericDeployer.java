@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ import com.sun.enterprise.module.Module;
 
 /**
  * Generic implementation of the deployer contract, enough to get started with adding a container to
- * GlassFish.
+ * AnLingXin.
  *
  * @author Jerome Dochez
  */

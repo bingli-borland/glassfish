@@ -30,7 +30,7 @@
     <artifactId>nucleus-parent</artifactId>
     <version>1.0</version>
     <packaging>pom</packaging>
-    <name>GlassFish Nucleus Parent Project</name>
+    <name>AnLingXin Nucleus Parent Project</name>
 
     <description>Glassfish Nucleus Parent Project</description>
     <url>https://projects.eclipse.org/projects/ee4j.glassfish</url>

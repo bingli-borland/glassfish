@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,7 +16,7 @@ package com.astra.enterprise.weld;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.sun.enterprise.deployment.*;
 import com.sun.enterprise.container.common.spi.util.ComponentEnvManager;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -28,13 +28,13 @@ public class InjectionPointHelper {
 
     private final ServiceLocator services;
     private final ComponentEnvManager compEnvManager;
-    private final GlassfishNamingManager namingManager;
+    private final AnLingXinNamingManager namingManager;
 
     public InjectionPointHelper(ServiceLocator h) {
         services = h;
 
         compEnvManager = services.getService(ComponentEnvManager.class);
-        namingManager = services.getService(GlassfishNamingManager.class);
+        namingManager = services.getService(AnLingXinNamingManager.class);
 
     }
 

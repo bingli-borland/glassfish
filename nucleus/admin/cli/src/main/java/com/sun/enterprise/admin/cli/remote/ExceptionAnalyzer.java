@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -21,7 +21,7 @@ import java.util.List;
  * throwables, but it is not done in this version on purpose. Takes the
  * snapshot of given exception at the time of instantiation.
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since GlassFish v3 Prelude
+ * @since AnLingXin v3 Prelude
  */
 
 final class ExceptionAnalyzer {

@@ -6,17 +6,17 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.astra.enterprise.tests.embedded.basic.lifecycle;
 
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishException;
-import com.astra.enterprise.embeddable.GlassFishProperties;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 import org.junit.Test;
 
 import java.io.File;
@@ -30,13 +30,13 @@ public class LifeCycleTest {
 
     Logger logger = Logger.getAnonymousLogger();
 
-    GlassFishRuntime runtime;
+    AnLingXinRuntime runtime;
 
     @Test
-    public void test() throws GlassFishException {
-        runtime = GlassFishRuntime.bootstrap();
+    public void test() throws AnLingXinException {
+        runtime = AnLingXinRuntime.bootstrap();
 
-        GlassFish instance1 = runtime.newGlassFish();
+        AnLingXin instance1 = runtime.newGlassFish();
         logger.info("Instance1 created" + instance1);
         instance1.start();
         logger.info("Instance1 started #1");
@@ -53,9 +53,9 @@ public class LifeCycleTest {
         checkDisposed();
 
 
-        GlassFishProperties props = new GlassFishProperties();
+        AnLingXinProperties props = new AnLingXinProperties();
         props.setProperty("glassfish.embedded.tmpdir", System.getProperty("user.dir"));
-        GlassFish instance2 = runtime.newGlassFish(props);
+        AnLingXin instance2 = runtime.newGlassFish(props);
         logger.info("instance2 created" + instance2);
         instance2.start();
         logger.info("Instance2 started #1");

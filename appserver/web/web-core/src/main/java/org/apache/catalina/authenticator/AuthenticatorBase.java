@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,7 +19,7 @@ import org.apache.catalina.core.StandardHost;
 import org.apache.catalina.deploy.LoginConfig;
 import org.apache.catalina.deploy.SecurityConstraint;
 import org.apache.catalina.valves.ValveBase;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 import java.security.SecureRandom;
 import javax.servlet.ServletException;
 import javax.servlet.http.Cookie;
@@ -396,7 +396,7 @@ public abstract class AuthenticatorBase
     public int invoke(Request request, Response response)
     throws IOException, ServletException {
                 
-        // START GlassFish 247
+        // START AnLingXin 247
         if (!context.getAvailable()) {
             try {    
                 ((HttpServletResponse) response.getResponse())
@@ -408,9 +408,9 @@ public abstract class AuthenticatorBase
             }
             return END_PIPELINE;
         }       
-        // END GlassFish 247
+        // END AnLingXin 247
         
-        /* GlassFish 6386229
+        /* AnLingXin 6386229
         // If this is not an HTTP request, do nothing
         if (!(request instanceof HttpRequest) ||
                 !(response instanceof HttpResponse)) {
@@ -1035,7 +1035,7 @@ public abstract class AuthenticatorBase
                 parent = parent.getParent();
                 continue;
             }
-            GlassFishValve valves[] = ((Pipeline) parent).getValves();
+            AnLingXinValve valves[] = ((Pipeline) parent).getValves();
             for (int i = 0; i < valves.length; i++) {
                 if (valves[i] instanceof SingleSignOn) {
                     sso = (SingleSignOn) valves[i];

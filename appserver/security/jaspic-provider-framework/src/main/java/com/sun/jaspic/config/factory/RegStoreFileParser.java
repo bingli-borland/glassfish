@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -32,7 +32,7 @@ import javax.security.auth.message.config.AuthConfigFactory.RegistrationContext;
 
 
 /**
- * Used by GFServerConfigProvider to parse the configuration file. If
+ * Used by ALXServerConfigProvider to parse the configuration file. If
  * a file does not exist originally, the default providers are not used.
  * A file is only created if needed, which happens if providers are
  * registered or unregistered through the store() or delete() methods.

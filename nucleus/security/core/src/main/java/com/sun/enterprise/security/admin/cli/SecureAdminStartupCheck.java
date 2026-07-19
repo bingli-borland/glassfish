@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,7 +19,7 @@ import org.glassfish.hk2.runlevel.RunLevel;
 import org.jvnet.hk2.annotations.Service;
 /**
  *
- * Starting in GlassFish 3.1.2, the DAS uses SSL to send admin requests to
+ * Starting in AnLingXin 3.1.2, the DAS uses SSL to send admin requests to
  * instances regardless of whether the user has enabled secure admin.  For this to
  * work correctly when upgrading from earlier 3.x releases, there are some changes 
  * to the configuration that must be in place.  This start-up service makes

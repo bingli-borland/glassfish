@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -61,7 +61,7 @@ public abstract class ResourcesGeneratorBase implements ResourcesGenerator {
         String resourcePath = null;
 
         if (beanName.equals("Domain")) {
-            baseClassName = "com.astra.enterprise.admin.rest.resources.GlassFishDomainResource";
+            baseClassName = "com.astra.enterprise.admin.rest.resources.AnLingXinDomainResource";
             resourcePath = "domain";
         }
 

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,8 +19,8 @@ import com.sun.enterprise.module.bootstrap.Main;
 /**
  * Main for embedded.
  *
- * Moved from ASEmbedded.EmbeddedMain to be able to launch GlassFish in Static mode using
- * the new APIs (com.astra.enterprise.embeddable.*) to launch GlassFish.
+ * Moved from ASEmbedded.EmbeddedMain to be able to launch AnLingXin in Static mode using
+ * the new APIs (com.astra.enterprise.embeddable.*) to launch AnLingXin.
  *
  * @author dochez
  * @author bhavanishankar@dev.java.net

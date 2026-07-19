@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ import org.jboss.weld.bootstrap.api.helpers.TCCLSingletonProvider;
 
 /**
  * This is a bundle activator which is responsible for configuring Weld bundle
- * to be used in GlassFish. As part of configuration, it configures the the
+ * to be used in AnLingXin. As part of configuration, it configures the the
  * SingletonProvider in Weld. It sets different SingletonProvider for different
  * profiles. e.g., in WebProfile, it sets
  * {@link org.jboss.weld.bootstrap.api.helpers.TCCLSingletonProvider}, where as

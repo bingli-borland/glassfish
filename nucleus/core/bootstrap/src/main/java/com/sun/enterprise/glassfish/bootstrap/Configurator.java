@@ -6,14 +6,14 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.sun.enterprise.glassfish.bootstrap;
 
-import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.AnLingXinException;
 
 import java.util.Properties;
 
@@ -21,5 +21,5 @@ import java.util.Properties;
  * @author Sanjeeb.Sahoo@Sun.COM
  */
 public interface Configurator {
-    void configure(Properties props) throws GlassFishException;
+    void configure(Properties props) throws AnLingXinException;
 }

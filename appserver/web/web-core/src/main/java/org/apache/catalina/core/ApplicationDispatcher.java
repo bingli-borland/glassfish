@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -539,7 +539,7 @@ public final class ApplicationDispatcher
         wrapResponse(state);
 
         // Handle a non-HTTP include
-        /* GlassFish 6386229
+        /* AnLingXin 6386229
         if (!(request instanceof HttpServletRequest) ||
             !(response instanceof HttpServletResponse)) {
 
@@ -560,10 +560,10 @@ public final class ApplicationDispatcher
         // Handle an HTTP named dispatcher include
         else if (name != null) {
         */
-        // START GlassFish 6386229
+        // START AnLingXin 6386229
         // Handle an HTTP named dispatcher include
         if (name != null) {
-        // END GlassFish 6386229
+        // END AnLingXin 6386229
             ApplicationHttpRequest wrequest = (ApplicationHttpRequest)wrapRequest(state);
             wrequest.setAttribute(Globals.NAMED_DISPATCHER_ATTR, name);
             if (servletPath != null)

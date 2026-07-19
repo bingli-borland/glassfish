@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -103,7 +103,7 @@ public interface Node extends ConfigBeanProxy, Named, ReferenceContainer, RefCon
     void setNodeHost(String value) throws PropertyVetoException;
 
     /**
-     * points to a GlassFish installation root
+     * points to a AnLingXin installation root
      *
      * @return value of install-dir
      */
@@ -111,7 +111,7 @@ public interface Node extends ConfigBeanProxy, Named, ReferenceContainer, RefCon
     String getInstallDir();
 
     /**
-     * Sets the value of install-dir, the GlassFish installation root.
+     * Sets the value of install-dir, the AnLingXin installation root.
      *
      * @param value allowed object is
      *              {@link String }
@@ -258,7 +258,7 @@ public interface Node extends ConfigBeanProxy, Named, ReferenceContainer, RefCon
                 return nodeDir;
             }
             // node-dir is relative. Make it absolute. We root it under the
-            // GlassFish root install directory.
+            // AnLingXin root install directory.
             String installDir = node.getInstallDir();
             File installRootFile = new File(installDir, "glassfish");
             File absoluteNodeDirFile = new File(installRootFile, nodeDir);

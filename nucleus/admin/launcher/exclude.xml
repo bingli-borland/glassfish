@@ -22,7 +22,7 @@
 	check for null.
     -->
     <Match>
-        <Class name="com.sun.enterprise.admin.launcher.GFLauncherInfo"/>
+        <Class name="com.sun.enterprise.admin.launcher.ALXLauncherInfo"/>
         <Method name="getBoolean"/>
         <Bug pattern="NP_BOOLEAN_RETURN_NULL"/>
     </Match>

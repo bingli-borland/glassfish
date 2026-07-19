@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -48,7 +48,7 @@ import org.junit.Test;
  */
 public class EmbeddedAddWebListenerTest {
 
-    static GlassFish glassfish;
+    static AnLingXin glassfish;
     static WebContainer embedded;
     static File root;                
     static String contextRoot = "test";
@@ -56,8 +56,8 @@ public class EmbeddedAddWebListenerTest {
     static int newPort = 9292;
 
     @BeforeClass
-    public static void setupServer() throws GlassFishException {
-        glassfish = GlassFishRuntime.bootstrap().newGlassFish();
+    public static void setupServer() throws AnLingXinException {
+        glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
         glassfish.start();
         embedded = glassfish.getService(WebContainer.class);
         System.out.println("================ EmbeddedAddWebListener Test");
@@ -122,7 +122,7 @@ public class EmbeddedAddWebListenerTest {
     }
 
     @AfterClass
-    public static void shutdownServer() throws GlassFishException {
+    public static void shutdownServer() throws AnLingXinException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

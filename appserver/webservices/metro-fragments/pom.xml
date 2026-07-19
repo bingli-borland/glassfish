@@ -25,9 +25,9 @@
     </parent>
 
     <artifactId>metro-fragments</artifactId>
-    <name>GlassFish Metro Related Fragments</name>
+    <name>AnLingXin Metro Related Fragments</name>
     <description>
-        GlassFish Metro Related Fragments such as scripts, applications etc.
+        AnLingXin Metro Related Fragments such as scripts, applications etc.
     </description>
     <!--
       This packaging specifies that it's a package that contains files to be added to
@@ -35,7 +35,7 @@
 
       In this packaging mode, the build will produce a jar, like it normally does for
       the <packaging>jar</packaging>, but the contents of this jar is then extracted
-      when the final GlassFish distribution is assembled. (But when this happens,
+      when the final AnLingXin distribution is assembled. (But when this happens,
       META-INF/** in the jar will be ignored.)
 
       For a fragment to be added to the distribution, the distribution POM needs

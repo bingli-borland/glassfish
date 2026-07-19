@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -26,7 +26,7 @@ import com.sun.enterprise.util.LocalStringManagerImpl;
 
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import javax.inject.Inject;
 import org.jvnet.hk2.annotations.Service;
 
@@ -68,7 +68,7 @@ public class InjectionManagerImpl implements InjectionManager, PostConstruct {
     private InvocationManager invocationMgr;
 
     @Inject
-    private GlassfishNamingManager glassfishNamingManager;
+    private AnLingXinNamingManager glassfishNamingManager;
 
     @Inject
     private ServiceLocator habitat;
@@ -79,7 +79,7 @@ public class InjectionManagerImpl implements InjectionManager, PostConstruct {
     public void postConstruct() {
 
         // When in the server, register in JNDI to allow container code without
-        // compile-time dependency on GlassFish to use injection services.
+        // compile-time dependency on AnLingXin to use injection services.
         // We know GlassFishNaming manager is available because it's an injected field.
 
         if( processEnv.getProcessType().isServer() ) {

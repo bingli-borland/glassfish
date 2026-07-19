@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -55,9 +55,9 @@ public class Main implements BundleActivator {
 
 //        String autoStartBundleLocation = context.getProperty(AUTO_START_BUNDLES_PROP); // TODO :: parse multiple values.
 
-        logger.info("Please wait while the GlassFish is being initialized...");
+        logger.info("Please wait while the AnLingXin is being initialized...");
         logger.finer("embeddedJar = " + embeddedJarURI + ", autoStartBundles = " + autoStartBundleLocation);
-        logger.finer("Installing GlassFish bundles. Please wait.....");
+        logger.finer("Installing AnLingXin bundles. Please wait.....");
         ExecutorService executor = Executors.newFixedThreadPool(10);
 
         Bundle[] bundles = context.getBundles();

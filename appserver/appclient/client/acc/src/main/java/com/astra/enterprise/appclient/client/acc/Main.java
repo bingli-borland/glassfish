@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -89,7 +89,7 @@ package com.astra.enterprise.appclient.client.acc;
 //import javax.naming.InitialContext;
 //
 //import javax.security.auth.message.config.AuthConfigFactory;
-//import com.sun.enterprise.security.jmac.config.GFAuthConfigFactory;
+//import com.sun.enterprise.security.jmac.config.ALXAuthConfigFactory;
 //import com.sun.enterprise.deployment.ServiceReferenceDescriptor;
 //import com.sun.enterprise.security.UsernamePasswordStore;
 //import javax.swing.SwingUtilities;
@@ -566,7 +566,7 @@ public class Main {
 //	    if (defaultFactory == null) {
 //		java.security.Security.setProperty
 //		    (AuthConfigFactory.DEFAULT_FACTORY_SECURITY_PROPERTY,
-//		     GFAuthConfigFactory.class.getName());
+//		     ALXAuthConfigFactory.class.getName());
 //	    }
 //
 //	} catch (Exception e) {

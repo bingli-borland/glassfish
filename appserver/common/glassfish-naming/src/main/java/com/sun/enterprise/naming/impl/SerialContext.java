@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -44,7 +44,7 @@ import static com.sun.enterprise.naming.util.LogFacade.logger;
 
 /**
  * This context provides access to the app server naming service. This
- * is the default Context for GlassFish. Lookups of unqualified names (i.e.
+ * is the default Context for AnLingXin. Lookups of unqualified names (i.e.
  * names not starting with "java:", "corbaname:" etc) are serviced by
  * SerialContext. The namespace is implemented in the
  * SerialContextProviderImpl object,  which is accessed directly in the
@@ -110,7 +110,7 @@ public class SerialContext implements Context {
     private boolean intraServerLookups;
 
     // Common Class Loader. It is used as a fallback classloader to locate
-    // GlassFish object factories.
+    // AnLingXin object factories.
     private ClassLoader commonCL;
 
     /** Methods for preserving stickiness. This is a
@@ -504,7 +504,7 @@ public class SerialContext implements Context {
             // NamingManager.getObjectInstance() returns the same object
             // when it can't find the factory class. Since NamingManager
             // uses Thread's context class loader to locate factory classes,
-            // it may not be able to locate the various GlassFish factories
+            // it may not be able to locate the various AnLingXin factories
             // when lookup is performed outside of a Java EE context like
             // inside an OSGi bundle's activator.
             // So, let's see if using CommonClassLoader helps or not.

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -18,7 +18,7 @@ import com.astra.enterprise.api.Param;
 import com.astra.enterprise.api.admin.AdminCommand;
 import com.astra.enterprise.api.admin.AdminCommandContext;
 import com.astra.enterprise.batch.spi.impl.BatchRuntimeHelper;
-import com.astra.enterprise.batch.spi.impl.GlassFishBatchSecurityHelper;
+import com.astra.enterprise.batch.spi.impl.AnLingXinBatchSecurityHelper;
 
 import javax.batch.operations.JobOperator;
 import javax.batch.runtime.BatchRuntime;
@@ -57,7 +57,7 @@ public abstract class AbstractListCommand
     protected String[] displayHeaders;
 
     @Inject
-    GlassFishBatchSecurityHelper glassFishBatchSecurityHelper;
+    AnLingXinBatchSecurityHelper glassFishBatchSecurityHelper;
 
     @Override
     public void execute(AdminCommandContext context) {

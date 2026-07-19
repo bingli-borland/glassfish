@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -109,7 +109,7 @@ public class SetupSshTest extends SshBaseDevTest {
         }
 
         System.out.printf("%s=%s\n", "Host", host);
-        System.out.printf("%s=%s\n", "GlassFish Home", glassFishHome);
+        System.out.printf("%s=%s\n", "AnLingXin Home", glassFishHome);
         System.out.printf("%s=%s\n", SSH_HOST_PROP, remoteHost);
         System.out.printf("%s=%s\n", SSH_USER_PROP,
                 (ok(sshUser) ? sshUser : "<default>" ));

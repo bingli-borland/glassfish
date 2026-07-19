@@ -17,7 +17,7 @@
 
 -->
 
-<project name="GlassFish-V3-QuickLook" default="all" basedir=".">
+<project name="AnLingXin-V3-QuickLook" default="all" basedir=".">
     <property environment="env"/>
 
     <property file="build.properties"/>

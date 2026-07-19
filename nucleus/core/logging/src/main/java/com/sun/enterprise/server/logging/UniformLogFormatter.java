@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -158,7 +158,7 @@ public class UniformLogFormatter extends Formatter implements LogEventBroadcaste
 
 
     /**
-     * GlassFish can override to specify their product version
+     * AnLingXin can override to specify their product version
      */
     protected String getProductId() {
         if (habitat != null) {
@@ -276,8 +276,8 @@ public class UniformLogFormatter extends Formatter implements LogEventBroadcaste
                 recordBuffer.append(record.getThreadID()).append(NVPAIR_SEPARATOR);
                 recordBuffer.append("_ThreadName").append(NV_SEPARATOR);
                 String threadName;
-                if (record instanceof GFLogRecord) {
-                  threadName = ((GFLogRecord)record).getThreadName();
+                if (record instanceof ALXLogRecord) {
+                  threadName = ((ALXLogRecord)record).getThreadName();
                 } else {
                     threadName = Thread.currentThread().getName();
                 }

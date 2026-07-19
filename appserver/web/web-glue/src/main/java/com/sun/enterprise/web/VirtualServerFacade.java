@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -27,7 +27,7 @@ import org.apache.catalina.core.*;
 import org.apache.catalina.deploy.FilterDef;
 import org.apache.catalina.deploy.FilterMap;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.AnLingXinException;
 import com.astra.enterprise.embeddable.web.ConfigException;
 import com.astra.enterprise.embeddable.web.Context;
 import com.astra.enterprise.embeddable.web.WebListener;
@@ -145,11 +145,11 @@ public class VirtualServerFacade implements com.astra.enterprise.embeddable.web.
      * given <tt>context</tt> will be started as well.
      */
     public void addContext(Context context, String contextRoot)
-        throws ConfigException, GlassFishException {
+        throws ConfigException, AnLingXinException {
         if (vs != null) {
             vs.addContext(context, contextRoot);
         } else {
-            throw new GlassFishException("Virtual server "+id+" has not been added");
+            throw new AnLingXinException("Virtual server "+id+" has not been added");
         }
     }
 
@@ -158,11 +158,11 @@ public class VirtualServerFacade implements com.astra.enterprise.embeddable.web.
      * <tt>VirtualServer</tt>.
      */
     public void removeContext(Context context)
-            throws GlassFishException {
+            throws AnLingXinException {
         if (vs != null) {
             vs.removeContext(context);
         } else {
-            throw new GlassFishException("Virtual server "+id+" has not been added");
+            throw new AnLingXinException("Virtual server "+id+" has not been added");
         }
     }
 

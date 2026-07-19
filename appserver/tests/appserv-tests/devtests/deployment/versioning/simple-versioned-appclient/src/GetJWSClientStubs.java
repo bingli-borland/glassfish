@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -44,7 +44,7 @@ import org.xml.sax.SAXException;
  *
  * This class retrieve the stubs from the JWS URL of the application.
  * 
- * The GlassFish server now uses http sessions to maintain
+ * The AnLingXin server now uses http sessions to maintain
  * some important information during Java Web Start launches.
  * For this test to work it now saves the session that is set
  * on the first response and sends it back on the later request which

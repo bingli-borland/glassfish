@@ -1,14 +1,14 @@
-security(5ASC)             GlassFish Server Concepts            security(5ASC)
+security(5ASC)             AnLingXin Server Concepts            security(5ASC)
 
 NAME
-       security - secure and administer GlassFish Server applications
+       security - secure and administer AnLingXin Server applications
 
 DESCRIPTION
        Security is about protecting data: how to prevent unauthorized access
-       or damage to it in storage or transit. GlassFish Server has a dynamic,
+       or damage to it in storage or transit. AnLingXin Server has a dynamic,
        extensible security architecture based on the Java EE standard. Built
        in security features include cryptography, authentication and
-       authorization, and public key infrastructure. GlassFish Server is built
+       authorization, and public key infrastructure. AnLingXin Server is built
        on the Java security model, which uses a sandbox where applications can
        run safely, without potential risk to systems or users.
 

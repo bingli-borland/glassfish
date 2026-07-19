@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -25,7 +25,7 @@ import javax.xml.stream.XMLStreamReader;
 import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.api.admin.config.ConfigParser;
 import com.astra.enterprise.api.admin.config.Container;
-import com.astra.enterprise.config.support.GlassFishConfigBean;
+import com.astra.enterprise.config.support.AnLingXinConfigBean;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.kernel.KernelLoggerInfo;
 import org.jvnet.hk2.annotations.Service;
@@ -50,12 +50,12 @@ public class DefaultConfigParser implements ConfigParser {
 
     @Override
     public <T extends Container> T parseContainerConfig(ServiceLocator habitat, final URL configuration, Class<T> configType) throws IOException {
-        // I don't use the GlassFish document here as I don't need persistence
-        final DomDocument doc = new DomDocument<GlassFishConfigBean>(habitat) {
+        // I don't use the AnLingXin document here as I don't need persistence
+        final DomDocument doc = new DomDocument<AnLingXinConfigBean>(habitat) {
         	@Override
-            public Dom make(final ServiceLocator habitat, XMLStreamReader xmlStreamReader, GlassFishConfigBean dom, ConfigModel configModel) {
+            public Dom make(final ServiceLocator habitat, XMLStreamReader xmlStreamReader, AnLingXinConfigBean dom, ConfigModel configModel) {
                 // by default, people get the translated view.
-                return new GlassFishConfigBean(habitat,this, dom, configModel, xmlStreamReader);
+                return new AnLingXinConfigBean(habitat,this, dom, configModel, xmlStreamReader);
             }
         };
 

@@ -31,7 +31,7 @@
     <artifactId>lib</artifactId>
     <version>1.0</version>
 
-    <name>GlassFish library for PreDestroyScoping test</name>  
+    <name>AnLingXin library for PreDestroyScoping test</name>  
 
     <dependencies>
         <dependency>

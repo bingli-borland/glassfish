@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -27,7 +27,7 @@ import org.glassfish.grizzly.config.dom.NetworkConfig;
 import org.glassfish.grizzly.config.dom.NetworkListener;
 import java.util.List;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import com.astra.enterprise.config.support.GlassFishConfigBean;
+import com.astra.enterprise.config.support.AnLingXinConfigBean;
 import com.astra.enterprise.config.support.PropertyResolver;
 import org.jvnet.hk2.config.Dom;
 
@@ -170,7 +170,7 @@ public class ServerHelper {
             Dom serverDom = Dom.unwrap(server);
             Domain domain = serverDom.getHabitat().getService(Domain.class);
 
-            adminListenerRaw = GlassFishConfigBean.getRawView(adminListener);
+            adminListenerRaw = AnLingXinConfigBean.getRawView(adminListener);
             portString = adminListenerRaw.getPort();
             addressString = adminListenerRaw.getAddress();
             PropertyResolver resolver = new PropertyResolver(domain, server.getName());

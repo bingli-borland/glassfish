@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -32,7 +32,7 @@ import com.astra.enterprise.deployment.common.RootDeploymentDescriptor;
 import com.astra.enterprise.persistence.jpa.ProviderContainerContractInfoBase;
 
 /**
- * Implements the internal GlassFish interface which all persistence provider
+ * Implements the internal AnLingXin interface which all persistence provider
  * containers must.
  *
  * @author tjquinn

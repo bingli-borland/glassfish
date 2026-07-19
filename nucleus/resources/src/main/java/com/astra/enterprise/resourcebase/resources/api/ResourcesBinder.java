@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.astra.enterprise.resourcebase.resources.api;
 
 import com.sun.enterprise.config.serverbeans.Resource;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import org.jvnet.hk2.annotations.Service;
 
 import javax.inject.Inject;
@@ -38,7 +38,7 @@ import org.glassfish.logging.annotation.LogMessagesResourceBundle;
 public class ResourcesBinder {
 
     @Inject
-    private GlassfishNamingManager manager;
+    private AnLingXinNamingManager manager;
 
     @LogMessagesResourceBundle
     public static final String LOGMESSAGE_RESOURCE = "com.astra.enterprise.resourcebase.resources.LogMessages";

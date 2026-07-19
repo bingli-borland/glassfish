@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,7 +19,7 @@ import com.sun.ejte.ccl.reporter.*;
 
 /*
  * Unit test for https://glassfish.dev.java.net/issues/show_bug.cgi?id=2507
- * ("NPE When stressing GlassFish and the Pipeline Queue is full")
+ * ("NPE When stressing AnLingXin and the Pipeline Queue is full")
  */
 public class WebTest {
     

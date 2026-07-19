@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -27,7 +27,7 @@ import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.admin.CommandRunner;
 import com.astra.enterprise.api.admin.ParameterMap;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import org.glassfish.hk2.api.ServiceHandle;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
@@ -67,7 +67,7 @@ import com.astra.enterprise.internal.api.InternalSystemAdministrator;
 public class ConnectorResourceManagerLifecycleListener implements com.astra.enterprise.resourcebase.resources.listener.ResourceManagerLifecycleListener, ConfigListener {
 
     @Inject
-    private GlassfishNamingManager namingMgr;
+    private AnLingXinNamingManager namingMgr;
 
     @Inject
     private Provider<ConnectorDescriptorProxy> connectorDescriptorProxyProvider;

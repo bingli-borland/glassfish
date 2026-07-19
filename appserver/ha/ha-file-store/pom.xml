@@ -27,7 +27,7 @@
     <artifactId>ha-file-store</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish ha-file-store</name>
+    <name>AnLingXin ha-file-store</name>
 
     <developers>
         <developer>

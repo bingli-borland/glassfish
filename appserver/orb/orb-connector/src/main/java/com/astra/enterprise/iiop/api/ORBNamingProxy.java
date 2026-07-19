@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -37,7 +37,7 @@ public class ORBNamingProxy implements NamedNamingObjectProxy {
             = "java:comp/ORB";
 
     @Inject
-    private GlassFishORBHelper orbHelper;
+    private AnLingXinORBHelper orbHelper;
 
     public Object handle(String name) throws NamingException {
 

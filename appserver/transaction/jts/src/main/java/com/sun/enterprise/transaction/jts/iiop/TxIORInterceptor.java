@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -32,7 +32,7 @@ import org.omg.PortableInterceptor.IORInfo;
 import org.omg.PortableInterceptor.IORInterceptor;
 
 import com.sun.logging.LogDomains;
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import org.glassfish.hk2.api.ServiceLocator;
 
 public class TxIORInterceptor extends LocalObject implements IORInterceptor {
@@ -67,7 +67,7 @@ public class TxIORInterceptor extends LocalObject implements IORInterceptor {
             OTSPolicy otsPolicy = null;
             try {
                 otsPolicy = (OTSPolicy)iorInfo.get_effective_policy(
-			 habitat.getService(GlassFishORBHelper.class).getOTSPolicyType());
+			 habitat.getService(AnLingXinORBHelper.class).getOTSPolicyType());
             } catch ( INV_POLICY ex ) {
                 _logger.log(Level.FINE, 
                         "TxIORInterceptor.establish_components: OTSPolicy not present");

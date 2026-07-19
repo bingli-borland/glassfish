@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -31,12 +31,12 @@ public interface Lifecycle {
     // ----------------------------------------------------- Manifest Constants
 
 
-    // START GlassFish 2439
+    // START AnLingXin 2439
     /**
      * The LifecycleEvent type for the "component init" event.
      */
     String INIT_EVENT = "init";
-    // END GlassFish 2439
+    // END AnLingXin 2439
 
 
     /**

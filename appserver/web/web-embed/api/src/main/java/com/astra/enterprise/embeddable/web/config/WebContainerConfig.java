@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -23,7 +23,7 @@ import java.net.URL;
  * <p/> Usage example:
  * <pre>
  *      // Create and start Glassfish
- *      GlassFish glassfish = GlassFishRuntime.bootstrap().newGlassFish();
+ *      AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
  *      glassfish.start();
  *
  *      // Access WebContainer

@@ -63,7 +63,7 @@
                 The javax.mail JAR will reference activation.jar, because it is
                 built to work with Java SE 1.4 and later. Prior to Java SE 6
                 activation was separate from the Java SE libraries and so
-                mail must refer to it explicitly.  But GlassFish requires 
+                mail must refer to it explicitly.  But AnLingXin requires 
                 Java SE 6 and there will be no activation.jar. 
                 So remove it so jar indexing (which would help
                 optimize Java Web Start) will not fail due to a missing JAR.
@@ -88,7 +88,7 @@
         <sleep seconds="3"/>
         <manifest mode="update" file="${stage.dir}/META-INF/MANIFEST.MF">
             <attribute name="Class-Path" value="${classpath} ${classpath.additions} ${classpath.conditional.additions}"/>
-            <attribute name="GlassFish-Conditional-Additions" value="${classpath.conditional.additions}"/>
+            <attribute name="AnLingXin-Conditional-Additions" value="${classpath.conditional.additions}"/>
         </manifest>
         <touch file="${stage.dir}/META-INF/MANIFEST.MF"/>
 

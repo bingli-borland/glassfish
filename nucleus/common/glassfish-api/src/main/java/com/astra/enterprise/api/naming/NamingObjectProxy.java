@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,7 +19,7 @@ import javax.naming.Context;
 import javax.naming.NamingException;
 
 /**
- * A proxy object that can be bound to GlassfishNamingManager. Concrete
+ * A proxy object that can be bound to AnLingXinNamingManager. Concrete
  *  implementation of this contract will take appropriate action when
  *  the proxy is lookedup. Typically, this can be used to lazily
  *  instantiate an Object at lookup time than at bind time.

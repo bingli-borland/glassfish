@@ -28,7 +28,7 @@
     <artifactId>alx-grizzly-container</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish Grizzly adapter container implementation</name>
+    <name>AnLingXin Grizzly adapter container implementation</name>
 
     <developers>
         <developer>

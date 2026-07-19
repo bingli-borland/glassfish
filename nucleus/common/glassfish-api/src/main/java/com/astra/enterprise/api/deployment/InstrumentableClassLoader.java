@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,7 +16,7 @@ package com.astra.enterprise.api.deployment;
 import java.lang.instrument.ClassFileTransformer;
 
 /**
- * Providers of class loaders for GlassFish applications can optionally implements this interface
+ * Providers of class loaders for AnLingXin applications can optionally implements this interface
  * to indicate their class loader is capable of byte code enhancement.
  *
  * @author Persistence Team

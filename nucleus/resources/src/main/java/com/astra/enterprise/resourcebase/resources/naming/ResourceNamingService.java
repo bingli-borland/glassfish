@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,7 +16,7 @@ package com.astra.enterprise.resourcebase.resources.naming;
 import com.sun.logging.LogDomains;
 import com.astra.enterprise.api.admin.ProcessEnvironment;
 import com.astra.enterprise.api.naming.ComponentNamingUtil;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import com.astra.enterprise.api.naming.JNDIBinding;
 import com.astra.enterprise.resourcebase.resources.api.GenericResourceInfo;
 import com.astra.enterprise.resourcebase.resources.api.ResourceInfo;
@@ -49,7 +49,7 @@ public class ResourceNamingService {
 
     //TODO ASR introduce contract for this service and refactor this service to connector-runtime ?
     @Inject
-    private GlassfishNamingManager namingManager;
+    private AnLingXinNamingManager namingManager;
 
     @Inject
     private ComponentNamingUtil cnu;

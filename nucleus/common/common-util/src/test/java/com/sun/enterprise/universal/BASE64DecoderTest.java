@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -31,8 +31,8 @@ public class BASE64DecoderTest {
      */
     @Test
     public void testEncodeDecode() throws IOException{
-        GFBase64Encoder encoder = new GFBase64Encoder();
-        GFBase64Decoder decoder = new GFBase64Decoder();
+        ALXBase64Encoder encoder = new ALXBase64Encoder();
+        ALXBase64Decoder decoder = new ALXBase64Decoder();
         
         for(String s : ss) {
             byte[] stringAsByteBuf = s.getBytes();
@@ -48,10 +48,10 @@ public class BASE64DecoderTest {
      */
     @Test
     public void testEncodeDecodeAgainstSun() throws IOException{
-        com.sun.enterprise.universal.GFBase64Encoder gfEncoder = 
-                new com.sun.enterprise.universal.GFBase64Encoder();
-        com.sun.enterprise.universal.GFBase64Decoder gfDecoder = 
-                new com.sun.enterprise.universal.GFBase64Decoder();
+        com.sun.enterprise.universal.ALXBase64Encoder gfEncoder = 
+                new com.sun.enterprise.universal.ALXBase64Encoder();
+        com.sun.enterprise.universal.ALXBase64Decoder gfDecoder = 
+                new com.sun.enterprise.universal.ALXBase64Decoder();
         sun.misc.BASE64Decoder sunDecoder = new sun.misc.BASE64Decoder();
         sun.misc.BASE64Encoder sunEncoder = new sun.misc.BASE64Encoder();
         

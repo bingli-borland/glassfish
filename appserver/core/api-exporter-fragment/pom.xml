@@ -27,7 +27,7 @@
     </parent>
     <artifactId>api-exporter-fragment</artifactId>
     <packaging>jar</packaging>
-    <name>GlassFish API Exporter Module Fragment</name>
+    <name>AnLingXin API Exporter Module Fragment</name>
     <description>This bundle attached itself as a fragment to api-exporter bundle</description>
     
     <!--
@@ -56,9 +56,9 @@
                 <configuration>
                     <archive>
                         <manifestEntries>
-                            <Bundle-SymbolicName>GlassFish-Application-Common-Module-Fragment</Bundle-SymbolicName>
+                            <Bundle-SymbolicName>AnLingXin-Application-Common-Module-Fragment</Bundle-SymbolicName>
                             <Bundle-ManifestVersion>2</Bundle-ManifestVersion>
-                            <Fragment-Host>GlassFish-Application-Common-Module</Fragment-Host>
+                            <Fragment-Host>AnLingXin-Application-Common-Module</Fragment-Host>
                             <Bundle-Name>${project.name}</Bundle-Name>
                             <!-- This is the most important attribute of this bundle 
                                  We currently import all EE8 APIs. We could include some appserver pkgs as well.

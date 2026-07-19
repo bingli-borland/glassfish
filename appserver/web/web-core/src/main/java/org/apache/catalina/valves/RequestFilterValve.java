@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -258,20 +258,20 @@ public abstract class RequestFilterValve
         for (int i = 0; i < denies.length; i++) {
             if (denies[i].matcher(property).matches()) {
                 //ServletResponse sres = response.getResponse();
-                /* GlassFish 6386229 
+                /* AnLingXin 6386229 
                 if (sres instanceof HttpServletResponse) {
                     HttpServletResponse hres = (HttpServletResponse) sres;
                     hres.sendError(HttpServletResponse.SC_FORBIDDEN);
                     return END_PIPELINE;
                 }
                 */
-                // START GlassFish 6386229 
+                // START AnLingXin 6386229 
                 //HttpServletResponse hres = (HttpServletResponse) sres;
                 //hres.sendError(HttpServletResponse.SC_FORBIDDEN);
                 handleError(request, response, HttpServletResponse.SC_FORBIDDEN);
-                // END GlassFish 6386229                 
+                // END AnLingXin 6386229                 
                 return END_PIPELINE;
-                // GlassFish 638622                   
+                // AnLingXin 638622                   
             }
         }
 
@@ -289,18 +289,18 @@ public abstract class RequestFilterValve
 
         // Deny this request
         //ServletResponse sres = response.getResponse();
-        /* GlassFish 6386229 
+        /* AnLingXin 6386229 
         if (sres instanceof HttpServletResponse) {
             HttpServletResponse hres = (HttpServletResponse) sres;
             hres.sendError(HttpServletResponse.SC_FORBIDDEN);
             return END_PIPELINE;
         }
         */
-        // START GlassFish 6386229 
+        // START AnLingXin 6386229 
         //HttpServletResponse hres = (HttpServletResponse) sres;
         //hres.sendError(HttpServletResponse.SC_FORBIDDEN);
         handleError(request, response, HttpServletResponse.SC_FORBIDDEN);
-        // END GlassFish 6386229        
+        // END AnLingXin 6386229        
         return END_PIPELINE;
     }
 

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,12 +14,12 @@
 package com.astra.enterprise.embeddable.spi;
 
 import com.astra.enterprise.embeddable.BootstrapProperties;
-import com.astra.enterprise.embeddable.GlassFishException;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 
 
 /**
- * This is an SPI for plugging in a GlassFishRuntime.
+ * This is an SPI for plugging in a AnLingXinRuntime.
  * <p/>
  * By default different implementations exist to provide different runtime
  * enviornment such as Felix/Equinox based or non-OSGi based runtime.
@@ -27,16 +27,16 @@ import com.astra.enterprise.embeddable.GlassFishRuntime;
 public interface RuntimeBuilder {
 
     /**
-     * Builds a custom GlassFishRuntime with the supplied bootstrap options
+     * Builds a custom AnLingXinRuntime with the supplied bootstrap options
      *
      * @param options
      * @return
-     * @throws GlassFishException
+     * @throws AnLingXinException
      */
-    GlassFishRuntime build(BootstrapProperties options) throws GlassFishException;
+    AnLingXinRuntime build(BootstrapProperties options) throws AnLingXinException;
 
     /**
-     * Returns true if this RuntimeBuilder is capable of creating a GlassFishRuntime
+     * Returns true if this RuntimeBuilder is capable of creating a AnLingXinRuntime
      * for the supplied BootstrapProperties
      *
      * @param options

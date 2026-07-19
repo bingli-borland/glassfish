@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -17,9 +17,9 @@ import junit.framework.Assert;
 import com.astra.enterprise.embeddable.CommandResult;
 import com.astra.enterprise.embeddable.CommandRunner;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishProperties;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 import org.junit.Test;
 
 import java.io.BufferedReader;
@@ -40,8 +40,8 @@ public class ScaleServicePaaSTest {
     @Test
     public void test() throws Exception {
 
-        // Bootstrap GlassFish DAS in embedded mode.
-        GlassFish glassfish = bootstrap();
+        // Bootstrap AnLingXin DAS in embedded mode.
+        AnLingXin glassfish = bootstrap();
 
         // Deploy the PaaS app and verify it.
         runTests(glassfish);
@@ -53,7 +53,7 @@ public class ScaleServicePaaSTest {
             runTests(glassfish);
         }
 
-        // 5. Stop the GlassFish DAS
+        // 5. Stop the AnLingXin DAS
         glassfish.dispose();
     }
 
@@ -76,7 +76,7 @@ public class ScaleServicePaaSTest {
                 + "] in the response.*****\n");
     }
 
-    private void runTests(GlassFish glassfish) throws Exception {
+    private void runTests(AnLingXin glassfish) throws Exception {
         // 2. Deploy the PaaS application.
         File archive = new File(System.getProperty("basedir")
                 + "/target/scale_service.war"); // TODO :: use mvn apis to
@@ -149,12 +149,12 @@ public class ScaleServicePaaSTest {
 
     }
 
-    private GlassFish bootstrap() throws Exception {
-        GlassFishProperties glassFishProperties = new GlassFishProperties();
+    private AnLingXin bootstrap() throws Exception {
+        AnLingXinProperties glassFishProperties = new AnLingXinProperties();
         glassFishProperties.setInstanceRoot(System.getenv("S1AS_HOME")
                 + "/domains/domain1");
         glassFishProperties.setConfigFileReadOnly(false);
-        GlassFish glassfish = GlassFishRuntime.bootstrap().newGlassFish(
+        AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish(
                 glassFishProperties);
         PrintStream sysout = System.out;
         glassfish.start();
@@ -162,7 +162,7 @@ public class ScaleServicePaaSTest {
         return glassfish;
     }
     
-    private String getLBIPAddress(GlassFish glassfish) {
+    private String getLBIPAddress(AnLingXin glassfish) {
 		String lbIP = null;
 		String IPAddressPattern = "IP-ADDRESS\\s*\n*(.*)\\s*\n(([01]?\\d*|2[0-4]\\d|25[0-5])\\."
 				+ "([01]?\\d\\d?|2[0-4]\\d|25[0-5])\\."

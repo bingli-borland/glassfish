@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -48,7 +48,7 @@ import com.sun.enterprise.ee.cms.core.CallBack;
 import java.net.InetAddress;
 import java.net.UnknownHostException;
 import java.util.ArrayList;
-import com.astra.enterprise.config.support.GlassFishConfigBean;
+import com.astra.enterprise.config.support.AnLingXinConfigBean;
 import com.astra.enterprise.config.support.PropertyResolver;
 import com.astra.enterprise.gms.bootstrap.GMSAdapter;
 import com.astra.enterprise.gms.bootstrap.GMSAdapterService;
@@ -292,7 +292,7 @@ public class IiopFolbGmsClient implements CallBack {
     private int resolvePort( Server server, IiopListener listener ) {
         fineLog( "resolvePort: server {0} listener {1}", server, listener ) ;
 
-        IiopListener ilRaw = GlassFishConfigBean.getRawView( listener ) ;
+        IiopListener ilRaw = AnLingXinConfigBean.getRawView( listener ) ;
         fineLog( "resolvePort: ilRaw {0}", ilRaw ) ;
 
         PropertyResolver pr = new PropertyResolver( domain, server.getName() ) ;

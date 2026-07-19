@@ -43,7 +43,7 @@
 	use java.util.Base64 as of now due to JDK7 usage.
     -->
     <Match>
-	<Class name="com.sun.enterprise.universal.GFBase64Decoder"/>
+	<Class name="com.sun.enterprise.universal.ALXBase64Decoder"/>
 	<Method name="decodeAtom"/>
 	<Bug pattern="SF_SWITCH_FALLTHROUGH"/>
     </Match>
@@ -53,7 +53,7 @@
 	use java.util.Base64 as of now due to JDK7 usage.
     -->
     <Match>
-	<Class name="com.sun.enterprise.universal.GFBase64Decoder"/>
+	<Class name="com.sun.enterprise.universal.ALXBase64Decoder"/>
 	<Method name="decodeAtom"/>
 	<Bug pattern="SF_SWITCH_NO_DEFAULT"/>
     </Match>

@@ -29,7 +29,7 @@
     <artifactId>appclient-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish AppClient Server-Side Connector</name>
+    <name>AnLingXin AppClient Server-Side Connector</name>
     
     <dependencies>
         <dependency>

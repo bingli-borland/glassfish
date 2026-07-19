@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -26,7 +26,7 @@ import java.util.logging.Logger;
 /**
  * Most part is copied from com.sun.appserv.connectors.internal.api.ConnectorsUtil
  * <p/>
- * For JMS to work, rar extraction should be done while creating the GlassFish
+ * For JMS to work, rar extraction should be done while creating the AnLingXin
  * instance. Along with jmsra, added extraction logic for others as well.
  *
  * @author bhavanishankar@dev.java.net

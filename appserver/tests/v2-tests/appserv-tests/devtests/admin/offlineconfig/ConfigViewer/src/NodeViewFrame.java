@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -44,7 +44,7 @@ public class NodeViewFrame extends javax.swing.JFrame implements ListSelectionLi
         DefaultTreeModel model  = (DefaultTreeModel)((JTree)jTree1).getModel();
         DefaultMutableTreeNode root = (DefaultMutableTreeNode)model.getRoot();
         root.removeAllChildren();
-        root.setUserObject("GlassFish Configuration");
+        root.setUserObject("AnLingXin Configuration");
         model.reload();
         jTree1.setEnabled(false);
         
@@ -78,7 +78,7 @@ public class NodeViewFrame extends javax.swing.JFrame implements ListSelectionLi
         jLabel1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setTitle("GlassFish Configuration Viewer");
+        setTitle("AnLingXin Configuration Viewer");
         setFocusable(false);
         setLocationByPlatform(true);
         jLabel2.setText("Config file:");
@@ -404,7 +404,7 @@ public class NodeViewFrame extends javax.swing.JFrame implements ListSelectionLi
         DefaultTreeModel model  = (DefaultTreeModel)((JTree)jTree1).getModel();
         DefaultMutableTreeNode root = (DefaultMutableTreeNode)model.getRoot();
         root.removeAllChildren();
-        root.setUserObject("GlassFish Configuration");
+        root.setUserObject("AnLingXin Configuration");
         
         try {
             _nameHelper = new NameHelper(_fileName);

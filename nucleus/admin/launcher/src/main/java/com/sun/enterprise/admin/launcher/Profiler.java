@@ -6,14 +6,14 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.sun.enterprise.admin.launcher;
 
-import com.sun.enterprise.universal.glassfish.GFLauncherUtils;
+import com.sun.enterprise.universal.glassfish.ALXLauncherUtils;
 import java.io.*;
 import java.util.*;
 
@@ -56,8 +56,8 @@ public class Profiler {
 
         String cp = config.get("classpath");
 
-        if (GFLauncherUtils.ok(cp)) {
-            return GFLauncherUtils.stringToFiles(cp);
+        if (ALXLauncherUtils.ok(cp)) {
+            return ALXLauncherUtils.stringToFiles(cp);
         }
         else {
             return Collections.emptyList();
@@ -71,8 +71,8 @@ public class Profiler {
 
         String cp = config.get("native-library-path");
 
-        if (GFLauncherUtils.ok(cp)) {
-            return GFLauncherUtils.stringToFiles(cp);
+        if (ALXLauncherUtils.ok(cp)) {
+            return ALXLauncherUtils.stringToFiles(cp);
         }
         else {
             return Collections.emptyList();

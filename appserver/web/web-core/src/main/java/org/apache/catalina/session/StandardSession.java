@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -2302,7 +2302,7 @@ public class StandardSession
      * java.io.Serializable or
      * com.sun.enterprise.spi.io.BaseIndirectlySerializable, or if special
      * serialization logic for it exists. For example, in the case of
-     * GlassFish, instances of javax.naming.Context are replaced with
+     * AnLingXin, instances of javax.naming.Context are replaced with
      * corresponding instances of SerializableJNDIContext during serialization
      * (this is done by the specialized object outputstream returned by
      * the JavaEEObjectStreamFactory mechanism).

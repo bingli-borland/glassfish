@@ -28,7 +28,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Connectors Runtime</name>
-    <description>Java EE Connector Architecture Runtime for GlassFish</description>
+    <description>Java EE Connector Architecture Runtime for AnLingXin</description>
 
     <developers>
         <developer>

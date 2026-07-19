@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -33,7 +33,7 @@ import java.security.AccessController;
 import java.security.PrivilegedAction;
 import java.security.cert.X509Certificate;
 
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import org.omg.CORBA.*;
 import org.omg.PortableInterceptor.*;
 import org.omg.IOP.*;
@@ -71,7 +71,7 @@ public class SecClientRequestInterceptor extends    org.omg.CORBA.LocalObject
     private Codec  codec;                // used for marshalling
     //private ORB    orb;                  
     //private SecurityService secsvc;
-    private GlassFishORBHelper orbHelper;
+    private AnLingXinORBHelper orbHelper;
     private SecurityContextUtil secContextUtil;
 
     /** 
@@ -496,7 +496,7 @@ public class SecClientRequestInterceptor extends    org.omg.CORBA.LocalObject
     {
     }
     
-    protected GlassFishORBHelper getORBHelper() {
+    protected AnLingXinORBHelper getORBHelper() {
         return this.orbHelper;
     }
 }

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -516,7 +516,7 @@ public class WeldDeployer extends SimpleDeployer<WeldContainer, WeldApplicationC
                     // Register EE injection manager at the bean deployment archive level.
                     // We use the generic InjectionService service to handle all EE-style
                     // injection instead of the per-dependency-type InjectionPoint approach.
-                    // Each InjectionServicesImpl instance knows its associated GlassFish bundle.
+                    // Each InjectionServicesImpl instance knows its associated AnLingXin bundle.
 
                     InjectionManager injectionMgr = services.getService(InjectionManager.class);
                     InjectionServices injectionServices = new InjectionServicesImpl(injectionMgr, bundle, deploymentImpl);

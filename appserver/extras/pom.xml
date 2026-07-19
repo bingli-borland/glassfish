@@ -27,7 +27,7 @@
     <groupId>com.astra.enterprise.main.extras</groupId>
     <artifactId>extras</artifactId>
     <packaging>pom</packaging>
-    <name>GlassFish Extras modules</name>
+    <name>AnLingXin Extras modules</name>
     <modules>
         <!--module>grizzly-container</module-->
         <!--module>embedded-shell</module-->

@@ -26,7 +26,7 @@
     <artifactId>orb-iiop</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish ORB interface layer implementation</name>
+    <name>AnLingXin ORB interface layer implementation</name>
     <developers>
         <developer>
             <id>mk111283</id>

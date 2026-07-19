@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,9 +14,9 @@
 package com.astra.enterprise.tests.embedded.web;
 
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishProperties;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 import org.junit.*;
 
 import java.io.BufferedReader;
@@ -33,10 +33,10 @@ public class MySqlTest {
 
     @Test
     public void test() throws Exception {
-        GlassFishProperties glassFishProperties = new GlassFishProperties();
+        AnLingXinProperties glassFishProperties = new AnLingXinProperties();
         glassFishProperties.setPort("http-listener", 8080);
 
-        GlassFish glassFish = GlassFishRuntime.bootstrap().
+        AnLingXin glassFish = AnLingXinRuntime.bootstrap().
                 newGlassFish(glassFishProperties);
 
         glassFish.start();

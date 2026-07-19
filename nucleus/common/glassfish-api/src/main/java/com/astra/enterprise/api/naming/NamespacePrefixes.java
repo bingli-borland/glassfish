@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -35,6 +35,6 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
 @Retention(RUNTIME)
 @Target(ElementType.TYPE)
 public @interface NamespacePrefixes {
-    @Metadata(GlassfishNamingManager.NAMESPACE_METADATA_KEY)
+    @Metadata(AnLingXinNamingManager.NAMESPACE_METADATA_KEY)
     String[] value();
 }

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.sun.ejb.base.io;
 
 import com.sun.enterprise.container.common.spi.util.SerializableObjectFactory;
-import com.sun.enterprise.container.common.spi.util.GlassFishInputStreamHandler;
+import com.sun.enterprise.container.common.spi.util.AnLingXinInputStreamHandler;
 
 import com.sun.logging.LogDomains;
 
@@ -23,7 +23,7 @@ import java.rmi.Remote;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import com.astra.enterprise.iiop.api.ProtocolManager;
 import com.astra.enterprise.internal.api.Globals;
 
@@ -33,7 +33,7 @@ import com.astra.enterprise.internal.api.Globals;
  * @author Mahesh Kannan
  */
 public class EJBObjectInputStreamHandler
-	implements GlassFishInputStreamHandler
+	implements AnLingXinInputStreamHandler
 {
     private static final Logger _ejbLogger =
        LogDomains.getLogger(EJBObjectInputStreamHandler.class, LogDomains.EJB_LOGGER);
@@ -73,7 +73,7 @@ public class EJBObjectInputStreamHandler
      * this runtime.
      */
     private ProtocolManager getProtocolManager() {
-	GlassFishORBHelper orbHelper = Globals.getDefaultHabitat().getService(GlassFishORBHelper.class);
+	AnLingXinORBHelper orbHelper = Globals.getDefaultHabitat().getService(AnLingXinORBHelper.class);
 	return orbHelper.isORBInitialized() ? orbHelper.getProtocolManager() : null;
     }
 

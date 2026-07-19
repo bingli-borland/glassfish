@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -318,7 +318,7 @@ public interface JmsService extends ConfigExtension, PropertyBag, Container {
 @PropertiesDesc(
     props={
         @PropertyDesc(name="instance-name", defaultValue="imqbroker",
-            description="The full Sun GlassFish Message Queue broker instance name"),
+            description="The full Sun AnLingXin Message Queue broker instance name"),
 
         @PropertyDesc(name="instance-name-suffix", defaultValue="xxxxxxxxxxxxxxxxxx",
             description="A suffix to add to the full Message Queue broker instance name. The suffix is separated " +

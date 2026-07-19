@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.flashlight</groupId>
     <artifactId>flashlight-extra-jdk-packages</artifactId>
     <packaging>jar</packaging>
-    <name>GlassFish Flashlight Extra JDK Pkgs</name>
+    <name>AnLingXin Flashlight Extra JDK Pkgs</name>
     
     <developers>
         <developer>

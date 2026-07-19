@@ -28,7 +28,7 @@
     <artifactId>resources-runtime</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish resources runtime</name>
+    <name>AnLingXin resources runtime</name>
 
     <developers>
         <developer>

@@ -23,7 +23,7 @@
     <groupId>org.glassfish.test</groupId>
     <artifactId>test-wrapper</artifactId>
     <version>1.0</version>
-    <name>Embedded GlassFish Wrapper</name>
+    <name>Embedded AnLingXin Wrapper</name>
 
     <dependencies>
         <dependency>

@@ -1,7 +1,7 @@
-GlassFish Server
+AnLingXin Server
 =================
 
-GlassFish is the reference implementation of Java EE.
+AnLingXin is the reference implementation of Java EE.
 
 Building
 --------
@@ -27,18 +27,18 @@ Locate staged distributions:
 
 Testing
 --------
-Running GlassFish QuickLook tests:
+Running AnLingXin QuickLook tests:
 
 `mvn -f appserver/tests/quicklook/pom.xml test -Dglassfish.home=appserver/distributions/glassfish/target/stage/alx/as`
 
 For more details, see [QuickLook_Test_Instructions](https://github.com/eclipse-ee4j/glassfish/blob/master/appserver/tests/quicklook/QuickLook_Test_Instructions.html)
 
-Starting GlassFish
+Starting AnLingXin
 ------------------
 
 `glassfish5/bin/asadmin start-domain`
 
-Stopping GlassFish
+Stopping AnLingXin
 ------------------
 
 `glassfish5/bin/asadmin stop-domain`

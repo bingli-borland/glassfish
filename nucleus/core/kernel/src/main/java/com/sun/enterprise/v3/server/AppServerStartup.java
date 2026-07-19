@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -133,7 +133,7 @@ public class AppServerStartup implements PostConstruct, ModuleStartup {
 
     /**
      * A keep alive thread that keeps the server JVM from going down
-     * as long as GlassFish kernel is up.
+     * as long as AnLingXin kernel is up.
      */
     private Thread serverThread;
     private boolean shutdownSignal = false;
@@ -204,7 +204,7 @@ public class AppServerStartup implements PostConstruct, ModuleStartup {
 
         // spwan a non-daemon thread that waits indefinitely for shutdown request.
         // This stops the VM process from exiting.
-        serverThread = new Thread("GlassFish Kernel Main Thread"){
+        serverThread = new Thread("AnLingXin Kernel Main Thread"){
             @Override
             public void run() {
                 logger.logp(level, "AppServerStartup", "run",

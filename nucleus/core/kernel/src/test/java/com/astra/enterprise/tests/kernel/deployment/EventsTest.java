@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -28,7 +28,7 @@ import org.glassfish.hk2.utilities.BuilderHelper;
 import org.glassfish.hk2.utilities.ServiceLocatorUtilities;
 import com.astra.enterprise.internal.deployment.Deployment;
 import com.astra.enterprise.internal.deployment.ExtendedDeploymentContext;
-import com.astra.enterprise.config.support.GlassFishDocument;
+import com.astra.enterprise.config.support.AnLingXinDocument;
 import org.jvnet.hk2.config.DomDocument;
 
 import java.io.File;
@@ -68,9 +68,9 @@ public class EventsTest extends ConfigApiTest {
 
     @Override
     public DomDocument getDocument(ServiceLocator habitat) {
-       DomDocument doc = habitat.getService(GlassFishDocument.class);
+       DomDocument doc = habitat.getService(AnLingXinDocument.class);
         if (doc==null) {
-            return new GlassFishDocument(habitat, Executors.newCachedThreadPool(new ThreadFactory() {
+            return new AnLingXinDocument(habitat, Executors.newCachedThreadPool(new ThreadFactory() {
 
                         public Thread newThread(Runnable r) {
                             Thread t = Executors.defaultThreadFactory().newThread(r);

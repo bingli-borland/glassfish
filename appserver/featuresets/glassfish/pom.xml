@@ -27,7 +27,7 @@
     <artifactId>alx</artifactId>
     <name>Glassfish Featureset</name>
     <packaging>pom</packaging>
-    <description>This pom defines the set of packages for GlassFish distribution</description>
+    <description>This pom defines the set of packages for AnLingXin distribution</description>
 
     <dependencies>
         <!-- pull web packages -->

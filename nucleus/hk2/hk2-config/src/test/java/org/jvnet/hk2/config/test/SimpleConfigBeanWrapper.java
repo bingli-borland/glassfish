@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -83,7 +83,7 @@ public final class SimpleConfigBeanWrapper extends ConfigBean {
     
     public String toString() {
         //final Set<String> attrNames = getAttributeNames();
-        return "GlassFishConfigBean." + getProxyType().getName();
+        return "AnLingXinConfigBean." + getProxyType().getName();
     }
 }
 

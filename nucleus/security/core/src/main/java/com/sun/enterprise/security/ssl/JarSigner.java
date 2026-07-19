@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.sun.enterprise.security.ssl;
 
 import com.sun.enterprise.server.pluggable.SecuritySupport;
-import com.sun.enterprise.universal.GFBase64Encoder;
+import com.sun.enterprise.universal.ALXBase64Encoder;
 import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileOutputStream;
@@ -55,7 +55,7 @@ import sun.security.x509.X500Name;
  */
 public class JarSigner {
 
-    private static final GFBase64Encoder b64encoder = new GFBase64Encoder();
+    private static final ALXBase64Encoder b64encoder = new ALXBase64Encoder();
     private final MessageDigest md;
     private final String digestAlgorithm;
     private final String keyAlgorithm;

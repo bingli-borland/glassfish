@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -100,7 +100,7 @@ public class JWSAppClientContainerMain {
             /*
              * Prevent the Java Web Start class loader from delegating to its
              * parent when resolving classes and resources that should come from
-             * the GlassFish-provided endorsed JARs.
+             * the AnLingXin-provided endorsed JARs.
              */
             insertMaskingLoader();
 

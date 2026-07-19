@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -25,10 +25,10 @@ public class ManifestConstants {
      * Hooks up a module class loader to all implementation of the comma separated
      * list of contracts.
      */
-    public final static String GLASSFISH_REQUIRE_SERVICES = "GlassFish-require-services";
+    public final static String GLASSFISH_REQUIRE_SERVICES = "AnLingXin-require-services";
 
     /**
      *	Adds a directory as an additional OSGi repository.
      */
-    public final static String GLASSFISH_REQUIRE_REPOSITORY = "GlassFish-require-repository";
+    public final static String GLASSFISH_REQUIRE_REPOSITORY = "AnLingXin-require-repository";
 }

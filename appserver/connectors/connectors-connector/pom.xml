@@ -26,8 +26,8 @@
     <artifactId>alx-connectors-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish Connectors Connector</name>
-    <description>Connector (gluecode) for GlassFish Java EE Connector Architecture Runtime</description>
+    <name>AnLingXin Connectors Connector</name>
+    <description>Connector (gluecode) for AnLingXin Java EE Connector Architecture Runtime</description>
 
     <developers>
         <developer>

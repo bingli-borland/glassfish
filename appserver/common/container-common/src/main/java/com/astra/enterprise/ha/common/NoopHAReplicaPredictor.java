@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -21,7 +21,7 @@ import org.jvnet.hk2.annotations.Service;
  */
 @Service(name="noop")
 public class NoopHAReplicaPredictor
-    implements GlassFishHAReplicaPredictor {
+    implements AnLingXinHAReplicaPredictor {
 
     @Override
     public HACookieInfo makeCookie(String groupName, Object key, String version) {

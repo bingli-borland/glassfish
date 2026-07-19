@@ -33,7 +33,7 @@
 
       In this packaging mode, the build will produce a jar, like it normally does for
       the <packaging>jar</packaging>, but the contents of this jar is then extracted
-      when the final GlassFish distribution is assembled. (But when this happens,
+      when the final AnLingXin distribution is assembled. (But when this happens,
       META-INF/** in the outer jar will be ignored.)
 
       For a fragment to be added to the distribution, the distribution POM needs

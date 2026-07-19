@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ import com.sun.enterprise.container.common.spi.EjbNamingReferenceManager;
 import com.sun.enterprise.deployment.EjbReferenceDescriptor;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import javax.inject.Inject;
 import org.jvnet.hk2.annotations.Service;
 
@@ -46,7 +46,7 @@ public class EjbNamingReferenceManagerImpl
     InvocationManager invMgr;
 
     @Inject
-    Provider<GlassFishORBHelper> glassFishORBHelperProvider;
+    Provider<AnLingXinORBHelper> glassFishORBHelperProvider;
 
     @Override
     public Object resolveEjbReference(EjbReferenceDescriptor ejbRefDesc, Context context)
@@ -148,7 +148,7 @@ public class EjbNamingReferenceManagerImpl
                  * MEJB resolution for cluster support post V3 FCS.
                  */
                 if (remoteJndiName.startsWith(CORBANAME)) {
-                    GlassFishORBHelper orbHelper = glassFishORBHelperProvider.get();
+                    AnLingXinORBHelper orbHelper = glassFishORBHelperProvider.get();
 
                     ORB orb = orbHelper.getORB();
                     jndiObj = (Object) orb.string_to_object(remoteJndiName);

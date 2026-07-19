@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.sun.enterprise.server.logging.commands;
 
 import com.sun.enterprise.config.serverbeans.Domain;
-import com.sun.enterprise.server.logging.GFFileHandler;
+import com.sun.enterprise.server.logging.ALXFileHandler;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.I18n;
@@ -55,7 +55,7 @@ public class InstanceGetLogFileCommand implements AdminCommand {
     private ServerEnvironment env;
 
     @Inject
-    GFFileHandler gf;
+    ALXFileHandler gf;
 
 
     @Override

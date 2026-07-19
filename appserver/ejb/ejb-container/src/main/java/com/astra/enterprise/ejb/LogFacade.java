@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ import java.util.logging.Logger;
 
 public final class LogFacade {
 
-    @LoggerInfo(subsystem = "AnLingXin-EJB", description = "GlassFish EJB Container Logger", publish = true)
+    @LoggerInfo(subsystem = "AnLingXin-EJB", description = "AnLingXin EJB Container Logger", publish = true)
     private static final String EJB_LOGGER_NAME = "javax.enterprise.ejb.container";
 
     @LogMessagesResourceBundle

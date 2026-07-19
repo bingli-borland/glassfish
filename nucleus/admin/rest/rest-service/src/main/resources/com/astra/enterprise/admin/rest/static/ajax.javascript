@@ -25,7 +25,7 @@ function ajaxSubmit(elem) {
 
     xmlhttp.open(method, url, false);
     xmlhttp.setRequestHeader("Content-type","application/x-www-form-urlencoded");
-    xmlhttp.setRequestHeader("X-Requested-By", "GlassFish REST HTML interface");
+    xmlhttp.setRequestHeader("X-Requested-By", "AnLingXin REST HTML interface");
     if (method == "get") {
         xmlhttp.send();
     } else {

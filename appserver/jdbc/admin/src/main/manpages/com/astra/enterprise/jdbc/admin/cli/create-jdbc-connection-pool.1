@@ -249,9 +249,9 @@ OPTIONS
                Leaked statements are reclaimed.
 
        --creationretryattempts
-           Specifies the maximum number of times that GlassFish Server retries
+           Specifies the maximum number of times that AnLingXin Server retries
            to create a connection if the initial attempt fails. The default
-           value is 0, which specifies that GlassFish Server does not retry to
+           value is 0, which specifies that AnLingXin Server does not retry to
            create the connection.
 
        --creationretryinterval
@@ -276,7 +276,7 @@ OPTIONS
            cause the application that submitted the query to hang. To prevent
            this occurrence, use this option set a timeout for all statements
            that will be created from the connection pool that you are
-           creating. When creating a statement, GlassFish Server sets the
+           creating. When creating a statement, AnLingXin Server sets the
            QueryTimeout property on the statement to the length of time that
            is specified. The default value is -1, which specifies that
            incomplete queries are never terminated.
@@ -370,7 +370,7 @@ OPTIONS
            The name of the class that provides custom validation when the
            value of validationmethod is custom-validation. This class must
            implement the com.astra.enterprise.api.jdbc.ConnectionValidation
-           interface, and it must be accessible to GlassFish Server. This
+           interface, and it must be accessible to AnLingXin Server. This
            option is mandatory if the connection validation type is set to
            custom validation.
 

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -219,7 +219,7 @@ public abstract class ModuleScanner<T> extends JavaEEScanner implements Scanner<
         try {
             /*
              * An app might refer to a non-existent JAR in its Class-Path.  Java
-             * SE accepts that silently, and so will GlassFish.
+             * SE accepts that silently, and so will AnLingXin.
              */
             if ( ! jarFile.exists()) {
                 return;

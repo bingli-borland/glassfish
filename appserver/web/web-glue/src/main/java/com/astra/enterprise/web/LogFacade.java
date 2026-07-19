@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -825,7 +825,7 @@ public class LogFacade {
     public static final String UNABLE_TO_LOAD_EXTENSION_SEVERE = prefix + "00149";
 
     @LogMessageInfo(
-            message = "Object of type classname {0} not an instance of Valve or GlassFishValve",
+            message = "Object of type classname {0} not an instance of Valve or AnLingXinValve",
             level = "WARNING")
     public static final String NOT_A_VALVE = prefix + "00150";
 

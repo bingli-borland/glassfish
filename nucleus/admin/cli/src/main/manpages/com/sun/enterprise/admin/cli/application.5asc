@@ -1,4 +1,4 @@
-application(5ASC)          GlassFish Server Concepts         application(5ASC)
+application(5ASC)          AnLingXin Server Concepts         application(5ASC)
 
 NAME
        application - server-side Java applications and web services
@@ -6,7 +6,7 @@ NAME
 DESCRIPTION
        The Java EE platform enables applications to access systems that are
        outside of the application server. Applications connect to these
-       systems through resources. The GlassFish Server infrastructure supports
+       systems through resources. The AnLingXin Server infrastructure supports
        the deployment of many types of distributed applications and is an
        ideal foundation for building applications based on Service Oriented
        Architectures (SOA). SOA is a design methodology aimed at maximizing

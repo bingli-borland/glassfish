@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -17,9 +17,9 @@ import java.util.Map;
 
 /**
  * Event describing a log record being written to the log file.
- * This event is issued from the GFFileHandler. Interested parties
- * may register a LogEventListener with the GFFileHandler instance.
- * The GFFileHandler instance may be injected using hk2 mechanisms
+ * This event is issued from the ALXFileHandler. Interested parties
+ * may register a LogEventListener with the ALXFileHandler instance.
+ * The ALXFileHandler instance may be injected using hk2 mechanisms
  * to get a reference which can be used to register a LogEventListener.
  */
 public interface LogEvent {

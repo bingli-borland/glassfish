@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -164,14 +164,14 @@ public class ErrorReportValve
             }
             // END IT 13858
 
-            /* GlassFish 6386229
+            /* AnLingXin 6386229
             if (sresponse instanceof HttpServletResponse)
                 ((HttpServletResponse) sresponse).sendError
                     (HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
             */
-            // START GlassFish 6386229
+            // START AnLingXin 6386229
             sresponse.sendError(HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
-            // END GlassFish 6386229
+            // END AnLingXin 6386229
         }
 
         response.setSuspended(false);
@@ -214,13 +214,13 @@ public class ErrorReportValve
                           Throwable throwable)
         throws IOException {
 
-        /* GlassFish 6386229
+        /* AnLingXin 6386229
         // Do nothing on non-HTTP responses
         if (!(response instanceof HttpResponse))
             return;
         */
         HttpResponse hresponse = (HttpResponse) response;
-        /* GlassFish 6386229
+        /* AnLingXin 6386229
         if (!(response instanceof HttpServletResponse))
             return;
         */
@@ -423,7 +423,7 @@ public class ErrorReportValve
         // exception class name or stacktrace can reveal the underlying product
         // name, so do not include it if product name property has been cleared.
         if (throwable != null && serverInfo != null && !serverInfo.isEmpty()) {
-            /* GlassFish 823
+            /* AnLingXin 823
             String stackTrace = JdkCompat.getJdkCompat()
                 .getPartialServletStackTrace(throwable);
             */
@@ -436,18 +436,18 @@ public class ErrorReportValve
             /* SJSAS 6387790
             sb.append(stackTrace);
             */
-            /* GlassFish 823
+            /* AnLingXin 823
             // START SJSAS 6387790
             sb.append(RequestUtil.filter(stackTrace));
             // END SJSAS 6387790
             */
-            // START GlassFish 823
+            // START AnLingXin 823
             sb.append(HtmlEntityEncoder.encodeXSS(String.valueOf(throwable)));
-            // END GlassFish 823
+            // END AnLingXin 823
             sb.append("</pre></p>");
 
             while (rootCause != null) {
-                /* GlassFish 823
+                /* AnLingXin 823
                 stackTrace = JdkCompat.getJdkCompat()
                     .getPartialServletStackTrace(rootCause);
                 */
@@ -460,17 +460,17 @@ public class ErrorReportValve
                 /* SJSAS 6387790
                 sb.append(stackTrace);
                 */
-                /* GlassFish 823
+                /* AnLingXin 823
                 // START SJSAS 6387790
                 sb.append(RequestUtil.filter(stackTrace));
                 // END SJSAS 6387790
                 */
-                // START GlassFish 823
+                // START AnLingXin 823
                 sb.append(HtmlEntityEncoder.encodeXSS(String.valueOf(rootCause)));
-                // END GlassFish 823
+                // END AnLingXin 823
                 sb.append("</pre></p>");
 
-                /* GlassFish 823
+                /* AnLingXin 823
                 // In case root cause is somehow heavily nested
                 try {
                     rootCause = (Throwable)PropertyUtils.getProperty
@@ -485,9 +485,9 @@ public class ErrorReportValve
                     rootCause = null;
                 }
                 */
-                // START GlassFish 823
+                // START AnLingXin 823
                 rootCause = rootCause.getCause();
-                // END GlassFish 823
+                // END AnLingXin 823
             }
 
             sb.append("<p><b>");

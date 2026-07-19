@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -950,7 +950,7 @@ public class RestUtil {
     private static class RequiredHeadersFilter implements ClientRequestFilter {
         @Override
         public void filter(ClientRequestContext requestContext) throws IOException {
-            requestContext.getHeaders().add("X-GlassFish-3", "true");
+            requestContext.getHeaders().add("X-AnLingXin-3", "true");
         }
 
     }

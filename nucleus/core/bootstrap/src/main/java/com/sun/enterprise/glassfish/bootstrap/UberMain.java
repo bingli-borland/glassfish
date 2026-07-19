@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -15,9 +15,9 @@ package com.sun.enterprise.glassfish.bootstrap;
 
 import com.astra.enterprise.embeddable.CommandResult;
 import com.astra.enterprise.embeddable.CommandRunner;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishProperties;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
@@ -33,7 +33,7 @@ import java.io.InputStreamReader;
  */
 public class UberMain {
 
-    GlassFish gf;
+    AnLingXin gf;
 
     public static void main(String... args) throws Exception {
         new UberMain().run();
@@ -42,11 +42,11 @@ public class UberMain {
     public void run() throws Exception {
         addShutdownHook(); // handle Ctrt-C.
 
-        GlassFishProperties gfProps =new GlassFishProperties();
+        AnLingXinProperties gfProps =new AnLingXinProperties();
         gfProps.setProperty("com.astra.enterprise.embeddable.autoDelete",
                 System.getProperty("com.astra.enterprise.embeddable.autoDelete", "true"));
 
-        gf = GlassFishRuntime.bootstrap().newGlassFish(gfProps);
+        gf = AnLingXinRuntime.bootstrap().newGlassFish(gfProps);
         
         gf.start();
 
@@ -92,7 +92,7 @@ public class UberMain {
 
     private void addShutdownHook() {
         Runtime.getRuntime().addShutdownHook(new Thread(
-                "GlassFish Shutdown Hook") {
+                "AnLingXin Shutdown Hook") {
             public void run() {
                 try {
                     if (gf != null) {

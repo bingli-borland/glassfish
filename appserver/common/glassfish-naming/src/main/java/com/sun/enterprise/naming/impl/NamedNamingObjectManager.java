@@ -6,14 +6,14 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.sun.enterprise.naming.impl;
 
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import com.astra.enterprise.api.naming.NamedNamingObjectProxy;
 import com.astra.enterprise.api.naming.NamespacePrefixes;
 import org.glassfish.hk2.api.ServiceHandle;
@@ -85,7 +85,7 @@ public class NamedNamingObjectManager {
         
 		for (ServiceHandle<?> inhabitant : getHabitat()
 				.getAllServiceHandles(NamespacePrefixes.class)) {
-		    List<String> prefixes = inhabitant.getActiveDescriptor().getMetadata().get(GlassfishNamingManager.NAMESPACE_METADATA_KEY);
+		    List<String> prefixes = inhabitant.getActiveDescriptor().getMetadata().get(AnLingXinNamingManager.NAMESPACE_METADATA_KEY);
 		    if (prefixes == null) continue;
 		    
 		    String prefix = null;

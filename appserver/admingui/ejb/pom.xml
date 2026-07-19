@@ -29,7 +29,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console EJB Container Plugin</name>
-    <description>EJB container plugin bundle for GlassFish Admin Console</description>
+    <description>EJB container plugin bundle for AnLingXin Admin Console</description>
 
     <developers>
         <!-- See parent POM -->

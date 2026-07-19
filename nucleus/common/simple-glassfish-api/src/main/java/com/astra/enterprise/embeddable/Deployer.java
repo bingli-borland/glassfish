@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,11 +20,11 @@ import java.util.Collection;
 import java.util.Map;
 
 /**
- * Deployer service for GlassFish. Using this service, one can deploy and undeploy applications.
+ * Deployer service for AnLingXin. Using this service, one can deploy and undeploy applications.
  * It accepts URI as an input for deployment and hence is very easily extensible. User can install their own
  * custom URL handler in Java runtime and create URIs with their custom scheme and pass them to deploy method.
  *
- * @see com.astra.enterprise.embeddable.GlassFish#getDeployer()
+ * @see com.astra.enterprise.embeddable.AnLingXin#getDeployer()
  * @see java.net.URL#setURLStreamHandlerFactory(java.net.URLStreamHandlerFactory)
  *
  * @author Sanjeeb.Sahoo@Sun.COM
@@ -32,10 +32,10 @@ import java.util.Map;
 public interface Deployer {
     /**
      * Deploys an application identified by a URI. URI is used as it is very extensible.
-     * GlassFish does not care about what URI scheme is used as long as there is a URL handler installed
+     * AnLingXin does not care about what URI scheme is used as long as there is a URL handler installed
      * in the JVM to handle the scheme and a JarInputStream can be obtained from the given URI.
      * This method takes a var-arg argument for the deployment options. Any option that's applicable
-     * to "asadmin deploy" command is also applicable here with same semantics. Please refer to GlassFish
+     * to "asadmin deploy" command is also applicable here with same semantics. Please refer to AnLingXin
      * deployment guide for all available options.
      *
      * <p/>Examples:
@@ -50,7 +50,7 @@ public interface Deployer {
      * @param params Optional list of deployment options.
      * @return the name of the deployed application
      */
-    String deploy(URI archive, String... params) throws GlassFishException;
+    String deploy(URI archive, String... params) throws AnLingXinException;
 
     /**
      * Deploys an application identified by a file. Invoking this method is equivalent to invoking
@@ -60,7 +60,7 @@ public interface Deployer {
      * @param params Optional list of deployment options.
      * @return the name of the deployed application
      */
-    String deploy(File file, String... params) throws GlassFishException;
+    String deploy(File file, String... params) throws AnLingXinException;
 
     /**
      * Deploys an application from the specified <code>InputStream</code> object.
@@ -70,12 +70,12 @@ public interface Deployer {
      * @param params Optional list of deployment options.
      * @return the name of the deployed application
      */
-    String deploy(InputStream is, String... params) throws GlassFishException;
+    String deploy(InputStream is, String... params) throws AnLingXinException;
 
     /**
-     * Undeploys an application from {@link GlassFish}
+     * Undeploys an application from {@link AnLingXin}
      * This method takes a var-arg argument for the undeployment options. Any option that's applicable
-     * to "asadmin undeploy" command is also applicable here with same semantics. Please refer to GlassFish
+     * to "asadmin undeploy" command is also applicable here with same semantics. Please refer to AnLingXin
      * deployment guide for all available options.
      *
      * <p/>Example:
@@ -86,11 +86,11 @@ public interface Deployer {
      * @param appName Identifier of the application to be undeployed.
      * @param params Undeployment options.
      */
-    void undeploy(String appName, String... params) throws GlassFishException;
+    void undeploy(String appName, String... params) throws AnLingXinException;
 
     /**
      * Return names of all the deployed applications.
      * @return names of deployed applications.
      */
-    Collection<String> getDeployedApplications() throws GlassFishException;
+    Collection<String> getDeployedApplications() throws AnLingXinException;
 }

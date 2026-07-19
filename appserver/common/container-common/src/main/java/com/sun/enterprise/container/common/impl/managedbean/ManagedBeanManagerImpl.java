@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -32,7 +32,7 @@ import com.astra.enterprise.api.admin.ProcessEnvironment;
 import com.astra.enterprise.api.admin.ProcessEnvironment.ProcessType;
 import com.astra.enterprise.api.event.EventListener;
 import com.astra.enterprise.api.event.Events;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import com.astra.enterprise.api.naming.NamingObjectProxy;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.ServiceLocator;
@@ -77,7 +77,7 @@ public class ManagedBeanManagerImpl implements ManagedBeanManager, PostConstruct
     private InjectionManager injectionMgr;
 
     @Inject
-    private GlassfishNamingManager namingManager;
+    private AnLingXinNamingManager namingManager;
 
     @Inject
     private ServiceLocator habitat;
@@ -352,8 +352,8 @@ public class ManagedBeanManagerImpl implements ManagedBeanManager, PostConstruct
                     _logger.log(Level.FINE, "Managed bean " + next.getBeanClassName() + " unbind", ne);
                 }
 
-                com.astra.enterprise.api.naming.GlassfishNamingManager namingManager =
-                        habitat.getService(com.astra.enterprise.api.naming.GlassfishNamingManager.class);
+                com.astra.enterprise.api.naming.AnLingXinNamingManager namingManager =
+                        habitat.getService(com.astra.enterprise.api.naming.AnLingXinNamingManager.class);
                 String jndiName = next.getGlobalJndiName();
 
                 if( processType.isServer() ) {

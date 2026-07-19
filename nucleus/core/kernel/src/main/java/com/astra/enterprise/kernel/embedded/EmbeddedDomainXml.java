@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.astra.enterprise.kernel.embedded;
 
 import com.sun.enterprise.module.bootstrap.StartupContext;
-import com.sun.enterprise.v3.server.GFDomainXml;
+import com.sun.enterprise.v3.server.ALXDomainXml;
 import com.astra.enterprise.server.ServerEnvironmentImpl;
 import javax.inject.Inject;
 
@@ -29,7 +29,7 @@ import java.net.URL;
  * @author Jerome Dochez
  * @author bhavanishankar@dev.java.net
  */
-public class EmbeddedDomainXml extends GFDomainXml {
+public class EmbeddedDomainXml extends ALXDomainXml {
 
     @Inject
     StartupContext startupContext;

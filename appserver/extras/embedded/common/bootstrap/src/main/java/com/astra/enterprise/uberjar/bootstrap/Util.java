@@ -6,14 +6,14 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.astra.enterprise.uberjar.bootstrap;
 
-import com.astra.enterprise.embeddable.GlassFish;
+import com.astra.enterprise.embeddable.AnLingXin;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -43,11 +43,11 @@ public class Util {
         return logger;
     }
 
-    // serverId:GlassFish map
-    private final static Map<String, GlassFish> gfMap =
-            new HashMap<String, GlassFish>();
+    // serverId:AnLingXin map
+    private final static Map<String, AnLingXin> gfMap =
+            new HashMap<String, AnLingXin>();
 
-    public static synchronized void addServer(String serverId, GlassFish glassfish) {
+    public static synchronized void addServer(String serverId, AnLingXin glassfish) {
         gfMap.put(serverId, glassfish);
     }
 
@@ -56,7 +56,7 @@ public class Util {
         gfMap.remove(serverId);
     }
 
-    public static GlassFish getServer(String serverId) {
+    public static AnLingXin getServer(String serverId) {
         return gfMap.get(serverId);
     }
 

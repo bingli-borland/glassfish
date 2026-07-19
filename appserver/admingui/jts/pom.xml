@@ -29,7 +29,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console JTS Plugin</name>
-    <description>Transaction Service plugin bundle for GlassFish Admin Console</description>
+    <description>Transaction Service plugin bundle for AnLingXin Admin Console</description>
 
     <developers>
         <!-- See parent POM -->

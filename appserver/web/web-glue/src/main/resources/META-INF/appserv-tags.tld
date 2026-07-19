@@ -27,7 +27,7 @@
   <short-name>appserv-tags</short-name>
   <uri>Sun ONE Application Server Tags</uri>
   <description>
-    This tag library is part of the GlassFish Application Server.
+    This tag library is part of the AnLingXin Application Server.
   </description>
 
   <listener>

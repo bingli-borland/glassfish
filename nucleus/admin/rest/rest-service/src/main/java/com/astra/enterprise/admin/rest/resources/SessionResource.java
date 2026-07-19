@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -25,7 +25,7 @@ import javax.ws.rs.core.UriInfo;
 import com.astra.enterprise.common.util.admin.RestSessionManager;
 
 /**
- * Represents a session with GlassFish Rest service
+ * Represents a session with AnLingXin Rest service
  * @author Mitesh Meswani
  */
 public class SessionResource {

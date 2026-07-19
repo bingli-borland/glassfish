@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -190,7 +190,7 @@ public class StandaloneTest  extends BaseSeleniumTestClass {
         String clickId = getTableRowByValue(ID_INSTANCE_TABLE, instanceName, "col1")+"col0:select";
         clickByIdAction(clickId);
         clickByIdAction(ID_INSTANCE_TABLE_START_BUTTON);
-        assertTrue(closeAlertAndGetItsText().matches("^Start the selected GlassFish Server instances[\\s\\S]$"));
+        assertTrue(closeAlertAndGetItsText().matches("^Start the selected AnLingXin Server instances[\\s\\S]$"));
         waitForAlertProcess("modalBody");
         String prefix = getTableRowByValue(ID_INSTANCE_TABLE, instanceName, "col1");
         assertTrue(getText(prefix + "col6").endsWith(STATUS_RUNNING));
@@ -200,7 +200,7 @@ public class StandaloneTest  extends BaseSeleniumTestClass {
         String clickId = getTableRowByValue(ID_INSTANCE_TABLE, instanceName, "col1")+"col0:select";
         clickByIdAction(clickId);
         clickByIdAction(ID_INSTANCE_TABLE_STOP_BUTTON);
-        assertTrue(closeAlertAndGetItsText().matches("^Stop the selected GlassFish Server instances[\\s\\S]$"));
+        assertTrue(closeAlertAndGetItsText().matches("^Stop the selected AnLingXin Server instances[\\s\\S]$"));
         waitForAlertProcess("modalBody");
         String prefix = getTableRowByValue(ID_INSTANCE_TABLE, instanceName, "col1");
         assertTrue(getText(prefix + "col6").endsWith(STATUS_STOPPED));

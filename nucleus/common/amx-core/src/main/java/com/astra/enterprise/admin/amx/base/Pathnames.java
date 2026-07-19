@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -27,7 +27,7 @@ import com.astra.enterprise.admin.amx.core.AMXMBeanMetadata;
 
 /**
     The Pathnames MBean--utilities for working with pathnames and MBeans.
-    @since GlassFish V3
+    @since AnLingXin V3
     @see PathnameConstants
     @see PathnameParser
  */

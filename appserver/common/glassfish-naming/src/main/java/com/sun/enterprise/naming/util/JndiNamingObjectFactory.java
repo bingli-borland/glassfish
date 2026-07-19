@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.sun.enterprise.naming.util;
 
 import com.sun.enterprise.naming.spi.NamingObjectFactory;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import org.jvnet.hk2.annotations.Service;
 
 import javax.naming.Context;
@@ -48,7 +48,7 @@ public class JndiNamingObjectFactory
             throws NamingException {
         Object result = null;
         try {
-            ic.addToEnvironment(GlassfishNamingManager.LOGICAL_NAME, name);
+            ic.addToEnvironment(AnLingXinNamingManager.LOGICAL_NAME, name);
             if (cacheResult) {
                 result = value.get();
                 if (result == null) {
@@ -63,7 +63,7 @@ public class JndiNamingObjectFactory
                 result = ic.lookup(jndiName);
             }
         } finally {
-            ic.removeFromEnvironment(GlassfishNamingManager.LOGICAL_NAME);
+            ic.removeFromEnvironment(AnLingXinNamingManager.LOGICAL_NAME);
         }
 
         return result;

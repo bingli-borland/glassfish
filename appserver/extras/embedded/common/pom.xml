@@ -28,7 +28,7 @@
 
   <artifactId>alx-embedded-common</artifactId>
   <packaging>pom</packaging>
-  <name>Embedded GlassFish Common</name>
+  <name>Embedded AnLingXin Common</name>
   <version>1.0</version>
 
   <modules>

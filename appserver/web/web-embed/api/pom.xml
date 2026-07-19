@@ -27,7 +27,7 @@
     <artifactId>web-embed-api</artifactId>   
     <packaging>glassfish-jar</packaging> 
     
-    <name>GlassFish Web container Embedded APIs</name>
+    <name>AnLingXin Web container Embedded APIs</name>
 
     <developers>
         <developer>

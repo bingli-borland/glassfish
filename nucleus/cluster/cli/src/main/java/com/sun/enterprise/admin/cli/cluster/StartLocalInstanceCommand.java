@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -17,10 +17,10 @@ import java.io.*;
 import java.util.*;
 import java.util.logging.*;
 
-import com.sun.enterprise.admin.launcher.GFLauncher;
-import com.sun.enterprise.admin.launcher.GFLauncherException;
-import com.sun.enterprise.admin.launcher.GFLauncherFactory;
-import com.sun.enterprise.admin.launcher.GFLauncherInfo;
+import com.sun.enterprise.admin.launcher.ALXLauncher;
+import com.sun.enterprise.admin.launcher.ALXLauncherException;
+import com.sun.enterprise.admin.launcher.ALXLauncherFactory;
+import com.sun.enterprise.admin.launcher.ALXLauncherInfo;
 import com.sun.enterprise.universal.xml.MiniXmlParserException;
 
 
@@ -176,7 +176,7 @@ public class StartLocalInstanceCommand extends SynchronizeInstanceCommand
                 helper.report();
                 return SUCCESS;
             }
-        } catch (GFLauncherException gfle) {
+        } catch (ALXLauncherException gfle) {
             throw new CommandException(gfle.getMessage());
         } catch (MiniXmlParserException me) {
             throw new CommandException(me);
@@ -190,8 +190,8 @@ public class StartLocalInstanceCommand extends SynchronizeInstanceCommand
      */
     @Override
     public void createLauncher()
-                        throws GFLauncherException, MiniXmlParserException {
-            setLauncher(GFLauncherFactory.getInstance(getType()));
+                        throws ALXLauncherException, MiniXmlParserException {
+            setLauncher(ALXLauncherFactory.getInstance(getType()));
             setInfo(getLauncher().getInfo());
             getInfo().setInstanceName(instanceName);
             getInfo().setInstanceRootDir(instanceDir);
@@ -242,24 +242,24 @@ public class StartLocalInstanceCommand extends SynchronizeInstanceCommand
         return a;
     }
 
-    private GFLauncher getLauncher() {
+    private ALXLauncher getLauncher() {
         if(launcher == null)
-            throw new RuntimeException(Strings.get("internal.error", "GFLauncher was not initialized"));
+            throw new RuntimeException(Strings.get("internal.error", "ALXLauncher was not initialized"));
 
         return launcher;
     }
-    private void setLauncher(GFLauncher gfl) {
+    private void setLauncher(ALXLauncher gfl) {
         launcher = gfl;
     }
 
-    private GFLauncherInfo getInfo() {
+    private ALXLauncherInfo getInfo() {
         if(info == null)
-            throw new RuntimeException(Strings.get("internal.error", "GFLauncherInfo was not initialized"));
+            throw new RuntimeException(Strings.get("internal.error", "ALXLauncherInfo was not initialized"));
 
             return info;
     }
 
-    private void setInfo(GFLauncherInfo inf) {
+    private void setInfo(ALXLauncherInfo inf) {
             info = inf;
     }
 
@@ -267,7 +267,7 @@ public class StartLocalInstanceCommand extends SynchronizeInstanceCommand
         return ObjectAnalyzer.toStringWithSuper(this);
     }
 
-    private GFLauncherInfo info;
-    private GFLauncher launcher;
+    private ALXLauncherInfo info;
+    private ALXLauncher launcher;
 
 }

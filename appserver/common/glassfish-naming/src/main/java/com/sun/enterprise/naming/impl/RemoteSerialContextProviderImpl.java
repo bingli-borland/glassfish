@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -90,7 +90,7 @@ public class RemoteSerialContextProviderImpl
 	        if( obj instanceof Reference ) {
 		        Reference ref = (Reference) obj;
                          
-		        if( ref.getFactoryClassName().equals(GlassfishNamingManagerImpl.IIOPOBJECT_FACTORY) ) {
+		        if( ref.getFactoryClassName().equals(AnLingXinNamingManagerImpl.IIOPOBJECT_FACTORY) ) {
 
                     // Set CCL to this CL so it's guaranteed to be able to find IIOPObjectFactory
                     originalClassLoader = Utility.setContextClassLoader(getClass().getClassLoader());

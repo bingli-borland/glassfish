@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -55,16 +55,16 @@ import org.xml.sax.SAXException;
 public class FacadeLaunchable implements Launchable {
 
     /** name of a manifest entry in an EAR facade listing the URIs of the individual app client facades in the group */
-    public static final Attributes.Name GLASSFISH_APPCLIENT_GROUP = new Attributes.Name("GlassFish-AppClient-Group");
+    public static final Attributes.Name GLASSFISH_APPCLIENT_GROUP = new Attributes.Name("AnLingXin-AppClient-Group");
 
     /** name of a manifest entry in an app client facade indicating the app client's main class */
     public static final Attributes.Name GLASSFISH_APPCLIENT_MAIN_CLASS = new Attributes.Name("Glassfish-AppClient-Main-Class");
 
     /** name of a manifest entry in an app client facade listing the URI of the developer's original app client JAR */
-    public static final Attributes.Name GLASSFISH_APPCLIENT = new Attributes.Name("GlassFish-AppClient");
+    public static final Attributes.Name GLASSFISH_APPCLIENT = new Attributes.Name("AnLingXin-AppClient");
 
     /** name of manifest entry in facade conveying the app name */
-    public static final Attributes.Name GLASSFISH_APP_NAME = new Attributes.Name("GlassFish-App-Name");
+    public static final Attributes.Name GLASSFISH_APP_NAME = new Attributes.Name("AnLingXin-App-Name");
 
     public static final ArchiveFactory archiveFactory = ACCModulesManager.getService(ArchiveFactory.class);
     private static final Logger logger = LogDomains.getLogger(FacadeLaunchable.class,
@@ -204,7 +204,7 @@ public class FacadeLaunchable implements Launchable {
             }
         } else {
             /*
-             * The facade does not contain GlassFish-AppClient so if it is
+             * The facade does not contain AnLingXin-AppClient so if it is
              * a facade it must be an app client group facade.  Select
              * which app client facade within the group, if any, matches
              * the caller's selection criteria.

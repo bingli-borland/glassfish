@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,9 +22,9 @@ import java.io.IOException;
 import java.util.*;
 import java.util.logging.Level;
 import java.util.logging.Logger;
-import com.sun.enterprise.admin.launcher.GFLauncher;
-import com.sun.enterprise.admin.launcher.GFLauncherException;
-import com.sun.enterprise.admin.launcher.GFLauncherInfo;
+import com.sun.enterprise.admin.launcher.ALXLauncher;
+import com.sun.enterprise.admin.launcher.ALXLauncherException;
+import com.sun.enterprise.admin.launcher.ALXLauncherInfo;
 import com.sun.enterprise.universal.i18n.LocalStringsImpl;
 import com.sun.enterprise.universal.process.ProcessStreamDrainer;
 import com.sun.enterprise.universal.process.ProcessUtils;
@@ -48,7 +48,7 @@ import com.sun.enterprise.admin.cli.CLIUtil;
  */
 public class StartServerHelper {
     public StartServerHelper(Logger logger0, boolean terse0,
-            ServerDirs serverDirs0, GFLauncher launcher0,
+            ServerDirs serverDirs0, ALXLauncher launcher0,
             String masterPassword0, boolean debug0) {
         logger = logger0;
         terse = terse0;
@@ -128,7 +128,7 @@ public class StartServerHelper {
                     throw new CommandException(strings.get("serverDied",
                             sname, exitCode));
             }
-            catch (GFLauncherException ex) {
+            catch (ALXLauncherException ex) {
                 // should never happen
             }
             catch (IllegalThreadStateException ex) {
@@ -186,7 +186,7 @@ public class StartServerHelper {
         try {
             logfile = launcher.getLogFilename();
         }
-        catch (GFLauncherException ex) {
+        catch (ALXLauncherException ex) {
             logfile = "UNKNOWN";        // should never happen
         }
 
@@ -342,10 +342,10 @@ public class StartServerHelper {
         }
     }
     private final boolean terse;
-    private final GFLauncher launcher;
+    private final ALXLauncher launcher;
     private final Logger logger;
     private final File pidFile;
-    private final GFLauncherInfo info;
+    private final ALXLauncherInfo info;
     private final List<HostAndPort> addresses;
     private final ServerDirs serverDirs;
     private final String masterPassword;

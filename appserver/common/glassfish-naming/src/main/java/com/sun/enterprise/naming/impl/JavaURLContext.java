@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -32,7 +32,7 @@ import static com.sun.enterprise.naming.util.LogFacade.logger;
  * object in that component's local namespace.
  */
 public final class JavaURLContext implements Context, Cloneable {
-    private static GlassfishNamingManagerImpl namingManager;
+    private static AnLingXinNamingManagerImpl namingManager;
 
     private Hashtable myEnv;
     //private Context ctx; XXX not needed ?
@@ -50,7 +50,7 @@ public final class JavaURLContext implements Context, Cloneable {
 
     /**
      * Create a context with the specified name+environment.
-     * Called only from GlassfishNamingManager.
+     * Called only from AnLingXinNamingManager.
      */
     public JavaURLContext(String name, Hashtable env)
             throws NamingException {
@@ -73,7 +73,7 @@ public final class JavaURLContext implements Context, Cloneable {
         this.serialContext = sctx ;
     }
 
-    static void setNamingManager(GlassfishNamingManagerImpl mgr) {
+    static void setNamingManager(AnLingXinNamingManagerImpl mgr) {
         namingManager = mgr;
     }
 
@@ -136,7 +136,7 @@ public final class JavaURLContext implements Context, Cloneable {
                 // Check for EE platform objects first to prevent overriding.  
                 obj = NamedNamingObjectManager.tryNamedProxies(name);
                 if (obj == null) {
-                    // try GlassfishNamingManager
+                    // try AnLingXinNamingManager
                     obj = namingManager.lookup(fullName, serialContext);
                 }
             }

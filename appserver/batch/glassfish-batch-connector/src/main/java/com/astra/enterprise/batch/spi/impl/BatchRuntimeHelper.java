@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -70,7 +70,7 @@ public class BatchRuntimeHelper
     private volatile ManagedServiceActivator activator;
 
     @Inject
-    private GlassFishBatchSecurityHelper glassFishBatchSecurityHelper;
+    private AnLingXinBatchSecurityHelper glassFishBatchSecurityHelper;
 
     @Inject
     private Logger logger;
@@ -84,8 +84,8 @@ public class BatchRuntimeHelper
     @Inject
     ApplicationRegistry applicationRegistry;
 
-    private GlassFishBatchExecutorServiceProvider glassFishBatchExecutorServiceProvider
-            = new GlassFishBatchExecutorServiceProvider();
+    private AnLingXinBatchExecutorServiceProvider glassFishBatchExecutorServiceProvider
+            = new AnLingXinBatchExecutorServiceProvider();
 
     private AtomicBoolean initialized = new AtomicBoolean(false);
 
@@ -110,7 +110,7 @@ public class BatchRuntimeHelper
         batchSPIManager.registerBatchSecurityHelper(glassFishBatchSecurityHelper);
 
         try {
-            DatabaseConfigurationBean databaseConfigurationBean = new GlassFishDatabaseConfigurationBean();
+            DatabaseConfigurationBean databaseConfigurationBean = new AnLingXinDatabaseConfigurationBean();
             batchSPIManager.registerDatabaseConfigurationBean(databaseConfigurationBean);
         } catch (DatabaseAlreadyInitializedException daiEx) {
             daiEx.printStackTrace();
@@ -206,7 +206,7 @@ public class BatchRuntimeHelper
         return batchRuntimeConfiguration.getExecutorServiceLookupName();
     }
 
-    private class GlassFishDatabaseConfigurationBean
+    private class AnLingXinDatabaseConfigurationBean
         extends DatabaseConfigurationBean {
 
         @Override
@@ -222,7 +222,7 @@ public class BatchRuntimeHelper
         }
     }
 
-    private class GlassFishBatchExecutorServiceProvider
+    private class AnLingXinBatchExecutorServiceProvider
             implements ExecutorServiceProvider {
 
         private volatile ExecutorService executorService;
@@ -268,11 +268,11 @@ public class BatchRuntimeHelper
             InitialContext initialContext = new InitialContext();
             Object obj = initialContext.lookup(exeLookupName);
             if (!(obj instanceof ExecutorService)) {
-                throw new GlassFishBatchValidationException(exeLookupName + " is not mapped to an ExecutorService. Batch operations may not work correctly.");
+                throw new AnLingXinBatchValidationException(exeLookupName + " is not mapped to an ExecutorService. Batch operations may not work correctly.");
             }
             return (ExecutorService) obj;
         } catch (NamingException nEx) {
-            throw new GlassFishBatchValidationException("No ExecutorService bound to name = " + exeLookupName, nEx);
+            throw new AnLingXinBatchValidationException("No ExecutorService bound to name = " + exeLookupName, nEx);
         }
     }
 

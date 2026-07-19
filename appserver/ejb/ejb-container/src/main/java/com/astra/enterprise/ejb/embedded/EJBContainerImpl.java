@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -31,14 +31,14 @@ import com.sun.appserv.connectors.internal.api.ConnectorRuntime;
 import com.sun.enterprise.util.io.FileUtils;
 
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinException;
 import com.astra.enterprise.embeddable.archive.ScatteredArchive;
 import org.glassfish.hk2.api.ServiceHandle;
 import org.glassfish.hk2.api.ServiceLocator;
 
 /**
- * GlassFish implementation of the EJBContainer.
+ * AnLingXin implementation of the EJBContainer.
  *
  * @author Marina Vatkina
  */
@@ -48,7 +48,7 @@ public class EJBContainerImpl extends EJBContainer {
     private static final Logger _logger =
             LogDomains.getLogger(EjbContainerUtilImpl.class, LogDomains.EJB_LOGGER);
 
-    private final GlassFish server;
+    private final AnLingXin server;
     
     private final Deployer deployer;
 
@@ -68,7 +68,7 @@ public class EJBContainerImpl extends EJBContainer {
     /**
      * Construct new EJBContainerImpl instance 
      */                                               
-    EJBContainerImpl(GlassFish server) throws GlassFishException {
+    EJBContainerImpl(AnLingXin server) throws AnLingXinException {
         this.server = server;
         this.server.start();
 
@@ -105,7 +105,7 @@ public class EJBContainerImpl extends EJBContainer {
                 params = new String[] {};
             }
 
-            _logger.info("[EJBContainerImpl] GlassFish status: " + server.getStatus());
+            _logger.info("[EJBContainerImpl] AnLingXin status: " + server.getStatus());
             if (app instanceof ScatteredArchive) {
                 _logger.info("[EJBContainerImpl] Deploying as a ScatteredArchive");
                 deployedAppName = deployer.deploy(((ScatteredArchive)app).toURI(), params);
@@ -245,12 +245,12 @@ public class EJBContainerImpl extends EJBContainer {
         }
         try {
             server.stop();
-        } catch (GlassFishException e) {
+        } catch (AnLingXinException e) {
             _logger.log(Level.WARNING, "Cannot stop embedded server", e);
         } finally {
             try {
                 server.dispose();
-            } catch (GlassFishException e) {
+            } catch (AnLingXinException e) {
                 _logger.log(Level.WARNING, "Cannot dispose embedded server", e);
             }
             state = CLOSED;

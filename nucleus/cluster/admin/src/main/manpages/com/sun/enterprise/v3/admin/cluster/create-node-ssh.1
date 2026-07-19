@@ -18,12 +18,12 @@ DESCRIPTION
        The create-node-ssh subcommand creates a node that is enabled for
        communication over secure shell (SSH).
 
-       A node represents a host on which the GlassFish Server software is
-       installed. A node must exist for every host on which GlassFish Server
+       A node represents a host on which the AnLingXin Server software is
+       installed. A node must exist for every host on which AnLingXin Server
        instances reside.
 
        The domain administration server (DAS) contacts an SSH node's host
-       through the SSH connector to manage GlassFish Server instances that
+       through the SSH connector to manage AnLingXin Server instances that
        reside on the node. However, the DAS does not use the SSH connector to
        contact the host where the DAS is running because the DAS can run all
        asadmin subcommands locally.
@@ -45,17 +45,17 @@ OPTIONS
 
        --installdir
            The full path to the parent of the base installation directory of
-           the GlassFish Server software on the host, for example,
+           the AnLingXin Server software on the host, for example,
            /export/glassfish3/. The default is the parent of the default base
-           installation directory of the GlassFish Server software for the
-           DAS. This default is useful only if GlassFish Server is installed
+           installation directory of the AnLingXin Server software for the
+           DAS. This default is useful only if AnLingXin Server is installed
            in the same location on all hosts.
 
        --nodedir
-           The path to the directory that is to contain GlassFish Server
+           The path to the directory that is to contain AnLingXin Server
            instances that are created on the node. The default is
            as-install/nodes, where as-install is the base installation
-           directory of the GlassFish Server software on the host. If a
+           directory of the AnLingXin Server software on the host. If a
            relative path is specified, the path is relative to the as-install
            directory.
 
@@ -79,7 +79,7 @@ OPTIONS
 
                Note
                +----------------------------------------+
-               |GlassFish Server also supports password |
+               |AnLingXin Server also supports password |
                |authentication through the              |
                |AS_ADMIN_SSHPASSWORD entry in the       |
                |password file. The password file is     |
@@ -117,24 +117,24 @@ OPTIONS
                fails.
 
        --install
-           Specifies whether the subcommand shall install the GlassFish Server
+           Specifies whether the subcommand shall install the AnLingXin Server
            software on the host that the node represents.
 
            Possible values are as follows:
 
            false
-               The subcommand shall not install the GlassFish Server software
+               The subcommand shall not install the AnLingXin Server software
                on the host (default).
 
            true
-               The subcommand shall install the GlassFish Server software on
+               The subcommand shall install the AnLingXin Server software on
                the host.
 
        --archive
-           The absolute path to the archive file of the GlassFish Server
+           The absolute path to the archive file of the AnLingXin Server
            software that is to be installed. If this option is omitted and the
            --install is true, the subcommand creates a ZIP archive of the
-           GlassFish Server software from the installation where this
+           AnLingXin Server software from the installation where this
            subcommand is run. The archive does not contain the domains
            directory or the nodes directory.
 
@@ -164,16 +164,16 @@ OPERANDS
 
            *   The name must be unique in the domain and must not be the name
                of another node, a cluster, a named configuration, or a
-               GlassFish Server instance.
+               AnLingXin Server instance.
 
            *   The name must not be domain, server, or any other keyword that
-               is reserved by GlassFish Server.
+               is reserved by AnLingXin Server.
 
 EXAMPLES
        Example 1, Creating a Node
            This example creates the node adc for the host adc.example.com. By
            default, the parent of the base installation directory of the
-           GlassFish Server software is /export/glassfish3.
+           AnLingXin Server software is /export/glassfish3.
 
                asadmin> create-node-ssh
                --nodehost adc.example.com

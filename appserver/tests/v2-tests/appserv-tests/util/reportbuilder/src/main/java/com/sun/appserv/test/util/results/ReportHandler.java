@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -95,7 +95,7 @@ public class ReportHandler {
             "<html><head>"
                 + "\n<script>\n%s\n</script>"
                 + "\n<style>\n%s\n</style>"
-                + "\n<title>GlassFish devtests results</title></head>"
+                + "\n<title>AnLingXin devtests results</title></head>"
                 + "\n<body onLoad=\"toggleResults()\">\n<a name=\"TOP\"/>"
                 + "\n%s"
                 + "\n<h3>Execution Date: %s</h3>"
@@ -140,7 +140,7 @@ public class ReportHandler {
     }
 
     private String header() {
-        return "<center><br/><h2>GlassFish devtests results</h2></center>";
+        return "<center><br/><h2>AnLingXin devtests results</h2></center>";
     }
 
     private String testSuiteSummary() {

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -23,7 +23,7 @@ import com.astra.enterprise.web.deployment.runtime.SessionManager;
 import org.glassfish.ha.store.api.Storeable;
 import org.glassfish.ha.store.util.SimpleMetadata;
 import com.astra.enterprise.web.ha.session.management.*;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 import javax.inject.Inject;
 
 import org.jvnet.hk2.annotations.Service;
@@ -78,7 +78,7 @@ public class ReplicatedWebMethodSessionStrategyBuilder extends BasePersistenceSt
 
         HASessionStoreValve haValve = new HASessionStoreValve();
         StandardContext stdCtx = (StandardContext) ctx;
-        stdCtx.addValve((GlassFishValve)haValve);
+        stdCtx.addValve((AnLingXinValve)haValve);
 
     }
 

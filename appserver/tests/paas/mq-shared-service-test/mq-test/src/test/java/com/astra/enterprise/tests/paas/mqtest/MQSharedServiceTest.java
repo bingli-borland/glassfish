@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,9 +19,9 @@ import com.astra.enterprise.internal.api.Globals;
 import com.astra.enterprise.embeddable.CommandResult;
 import com.astra.enterprise.embeddable.CommandRunner;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishProperties;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 import org.junit.Assert;
 import org.junit.Test;
 import org.glassfish.hk2.api.ServiceLocator;
@@ -46,12 +46,12 @@ public class MQSharedServiceTest {
     @Test
     public void test() throws Exception {
 
-        // 1. Bootstrap GlassFish DAS in embedded mode.
-        GlassFishProperties glassFishProperties = new GlassFishProperties();
+        // 1. Bootstrap AnLingXin DAS in embedded mode.
+        AnLingXinProperties glassFishProperties = new AnLingXinProperties();
         glassFishProperties.setInstanceRoot(System.getenv("S1AS_HOME")
                 + "/domains/domain1");
         glassFishProperties.setConfigFileReadOnly(false);
-        GlassFish glassfish = GlassFishRuntime.bootstrap().newGlassFish(
+        AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish(
                 glassFishProperties);
         PrintStream sysout = System.out;
         glassfish.start();
@@ -137,7 +137,7 @@ public class MQSharedServiceTest {
                 + "] in the response.*****\n");
     }
 
-    private String getLBIPAddress(GlassFish glassfish) {
+    private String getLBIPAddress(AnLingXin glassfish) {
         String lbIP = null;
         String IPAddressPattern = "IP-ADDRESS\\s*\n*(.*)\\s*\n(([01]?\\d*|2[0-4]\\d|25[0-5])\\."
                 + "([01]?\\d\\d?|2[0-4]\\d|25[0-5])\\."

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.astra.enterprise.embeddable.web;
 
 import com.astra.enterprise.embeddable.web.config.WebListenerConfig;
-import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.AnLingXinException;
 
 /**
  * Base implementation of the <b>WebListener</b> interface
@@ -61,7 +61,7 @@ public class WebListenerBase implements WebListener  {
      * configuration.
      */
     public void setConfig(WebListenerConfig config)
-            throws ConfigException, GlassFishException {
+            throws ConfigException, AnLingXinException {
         this.config = config;
         setId(config.getId());
         setPort(config.getPort());

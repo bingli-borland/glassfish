@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -42,7 +42,7 @@ import com.sun.enterprise.config.serverbeans.Config;
 import com.sun.enterprise.config.serverbeans.Domain;
 import com.sun.enterprise.config.serverbeans.Server;
 import com.sun.enterprise.config.serverbeans.Servers;
-import com.sun.enterprise.server.logging.GFFileHandler;
+import com.sun.enterprise.server.logging.ALXFileHandler;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.sun.enterprise.util.SystemPropertyConstants;
 
@@ -78,9 +78,9 @@ public class SetLogAttributes implements AdminCommand {
 
     private static final String LINE_SEP = System.getProperty("line.separator");
 
-    private static final String ROTATION_LIMIT_IN_BYTES = "com.sun.enterprise.server.logging.GFFileHandler.rotationLimitInBytes";
+    private static final String ROTATION_LIMIT_IN_BYTES = "com.sun.enterprise.server.logging.ALXFileHandler.rotationLimitInBytes";
 
-    private static final String ROTATION_TIMELIMIT_IN_MINUTES = "com.sun.enterprise.server.logging.GFFileHandler.rotationTimelimitInMinutes";
+    private static final String ROTATION_TIMELIMIT_IN_MINUTES = "com.sun.enterprise.server.logging.ALXFileHandler.rotationTimelimitInMinutes";
 
     @Param(name = "name_value", primary = true, separator = ':')
     Properties properties;
@@ -103,25 +103,25 @@ public class SetLogAttributes implements AdminCommand {
 
     String[] validAttributes = {"handlers", "handlerServices",
             "java.util.logging.ConsoleHandler.formatter",
-            "com.sun.enterprise.server.logging.GFFileHandler.file",
+            "com.sun.enterprise.server.logging.ALXFileHandler.file",
             ROTATION_TIMELIMIT_IN_MINUTES,
-            "com.sun.enterprise.server.logging.GFFileHandler.flushFrequency",
+            "com.sun.enterprise.server.logging.ALXFileHandler.flushFrequency",
             "java.util.logging.FileHandler.formatter",
-            "com.sun.enterprise.server.logging.GFFileHandler.formatter",
+            "com.sun.enterprise.server.logging.ALXFileHandler.formatter",
             "java.util.logging.FileHandler.limit",
-            "com.sun.enterprise.server.logging.GFFileHandler.logtoConsole",
+            "com.sun.enterprise.server.logging.ALXFileHandler.logtoConsole",
             ROTATION_LIMIT_IN_BYTES,
             "com.sun.enterprise.server.logging.SyslogHandler.useSystemLogging",
-            "com.sun.enterprise.server.logging.GFFileHandler.alarms",
+            "com.sun.enterprise.server.logging.ALXFileHandler.alarms",
             "java.util.logging.FileHandler.count",
-            "com.sun.enterprise.server.logging.GFFileHandler.retainErrorsStasticsForHours",
+            "com.sun.enterprise.server.logging.ALXFileHandler.retainErrorsStasticsForHours",
             "log4j.logger.org.hibernate.validator.util.Version",
-            "com.sun.enterprise.server.logging.GFFileHandler.maxHistoryFiles",
+            "com.sun.enterprise.server.logging.ALXFileHandler.maxHistoryFiles",
             "java.util.logging.FileHandler.pattern",
-            "com.sun.enterprise.server.logging.GFFileHandler.rotationOnDateChange",
-            "com.sun.enterprise.server.logging.GFFileHandler.logFormatDateFormat",
-            "com.sun.enterprise.server.logging.GFFileHandler.excludeFields",
-            "com.sun.enterprise.server.logging.GFFileHandler.multiLineMode"};
+            "com.sun.enterprise.server.logging.ALXFileHandler.rotationOnDateChange",
+            "com.sun.enterprise.server.logging.ALXFileHandler.logFormatDateFormat",
+            "com.sun.enterprise.server.logging.ALXFileHandler.excludeFields",
+            "com.sun.enterprise.server.logging.ALXFileHandler.multiLineMode"};
 
     final private static LocalStringManagerImpl localStrings = new LocalStringManagerImpl(SetLogLevel.class);
 
@@ -205,7 +205,7 @@ public class SetLogAttributes implements AdminCommand {
     private void validateAttributeValue(String attr_name, String attr_value) {
         if (attr_name.equals(ROTATION_LIMIT_IN_BYTES)) {
             int rotationSizeLimit = Integer.parseInt(attr_value);
-            if (rotationSizeLimit < GFFileHandler.MINIMUM_ROTATION_LIMIT_VALUE) {
+            if (rotationSizeLimit < ALXFileHandler.MINIMUM_ROTATION_LIMIT_VALUE) {
                 throw new IllegalArgumentException();
             }
         } else if (attr_name.equals(ROTATION_TIMELIMIT_IN_MINUTES)) {

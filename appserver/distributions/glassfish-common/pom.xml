@@ -26,7 +26,7 @@
     </parent>
     <artifactId>alx-common</artifactId>
     <packaging>distribution-fragment</packaging>
-    <name>GlassFish distribution Common module</name>
+    <name>AnLingXin distribution Common module</name>
 
     <build>
         <resources>

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -41,7 +41,7 @@ import static org.glassfish.external.amx.AMX.ATTR_PARENT;
 import static org.glassfish.external.amx.AMX.PARENT_PATH_KEY;
 
 /**
-GlassFish V3 dotted names implementation (MBean).
+AnLingXin V3 dotted names implementation (MBean).
  */
 public final class PathnamesImpl extends AMXImplBase // implements Pathnames  (can't directly implement the interface)
 {

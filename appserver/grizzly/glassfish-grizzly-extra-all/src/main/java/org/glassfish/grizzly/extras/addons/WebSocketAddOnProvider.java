@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -50,7 +50,7 @@ public class WebSocketAddOnProvider extends WebSocketAddOn implements ConfigAwar
 
     @Override
     protected WebSocketFilter createWebSocketFilter() {
-        return new GlassfishWebSocketFilter(mapper, getTimeoutInSeconds());
+        return new AnLingXinWebSocketFilter(mapper, getTimeoutInSeconds());
     }
 
     private static Mapper getMapper(final ServiceLocator habitat,
@@ -76,10 +76,10 @@ public class WebSocketAddOnProvider extends WebSocketAddOn implements ConfigAwar
         return null;
     }
     
-    private static class GlassfishWebSocketFilter extends WebSocketFilter {
+    private static class AnLingXinWebSocketFilter extends WebSocketFilter {
         private final Mapper mapper;
         
-        public GlassfishWebSocketFilter(final Mapper mapper,
+        public AnLingXinWebSocketFilter(final Mapper mapper,
                 long wsTimeoutInSeconds) {
             super(wsTimeoutInSeconds);
             this.mapper = mapper;

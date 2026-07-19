@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -26,7 +26,7 @@ import javax.inject.Inject;
 import javax.net.ssl.KeyManager;
 import javax.net.ssl.TrustManager;
 import javax.net.ssl.X509KeyManager;
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import com.astra.enterprise.iiop.api.IIOPSSLUtil;
 import com.astra.enterprise.internal.api.SharedSecureRandom;
 
@@ -44,7 +44,7 @@ public class IIOPSSLUtilImpl implements IIOPSSLUtil {
     @Inject
     private SSLUtils sslUtils;
 
-    private GlassFishORBHelper orbHelper;
+    private AnLingXinORBHelper orbHelper;
     
     private static final Logger _logger ;
     static{

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ import java.util.logging.LoggingMXBean;
 /** Provides the logging information of all the loggers registered in the VM.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since GlassFish v3
+ * @since AnLingXin v3
  */
 public class LogReporter {
     

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -18,7 +18,7 @@ import com.astra.enterprise.api.deployment.archive.ArchiveType;
 import org.jvnet.hk2.annotations.Service;
 
 /**
- * {@link ArchiveType} corresponding to OSGi archives deployed to GlassFish.
+ * {@link ArchiveType} corresponding to OSGi archives deployed to AnLingXin.
  *
  * @author sanjeeb.sahoo@oracle.com
  */

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -43,7 +43,7 @@ static Logger logger = LogDomains.getLogger(ORBLazyServiceInitializer.class, Log
 
 
     @Inject
-    private GlassFishORBHelper orbHelper;
+    private AnLingXinORBHelper orbHelper;
 
     boolean initializedSuccessfully = false;
 

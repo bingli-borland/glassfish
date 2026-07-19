@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -40,7 +40,7 @@ public class HTMLActionReporter extends ActionReporter {
         PrintWriter writer = new PrintWriter(os);
         writer.print("<html><head/>");
         writer.println("<body>" +
-                "<h1>GlassFish " + actionDescription + " command report</h1>" +
+                "<h1>AnLingXin " + actionDescription + " command report</h1>" +
                 "<br><br>");
         writer.println("Exit Code : " + this.exitCode);
         writer.println("<hr>");

@@ -23,7 +23,7 @@
         <cookie-properties>
             <property name="cookiePath" value="/" />
             <property name="cookieDomain" value=".java.net" />
-            <property name="cookieComment" value="GlassFish v3 Session Tracking Cookie" />
+            <property name="cookieComment" value="AnLingXin v3 Session Tracking Cookie" />
             <property name="cookieSecure" value="dynamic" />
         </cookie-properties>
     </session-config>

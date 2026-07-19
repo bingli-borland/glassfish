@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,13 +16,13 @@ package org.apache.catalina.core;
 
 import org.apache.catalina.*;
 import org.apache.catalina.valves.ValveBase;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
 import javax.servlet.*;
 import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import org.glassfish.grizzly.http.util.DataChunk;
-// END GlassFish 1343
+// END AnLingXin 1343
 
 /**
  * Valve that implements the default basic behavior for the
@@ -102,21 +102,21 @@ final class StandardContextValve
             return END_PIPELINE;
         }
 
-        /* GlassFish 1343
+        /* AnLingXin 1343
         wrapper.getPipeline().invoke(request, response);
         */
-        // START GlassFish 1343
+        // START AnLingXin 1343
         if (wrapper.getPipeline().hasNonBasicValves() ||
                 wrapper.hasCustomPipeline()) {
             wrapper.getPipeline().invoke(request, response);
         } else {
-            GlassFishValve basic = wrapper.getPipeline().getBasic();
+            AnLingXinValve basic = wrapper.getPipeline().getBasic();
             if (basic != null) {
                 basic.invoke(request, response);
                 basic.postInvoke(request, response);
             }
         }
-        // END GlassFish 1343
+        // END AnLingXin 1343
 
         return END_PIPELINE;
     } 
@@ -135,21 +135,21 @@ final class StandardContextValve
             return;
         }
 
-        /* GlassFish 1343
+        /* AnLingXin 1343
         wrapper.getPipeline().invoke(request, response);
         */
-        // START GlassFish 1343
+        // START AnLingXin 1343
         if (wrapper.getPipeline().hasNonBasicValves() ||
                 wrapper.hasCustomPipeline()) {
             wrapper.getPipeline().invoke(request, response);
         } else {
-            GlassFishValve basic = wrapper.getPipeline().getBasic();
+            AnLingXinValve basic = wrapper.getPipeline().getBasic();
             if (basic != null) {
                 basic.invoke(request, response);
                 basic.postInvoke(request, response);
             }
         }
-        // END GlassFish 1343
+        // END AnLingXin 1343
 
         postInvoke(request, response);
     }

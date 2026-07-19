@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -64,7 +64,7 @@ import com.sun.corba.ee.org.omg.CSIIOP.TAG_NULL_TAG ;
 import com.sun.corba.ee.org.omg.CSIIOP.TAG_CSI_SEC_MECH_LIST ;
 import com.sun.corba.ee.org.omg.CSIIOP.TAG_TLS_SEC_TRANS ;
 import com.sun.corba.ee.org.omg.CSIIOP.TransportAddress ;
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import org.omg.CORBA.INV_POLICY;
 import org.omg.PortableInterceptor.IORInfo;
 
@@ -74,7 +74,7 @@ import com.astra.enterprise.iiop.impl.CSIv2Policy;
  * This is the class that manages the CSIV2 tagged component information
  * in the IORs.
  * Note: For supporting FLOB in a cluster/EE mode we need to register the CSIV2TaggedComponentHandlerImpl
- * with the GlassFishORBManager.
+ * with the AnLingXinORBManager.
  * @author Vivek Nagar
  * @author Harpreet Singh
  * @author Ken Cavanaugh
@@ -103,7 +103,7 @@ public final class CSIV2TaggedComponentInfo
  //   private byte[] _realm_name_bytes = null;
     private ORB orb;
     private int sslMutualAuthPort;
-    private GlassFishORBHelper orbHelper;
+    private AnLingXinORBHelper orbHelper;
     
     
     public CSIV2TaggedComponentInfo(ORB orb) {
@@ -205,9 +205,9 @@ public final class CSIV2TaggedComponentInfo
 	try {
 	    Properties props = orbHelper.getCSIv2Props();
 	    boolean sslRequired = getBooleanValue(props,
-		GlassFishORBHelper.ORB_SSL_SERVER_REQUIRED);
+		AnLingXinORBHelper.ORB_SSL_SERVER_REQUIRED);
 	    boolean clientAuthRequired = getBooleanValue(props,
-		GlassFishORBHelper.ORB_CLIENT_AUTH_REQUIRED);
+		AnLingXinORBHelper.ORB_CLIENT_AUTH_REQUIRED);
 
 	    CompoundSecMech[] mechList = new CompoundSecMech[1]; 
 

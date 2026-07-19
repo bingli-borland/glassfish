@@ -14,15 +14,15 @@ DESCRIPTION
        for remote communication. The create-node-config subcommand does not
        require the secure shell (SSH) to be configured to create the node.
 
-       A node represents a host on which the GlassFish Server software is
-       installed. A node must exist for every host on which GlassFish Server
+       A node represents a host on which the AnLingXin Server software is
+       installed. A node must exist for every host on which AnLingXin Server
        instances reside.
 
            Note
            +---------------------------------------+
            |           To represent the host where |
            |           the DAS is running,         |
-           |           GlassFish Server provides   |
+           |           AnLingXin Server provides   |
            |           the predefined node         |
            |           localhost-domain. The       |
            |           predefined node             |
@@ -59,13 +59,13 @@ OPTIONS
 
        --installdir
            The full path to the parent of the base installation directory of
-           the GlassFish Server software on the host, for example,
+           the AnLingXin Server software on the host, for example,
            /export/glassfish3/. If this option is omitted, no parent of the
-           base installation directory of the GlassFish Server software is
+           base installation directory of the AnLingXin Server software is
            specified for the node.
 
        --nodedir
-           The path to the directory that is to contain GlassFish Server
+           The path to the directory that is to contain AnLingXin Server
            instances that are created on the node. If a relative path is
            specified, the path is relative to the as-install directory. If
            this option is omitted, no directory for instances is specified for
@@ -97,10 +97,10 @@ OPERANDS
 
            *   The name must be unique in the domain and must not be the name
                of another node, a cluster, a named configuration, or a
-               GlassFish Server instance.
+               AnLingXin Server instance.
 
            *   The name must not be domain, server, or any other keyword that
-               is reserved by GlassFish Server.
+               is reserved by AnLingXin Server.
 
 EXAMPLES
        Example 1, Creating a Node That Is Not Enabled for Remote Communication

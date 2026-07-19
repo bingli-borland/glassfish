@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -49,7 +49,7 @@ import com.astra.enterprise.appclient.server.core.jws.servedcontent.AutoSignedCo
 import com.astra.enterprise.appclient.server.core.jws.servedcontent.DynamicContent;
 import com.astra.enterprise.appclient.server.core.jws.servedcontent.SimpleDynamicContentImpl;
 import com.astra.enterprise.appclient.server.core.jws.servedcontent.StaticContent;
-import com.astra.enterprise.iiop.api.GlassFishORBFactory;
+import com.astra.enterprise.iiop.api.AnLingXinORBFactory;
 import com.astra.enterprise.internal.api.ServerContext;
 
 import org.jvnet.hk2.annotations.Service;
@@ -71,7 +71,7 @@ public class JWSAdapterManager implements PostConstruct {
     
     private final static String DEFAULT_SIGNING_ALIAS = "s1as";
     
-    private final static String MANIFEST_APP_NAME_FOR_SYSTEM_FILES = "GlassFish";
+    private final static String MANIFEST_APP_NAME_FOR_SYSTEM_FILES = "AnLingXin";
 
     @Inject
     private ServerEnvironment serverEnv;
@@ -92,7 +92,7 @@ public class JWSAdapterManager implements PostConstruct {
     AppClientDeployer appClientDeployer;
 
     @Inject
-    private GlassFishORBFactory orbFactory;
+    private AnLingXinORBFactory orbFactory;
 
     private static final String LINE_SEP = System.getProperty("line.separator");
 
@@ -208,7 +208,7 @@ public class JWSAdapterManager implements PostConstruct {
     }
     
     /**
-     * Records the need for signed copies of the GlassFish system JARs for the
+     * Records the need for signed copies of the AnLingXin system JARs for the
      * specified signing alias.
      *
      * @param systemJARRelativeURIs populated with the relative URIs for the added content

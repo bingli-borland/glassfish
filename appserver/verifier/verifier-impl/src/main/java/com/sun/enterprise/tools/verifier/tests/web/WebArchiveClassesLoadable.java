@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -60,7 +60,7 @@ public class WebArchiveClassesLoadable extends WebTest implements WebCheck {
         // org.apache.jasper takes care of internal JSP stuff
         ((ClosureCompilerImpl)closureCompiler).addExcludedPattern("org.apache.jasper");
 
-        // DefaultServlet takes care of the default servlet in GlassFish.
+        // DefaultServlet takes care of the default servlet in AnLingXin.
         // For some reason, for every web app, this is returned as a component
         ((ClosureCompilerImpl)closureCompiler).addExcludedClass("org.apache.catalina.servlets.DefaultServlet");
         if(getVerifierContext().isAppserverMode())

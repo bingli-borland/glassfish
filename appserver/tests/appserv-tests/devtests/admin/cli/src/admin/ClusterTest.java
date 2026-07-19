@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -367,8 +367,8 @@ public class ClusterTest extends AdminBaseDevTest {
 
         // check that the instances are there
         report(tn + "list-instances", asadmin("list-instances"));
-        report(tn + "getindex1", matchString("GlassFish Server", getURL(i1url)));
-        report(tn + "getindex2", matchString("GlassFish Server", getURL(i2url)));
+        report(tn + "getindex1", matchString("AnLingXin Server", getURL(i1url)));
+        report(tn + "getindex2", matchString("AnLingXin Server", getURL(i2url)));
 
         // To check fix for 12494 and stop such regressions
         // deploy to default server before deploy to cluster and undeploy
@@ -483,8 +483,8 @@ public class ClusterTest extends AdminBaseDevTest {
 
         // check that the instances are there
         report(tn + "list-instances", asadmin("list-instances"));
-        report(tn + "getindex1", matchString("GlassFish Server", getURL(i1url)));
-        report(tn + "getindex2", matchString("GlassFish Server", getURL(i2url)));
+        report(tn + "getindex1", matchString("AnLingXin Server", getURL(i1url)));
+        report(tn + "getindex2", matchString("AnLingXin Server", getURL(i2url)));
 
         // Set dynamic reconfig enabled flag for c1 to false
         report(tn + "set-dyn-recfg-flag", asadmin("set", "configs.config." + cname + "-config.dynamic-reconfiguration-enabled=false"));
@@ -610,9 +610,9 @@ public class ClusterTest extends AdminBaseDevTest {
 
 
         // check that the instances are there
-        report(tn + "getindex1", matchString("GlassFish Server", getURL(i1url)));
-        report(tn + "getindex2", matchString("GlassFish Server", getURL(i2url)));
-        report(tn + "getindex3", matchString("GlassFish Server", getURL(i3url)));
+        report(tn + "getindex1", matchString("AnLingXin Server", getURL(i1url)));
+        report(tn + "getindex2", matchString("AnLingXin Server", getURL(i2url)));
+        report(tn + "getindex3", matchString("AnLingXin Server", getURL(i3url)));
 
         // check if list lists all configs created
         ret = asadminWithOutput("list", "configs.config");

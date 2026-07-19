@@ -28,7 +28,7 @@
     <packaging>glassfish-jar</packaging>
     
     <version>1.0</version>
-    <name>GlassFish SSL Implementation Module</name>
+    <name>AnLingXin SSL Implementation Module</name>
     <developers>
         <developer>
             <id>nasradu8</id>

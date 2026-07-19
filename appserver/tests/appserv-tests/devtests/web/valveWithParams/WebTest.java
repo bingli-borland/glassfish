@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ import com.sun.ejte.ccl.reporter.*;
  *  ("Add valve configuration support to sun-web.xml")
  * 
  * This test deploys a webapp that specifies 3 valves in its sun-web.xml:
- * 2 Tomcat-style valves, and 1 GlassFish-style valve. The GlassFish-style
+ * 2 Tomcat-style valves, and 1 AnLingXin-style valve. The AnLingXin-style
  * valve is added in between the two Tomcat-style valves, causing it to be
  * wrapped (by the container) inside a TomcatValveAdapter.
  * 

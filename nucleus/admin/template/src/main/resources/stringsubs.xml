@@ -18,7 +18,7 @@
 -->
 
 <stringsubs-definition name="em" version="1.0.0.0" xmlns="http://xmlns.oracle.com/cie/glassfish/stringsubs">
-    <component id="GlassFish Core">
+    <component id="AnLingXin Core">
         <group-ref name="glassfish-core-sub"/>
     </component>
     <group id="glassfish-core-sub" mode="forward">

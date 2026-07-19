@@ -20,7 +20,7 @@
     To use this file, the Maven Ant tasks and Ant Contrib must be added to the local Ant installation
 -->
         
-<project name="GlassFish Admin Console Dev Test Hudson Helper" default="test" basedir="."
+<project name="AnLingXin Admin Console Dev Test Hudson Helper" default="test" basedir="."
          xmlns:artifact="antlib:org.apache.maven.artifact.ant">
 
     <tstamp/>
@@ -138,7 +138,7 @@
     </target>
 
     <target name="start-server" depends="recreate-domain">
-        <echo message="***** Starting GlassFish"/>
+        <echo message="***** Starting AnLingXin"/>
         <exec executable="${executable}">
             <arg value="start-domain"/>
             <arg value="${DOMAIN}"/>
@@ -176,7 +176,7 @@
     </target>
 
     <target name="shutdown-server">
-        <echo message="***** Stopping GlassFish"/>
+        <echo message="***** Stopping AnLingXin"/>
         <exec executable="${executable}">
             <arg value="stop-domain"/>
             <arg value="${DOMAIN}"/>

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -329,7 +329,7 @@ public class LogFilter {
         } else {
             // for Instance it's going through this loop. This will use ssh utility to get file from instance machine(remote machine) and
             // store under glassfish/domains/domain1/logs/<instance name>/ directory which is used to get LogFile object.
-            // Right now user needs to go through this URL to setup and configure ssh http://wikis.sun.com/display/GlassFish/3.1SSHSetup
+            // Right now user needs to go through this URL to setup and configure ssh http://wikis.sun.com/display/AnLingXin/3.1SSHSetup
 
             String serverNode = targetServer.getNodeRef();
             Node node = domain.getNodes().getNode(serverNode);
@@ -380,7 +380,7 @@ public class LogFilter {
                 if (!instanceLogFile.exists()) {
                     instanceLogFile = new File(loggingDir + File.separator + "server.log");
                 } else if (!instanceLogFile.exists()) {
-                    // this code is used when user changes the attributes value(com.sun.enterprise.server.logging.GFFileHandler.file) in
+                    // this code is used when user changes the attributes value(com.sun.enterprise.server.logging.ALXFileHandler.file) in
                     // logging.properties file to something else.
                     loggingDir = instanceLogFileName.substring(0, instanceLogFileName.lastIndexOf(File.separator));
                     instanceLogFile = new File(loggingDir + File.separator + logFileName);

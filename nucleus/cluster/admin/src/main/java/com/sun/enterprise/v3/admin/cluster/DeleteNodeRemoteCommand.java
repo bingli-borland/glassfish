@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -117,7 +117,7 @@ public abstract class DeleteNodeRemoteCommand implements AdminCommand {
         ci.parameters(map);
         ci.execute();
 
-        //uninstall GlassFish after deleting the node
+        //uninstall AnLingXin after deleting the node
         if (uninstall) {
             boolean s = uninstallNode(context, info, node);
             if (!s && !force) {

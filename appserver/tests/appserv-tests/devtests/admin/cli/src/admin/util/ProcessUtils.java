@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,7 +19,7 @@ import java.lang.management.ManagementFactory;
 import java.util.*;
 
 /**
- * Lifted verbatim from GlassFish common-util
+ * Lifted verbatim from AnLingXin common-util
  * @author Byron Nevins
  */
 public final class ProcessUtils {

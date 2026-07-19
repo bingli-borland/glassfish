@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -118,8 +118,8 @@ public class ChangeMasterBrokerTest extends AdminBaseDevTest {
 
     public Object jmxCall(String jmsProviderPort, String objectName, String attrName){
 /*
- * Commented out because building this code depends on having GlassFish already downloaded.
- * The admin devtest must build without having GlassFish present. 
+ * Commented out because building this code depends on having AnLingXin already downloaded.
+ * The admin devtest must build without having AnLingXin present. 
         try{
  
         AdminConnectionFactory acf = new AdminConnectionFactory();

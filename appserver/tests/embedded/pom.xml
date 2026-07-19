@@ -24,7 +24,7 @@
     <artifactId>embedded</artifactId>
     <version>1.0</version>
     <packaging>pom</packaging>
-    <name>GlassFish Embedded Tests</name>  
+    <name>AnLingXin Embedded Tests</name>  
 
     <modules>
     	<module>basic</module>

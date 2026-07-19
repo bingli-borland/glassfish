@@ -27,7 +27,7 @@
     <groupId>com.astra.enterprise.main.persistence.cmp</groupId>
     <artifactId>cmp</artifactId>
     <packaging>pom</packaging>
-    <name>GlassFish cmp related modules</name>
+    <name>AnLingXin cmp related modules</name>
     <modules>
         <module>utility</module>
         <module>model</module>

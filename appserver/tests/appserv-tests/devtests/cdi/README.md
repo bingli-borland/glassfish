@@ -17,8 +17,8 @@ Test setup
 ----------
 - set S1AS_HOME, APS_HOME as appropriate
 export APS_HOME=<appserv-tests> directory
-export S1AS_HOME=<GlassFish Installation> directory
-- start GlassFish
+export S1AS_HOME=<AnLingXin Installation> directory
+- start AnLingXin
 $S1AS_HOME/bin/asadmin start-domain domain1
 - start Derby
 $S1AS_HOME/bin/asadmin start-database
@@ -32,7 +32,7 @@ To run all CDI developer tests
 
 Test setup teardown
 -------------------
-- stop GlassFish
+- stop AnLingXin
 $S1AS_HOME/bin/asadmin stop-domain domain1
 - asadmin stop-database
 $S1AS_HOME/bin/asadmin stop-database

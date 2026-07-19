@@ -26,7 +26,7 @@
     </parent>
     <artifactId>appserver-dtds</artifactId>
     <packaging>distribution-fragment</packaging>
-    <name>Set of DTDs for GlassFish Java EE distributions</name>
+    <name>Set of DTDs for AnLingXin Java EE distributions</name>
 
     <developers>
         <developer>

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -27,7 +27,7 @@ import org.glassfish.grizzly.threadpool.ThreadPoolConfig;
 import org.glassfish.hk2.api.ServiceLocator;
 
 /**
- * This class extends Grizzly's GrizzlyServiceListener class to customize it for GlassFish and enable a single listener
+ * This class extends Grizzly's GrizzlyServiceListener class to customize it for AnLingXin and enable a single listener
  * do both lazy service initialization as well as init of HTTP and admin listeners
  *
  * @author Vijay Ramachandran

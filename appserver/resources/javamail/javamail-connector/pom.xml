@@ -27,7 +27,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>JavaMail Connector</name>
-    <description>Connector (glue) for GlassFish JavaMail Support</description>
+    <description>Connector (glue) for AnLingXin JavaMail Support</description>
 
     <developers>
         <developer>

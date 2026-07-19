@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -109,7 +109,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
     public String getVersionIdentifier(ReadableArchive archive) {
         String versionIdentifier = null;
         try {
-            GFApplicationXmlParser gfApplicationXMLParser = new GFApplicationXmlParser(archive);
+            ALXApplicationXmlParser gfApplicationXMLParser = new ALXApplicationXmlParser(archive);
             versionIdentifier = gfApplicationXMLParser.extractVersionIdentifierValue(archive);
         } catch (XMLStreamException e) {
             _logger.log(Level.SEVERE, e.getMessage());
@@ -293,8 +293,8 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
             // if user does not specify the compatibility property
             // let's see if it's defined in alx-application.xml
             if (compatProp == null) {
-                GFApplicationXmlParser gfApplicationXmlParser =
-                    new GFApplicationXmlParser(context.getSource());
+                ALXApplicationXmlParser gfApplicationXmlParser =
+                    new ALXApplicationXmlParser(context.getSource());
                 compatProp = gfApplicationXmlParser.getCompatibilityValue();
                 if (compatProp != null) {
                     context.getAppProps().put(
@@ -582,11 +582,11 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
         }
     }
 
-    private static class GFApplicationXmlParser {
+    private static class ALXApplicationXmlParser {
         private XMLStreamReader parser = null;
         private String compatValue = null;
 
-        GFApplicationXmlParser(ReadableArchive archive) throws XMLStreamException, FileNotFoundException, IOException {
+        ALXApplicationXmlParser(ReadableArchive archive) throws XMLStreamException, FileNotFoundException, IOException {
             InputStream input = null;
             File runtimeAltDDFile = archive.getArchiveMetaData(
                 DeploymentProperties.RUNTIME_ALT_DD, File.class);

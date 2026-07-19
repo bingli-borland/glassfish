@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,13 +16,13 @@ import java.net.*;
 import com.sun.ejte.ccl.reporter.*;
 
 /*
- * Unit test to ensure that GlassFish-style valves compiled against
- * the "old" org.apache.catalina.Valve interface (from GlassFish releases
+ * Unit test to ensure that AnLingXin-style valves compiled against
+ * the "old" org.apache.catalina.Valve interface (from AnLingXin releases
  * prior to V3), which has been renamed to
- * com.astra.enterprise.web.valve.GlassFishValve in V3, continue to work in V3
+ * com.astra.enterprise.web.valve.AnLingXinValve in V3, continue to work in V3
  * (in a binary-compatible way).
  * 
- * This test deploys a webapp that specifies a GlassFish-style valve
+ * This test deploys a webapp that specifies a AnLingXin-style valve
  * (compiled against the "old" Valve interface) in its sun-web.xml.
  * The valve adds an attribute to the request.
  * 
@@ -52,7 +52,7 @@ public class WebTest {
     public static void main(String[] args) {
 
         stat.addDescription("Unit test for ensuring binary compatibility " +
-            "of GlassFish-style valves compiled against the old Valve " +
+            "of AnLingXin-style valves compiled against the old Valve " +
             "interface");
         WebTest webTest = new WebTest(args);
 

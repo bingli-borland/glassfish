@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ import javax.naming.NamingException;
 import com.astra.enterprise.api.event.EventListener;
 import com.astra.enterprise.api.event.EventTypes;
 import com.astra.enterprise.api.event.Events;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import com.astra.enterprise.api.naming.NamingObjectProxy;
 import org.glassfish.hk2.api.ActiveDescriptor;
 import org.glassfish.hk2.api.PostConstruct;
@@ -57,7 +57,7 @@ public class TransactionLifecycleService implements PostConstruct, PreDestroy {
     Events events;
 
     @Inject @Optional
-    GlassfishNamingManager nm;
+    AnLingXinNamingManager nm;
 
     static final String USER_TX_NO_JAVA_COMP = "UserTransaction";
 

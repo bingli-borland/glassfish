@@ -6,14 +6,14 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.astra.enterprise.embeddable.web;
 
-import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.AnLingXinException;
 
 /**
  * Interface for lifecycle events.
@@ -23,15 +23,15 @@ public interface Lifecycle {
     /**
      * Enables this component.
      * 
-     * @throws GlassFishException if this component fails to be enabled
+     * @throws AnLingXinException if this component fails to be enabled
      */
-    public void enable() throws GlassFishException;
+    public void enable() throws AnLingXinException;
 
     /**
      * Disables this component.
      * 
-     * @throws GlassFishException if this component fails to be disabled
+     * @throws AnLingXinException if this component fails to be disabled
      */
-    public void disable() throws GlassFishException;
+    public void disable() throws AnLingXinException;
 
 }

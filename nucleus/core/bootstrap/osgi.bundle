@@ -14,14 +14,14 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
-Bundle-Activator: com.sun.enterprise.glassfish.bootstrap.osgi.GlassFishMainActivator
+Bundle-Activator: com.sun.enterprise.glassfish.bootstrap.osgi.AnLingXinMainActivator
 
 # Please note we don't everything that's required by every class in this module.
-# We only import packages required by GlassFishMainActivator and its dependencies
-# such as EmbeddedOSGiGlassFishRuntimeBuilder. The rest of the dependencies are 
+# We only import packages required by AnLingXinMainActivator and its dependencies
+# such as EmbeddedOSGiAnLingXinRuntimeBuilder. The rest of the dependencies are 
 # pulled in dynamically via DynamicImport-Package. By doing this, we will be able
 # to install and start this bundle in a vanilla OSGi environment and then bootstrap
-# rest of GlassFish bundles. Please contact Sahoo or Bhavani before you make any change in this 
+# rest of AnLingXin bundles. Please contact Sahoo or Bhavani before you make any change in this 
 # bundle's manifest.
 Import-Package: \
     com.astra.enterprise.embeddable.*,

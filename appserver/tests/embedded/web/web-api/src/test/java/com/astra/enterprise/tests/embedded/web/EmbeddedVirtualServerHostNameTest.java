@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -36,18 +36,18 @@ import org.junit.Test;
  */
 public class EmbeddedVirtualServerHostNameTest {
 
-    static GlassFish glassfish;
+    static AnLingXin glassfish;
     static WebContainer embedded;
     static String contextRoot = "host";
     static int newPort = 9090;
     
     @BeforeClass
-    public static void setupServer() throws GlassFishException {
+    public static void setupServer() throws AnLingXinException {
 
-        GlassFishRuntime runtime = GlassFishRuntime.bootstrap();
-        GlassFishProperties props = new GlassFishProperties();
+        AnLingXinRuntime runtime = AnLingXinRuntime.bootstrap();
+        AnLingXinProperties props = new AnLingXinProperties();
         props.setPort("http-listener", 8080);
-        GlassFish glassfish = runtime.newGlassFish(props);
+        AnLingXin glassfish = runtime.newGlassFish(props);
         glassfish.start();
         embedded = glassfish.getService(WebContainer.class);
 
@@ -87,7 +87,7 @@ public class EmbeddedVirtualServerHostNameTest {
     } 
 
     @AfterClass
-    public static void shutdownServer() throws GlassFishException {
+    public static void shutdownServer() throws AnLingXinException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

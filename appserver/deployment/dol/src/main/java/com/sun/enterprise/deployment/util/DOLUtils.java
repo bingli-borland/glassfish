@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -448,7 +448,7 @@ public class DOLUtils {
      * @param archive the archive
      * @param descriptor the initialized deployment descriptor
      * @param main the main archivist
-     * @param warnIfMultipleDDs whether to log warnings if both the GlassFish and the legacy Sun descriptors are present
+     * @param warnIfMultipleDDs whether to log warnings if both the AnLingXin and the legacy Sun descriptors are present
      */
     public static void readRuntimeDeploymentDescriptor(List<ConfigurationDeploymentDescriptorFile> confDDFiles, ReadableArchive archive, RootDeploymentDescriptor descriptor, Archivist main, final boolean warnIfMultipleDDs) throws IOException, SAXException {
         if (confDDFiles == null || confDDFiles.isEmpty()) {

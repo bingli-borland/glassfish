@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,8 +14,8 @@
 package com.astra.enterprise.tests.embedded.ejb.remoteejb.test;
 
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 import com.astra.enterprise.tests.embedded.ejb.remoteejb.RemoteEJBInf;
 import com.astra.enterprise.tests.embedded.ejb.remoteejb.SampleEjb;
 import com.astra.enterprise.tests.embedded.ejb.remoteejb.TimerEjb;
@@ -38,12 +38,12 @@ public class EJBTest {
             test.test();
         }
     */
-    GlassFish glassfish;
+    AnLingXin glassfish;
 
     @Test
     public void test() throws Exception {
 
-        glassfish = GlassFishRuntime.bootstrap().newGlassFish();
+        glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
         glassfish.start();
 
 

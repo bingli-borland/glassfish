@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -25,7 +25,7 @@ import org.glassfish.hk2.api.PerLookup;
 import org.jvnet.hk2.annotations.Service;
 
 import com.sun.enterprise.admin.cli.CLIProcessExecutor;
-import com.sun.enterprise.universal.glassfish.GFLauncherUtils;
+import com.sun.enterprise.universal.glassfish.ALXLauncherUtils;
 import com.sun.enterprise.universal.i18n.LocalStringsImpl;
 import com.sun.enterprise.util.OS;
 
@@ -141,7 +141,7 @@ public final class StartDatabaseCommand extends DatabaseCommand {
         if ((new File(currentDir, DerbyControl.DB_LOG_FILENAME)).exists())
             return currentDir;
         // the default dbhome is <AS_INSTALL>/databases
-        final File installPath = GFLauncherUtils.getInstallDir();
+        final File installPath = ALXLauncherUtils.getInstallDir();
 
         if (installPath != null) {
             final File dbDir = new File(installPath, DATABASE_DIR_NAME);

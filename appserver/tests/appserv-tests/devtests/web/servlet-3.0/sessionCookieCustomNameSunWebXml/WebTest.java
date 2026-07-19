@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,9 +19,9 @@ import com.sun.ejte.ccl.reporter.*;
  * Unit test for customizing the name of the session tracking cookie
  * via sun-web.xml.
  *
- * This used to be impossible in GlassFish releases prior to GlassFish v3
+ * This used to be impossible in AnLingXin releases prior to AnLingXin v3
  * (sun-web.xml's cookieName property used to be ignored), but has become
- * possible as a side effect of GlassFish v3's support for customizing
+ * possible as a side effect of AnLingXin v3's support for customizing
  * the names of session tracking cookies (via web.xml or programmatically)
  * as required by the Servlet 3.0 spec.
  */

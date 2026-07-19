@@ -28,7 +28,7 @@
     <artifactId>alx-web-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>Connector for GlassFish Web Container</name>
+    <name>Connector for AnLingXin Web Container</name>
 
     <developers>
         <developer>

@@ -6,14 +6,14 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.sun.enterprise.naming.impl;
 
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import com.astra.enterprise.api.naming.JNDIBinding;
 import com.sun.enterprise.naming.spi.NamingObjectFactory;
 import org.junit.*;
@@ -46,11 +46,11 @@ public class AppTest {
     }
 
     @Test public void testBind() {
-        GlassfishNamingManager nm = null;
+        AnLingXinNamingManager nm = null;
         try {
             InvocationManager im = new InvocationManagerImpl();
             InitialContext ic = newInitialContext();
-            nm = new GlassfishNamingManagerImpl(ic);
+            nm = new AnLingXinNamingManagerImpl(ic);
             nm.publishObject("foo", "Hello: foo", false);
             System.out.println("**lookup() ==> " + ic.lookup("foo"));
             assert (true);
@@ -75,11 +75,11 @@ public class AppTest {
 
 
     @Test public void testCachingNamingObjectFactory() {
-        GlassfishNamingManagerImpl nm = null;
+        AnLingXinNamingManagerImpl nm = null;
         try {
             InvocationManager im = new InvocationManagerImpl();
             InitialContext ic = newInitialContext();
-            nm = new GlassfishNamingManagerImpl(ic);
+            nm = new AnLingXinNamingManagerImpl(ic);
             nm.publishObject("foo", "Hello: foo", false);
             System.out.println("**lookup() ==> " + ic.lookup("foo"));
 
@@ -139,13 +139,13 @@ public class AppTest {
    } 
 
     @Test public void testEmptyJavaCompEnv() {
-        GlassfishNamingManagerImpl nm = null;
+        AnLingXinNamingManagerImpl nm = null;
         InvocationManager im = new InvocationManagerImpl();
         ComponentInvocation inv = null;
         try {
             InitialContext ic = newInitialContext();
             triggerLoadingNamedProxies(ic);
-            nm = new GlassfishNamingManagerImpl(ic);
+            nm = new AnLingXinNamingManagerImpl(ic);
             nm.setInvocationManager(im);
 
             inv = new ComponentInvocation("comp1",
@@ -164,13 +164,13 @@ public class AppTest {
     }
 
     @Test public void testNonCachingNamingObjectFactory() {
-        GlassfishNamingManagerImpl nm = null;
+        AnLingXinNamingManagerImpl nm = null;
         InvocationManager im = new InvocationManagerImpl();
         ComponentInvocation inv = null;
         try {
             InitialContext ic = newInitialContext();
             triggerLoadingNamedProxies(ic);
-            nm = new GlassfishNamingManagerImpl(ic);
+            nm = new AnLingXinNamingManagerImpl(ic);
             nm.setInvocationManager(im);
 
             List<Binding> bindings =

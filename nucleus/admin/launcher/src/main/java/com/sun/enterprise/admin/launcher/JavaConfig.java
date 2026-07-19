@@ -6,15 +6,15 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.sun.enterprise.admin.launcher;
 
-import com.sun.enterprise.universal.glassfish.GFLauncherUtils;
-import static com.sun.enterprise.admin.launcher.GFLauncherConstants.*;
+import com.sun.enterprise.universal.glassfish.ALXLauncherUtils;
+import static com.sun.enterprise.admin.launcher.ALXLauncherConstants.*;
 import java.io.*;
 import java.util.*;
 
@@ -40,7 +40,7 @@ class JavaConfig {
         if(useEnvClasspath()) {
             String s = System.getenv("CLASSPATH");
             s = stripQuotes(s);
-            return GFLauncherUtils.stringToFiles(s);
+            return ALXLauncherUtils.stringToFiles(s);
         }
         else {
             return new ArrayList<File>();
@@ -50,8 +50,8 @@ class JavaConfig {
     List<File> getPrefixClasspath() {
         String cp = map.get("classpath-prefix");
 
-        if(GFLauncherUtils.ok(cp)) {
-            return GFLauncherUtils.stringToFiles(cp);
+        if(ALXLauncherUtils.ok(cp)) {
+            return ALXLauncherUtils.stringToFiles(cp);
         }
         else {
             return new ArrayList<File>();
@@ -61,7 +61,7 @@ class JavaConfig {
     String getNativeLibraryPrefix() {
         String s = map.get(NATIVE_LIB_PREFIX);
 
-        if(!GFLauncherUtils.ok(s))
+        if(!ALXLauncherUtils.ok(s))
             s = "";
 
         return s;
@@ -71,8 +71,8 @@ class JavaConfig {
     List<File> getSuffixClasspath() {
         String cp = map.get("classpath-suffix");
 
-        if(GFLauncherUtils.ok(cp)) {
-            return GFLauncherUtils.stringToFiles(cp);
+        if(ALXLauncherUtils.ok(cp)) {
+            return ALXLauncherUtils.stringToFiles(cp);
         }
         else {
             return new ArrayList<File>();
@@ -82,7 +82,7 @@ class JavaConfig {
     String getNativeLibrarySuffix() {
         String s = map.get(NATIVE_LIB_SUFFIX);
 
-        if(!GFLauncherUtils.ok(s))
+        if(!ALXLauncherUtils.ok(s))
             s = "";
 
         return s;
@@ -91,8 +91,8 @@ class JavaConfig {
     List<File> getSystemClasspath() {
         String cp = map.get("system-classpath");
 
-        if(GFLauncherUtils.ok(cp)) {
-            return GFLauncherUtils.stringToFiles(cp);
+        if(ALXLauncherUtils.ok(cp)) {
+            return ALXLauncherUtils.stringToFiles(cp);
         }
         else {
             return new ArrayList<File>();
@@ -107,7 +107,7 @@ class JavaConfig {
         List<String> empty = Collections.emptyList();
         String s = map.get("debug-options");
 
-        if(!GFLauncherUtils.ok(s)) {
+        if(!ALXLauncherUtils.ok(s)) {
             return empty;
         }
         String[] ss = s.split(" ");
@@ -152,7 +152,7 @@ class JavaConfig {
 
         String s2 = stripChar(s, "'");
         s2 = stripChar(s2, "\"");
-        GFLauncherLogger.severe(GFLauncherLogger.NO_QUOTES_ALLOWED, s, s2);
+        ALXLauncherLogger.severe(ALXLauncherLogger.NO_QUOTES_ALLOWED, s, s2);
 
         return s2;
     }

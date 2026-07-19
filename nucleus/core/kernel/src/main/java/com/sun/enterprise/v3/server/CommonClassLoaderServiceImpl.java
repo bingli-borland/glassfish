@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -44,7 +44,7 @@ import org.jvnet.hk2.annotations.Service;
  * lib/*.jar:domain_dir/lib/classes:domain_dir/lib/*.jar:DERBY_DRIVERS.
  * Please note that domain_dir/lib/classes comes before domain_dir/lib/*.jar,
  * just like WEB-INF/classes is searched first before WEB-INF/lib/*.jar.
- * DERBY_DRIVERS are added to this class loader, because GlassFish ships with Derby database by default
+ * DERBY_DRIVERS are added to this class loader, because AnLingXin ships with Derby database by default
  * and it makes them available to users by default. Earlier, they used to be available to applications via
  * launcher classloader, but now they are available via this class loader (see issue 13612 for more details on this). 
  *
@@ -54,7 +54,7 @@ import org.jvnet.hk2.annotations.Service;
  * from runtime classloaders in the server side, as they are already available via
  * PublicAPIClassLoader. So, before we add any jar from install_root/lib,
  * we look at their manifest entry and skip the ones that have an entry
- * GlassFish-ServerExcluded: true
+ * AnLingXin-ServerExcluded: true
  *
  * @author Sanjeeb.Sahoo@Sun.COM
  */
@@ -75,7 +75,7 @@ public class CommonClassLoaderServiceImpl implements PostConstruct {
     private ClassLoader APIClassLoader;
     private String commonClassPath = "";
 
-    private static final String SERVER_EXCLUDED_ATTR_NAME = "GlassFish-ServerExcluded";
+    private static final String SERVER_EXCLUDED_ATTR_NAME = "AnLingXin-ServerExcluded";
 
     public void postConstruct() {
         APIClassLoader = acls.getAPIClassLoader();

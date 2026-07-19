@@ -2,7 +2,7 @@ list-secure-admin-principals(1)  asadmin Utility Subcommands  list-secure-admin-
 
 NAME
        list-secure-admin-principals - lists the certificates for which
-       GlassFish Server accepts admin requests from clients.
+       AnLingXin Server accepts admin requests from clients.
 
 SYNOPSIS
            list-secure-admin-principals [--help]
@@ -13,7 +13,7 @@ SYNOPSIS
 
 DESCRIPTION
        The list-secure-admin-principals subcommand lists the certificates for
-       which GlassFish Server accepts admin requests from clients.
+       which AnLingXin Server accepts admin requests from clients.
 
 OPTIONS
        --help, -?
@@ -21,12 +21,12 @@ OPTIONS
 
        --long, -l
            Displays detailed information about the certificates for which
-           GlassFish Server accepts admin requests from clients. The default
+           AnLingXin Server accepts admin requests from clients. The default
            value is false.
 
        --output, -o
            Displays specific details about the certificates for which
-           GlassFish Server accepts admin requests from clients. Use a
+           AnLingXin Server accepts admin requests from clients. Use a
            comma-separated list to specify the details you want to display and
            their order. The values are case-insensitive.
 
@@ -44,12 +44,12 @@ OPERANDS
        name
            The distinguished name of the certificate, specified as a
            comma-separated list in quotes. For example:
-           "CN=system.amer.oracle.com,OU=GlassFish,O=Oracle
+           "CN=system.amer.oracle.com,OU=AnLingXin,O=Oracle
            Corporation,L=Santa Clara,ST=California,C=US".
 
 EXAMPLES
        Example 1, Listing the Certificates
-           This example lists the certificates for which GlassFish Server
+           This example lists the certificates for which AnLingXin Server
            accepts admin requests from clients.
 
                asadmin> list-secure-admin-principals

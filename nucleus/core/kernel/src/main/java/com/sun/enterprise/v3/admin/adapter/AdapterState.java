@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -17,7 +17,7 @@ package com.sun.enterprise.v3.admin.adapter;
  *  It also acts as a lock that needs to be synchronized externally.
  *  Note that this class is not thread-safe on its own.
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since GlassFish V3
+ * @since AnLingXin V3
  */
 enum AdapterState {
     

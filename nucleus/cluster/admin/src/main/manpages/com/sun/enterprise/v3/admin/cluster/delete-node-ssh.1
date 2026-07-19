@@ -24,7 +24,7 @@ DESCRIPTION
        To determine whether a node is enabled for communication over SSH, use
        the list-nodes(1) subcommand.
 
-       No GlassFish Server instances must reside on the node that is being
+       No AnLingXin Server instances must reside on the node that is being
        deleted. Otherwise, the subcommand fails. Before running this
        subcommand, delete any instances that reside on the node by using, for
        example, the delete-instance(1) subcommand or the
@@ -37,28 +37,28 @@ OPTIONS
            Displays the help text for the subcommand.
 
        --uninstall
-           Specifies whether the GlassFish Server software is uninstalled from
+           Specifies whether the AnLingXin Server software is uninstalled from
            host that the node represents.
 
            Possible values are as follows:
 
            false
-               The GlassFish Server software is not uninstalled from the host
+               The AnLingXin Server software is not uninstalled from the host
                (default).
 
            true
-               The GlassFish Server software is uninstalled from the host. By
+               The AnLingXin Server software is uninstalled from the host. By
                default, if any node except the predefined node
-               localhost-domain resides on any host from which GlassFish
+               localhost-domain resides on any host from which AnLingXin
                Server software is being uninstalled, the subcommand fails. To
-               uninstall the GlassFish Server software from a host on which
+               uninstall the AnLingXin Server software from a host on which
                user-defined nodes reside, set the --force option to true. If
                the --force option is true, the subcommand removes the entire
                content of the parent of the base installation directory.
 
        --force
            If --uninstall is true, specifies whether the subcommand uninstalls
-           the GlassFish Server software from a host even if a user-defined
+           the AnLingXin Server software from a host even if a user-defined
            node resides on the host. Possible values are as follows:
 
            false
@@ -66,12 +66,12 @@ OPTIONS
                uninstalled and the subcommand fails (default).
 
                If the --force option is false, the subcommand removes only the
-               GlassFish Server software files. Other content if the parent of
+               AnLingXin Server software files. Other content if the parent of
                the base installation directory, such as configuration files,
                are not removed.
 
            true
-               The subcommand uninstalls the GlassFish Server software from
+               The subcommand uninstalls the AnLingXin Server software from
                the host even if a user-defined node resides on the host.
 
                If the --force option is true, the subcommand removes the

@@ -3,7 +3,7 @@
 
 
 ## Environment Details
-* GlassFish Version (and build number):
+* AnLingXin Version (and build number):
 * JDK version:
 * OS:
 * Database:

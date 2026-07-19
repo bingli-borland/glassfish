@@ -27,7 +27,7 @@
     </parent>
     <artifactId>alx-parent</artifactId>
     <packaging>pom</packaging>
-    <name>GlassFish Appserver Parent Project</name>
+    <name>AnLingXin Appserver Parent Project</name>
 
     <description>Glassfish Appserver Parent Project</description>
     <url>https://projects.eclipse.org/projects/ee4j.glassfish</url>

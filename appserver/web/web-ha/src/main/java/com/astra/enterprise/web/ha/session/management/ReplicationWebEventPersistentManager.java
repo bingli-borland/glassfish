@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ package com.astra.enterprise.web.ha.session.management;
 
 import org.apache.catalina.Session;
 import com.astra.enterprise.gms.bootstrap.GMSAdapterService;
-import com.astra.enterprise.ha.common.GlassFishHAReplicaPredictor;
+import com.astra.enterprise.ha.common.AnLingXinHAReplicaPredictor;
 import com.astra.enterprise.ha.common.HACookieInfo;
 import com.astra.enterprise.ha.common.HACookieManager;
 import com.astra.enterprise.ha.common.NoopHAReplicaPredictor;
@@ -61,7 +61,7 @@ public class ReplicationWebEventPersistentManager<T extends Storeable> extends R
     private GMSAdapterService gmsAdapterService;
 
 
-    private GlassFishHAReplicaPredictor predictor;
+    private AnLingXinHAReplicaPredictor predictor;
 
     private String clusterName = "";
 
@@ -246,8 +246,8 @@ public class ReplicationWebEventPersistentManager<T extends Storeable> extends R
             _logger.log(Level.WARNING, LogFacade.COULD_NOT_CREATE_BACKING_STORE, e);
         }
         Object obj = conf.getVendorSpecificSettings().get("key.mapper");
-        if (obj != null && obj instanceof GlassFishHAReplicaPredictor) {
-            predictor = (GlassFishHAReplicaPredictor)obj;
+        if (obj != null && obj instanceof AnLingXinHAReplicaPredictor) {
+            predictor = (AnLingXinHAReplicaPredictor)obj;
             if (_logger.isLoggable(Level.FINE)) {
                 _logger.fine("ReplicatedManager.keymapper is " + predictor);
             }

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -37,7 +37,7 @@ import org.apache.naming.resources.WARDirContext;
 import org.glassfish.hk2.classmodel.reflect.Types;
 import com.astra.enterprise.web.loader.WebappClassLoader;
 import com.astra.enterprise.web.loader.ServletContainerInitializerUtil;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
 import javax.management.*;
 import javax.naming.Binding;
@@ -1454,12 +1454,12 @@ public class StandardContext
     @Override
     public void setPath(String path) {
         // XXX  Use host in name
-        /* GlassFish Issue 2339
+        /* AnLingXin Issue 2339
         setName(RequestUtil.URLDecode(path));
          */
-        // START GlassFish Issue 2339
+        // START AnLingXin Issue 2339
         setName(RequestUtil.urlDecode(path, "UTF-8"));
-        // END GlassFish Issue 2339
+        // END AnLingXin Issue 2339
     }
 
     /**
@@ -2923,7 +2923,7 @@ public class StandardContext
                     (ServletContextListener) t);
             }
             // Always add the JSF listener as the first element,
-            // see GlassFish Issue 2563 for details
+            // see AnLingXin Issue 2563 for details
             boolean isFirst =
                 "com.sun.faces.config.ConfigureListener".equals(
                     t.getClass().getName());
@@ -4370,7 +4370,7 @@ public class StandardContext
     public Authenticator getAuthenticator() {
         Pipeline p = getPipeline();
         if (p != null) {
-            for (GlassFishValve valve : p.getValves()) {
+            for (AnLingXinValve valve : p.getValves()) {
                 if (valve instanceof Authenticator) {
                     return (Authenticator) valve;
                 }
@@ -6663,10 +6663,10 @@ public class StandardContext
 
         super.init();
 
-        // START GlassFish 2439
+        // START AnLingXin 2439
         // Notify our interested LifecycleListeners
         lifecycle.fireLifecycleEvent(INIT_EVENT, null);
-        // END GlassFish 2439
+        // END AnLingXin 2439
 
         // Send j2ee.state.starting notification
         if (this.getObjectName() != null) {

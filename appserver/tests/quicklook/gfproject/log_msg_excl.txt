@@ -32,12 +32,12 @@ ShoalLogger
 # Grizzly start-up message
 Grizzly Framework 
 
-# GlassFish start-up messages
+# AnLingXin start-up messages
 # Common messages have [^\w] appended to reduce hits when used in other messages.
 Successfully launched
 JVM invocation command line
-Running GlassFish Version
-GlassFish Server Open Source Edition
+Running AnLingXin Version
+AnLingXin Server Open Source Edition
 
 
 # No need to log following log level messages

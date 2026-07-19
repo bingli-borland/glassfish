@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -33,7 +33,7 @@ import java.io.IOException;
 import java.util.*;
 import javax.servlet.http.HttpServletMapping;
 import org.apache.catalina.connector.MappingImpl;
-// END GlassFish 896
+// END AnLingXin 896
 
 /**
  * Wrapper around a <code>javax.servlet.http.HttpServletRequest</code>
@@ -603,12 +603,12 @@ public class ApplicationHttpRequest extends HttpServletRequestWrapper {
                         (context.getManager().getMaxInactiveIntervalSeconds());
                     localSession.setId(other.getId());
                     */
-                    // START GlassFish 896
+                    // START AnLingXin 896
                     RequestFacadeHelper reqFacHelper = RequestFacadeHelper.getInstance(getRequest());
                     if (reqFacHelper != null) {
                         reqFacHelper.track(localSession);
                     }
-                    // END GlassFish 896
+                    // END AnLingXin 896
                 }
                 if (localSession != null) {
                     localSession.access();

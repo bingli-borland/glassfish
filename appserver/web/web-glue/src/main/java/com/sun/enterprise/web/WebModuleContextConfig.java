@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -30,7 +30,7 @@ import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.web.deployment.descriptor.WebBundleDescriptorImpl;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.web.LogFacade;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
 import javax.naming.NamingException;
 import java.lang.String;
@@ -250,10 +250,10 @@ public class WebModuleContextConfig extends ContextConfig {
         if (context instanceof ContainerBase) {
             Pipeline pipeline = ((ContainerBase) context).getPipeline();
             if (pipeline != null) {
-                GlassFishValve basic = pipeline.getBasic();
+                AnLingXinValve basic = pipeline.getBasic();
                 if ((basic != null) && (basic instanceof Authenticator))
                     return;
-                GlassFishValve valves[] = pipeline.getValves();
+                AnLingXinValve valves[] = pipeline.getValves();
                 for (int i = 0; i < valves.length; i++) {
                     if (valves[i] instanceof Authenticator)
                         return;
@@ -293,9 +293,9 @@ public class WebModuleContextConfig extends ContextConfig {
          * method. If so, use it. Otherwise, check if there is a mapping in
          * org/apache/catalina/startup/Authenticators.properties.
          */
-        GlassFishValve authenticator = null;
+        AnLingXinValve authenticator = null;
         if (customAuthenticators != null) {
-            authenticator = (GlassFishValve)
+            authenticator = (AnLingXinValve)
                 customAuthenticators.get(loginConfig.getAuthMethod());
         }
 
@@ -326,7 +326,7 @@ public class WebModuleContextConfig extends ContextConfig {
             // Instantiate and install an Authenticator of the requested class
             try {
                 Class authenticatorClass = Class.forName(authenticatorName);
-                authenticator = (GlassFishValve)
+                authenticator = (AnLingXinValve)
                     authenticatorClass.newInstance();
             } catch (Exception e) {
                     String msg = rb.getString(LogFacade.AUTHENTICATOR_INSTANTIATE_ERROR);

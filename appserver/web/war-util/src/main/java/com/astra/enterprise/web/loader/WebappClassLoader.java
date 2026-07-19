@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -991,12 +991,12 @@ public class WebappClassLoader
                     new CodeSource(entry.codeBase, entry.certificates);
                 synchronized (this) {
                     if (entry.loadedClass == null) {
-                        /* START GlassFish [680]
+                        /* START AnLingXin [680]
                         clazz = defineClass(name, entry.binaryContent, 0,
                                 entry.binaryContent.length,
                                 codeSource);
                         */
-                        // START GlassFish [680]
+                        // START AnLingXin [680]
                         // We use a temporary byte[] so that we don't change
                         // the content of entry in case bytecode
                         // preprocessing takes place.
@@ -1014,7 +1014,7 @@ public class WebappClassLoader
                         clazz = defineClass(name, binaryContent, 0,
                                 binaryContent.length,
                                 codeSource);
-                        // END GlassFish [680]
+                        // END AnLingXin [680]
                         entry.loadedClass = clazz;
                         entry.binaryContent = null;
                         entry.source = null;
@@ -1736,9 +1736,9 @@ public class WebappClassLoader
             return;
         }
 
-        // START GlassFish Issue 587
+        // START AnLingXin Issue 587
         purgeELBeanClasses();
-        // END GlassFish Issue 587
+        // END AnLingXin Issue 587
 
         /*
          * Clearing references should be done before setting started to
@@ -3162,7 +3162,7 @@ public class WebappClassLoader
     // END SJSAS 6344989
 
 
-    // START GlassFish Issue 587
+    // START AnLingXin Issue 587
     /*
      * Purges all bean classes that were loaded by this WebappClassLoader
      * from the caches maintained by javax.el.BeanELResolver, in order to
@@ -3216,7 +3216,7 @@ public class WebappClassLoader
     private static Map<Class, ?> getBeanELResolverProperties(Field fld) throws IllegalAccessException {
         return (Map<Class, ?>)fld.get(null);
     }
-    // END GlassFish Issue 587
+    // END AnLingXin Issue 587
 
      /**
      * Create and return a temporary loader with the same visibility

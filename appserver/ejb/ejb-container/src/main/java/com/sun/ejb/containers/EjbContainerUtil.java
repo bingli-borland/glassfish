@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -27,7 +27,7 @@ import com.astra.enterprise.server.ServerEnvironmentImpl;
 import com.sun.enterprise.admin.monitor.callflow.Agent;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import org.jvnet.hk2.annotations.Contract;
 
 import javax.transaction.RollbackException;
@@ -40,7 +40,7 @@ import java.util.concurrent.ThreadPoolExecutor;
 import java.util.logging.Logger;
 import com.astra.enterprise.ejb.config.EjbContainer;
 
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import com.astra.enterprise.flashlight.provider.ProbeProviderFactory;
 
 /**
@@ -62,7 +62,7 @@ public interface EjbContainerUtil {
     // Used by the TimerService upgrade
     public String TIMER_SERVICE_UPGRADED = "ejb-timer-service-upgraded";
 
-    public GlassFishORBHelper getORBHelper();
+    public AnLingXinORBHelper getORBHelper();
     
     public ServiceLocator getServices();
 
@@ -88,7 +88,7 @@ public interface EjbContainerUtil {
 
     public  InjectionManager getInjectionManager();
 
-    public  GlassfishNamingManager getGlassfishNamingManager();
+    public  AnLingXinNamingManager getGlassfishNamingManager();
 
     public  ComponentEnvManager getComponentEnvManager();
 

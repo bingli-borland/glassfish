@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,8 +19,8 @@ import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.ServiceLocator;
 
-import com.sun.enterprise.container.common.spi.util.GlassFishOutputStreamHandler;
-import com.sun.enterprise.container.common.spi.util.GlassFishInputStreamHandler;
+import com.sun.enterprise.container.common.spi.util.AnLingXinOutputStreamHandler;
+import com.sun.enterprise.container.common.spi.util.AnLingXinInputStreamHandler;
 import com.sun.enterprise.container.common.spi.util.JavaEEIOUtils;
 import com.sun.logging.LogDomains;
 
@@ -50,18 +50,18 @@ public class JavaEEIOUtilsImpl implements JavaEEIOUtils {
 	@Inject
 	ServiceLocator habitat;
 
-	private Collection<GlassFishOutputStreamHandler> outputHandlers = new HashSet<GlassFishOutputStreamHandler>();
+	private Collection<AnLingXinOutputStreamHandler> outputHandlers = new HashSet<AnLingXinOutputStreamHandler>();
 
-	private Collection<GlassFishInputStreamHandler> inputHandlers = new HashSet<GlassFishInputStreamHandler>();
+	private Collection<AnLingXinInputStreamHandler> inputHandlers = new HashSet<AnLingXinInputStreamHandler>();
 
 	public ObjectInputStream createObjectInputStream(InputStream is,
 			boolean resolveObject, ClassLoader loader) throws Exception {
-		return new GlassFishObjectInputStream(inputHandlers, is, loader, resolveObject);
+		return new AnLingXinObjectInputStream(inputHandlers, is, loader, resolveObject);
 	}
 
 	public ObjectOutputStream createObjectOutputStream(OutputStream os,
 			boolean replaceObject) throws IOException {
-		return new GlassFishObjectOutputStream(outputHandlers, os, replaceObject);
+		return new AnLingXinObjectOutputStream(outputHandlers, os, replaceObject);
 	}
 
 	public byte[] serializeObject(Object obj, boolean replaceObject)
@@ -126,22 +126,22 @@ public class JavaEEIOUtilsImpl implements JavaEEIOUtils {
 		return obj;
 	}
 
-	public void addGlassFishOutputStreamHandler(GlassFishOutputStreamHandler handler) {
+	public void addGlassFishOutputStreamHandler(AnLingXinOutputStreamHandler handler) {
 		outputHandlers.add(handler);
 
 	}
 
-	public void removeGlassFishOutputStreamHandler(GlassFishOutputStreamHandler handler) {
+	public void removeGlassFishOutputStreamHandler(AnLingXinOutputStreamHandler handler) {
 		outputHandlers.remove(handler);
 	}
 
 	public void addGlassFishInputStreamHandler(
-			GlassFishInputStreamHandler handler) {
+			AnLingXinInputStreamHandler handler) {
 		inputHandlers.add(handler);
 	}
 
 	public void removeGlassFishInputStreamHandler(
-			GlassFishInputStreamHandler handler) {
+			AnLingXinInputStreamHandler handler) {
 		inputHandlers.remove(handler);
 	}
 

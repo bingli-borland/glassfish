@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -23,7 +23,7 @@ import com.sun.jts.jta.TransactionManagerImpl;
 import com.sun.jts.CosTransactions.Configuration;
 
 import com.astra.enterprise.iiop.api.IIOPInterceptorFactory;
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import org.glassfish.hk2.api.ServiceLocator;
 
 import javax.inject.Inject;

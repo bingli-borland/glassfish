@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -18,8 +18,8 @@ import javax.security.auth.login.LoginException;
 import org.glassfish.grizzly.http.server.Request;
 import org.jvnet.hk2.annotations.Contract;
 
-/** Determines the behavior of administrative access to GlassFish v3. It should be enhanced to take into account
- *  Role-based Access Control. As of GlassFish v3, this takes care of authentication alone.
+/** Determines the behavior of administrative access to AnLingXin v3. It should be enhanced to take into account
+ *  Role-based Access Control. As of AnLingXin v3, this takes care of authentication alone.
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
  */
 @Contract
@@ -56,7 +56,7 @@ public interface AdminAccessController {
     }
 
     /** Authenticates the admin user by delegating to the underlying realm. The implementing classes
-     *  should use the GlassFish security infrastructure constructs like LoginContextDriver. This method assumes that
+     *  should use the AnLingXin security infrastructure constructs like LoginContextDriver. This method assumes that
      *  the realm infrastructure is available in both the configuration and runtime of the server.
      *  <p>
      *  Like the name suggests the method also ensures that the admin group membership is satisfied.
@@ -72,7 +72,7 @@ public interface AdminAccessController {
             String realm, String originHost) throws LoginException;
 
     /** Authenticates the admin user by delegating to the underlying realm. The implementing classes
-     *  should use the GlassFish security infrastructure constructs like LoginContextDriver. This method assumes that
+     *  should use the AnLingXin security infrastructure constructs like LoginContextDriver. This method assumes that
      *  the realm infrastructure is available in both the configuration and runtime of the server.
      *  <p>
      *  This variant also logs the requester in as an admin if the specified Principal
@@ -81,7 +81,7 @@ public interface AdminAccessController {
      *
      *  Typically, methods invoking
      *  this variant should pass the Principal associated with the request as
-     *  reported by the secure transport and the value from the X-GlassFish-admin header
+     *  reported by the secure transport and the value from the X-AnLingXin-admin header
      *  (null if no such header exists).
      * @Param request The Grizzly request containing the admin request
      * @throws LoginException if the credentials do not authenticate
@@ -92,7 +92,7 @@ public interface AdminAccessController {
             Request request) throws LoginException;
     
     /** Authenticates the admin user by delegating to the underlying realm. The implementing classes
-     *  should use the GlassFish security infrastructure constructs like LoginContextDriver. This method assumes that
+     *  should use the AnLingXin security infrastructure constructs like LoginContextDriver. This method assumes that
      *  the realm infrastructure is available in both the configuration and runtime of the server.
      *  <p>
      *  This variant also logs the requester in as an admin if the specified Principal
@@ -101,7 +101,7 @@ public interface AdminAccessController {
      *
      *  Typically, methods invoking
      *  this variant should pass the Principal associated with the request as
-     *  reported by the secure transport and the value from the X-GlassFish-admin header
+     *  reported by the secure transport and the value from the X-AnLingXin-admin header
      *  (null if no such header exists).
      * @Param request The Grizzly request containing the admin request
      * @param hostname the originating host

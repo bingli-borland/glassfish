@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -48,7 +48,7 @@ public class ACCAgentClassLoader extends URLClassLoader {
          * system class loader (as specified by -Djava.system.class.loader
          * on the java command created from the appclient script).
          * <p>
-         * Actually create two new loaders.  One will handle the GlassFish system JARs
+         * Actually create two new loaders.  One will handle the AnLingXin system JARs
          * and the second will temporarily handle the application resources -
          * typically for a splash screen.
          */

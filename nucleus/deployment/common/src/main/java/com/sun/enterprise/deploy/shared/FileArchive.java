@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -43,7 +43,7 @@ import org.glassfish.logging.annotation.LogMessagesResourceBundle;
  * This implementation of the Archive interface maps to a directory/file
  * structure.
  * <p>
- * If the directory underlying the FileArchive is created by GlassFish
+ * If the directory underlying the FileArchive is created by AnLingXin
  * then FileArchive filters its contents so only
  * those files more recent than the creation of the archive itself are visible to
  * consumers.
@@ -52,7 +52,7 @@ import org.glassfish.logging.annotation.LogMessagesResourceBundle;
  * from previous deployments that might linger, especially on Windows,
  * after the previous app had been undeployed.  (Deployment uses a FileArchive
  * to extract the user's JAR-based archive into the applications directory.)
- * Historically such left-over files arise after GlassFish expands an archive
+ * Historically such left-over files arise after AnLingXin expands an archive
  * into its exploded form but then some
  * code opens but does not close a file in that exploded directory tree.
  * <p>
@@ -60,9 +60,9 @@ import org.glassfish.logging.annotation.LogMessagesResourceBundle;
  * this happens when a caller invokes {@link #putNextEntry(java.lang.String) }
  * to create a new entry (file) inside the archive.  But a
  * left-over file that is not in the new app but is
- * still open by GlassFish cannot be deleted or renamed on Windows and so it will
+ * still open by AnLingXin cannot be deleted or renamed on Windows and so it will
  * remain in the expansion directory.  Such left-over files, if not filtered out,
- * can confuse GlassFish and the application.  By "stamping" the archive
+ * can confuse AnLingXin and the application.  By "stamping" the archive
  * creation date we can filter out such old, left-over files.
  * <p>
  * To support this feature, when FileArchive creates a directory it stores a
@@ -94,7 +94,7 @@ public class FileArchive extends AbstractReadableArchive implements WritableArch
 
     public static final Logger deplLogger = com.astra.enterprise.deployment.common.DeploymentContextImpl.deplLogger;
 
-    @LogMessageInfo(message = "Attempt to list files in {0} failed, perhaps because that is not a valid directory or because file permissions do not allow GlassFish to access it", level="WARNING")
+    @LogMessageInfo(message = "Attempt to list files in {0} failed, perhaps because that is not a valid directory or because file permissions do not allow AnLingXin to access it", level="WARNING")
     private static final String FILE_LIST_FAILURE = "NCLS-DEPLOYMENT-00022";
 
     @LogMessageInfo(message = "Ignoring {0} because the containing archive {1} recorded it as a pre-existing stale file", level="WARNING")
@@ -486,7 +486,7 @@ public class FileArchive extends AbstractReadableArchive implements WritableArch
      * archive has been created during this execution then the entry
      * requested was created later than the archive itself.
      * <p>
-     * It is possible (for example, on Windows) for GlassFish to want to create
+     * It is possible (for example, on Windows) for AnLingXin to want to create
      * a new archive in a directory that already exists and contains stale
      * "left-over" files from a previous deployment, for example.  This method
      * causes the FileArchive implementation to hide any files that 

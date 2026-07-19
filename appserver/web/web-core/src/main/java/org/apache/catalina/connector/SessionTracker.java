@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -32,7 +32,7 @@ import java.util.ArrayList;
  * with the request by the time the response is committed, no session
  * information will be reflected in the response.
  *
- * See GlassFish Issue 896 for additional details.
+ * See AnLingXin Issue 896 for additional details.
  */
 public class SessionTracker implements SessionListener {
 

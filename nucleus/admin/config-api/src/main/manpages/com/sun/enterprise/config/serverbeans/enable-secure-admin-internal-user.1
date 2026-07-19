@@ -1,7 +1,7 @@
 enable-secure-admin-internal-user(1)  asadmin Utility Subcommands  enable-secure-admin-internal-user(1)
 
 NAME
-       enable-secure-admin-internal-user - Instructs the GlassFish Server DAS
+       enable-secure-admin-internal-user - Instructs the AnLingXin Server DAS
        and instances to use the specified admin user and the password
        associated with the password alias to authenticate with each other and
        to authorize admin operations.
@@ -35,12 +35,12 @@ DESCRIPTION
                --passwordalias passwordAliasName
                newAdminUsername
 
-       If GlassFish Server finds at least one secure admin internal user, then
-       if secure admin is enabled GlassFish Server processes will not use SSL
+       If AnLingXin Server finds at least one secure admin internal user, then
+       if secure admin is enabled AnLingXin Server processes will not use SSL
        authentication and authorization with each other and will instead use
        username password pairs.
 
-       If secure admin is enabled, all GlassFish Server processes continue to
+       If secure admin is enabled, all AnLingXin Server processes continue to
        use SSL encryption to secure the content of the admin messages,
        regardless of how they authenticate to each other.
 
@@ -50,7 +50,7 @@ DESCRIPTION
        admin user login.
 
        If you set up more than one secure admin internal user, you should not
-       make any assumptions about which user name and password pair GlassFish
+       make any assumptions about which user name and password pair AnLingXin
        Server will choose to use for any given admin request.
 
 OPTIONS
@@ -58,13 +58,13 @@ OPTIONS
            Displays the help text for the subcommand.
 
        --passwordalias
-           The password alias for the user that GlassFish Server should use
+           The password alias for the user that AnLingXin Server should use
            for internally authenticating and authorizing the DAS to instances
            and the instances to the DAS.
 
 OPERANDS
        admin-username
-           The admin user name that GlassFish Server should use for internally
+           The admin user name that AnLingXin Server should use for internally
            authenticating and authorizing the DAS to instances and the
            instances to the DAS.
 

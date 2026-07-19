@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -51,7 +51,7 @@ public class HttpServletHelper extends ConfigHelper {
         }
 
         // set realmName before init
-        init(GFServerConfigProvider.HTTPSERVLET, appContext,
+        init(ALXServerConfigProvider.HTTPSERVLET, appContext,
                 map, cbh);
 
         if (webBundle != null) {
@@ -74,12 +74,12 @@ public class HttpServletHelper extends ConfigHelper {
                     (!hasExactMatchAuthProvider())) {
                 AuthConfigProvider configProvider =
                         ((nullConfigProvider)? null :
-                        new GFServerConfigProvider(new HashMap(), null));
+                        new ALXServerConfigProvider(new HashMap(), null));
                 String jmacProviderRegisID = factory.registerConfigProvider(
                         configProvider,
-                        GFServerConfigProvider.HTTPSERVLET, appContext,
-                        "GlassFish provider: " +
-                        GFServerConfigProvider.HTTPSERVLET +
+                        ALXServerConfigProvider.HTTPSERVLET, appContext,
+                        "AnLingXin provider: " +
+                        ALXServerConfigProvider.HTTPSERVLET +
                         ":" + appContext);
                 this.setJmacProviderRegisID(jmacProviderRegisID);
                 

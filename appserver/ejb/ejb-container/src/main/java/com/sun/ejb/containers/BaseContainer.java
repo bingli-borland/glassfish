@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -119,7 +119,7 @@ import com.sun.enterprise.util.Utility;
 import java.util.Locale;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import com.astra.enterprise.deployment.common.DeploymentException;
 import com.astra.enterprise.deployment.common.Descriptor;
 import com.astra.enterprise.ejb.LogFacade;
@@ -132,7 +132,7 @@ import com.astra.enterprise.ejb.deployment.descriptor.EjbMessageBeanDescriptor;
 import com.astra.enterprise.ejb.deployment.descriptor.EjbSessionDescriptor;
 import com.astra.enterprise.ejb.deployment.descriptor.ScheduledTimerDescriptor;
 import com.astra.enterprise.ejb.spi.WSEjbEndpointRegistry;
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import com.astra.enterprise.iiop.api.ProtocolManager;
 import com.astra.enterprise.iiop.api.RemoteReferenceFactory;
 import com.astra.enterprise.iiop.spi.EjbContainerFacade;
@@ -510,7 +510,7 @@ public abstract class BaseContainer
 
     protected InjectionManager injectionManager;
 
-    protected GlassfishNamingManager namingManager;
+    protected AnLingXinNamingManager namingManager;
 
     protected JavaEETransactionManager transactionManager;
 
@@ -867,7 +867,7 @@ public abstract class BaseContainer
 
         try {
 
-            GlassFishORBHelper orbHelper = ejbContainerUtilImpl.getORBHelper();
+            AnLingXinORBHelper orbHelper = ejbContainerUtilImpl.getORBHelper();
             protocolMgr = orbHelper.getProtocolManager();
 
         } catch(Throwable t) {
@@ -4953,7 +4953,7 @@ public abstract class BaseContainer
 
 
 
-        void publish(GlassfishNamingManager nm) throws NamingException {
+        void publish(AnLingXinNamingManager nm) throws NamingException {
 
             // If it's a portable name, use rebind since the name is guaranteed
             // to be unique.  Otherwise, use bind() so we detect any clashes.
@@ -4971,7 +4971,7 @@ public abstract class BaseContainer
 
         }
 
-        void unpublish(GlassfishNamingManager nm) throws NamingException {
+        void unpublish(AnLingXinNamingManager nm) throws NamingException {
 
             if( publishedSuccessfully ) {
                 if( cosNaming ) {

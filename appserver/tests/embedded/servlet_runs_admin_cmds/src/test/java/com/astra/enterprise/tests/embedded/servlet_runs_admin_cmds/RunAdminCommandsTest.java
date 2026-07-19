@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,9 +16,9 @@ package com.astra.enterprise.tests.embedded.servlet_runs_admin_cmds;
 import junit.framework.Assert;
 import com.astra.enterprise.embeddable.CommandRunner;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishProperties;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 import org.junit.Test;
 
 import javax.naming.InitialContext;
@@ -37,9 +37,9 @@ public class RunAdminCommandsTest {
     @Test
     public void test() throws Exception {
 
-        GlassFishProperties props = new GlassFishProperties();
+        AnLingXinProperties props = new AnLingXinProperties();
         props.setPort("http-listener", 9090);
-        GlassFish glassfish = GlassFishRuntime.bootstrap().newGlassFish(props);
+        AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish(props);
         glassfish.start();
 
         // Bind the command runner in JNDI tree with your own mapped-name.

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -91,7 +91,7 @@ public class LocalSerialContextProviderImpl extends SerialContextProviderImpl {
                 Reference ref = (Reference) obj;
 
                 if (ref.getFactoryClassName().equals
-                        (GlassfishNamingManagerImpl.IIOPOBJECT_FACTORY)) {
+                        (AnLingXinNamingManagerImpl.IIOPOBJECT_FACTORY)) {
 
                     ORB orb = ProviderManager.getProviderManager().getORB();
 

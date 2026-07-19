@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -17,7 +17,7 @@ import org.apache.catalina.Request;
 import org.apache.catalina.Response;
 import org.apache.catalina.Wrapper;
 import com.astra.enterprise.web.LogFacade;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
 import javax.servlet.Servlet;
 import javax.servlet.ServletException;
@@ -41,7 +41,7 @@ import java.util.logging.Logger;
  *
  * @author Jan Luehe
  */
-public class AdHocContextValve implements GlassFishValve {
+public class AdHocContextValve implements AnLingXinValve {
 
     private static final Logger logger = LogFacade.getLogger();
 

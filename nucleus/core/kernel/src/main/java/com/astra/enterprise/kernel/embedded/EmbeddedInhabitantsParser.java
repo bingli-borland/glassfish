@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ import com.sun.enterprise.v3.admin.PrivateAdminAdapter;
 import com.sun.enterprise.v3.admin.PublicAdminAdapter;
 import com.sun.enterprise.v3.admin.adapter.AdminConsoleAdapter;
 import com.sun.enterprise.v3.server.DomainXmlPersistence;
-import com.sun.enterprise.v3.server.GFDomainXml;
+import com.sun.enterprise.v3.server.ALXDomainXml;
 
 import javax.inject.Inject;
 
@@ -55,7 +55,7 @@ public class EmbeddedInhabitantsParser implements PopulatorPostProcessor {
 //            parser.drop(LogManagerService.class);
 //            parser.drop(PrivateAdminAdapter.class);
 //        }
-//        parser.replace(GFDomainXml.class, EmbeddedDomainXml.class);
+//        parser.replace(ALXDomainXml.class, EmbeddedDomainXml.class);
 //        
 //        parser.replace(DomainXmlPersistence.class, EmbeddedDomainPersistence.class);
 //
@@ -86,7 +86,7 @@ public class EmbeddedInhabitantsParser implements PopulatorPostProcessor {
 			}
 		}
 
-		if (GFDomainXml.class.getCanonicalName().equals(
+		if (ALXDomainXml.class.getCanonicalName().equals(
 				descriptorImpl.getImplementation())) {
 			descriptorImpl.setImplementation(EmbeddedDomainXml.class
 					.getCanonicalName());

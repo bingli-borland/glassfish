@@ -18,9 +18,9 @@
 
 <html>
 <head>
-<title>GlassFish PaaS JSP Test</title>
+<title>AnLingXin PaaS JSP Test</title>
 <%!
-String message = "GlassFish PaaS says Hello World!";
+String message = "AnLingXin PaaS says Hello World!";
 %>
 </head>
 <body>

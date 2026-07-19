@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -106,7 +106,7 @@ public class SetLogFileFormat implements AdminCommand {
         }
 
         Map<String, String> loggingProperties = new HashMap<String, String>();
-        loggingProperties.put("com.sun.enterprise.server.logging.GFFileHandler.formatter", formatterClassName);
+        loggingProperties.put("com.sun.enterprise.server.logging.ALXFileHandler.formatter", formatterClassName);
         
         final ActionReport report = context.getActionReport();
         boolean isCluster = false;

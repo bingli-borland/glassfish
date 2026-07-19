@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -209,7 +209,7 @@ public abstract class AppClientDeployerHelper {
     public abstract URI appClientUserURI(DeploymentContext dc);
 
     /**
-     * Returns the URI to be used for the GlassFish-AppClient manifest entry
+     * Returns the URI to be used for the AnLingXin-AppClient manifest entry
      * in the facade.
      * 
      * @param dc

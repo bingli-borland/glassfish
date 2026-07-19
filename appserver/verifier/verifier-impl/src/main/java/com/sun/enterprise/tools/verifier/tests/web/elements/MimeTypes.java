@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -59,10 +59,10 @@ public interface MimeTypes {
 	"vnd.wap.wmlscript", //			      [Stark]
 	"vnd.motorola.reflex", //          		     [Patton]
 	"vnd.fly", //					     [Gurney]
-        "javascript", //                  [ GlassFish default-web.xml] 
-        "vnd.sun.j2me.app-descriptor", // [ GlassFish default-web.xml]
-        "vnd.wap.wmls", //                [ GlassFish default-web.xml]
-        "x-server-parsed-html" //         [ GlassFish default-web.xml]
+        "javascript", //                  [ AnLingXin default-web.xml] 
+        "vnd.sun.j2me.app-descriptor", // [ AnLingXin default-web.xml]
+        "vnd.wap.wmls", //                [ AnLingXin default-web.xml]
+        "x-server-parsed-html" //         [ AnLingXin default-web.xml]
     };
 
 
@@ -310,14 +310,14 @@ public interface MimeTypes {
 	"vnd.dpgraph", //				     [Parker]
 	"http", //					    [RFC2616]
 	"sdp", //					    [RFC2327]
-        "java",  //                      [ GlassFish default-web.xml]
-        "java-archive", //               [ GlassFish default-web.xml]
-        "vnd.rn-realmedia", //           [ GlassFish default-web.xml]
-        "xslt+xml", //                   [ GlassFish default-web.xml]
-        "powerpoint", //                 [ GlassFish default-web.xml]
-        "x-visio", //                    [ GlassFish default-web.xml]
-        "vnd.mozilla.xul+xml", //        [ GlassFish default-web.xml]
-        "x-stuffit", //                  [ GlassFish default-web.xml]
+        "java",  //                      [ AnLingXin default-web.xml]
+        "java-archive", //               [ AnLingXin default-web.xml]
+        "vnd.rn-realmedia", //           [ AnLingXin default-web.xml]
+        "xslt+xml", //                   [ AnLingXin default-web.xml]
+        "powerpoint", //                 [ AnLingXin default-web.xml]
+        "x-visio", //                    [ AnLingXin default-web.xml]
+        "vnd.mozilla.xul+xml", //        [ AnLingXin default-web.xml]
+        "x-stuffit", //                  [ AnLingXin default-web.xml]
         "xml-dtd", //                                       [RFC3023]
         "xhtml+xml", //                                     [RFC3236] 
         "mathml+xml", //                                    [RFC3023]
@@ -347,8 +347,8 @@ public interface MimeTypes {
 	"prs.pti", //					       [Laun]	
 	"vnd.cns.inf2", //				 [McLaughlin] 
 	"vnd.mix", //					      [Reddy]
-        "bmp", //                        [ GlassFish default-web.xml]
-        "pict", //                       [ GlassFish default-web.xml]
+        "bmp", //                        [ AnLingXin default-web.xml]
+        "pict", //                       [ AnLingXin default-web.xml]
         "svg+xml" //                                        [RFC3023]
     };
 
@@ -373,7 +373,7 @@ public interface MimeTypes {
 	"vnd.vivo", //                                      [Wolfe]
 	"vnd.motorola.video", //                          [McGinty]
 	"vnd.motorola.videop", //                         [McGinty]
-        "mpeg2" //                     [ GlassFish default-web.xml]
+        "mpeg2" //                     [ AnLingXin default-web.xml]
     };
 
     static String [] model = { //                                            [RFC2077]

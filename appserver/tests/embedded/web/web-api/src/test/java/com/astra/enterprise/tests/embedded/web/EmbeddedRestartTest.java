@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -26,20 +26,20 @@ import org.junit.BeforeClass;
 import org.junit.Test;
 
 /**
- * Tests GlassFish restart
+ * Tests AnLingXin restart
  *
  * @author Amy Roh
  */
 public class EmbeddedRestartTest {
 
-    static GlassFish glassfish;
+    static AnLingXin glassfish;
     static String contextRoot = "test";
 
     @BeforeClass
-    public static void setupServer() throws GlassFishException {
-        GlassFishProperties gp = new GlassFishProperties();
+    public static void setupServer() throws AnLingXinException {
+        AnLingXinProperties gp = new AnLingXinProperties();
         gp.setPort("http-listener", 8080);
-        glassfish = GlassFishRuntime.bootstrap().newGlassFish(gp);
+        glassfish = AnLingXinRuntime.bootstrap().newGlassFish(gp);
         glassfish.start();
         System.out.println("================ Embedded Restart Test");
     }
@@ -93,7 +93,7 @@ public class EmbeddedRestartTest {
      }
 
     @AfterClass
-    public static void shutdownServer() throws GlassFishException {
+    public static void shutdownServer() throws AnLingXinException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

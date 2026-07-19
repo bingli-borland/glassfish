@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -24,7 +24,7 @@ import com.sun.enterprise.container.common.spi.util.JavaEEIOUtils;
 
 import com.sun.enterprise.web.SSOFactory;
 import com.sun.enterprise.web.session.PersistenceType;
-import com.sun.enterprise.security.web.GlassFishSingleSignOn;
+import com.sun.enterprise.security.web.AnLingXinSingleSignOn;
 
 import com.astra.enterprise.gms.bootstrap.GMSAdapterService;
 import org.glassfish.ha.store.api.BackingStore;
@@ -61,7 +61,7 @@ public class HASSOFactory implements SSOFactory {
      * is true and sso-failover-enabled
      */
     @Override
-    public GlassFishSingleSignOn createSingleSignOnValve(String virtualServerName) {
+    public AnLingXinSingleSignOn createSingleSignOnValve(String virtualServerName) {
         String persistenceType = PersistenceType.REPLICATED.getType();
         return new HASingleSignOn(ioUtils,
                 getSsoEntryMetadataBackingStore(persistenceType, STORE_NAME, services));

@@ -13,7 +13,7 @@ How to run the test
 4. Be patient !
 
 
-Also, by not specifying ra-mid in sun-ejb-jar.xml, we are expecting GlassFish to detect
+Also, by not specifying ra-mid in sun-ejb-jar.xml, we are expecting AnLingXin to detect
 the matching Resource-Adapter by default. If none found or more than one found, deployment will fail and
 tests will fail
 

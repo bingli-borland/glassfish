@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -34,7 +34,7 @@ import com.astra.enterprise.common.util.admin.AuthTokenManager;
  * the server to contact, and aren't specific to any of the
  * commands supported by asadmin.
  * <p>
- * In GlassFish v3, asadmin program options are normally specified
+ * In AnLingXin v3, asadmin program options are normally specified
  * before the asadmin command name, with command options after the
  * command name (although intermixed program and command options
  * are still supported for compatibility).

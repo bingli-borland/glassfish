@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -29,15 +29,15 @@ import org.glassfish.hk2.api.PerLookup;
 import org.xml.sax.SAXException;
 
 /**
- * AppClientArchivist that does not warn if both the GlassFish and the
+ * AppClientArchivist that does not warn if both the AnLingXin and the
  * legacy Sun runtime descriptors are present.
  * <p>
  * The ACC uses a MultiReadableArchive to essentially merge the contents of
  * the generated app client JAR with the developer's original app client JAR.
- * The generated file contains a generated GlassFish runtime descriptor.
+ * The generated file contains a generated AnLingXin runtime descriptor.
  * If the developer's app client contains a legacy sun-application-client.xml
  * descriptor, then the normal archivist logic would detect that both the
- * GlassFish DD and the developer's legacy sun-application-client.xml were
+ * AnLingXin DD and the developer's legacy sun-application-client.xml were
  * present in the merged contents and it would log a warning.
  * <p>
  * We prevent such warnings by overriding the method which reads the runtime

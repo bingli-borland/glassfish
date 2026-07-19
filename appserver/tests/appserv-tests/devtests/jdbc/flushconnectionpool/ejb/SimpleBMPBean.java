@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -120,7 +120,7 @@ public class SimpleBMPBean implements EntityBean {
 
     private boolean flushConnectionPool() throws Exception {
         ServiceLocator habitat = Globals.getDefaultHabitat();
-	GlassFish gf = habitat.getService(GlassFish.class);
+	AnLingXin gf = habitat.getService(AnLingXin.class);
 	CommandRunner runner = gf.getCommandRunner();
 	CommandResult res = runner.run("flush-connection-pool", poolName);
 	System.out.println("res= " + res.getOutput());

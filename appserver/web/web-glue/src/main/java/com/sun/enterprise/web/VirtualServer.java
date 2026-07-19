@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -24,8 +24,8 @@ import com.sun.enterprise.config.serverbeans.SecurityService;
 import com.sun.enterprise.config.serverbeans.ServerTags;
 import com.sun.enterprise.deploy.shared.ArchiveFactory;
 import com.sun.enterprise.deployment.Application;
-import com.sun.enterprise.security.web.GlassFishSingleSignOn;
-import com.sun.enterprise.server.logging.GFFileHandler;
+import com.sun.enterprise.security.web.AnLingXinSingleSignOn;
+import com.sun.enterprise.server.logging.ALXFileHandler;
 import com.sun.enterprise.util.StringUtils;
 import com.sun.enterprise.v3.common.PlainTextActionReporter;
 import com.sun.enterprise.v3.services.impl.GrizzlyProxy;
@@ -59,7 +59,7 @@ import com.astra.enterprise.deployment.common.ApplicationConfigInfo;
 import com.astra.enterprise.deployment.common.DeploymentContextImpl;
 import com.astra.enterprise.deployment.common.DeploymentUtils;
 import com.astra.enterprise.embeddable.CommandRunner;
-import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.AnLingXinException;
 import com.astra.enterprise.embeddable.web.Context;
 import com.astra.enterprise.embeddable.web.ConfigException;
 import com.astra.enterprise.embeddable.web.WebListener;
@@ -95,7 +95,7 @@ import com.astra.enterprise.internal.data.ApplicationRegistry;
 import com.astra.enterprise.internal.deployment.Deployment;
 import com.astra.enterprise.internal.deployment.ExtendedDeploymentContext;
 import com.astra.enterprise.web.loader.WebappClassLoader;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.config.Transaction;
@@ -444,7 +444,7 @@ public class VirtualServer extends StandardHost
      * Adds the given valve to the currently active pipeline, keeping the
      * pipeline that is not currently active in sync.
      */
-    public synchronized void addValve(GlassFishValve valve) {
+    public synchronized void addValve(AnLingXinValve valve) {
         super.addValve(valve);
         if (pipeline == vsPipeline) {
             origPipeline.addValve(valve);
@@ -472,7 +472,7 @@ public class VirtualServer extends StandardHost
      * Removes the given valve from the currently active pipeline, keeping the
      * valve that is not currently active in sync.
      */
-    public synchronized void removeValve(GlassFishValve valve) {
+    public synchronized void removeValve(AnLingXinValve valve) {
         super.removeValve(valve);
         if (pipeline == vsPipeline) {
             origPipeline.removeValve(valve);
@@ -1038,13 +1038,13 @@ public class VirtualServer extends StandardHost
                 }
             }
 
-            // add handlers from root that is not GFFileHandler
+            // add handlers from root that is not ALXFileHandler
             Logger rootLogger = Logger.global.getParent();
             if (rootLogger != null) {
                 Handler[] rootHandlers = rootLogger.getHandlers();
                 if (rootHandlers != null) {
                     for (Handler h : rootHandlers) {
-                        if (!(h instanceof GFFileHandler)) {
+                        if (!(h instanceof ALXFileHandler)) {
                             newLogger.addHandler(h);
                         }
                     }
@@ -1142,8 +1142,8 @@ public class VirtualServer extends StandardHost
         Object valve = safeLoadInstance(valveName);
         if (valve instanceof Valve) {
             addValve((Valve) valve);
-        } else if (valve instanceof GlassFishValve) {
-            addValve((GlassFishValve) valve);
+        } else if (valve instanceof AnLingXinValve) {
+            addValve((AnLingXinValve) valve);
         } else {
             _logger.log(Level.WARNING, LogFacade.NOT_A_VALVE, valveName);
         }
@@ -1404,7 +1404,7 @@ public class VirtualServer extends StandardHost
 
             boolean hasExistingSSO = false;
             // Remove existing SSO valve (if any)
-            GlassFishValve[] valves = getValves();
+            AnLingXinValve[] valves = getValves();
             for (int i=0; valves!=null && i<valves.length; i++) {
                 if (valves[i] instanceof SingleSignOn) {
                     removeValve(valves[i]);
@@ -1425,13 +1425,13 @@ public class VirtualServer extends StandardHost
                 _logger.log(Level.FINE, LogFacade.ENABLE_SSO, getID());
             }
 
-            GlassFishSingleSignOn sso = null;
+            AnLingXinSingleSignOn sso = null;
 
             //find existing SSO (if any), in case of a reconfig
-            GlassFishValve[] valves = getValves();
+            AnLingXinValve[] valves = getValves();
             for (int i=0; valves!=null && i<valves.length; i++) {
-                if (valves[i] instanceof GlassFishSingleSignOn) {
-                    sso = (GlassFishSingleSignOn)valves[i];
+                if (valves[i] instanceof AnLingXinSingleSignOn) {
+                    sso = (AnLingXinSingleSignOn)valves[i];
                     break;
                 }
             }
@@ -1448,7 +1448,7 @@ public class VirtualServer extends StandardHost
                 sso = ssoFactory.createSingleSignOnValve(getName());
                 this.ssoFailoverEnabled = ssoFailoverEnabled;
                 setSingleSignOnForChildren(sso);
-                addValve((GlassFishValve) sso);
+                addValve((AnLingXinValve) sso);
             }
 
             // set max idle time if given
@@ -1550,14 +1550,14 @@ public class VirtualServer extends StandardHost
 
         if (remoteAddrValve != null) {
             // Remove existing RemoteAddrValve (if any), in case of a reconfig
-            GlassFishValve[] valves = getValves();
+            AnLingXinValve[] valves = getValves();
             for (int i=0; valves!=null && i<valves.length; i++) {
                 if (valves[i] instanceof RemoteAddrValve) {
                     removeValve(valves[i]);
                     break;
                 }
             }
-            addValve((GlassFishValve) remoteAddrValve);
+            addValve((AnLingXinValve) remoteAddrValve);
         }
     }
 
@@ -1604,14 +1604,14 @@ public class VirtualServer extends StandardHost
         }
         if (remoteHostValve != null) {
             // Remove existing RemoteHostValve (if any), in case of a reconfig
-            GlassFishValve[] valves = getValves();
+            AnLingXinValve[] valves = getValves();
             for (int i=0; valves!=null && i<valves.length; i++) {
                 if (valves[i] instanceof RemoteHostValve) {
                     removeValve(valves[i]);
                     break;
                 }
             }
-            addValve((GlassFishValve) remoteHostValve);
+            addValve((AnLingXinValve) remoteHostValve);
         }
     }
 
@@ -1734,7 +1734,7 @@ public class VirtualServer extends StandardHost
      */
     void enableAccessLogging() {
         if (!isAccessLogValveActivated()) {
-            addValve((GlassFishValve) accessLogValve);
+            addValve((AnLingXinValve) accessLogValve);
         } else {
             try {
                 if (accessLogValve.isStarted()) {
@@ -1770,7 +1770,7 @@ public class VirtualServer extends StandardHost
 
         Pipeline p = getPipeline();
         if (p != null) {
-            GlassFishValve[] valves = p.getValves();
+            AnLingXinValve[] valves = p.getValves();
             if (valves != null) {
                 for (int i=0; i<valves.length; i++) {
                     if (valves[i] instanceof PEAccessLogValve) {
@@ -1813,7 +1813,7 @@ public class VirtualServer extends StandardHost
         for (Container container : findChildren()) {
             if (container instanceof StandardContext) {
                 StandardContext context = (StandardContext)container;
-                for (GlassFishValve valve: context.getValves()) {
+                for (AnLingXinValve valve: context.getValves()) {
                     if (valve instanceof AuthenticatorBase) {
                         ((AuthenticatorBase)valve).setSingleSignOn(sso);
                         break;
@@ -1957,7 +1957,7 @@ public class VirtualServer extends StandardHost
      * given <tt>context</tt> will be started as well.
      */
     public void addContext(Context context, String contextRoot)
-        throws ConfigException, GlassFishException {
+        throws ConfigException, AnLingXinException {
 
         if (_logger.isLoggable(Level.FINE)) {
            _logger.log(Level.FINE, LogFacade.VS_ADDED_CONTEXT);
@@ -2142,7 +2142,7 @@ public class VirtualServer extends StandardHost
             if (deployment!=null && deploymentContext!=null) {
                 deploymentContext.clean();
             }
-            throw new GlassFishException(ex);
+            throw new AnLingXinException(ex);
         }
 
     }
@@ -2151,7 +2151,7 @@ public class VirtualServer extends StandardHost
      * Stops the given <tt>context</tt> and removes it from this
      * <tt>VirtualServer</tt>.
      */
-    public void removeContext(Context context) throws GlassFishException {
+    public void removeContext(Context context) throws AnLingXinException {
         ActionReport report = services.getService(ActionReport.class, "plain");
         Deployment deployment = services.getService(Deployment.class);
         String name;
@@ -2165,7 +2165,7 @@ public class VirtualServer extends StandardHost
         if (appInfo == null) {
             report.setMessage("Cannot find deployed application of name " + name);
             report.setActionExitCode(ActionReport.ExitCode.FAILURE);
-            throw new GlassFishException("Cannot find deployed application of name " + name);
+            throw new AnLingXinException("Cannot find deployed application of name " + name);
         }
 
         ReadableArchive source = appInfo.getSource();
@@ -2173,7 +2173,7 @@ public class VirtualServer extends StandardHost
         if (source == null) {
             report.setMessage("Cannot get source archive for undeployment");
             report.setActionExitCode(ActionReport.ExitCode.FAILURE);
-            throw new GlassFishException("Cannot get source archive for undeployment");
+            throw new AnLingXinException("Cannot get source archive for undeployment");
         }
 
         UndeployCommandParameters params = new UndeployCommandParameters(name);
@@ -2188,9 +2188,9 @@ public class VirtualServer extends StandardHost
         } catch (IOException e) {
             _logger.log(Level.SEVERE, LogFacade.REMOVE_CONTEXT_ERROR, e);
             report.setActionExitCode(ActionReport.ExitCode.FAILURE);
-            throw new GlassFishException("Cannot create context for undeployment ", e);
+            throw new AnLingXinException("Cannot create context for undeployment ", e);
         } catch (TransactionFailure e) {
-            throw new GlassFishException(e);
+            throw new AnLingXinException(e);
         } finally {
             if (deploymentContext!=null) {
                 deploymentContext.clean();

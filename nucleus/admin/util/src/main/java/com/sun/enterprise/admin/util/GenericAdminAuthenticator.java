@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -70,7 +70,7 @@ import com.astra.enterprise.internal.api.ServerContext;
  *  Note that admin security is tested only with FileRealm and LDAPRealm.
  *  @see com.sun.enterprise.security.cli.LDAPAdminAccessConfigurator
  *  @see com.sun.enterprise.security.cli.CreateFileUser
- *  @since GlassFish v3
+ *  @since AnLingXin v3
  */
 @Service
 @ContractsProvided({JMXAuthenticator.class, AdminAccessController.class})

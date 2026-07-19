@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ import com.sun.enterprise.deployment.io.AppClientDeploymentDescriptorFile;
 import com.sun.enterprise.deployment.io.DeploymentDescriptorFile;
 import com.sun.enterprise.deployment.io.ConfigurationDeploymentDescriptorFile;
 import com.sun.enterprise.deployment.io.runtime.AppClientRuntimeDDFile;
-import com.sun.enterprise.deployment.io.runtime.GFAppClientRuntimeDDFile;
+import com.sun.enterprise.deployment.io.runtime.ALXAppClientRuntimeDDFile;
 import com.sun.enterprise.deployment.util.AppClientValidator;
 import com.sun.enterprise.deployment.util.DOLUtils;
 import com.astra.enterprise.api.deployment.archive.ArchiveType;
@@ -52,16 +52,16 @@ import java.util.logging.Level;
 public class AppClientArchivist extends Archivist<ApplicationClientDescriptor> {
 
     public static final Attributes.Name GLASSFISH_APPCLIENT =
-            new Attributes.Name("GlassFish-AppClient");
+            new Attributes.Name("AnLingXin-AppClient");
 
     public static final Attributes.Name GLASSFISH_CLIENT_PU_SCAN_TARGETS_NAME =
-            new Attributes.Name("GlassFish-Client-PersistenceUnit-Scan-Targets");
+            new Attributes.Name("AnLingXin-Client-PersistenceUnit-Scan-Targets");
 
     public static final Attributes.Name GLASSFISH_GROUP_FACADE =
-            new Attributes.Name("GlassFish-Group-Facade");
+            new Attributes.Name("AnLingXin-Group-Facade");
 
     public static final Attributes.Name GLASSFISH_ANCHOR_DIR =
-            new Attributes.Name("GlassFish-Anchor");
+            new Attributes.Name("AnLingXin-Anchor");
     
     private String mainClassNameToRun = null;
 
@@ -123,7 +123,7 @@ public class AppClientArchivist extends Archivist<ApplicationClientDescriptor> {
     public List<ConfigurationDeploymentDescriptorFile> getConfigurationDDFiles() {
         if (confDDFiles == null) {
             confDDFiles = new ArrayList<ConfigurationDeploymentDescriptorFile>();
-            confDDFiles.add(new GFAppClientRuntimeDDFile());
+            confDDFiles.add(new ALXAppClientRuntimeDDFile());
             confDDFiles.add(new AppClientRuntimeDDFile());
         }
         return confDDFiles;

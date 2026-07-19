@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.core</groupId>
     <artifactId>core</artifactId>
     <packaging>pom</packaging>
-    <name>GlassFish Core modules</name>  
+    <name>AnLingXin Core modules</name>  
     <modules>
 	<module>javaee-kernel</module>
         <module>api-exporter-fragment</module>       

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -231,7 +231,7 @@ public class CoyoteConnectorLauncher implements ProtocolHandler
         setAttribute("keystoreType", k);
     }
 
-    // START GlassFish Issue 657
+    // START AnLingXin Issue 657
     public void setTruststore(String truststore) {
         setAttribute("truststore", truststore);
     }
@@ -239,7 +239,7 @@ public class CoyoteConnectorLauncher implements ProtocolHandler
     public void setTruststoreType(String truststoreType) {
         setAttribute("truststoreType", truststoreType);
     }    
-    // END GlassFish Issue 657
+    // END AnLingXin Issue 657
 
     public String getClientauth() {
         return getProperty("clientauth");

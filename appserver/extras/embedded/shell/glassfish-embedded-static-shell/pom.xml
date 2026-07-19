@@ -28,7 +28,7 @@
 
     <artifactId>alx-embedded-static-shell</artifactId>
     <version>1.0</version>
-    <name>Embedded GlassFish Static Shell</name>
+    <name>Embedded AnLingXin Static Shell</name>
     <packaging>jar</packaging>
     <modelVersion>4.0.0</modelVersion>
 

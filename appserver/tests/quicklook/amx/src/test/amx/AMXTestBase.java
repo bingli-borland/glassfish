@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -328,7 +328,7 @@ public class AMXTestBase
     /** subclass can override to add more */
     protected Interfaces getInterfaces()
     {
-        return haveJSR77() ? new InterfacesGlassfish() : new Interfaces();
+        return haveJSR77() ? new InterfacesAnLingXin() : new Interfaces();
     }
 
     

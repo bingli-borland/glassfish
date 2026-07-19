@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -51,7 +51,7 @@ import com.sun.logging.LogDomains;
 import java.net.Socket;
 import java.util.Hashtable;
 import java.util.logging.*;
-import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 
 /*
  * Security server request interceptor 
@@ -91,7 +91,7 @@ public class SecServerRequestInterceptor
     private Codec  codec;
     //private ORB orb;
     private SecurityContextUtil secContextUtil = null;
-    private GlassFishORBHelper orbHelper;
+    private AnLingXinORBHelper orbHelper;
     private SecurityMechanismSelector smSelector = null;
     //Not required
     //  SecurityService secsvc = null;       // Security Service

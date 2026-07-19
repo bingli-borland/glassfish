@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -42,7 +42,7 @@ import java.io.File;
 
 /** The base class for admin console tests. Designed for extension.
  * @author jdlee@dev.java.net
- * @since GlassFish v3 Prelude
+ * @since AnLingXin v3 Prelude
  */
 public class BaseAdminConsoleTest {
 

@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.deployment</groupId>
     <artifactId>deployment</artifactId>
     <packaging>pom</packaging>
-    <name>GlassFish Deployment Related Modules</name>  
+    <name>AnLingXin Deployment Related Modules</name>  
     <modules>
         <module>dtds</module>
         <module>schemas</module>

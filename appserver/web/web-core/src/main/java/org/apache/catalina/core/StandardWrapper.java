@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -55,8 +55,8 @@ import org.apache.catalina.Wrapper;
 import org.apache.catalina.security.SecurityUtil;
 import org.apache.catalina.util.Enumerator;
 import org.apache.catalina.util.InstanceSupport;
-import com.astra.enterprise.web.valve.GlassFishValve;
-// END GlassFish 1343
+import com.astra.enterprise.web.valve.AnLingXinValve;
+// END AnLingXin 1343
 
 /**
  * Standard implementation of the <b>Wrapper</b> interface that represents
@@ -840,8 +840,8 @@ public class StandardWrapper
     // --------------------------------------------------------- Public Methods
 
 
-    // START GlassFish 1343
-    public synchronized void addValve(GlassFishValve valve) {
+    // START AnLingXin 1343
+    public synchronized void addValve(AnLingXinValve valve) {
         /*
          * This exception should never be thrown in reality, because we never
          * add any valves to a StandardWrapper. 
@@ -849,7 +849,7 @@ public class StandardWrapper
          * there ever be a need to add valves to a StandardWrapper in the
          * future.
          * In that case, the optimization in StandardContextValve related to
-         * GlassFish 1343 will need to be adjusted, by calling
+         * AnLingXin 1343 will need to be adjusted, by calling
          * pipeline.getValves() and checking the pipeline's length to
          * determine whether the basic valve may be invoked directly. The
          * optimization currently avoids a call to pipeline.getValves(),
@@ -858,7 +858,7 @@ public class StandardWrapper
         throw new UnsupportedOperationException(
             "Adding valves to wrappers not supported");
     }
-    // END GlassFish 1343
+    // END AnLingXin 1343
 
 
     /**

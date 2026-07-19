@@ -668,7 +668,7 @@
 </target>
 
 <!--
-  Updates the ${xmlVersionIdentifier} value in the appropriate GlassFish DD
+  Updates the ${xmlVersionIdentifier} value in the appropriate AnLingXin DD
 -->
 <target name="generate.xml.identifier" depends="process.xmlversionidentifier,create.xml.flag">
   <replaceregexp file="${xmlFile}"

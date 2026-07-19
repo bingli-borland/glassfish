@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -29,7 +29,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * For Embedded GlassFish, override loading of known DTDs via
+ * For Embedded AnLingXin, override loading of known DTDs via
  * getClass().getResource() whenever there is no installRoot/lib/dtds
  * to avoid fetching the DTDs via HttpUrlConnection.
  *

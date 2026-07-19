@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -303,7 +303,7 @@ public interface Domain extends ConfigBeanProxy, PropertyBag, SystemPropertyBag,
             description="Operating system dependent. Path to the name of the host (machine)"),
 
         @PropertyDesc(name="com.sun.aas.javaRoot",
-            description="Operating system dependent. Path to the library directory for the Sun GlassFish Message Queue software"),
+            description="Operating system dependent. Path to the library directory for the Sun AnLingXin Message Queue software"),
 
         @PropertyDesc(name="com.sun.aas.imqLib",
             description="Operating system dependent. Path to the installation directory for the Java runtime"),

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -33,7 +33,7 @@ import javax.security.auth.callback.CallbackHandler;
 import com.astra.enterprise.appclient.client.acc.config.ClientCredential;
 import com.astra.enterprise.appclient.client.acc.config.MessageSecurityConfig;
 import com.astra.enterprise.appclient.client.acc.config.TargetServer;
-//import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+//import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 
 import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.PerLookup;

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -26,7 +26,7 @@ import com.astra.enterprise.api.invocation.ApplicationEnvironment;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
 import com.astra.enterprise.api.naming.ComponentNamingUtil;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import com.astra.enterprise.api.naming.JNDIBinding;
 import com.astra.enterprise.api.naming.NamingObjectProxy;
 import com.astra.enterprise.deployment.common.Descriptor;
@@ -76,7 +76,7 @@ public class ComponentEnvManagerImpl
     private Logger _logger;
 
     @Inject
-    GlassfishNamingManager namingManager;
+    AnLingXinNamingManager namingManager;
 
     @Inject
     ComponentNamingUtil componentNamingUtil;

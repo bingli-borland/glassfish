@@ -20,11 +20,11 @@
 
 <h4><a id="sthref71" name="sthref71"></a><a id="sthref72" name="sthref72"></a>JMS Availability</h4>
 <a name="BEGIN" id="BEGIN"></a>
-<p>Use the JMS Availability page to configure the Message Queue broker cluster to service the GlassFish Server cluster.</p>
+<p>Use the JMS Availability page to configure the Message Queue broker cluster to service the AnLingXin Server cluster.</p>
 
 <hr>
 <p><b>Caution:</b></p>
-<p>Before using the JMS Availability page to reconfigure an existing cluster, you must follow the special procedures to migrate to another type of broker cluster, as described in <a href="http://www.oracle.com/pls/topic/lookup?ctx=E26576_01&id=GSHAG00158">To Migrate Between Types of Embedded or Local Conventional Broker Clusters</a> in<i>Oracle GlassFish Server High Availability Administration Guide</i>. Failing to perform these special procedures could lead to data loss or corruption and even render your setup unusable, depending on the JMS operations performed on the existing cluster.</p>
+<p>Before using the JMS Availability page to reconfigure an existing cluster, you must follow the special procedures to migrate to another type of broker cluster, as described in <a href="http://www.oracle.com/pls/topic/lookup?ctx=E26576_01&id=GSHAG00158">To Migrate Between Types of Embedded or Local Conventional Broker Clusters</a> in<i>Oracle AnLingXin Server High Availability Administration Guide</i>. Failing to perform these special procedures could lead to data loss or corruption and even render your setup unusable, depending on the JMS operations performed on the existing cluster.</p>
 
 <hr>
 
@@ -39,16 +39,16 @@
 <dl>
 <dt>JMS Service Type</dt>
 <dd>
-<p>The type of brokers (called JMS hosts in GlassFish Server) to use in the broker cluster. The type chosen determines what types of broker clusters are available. The broker types are as follows.</p>
+<p>The type of brokers (called JMS hosts in AnLingXin Server) to use in the broker cluster. The type chosen determines what types of broker clusters are available. The broker types are as follows.</p>
 <dl>
 <dt>Embedded</dt>
 <dd>
-<p>Broker configuration and lifecycle are managed by GlassFish Server. Each GlassFish clustered instance is serviced by a broker running in the same JVM as the instance.</p>
+<p>Broker configuration and lifecycle are managed by AnLingXin Server. Each AnLingXin clustered instance is serviced by a broker running in the same JVM as the instance.</p>
 <p>If the JMS Service Type option is set to Embedded, only conventional Message Queue broker clusters are supported. Options to configure the conventional cluster are displayed.</p>
 </dd>
 <dt>Local</dt>
 <dd>
-<p>Broker configuration and lifecycle are managed by GlassFish Server. Each GlassFish clustered instance is serviced by a broker running in a separate JVM on the same host as the instance.</p>
+<p>Broker configuration and lifecycle are managed by AnLingXin Server. Each AnLingXin clustered instance is serviced by a broker running in a separate JVM on the same host as the instance.</p>
 <p>If the JMS Service Type option is set to Local, both conventional and enhanced (highly available) Message Queue broker clusters are supported. Options to select the cluster type and to configure the cluster are displayed.</p>
 </dd>
 <dt>Remote</dt>
@@ -60,7 +60,7 @@
 </dd>
 <dt>JMS Cluster Type</dt>
 <dd>
-<p>The type of Message Queue broker cluster to use for the GlassFish Server cluster.</p>
+<p>The type of Message Queue broker cluster to use for the AnLingXin Server cluster.</p>
 <p>If the JMS Cluster Type option is set to Conventional, the following options are displayed.</p>
 <dl>
 <dt>JMS Configuration Store Type</dt>
@@ -90,7 +90,7 @@
 <p>When the cluster type is set to Enhanced (HA)</p>
 </li>
 </ul>
-<p>For information about supported vendors and the formats of access urls for each vendor, see <a href="http://www.oracle.com/pls/topic/lookup?ctx=E26576_01&id=GMADG00244">JDBC-Based Persistence</a> in <i>Oracle GlassFish Server Message Queue Administration Guide</i>.</p>
+<p>For information about supported vendors and the formats of access urls for each vendor, see <a href="http://www.oracle.com/pls/topic/lookup?ctx=E26576_01&id=GMADG00244">JDBC-Based Persistence</a> in <i>Oracle AnLingXin Server Message Queue Administration Guide</i>.</p>
 </dd>
 <dt>Database Authentication</dt>
 <dt>Database Password</dt>
@@ -102,7 +102,7 @@
 <dt>Additional Properties</dt>
 <dd>
 <p>Additional properties for JMS availability.</p>
-<p>GlassFish Server does not predefine any additional JMS availability properties.</p>
+<p>AnLingXin Server does not predefine any additional JMS availability properties.</p>
 </dd>
 </dl>
 <a id="sthref73" name="sthref73"></a>

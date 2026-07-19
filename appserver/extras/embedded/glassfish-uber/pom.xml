@@ -29,8 +29,8 @@
     </parent>
     <groupId>org.glassfish.extras</groupId>
     <artifactId>alx-uber</artifactId>
-    <name>GlassFish v3 UberJar Distribution</name>
-    <description>This pom describes how to assemble the GlassFish v3 UberJar Distribution</description>
+    <name>AnLingXin v3 UberJar Distribution</name>
+    <description>This pom describes how to assemble the AnLingXin v3 UberJar Distribution</description>
 
     <build>
         <plugins>

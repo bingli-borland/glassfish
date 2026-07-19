@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -15,7 +15,7 @@ package com.sun.enterprise.container.common.spi.util;
 
 import org.jvnet.hk2.annotations.Contract;
 
-import com.sun.enterprise.container.common.spi.util.GlassFishOutputStreamHandler;
+import com.sun.enterprise.container.common.spi.util.AnLingXinOutputStreamHandler;
 
 import java.io.*;
 
@@ -47,12 +47,12 @@ public interface JavaEEIOUtils {
     public Object deserializeObject(byte[] data, boolean resolveObject, ClassLoader appClassLoader)
             throws Exception;
     
-    public void addGlassFishOutputStreamHandler(GlassFishOutputStreamHandler handler);
+    public void addGlassFishOutputStreamHandler(AnLingXinOutputStreamHandler handler);
     
-    public void removeGlassFishOutputStreamHandler(GlassFishOutputStreamHandler handler);
+    public void removeGlassFishOutputStreamHandler(AnLingXinOutputStreamHandler handler);
     
-    public void addGlassFishInputStreamHandler(GlassFishInputStreamHandler handler);
+    public void addGlassFishInputStreamHandler(AnLingXinInputStreamHandler handler);
     
-    public void removeGlassFishInputStreamHandler(GlassFishInputStreamHandler handler);
+    public void removeGlassFishInputStreamHandler(AnLingXinInputStreamHandler handler);
 
 }

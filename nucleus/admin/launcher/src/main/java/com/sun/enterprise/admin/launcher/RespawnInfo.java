@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -30,22 +30,22 @@ class RespawnInfo {
         args = a;
     }
 
-    void put(Map<String, String> map) throws GFLauncherException {
+    void put(Map<String, String> map) throws ALXLauncherException {
         validate();
         map.put(PREFIX + "classname", classname);
         map.put(PREFIX + "classpath", classpath);
         putArgs(map);
     }
 
-    private void validate() throws GFLauncherException {
+    private void validate() throws ALXLauncherException {
         if(!ok(classname))
-            throw new GFLauncherException("respawninfo.empty", "classname");
+            throw new ALXLauncherException("respawninfo.empty", "classname");
         if(!ok(classpath))
-            throw new GFLauncherException("respawninfo.empty", "classpath");
+            throw new ALXLauncherException("respawninfo.empty", "classpath");
         // args are idiot-proof
     }
 
-    private void putArgs(Map<String, String> map) throws GFLauncherException {
+    private void putArgs(Map<String, String> map) throws ALXLauncherException {
         int numArgs = args.length;
         StringBuilder argLine = new StringBuilder();
 
@@ -58,7 +58,7 @@ class RespawnInfo {
             if(arg.indexOf(SEPARATOR) >= 0) {
                 // this should not happen.  Only the ultra-paranoid programmer would
                 // bother checking for it.  I guess that's me!
-                throw new GFLauncherException("respawninfo.illegalToken", arg, SEPARATOR);
+                throw new ALXLauncherException("respawninfo.illegalToken", arg, SEPARATOR);
             }
             argLine.append(args[i]);
         }

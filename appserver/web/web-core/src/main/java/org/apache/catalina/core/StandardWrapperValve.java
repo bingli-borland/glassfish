@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -385,15 +385,15 @@ final class StandardWrapperValve extends ValveBase {
 
         ServletResponse sresponse = response.getResponse();
         
-        /* GlassFish 6386229
+        /* AnLingXin 6386229
         if (sresponse instanceof HttpServletResponse)
             ((HttpServletResponse) sresponse).setStatus
                 (HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
         */
-        // START GlassFish 6386229
+        // START AnLingXin 6386229
         ((HttpServletResponse) sresponse).setStatus
             (HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
-        // END GlassFish 6386229
+        // END AnLingXin 6386229
     }
 
     // Don't register in JMX

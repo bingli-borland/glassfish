@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ import com.astra.enterprise.api.I18n;
 import com.astra.enterprise.api.Param;
 import com.astra.enterprise.api.admin.*;
 import com.astra.enterprise.batch.spi.impl.BatchRuntimeConfiguration;
-import com.astra.enterprise.batch.spi.impl.GlassFishBatchValidationException;
+import com.astra.enterprise.batch.spi.impl.AnLingXinBatchValidationException;
 import com.astra.enterprise.config.support.CommandTarget;
 import com.astra.enterprise.config.support.TargetType;
 import org.glassfish.hk2.api.PerLookup;
@@ -105,11 +105,11 @@ public class SetBatchRuntimeConfiguration
                                 validateDataSourceLookupName(context, target, dataSourceLookupName);
                                 batchRuntimeConfigurationProxy.setDataSourceLookupName(dataSourceLookupName);
                                 actionReport.setActionExitCode(ActionReport.ExitCode.SUCCESS);
-                            } catch (GlassFishBatchValidationException ex) {
+                            } catch (AnLingXinBatchValidationException ex) {
                                 logger.log(Level.WARNING, ex.getMessage());
                                 actionReport.setMessage(dataSourceLookupName + " is not mapped to a DataSource");
                                 actionReport.setActionExitCode(ActionReport.ExitCode.FAILURE);
-                                throw new GlassFishBatchValidationException(dataSourceLookupName + " is not mapped to a DataSource");
+                                throw new AnLingXinBatchValidationException(dataSourceLookupName + " is not mapped to a DataSource");
                             }
                         }
                         if (executorServiceLookupName != null && !encounteredError) {
@@ -117,11 +117,11 @@ public class SetBatchRuntimeConfiguration
                                 validateExecutorServiceLookupName(context, target, executorServiceLookupName);
                                 batchRuntimeConfigurationProxy.setExecutorServiceLookupName(executorServiceLookupName);
                                 actionReport.setActionExitCode(ActionReport.ExitCode.SUCCESS);
-                            } catch (GlassFishBatchValidationException ex) {
+                            } catch (AnLingXinBatchValidationException ex) {
                                 logger.log(Level.WARNING, ex.getMessage());
                                 actionReport.setMessage("No executor service bound to name = " + executorServiceLookupName);
                                 actionReport.setActionExitCode(ActionReport.ExitCode.FAILURE);
-                                throw new GlassFishBatchValidationException("No executor service bound to name = " + executorServiceLookupName);
+                                throw new AnLingXinBatchValidationException("No executor service bound to name = " + executorServiceLookupName);
                             }
                         }
 
@@ -160,9 +160,9 @@ public class SetBatchRuntimeConfiguration
                     }
                 }
             }
-            throw new GlassFishBatchValidationException("No DataSource mapped to " + dsLookupName);
+            throw new AnLingXinBatchValidationException("No DataSource mapped to " + dsLookupName);
         } catch (Exception ex) {
-            throw new GlassFishBatchValidationException("Exception during validation: ", ex);
+            throw new AnLingXinBatchValidationException("Exception during validation: ", ex);
         }
     }
 
@@ -191,9 +191,9 @@ public class SetBatchRuntimeConfiguration
                     }
                 }
             }
-            throw new GlassFishBatchValidationException("No ExecutorService mapped to " + exeLookupName);
+            throw new AnLingXinBatchValidationException("No ExecutorService mapped to " + exeLookupName);
         } catch (Exception ex) {
-            throw new GlassFishBatchValidationException("Exception during validation: ", ex);
+            throw new AnLingXinBatchValidationException("Exception during validation: ", ex);
         }
     }
 

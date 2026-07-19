@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -92,7 +92,7 @@ public class ACLSingletonProvider extends SingletonProvider
        * distingushes it from TCCLSIngleton. It tries to obtain a class loader
        * that's common to all modules of an application (ear). Since it runs
        * in the context of Java EE, it can assume that Thread's context
-       * class loader is always set as application class loader. In GlassFish,
+       * class loader is always set as application class loader. In AnLingXin,
        * the class loader can vary for each module of an Ear. Thread's
        * context class loader is set depending on which module is handling
        * the request. But, fortunately all those embedded module class loaders

@@ -31,7 +31,7 @@
     <artifactId>ejb2</artifactId>
     <version>1.0</version>
 
-    <name>GlassFish Ejb2 With Specific beans.xml</name>  
+    <name>AnLingXin Ejb2 With Specific beans.xml</name>  
 
     <dependencies>
         <dependency>

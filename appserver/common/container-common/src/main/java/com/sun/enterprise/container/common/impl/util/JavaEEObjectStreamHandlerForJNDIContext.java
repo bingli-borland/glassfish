@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.sun.enterprise.container.common.impl.util;
 
 import com.sun.enterprise.container.common.spi.util.JavaEEObjectStreamHandler;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 import javax.inject.Inject;
 import org.jvnet.hk2.annotations.Service;
 
@@ -33,7 +33,7 @@ public class JavaEEObjectStreamHandlerForJNDIContext
         implements JavaEEObjectStreamHandler {
 
     @Inject
-    GlassfishNamingManager gfNM;
+    AnLingXinNamingManager gfNM;
 
     public Object replaceObject(Object obj)
             throws IOException {

@@ -31,7 +31,7 @@
     <artifactId>normalScopeWithFinal</artifactId>
     <version>1.0</version>
 
-    <name>GlassFish Normal Scoped Bean With Final Methods</name>  
+    <name>AnLingXin Normal Scoped Bean With Final Methods</name>  
 
     <build>
         <plugins>

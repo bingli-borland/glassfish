@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -25,7 +25,7 @@ import org.omg.PortableInterceptor.IORInfo;
 import com.sun.logging.*;
 import com.sun.enterprise.deployment.EjbDescriptor;
 //import com.sun.enterprise.util.ORBManager;
-//import com.astra.enterprise.iiop.api.GlassFishORBHelper;
+//import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
 import com.astra.enterprise.iiop.util.IIOPUtils;
 import com.astra.enterprise.gms.bootstrap.GMSAdapter;
 import com.astra.enterprise.gms.bootstrap.GMSAdapterService;
@@ -46,7 +46,7 @@ public class SecIORInterceptor extends org.omg.CORBA.LocalObject
     private GMSAdapterService gmsAdapterService;
     private GMSAdapter gmsAdapter;
 
-    //private GlassFishORBHelper helper = null;
+    //private AnLingXinORBHelper helper = null;
     private ORB orb;
     
     public SecIORInterceptor(Codec c, ORB orb) {

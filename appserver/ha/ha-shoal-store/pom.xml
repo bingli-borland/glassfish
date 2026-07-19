@@ -27,7 +27,7 @@
     <artifactId>ha-shoal-cache-store</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish ha-shoal-store</name>
+    <name>AnLingXin ha-shoal-store</name>
 
     <developers>
         <developer>

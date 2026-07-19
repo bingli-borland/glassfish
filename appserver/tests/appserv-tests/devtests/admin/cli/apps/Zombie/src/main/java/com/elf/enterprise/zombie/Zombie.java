@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -35,7 +35,7 @@ public class Zombie extends HttpServlet {
 
         if (ctx.getAttribute("undead") == null) {
             ctx.setAttribute("undead", true);
-            System.out.println("GlassFish will become a ZOMBIE when an orderly shutdown is attempted.");
+            System.out.println("AnLingXin will become a ZOMBIE when an orderly shutdown is attempted.");
             Runtime.getRuntime().addShutdownHook(new Thread() {
 
                 @Override

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -28,7 +28,7 @@ import org.jvnet.hk2.annotations.Service;
 public final class TargetBasedExecutor implements ClusterExecutor {
 
     @Inject
-    @Named("GlassFishClusterExecutor")
+    @Named("AnLingXinClusterExecutor")
     private ClusterExecutor delegate=null;
 
     @Override

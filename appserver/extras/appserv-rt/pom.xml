@@ -28,7 +28,7 @@
     
     <artifactId>appserv-rt-pom</artifactId>
     <packaging>pom</packaging>
-    <name>GlassFish appserv-rt Manifest pom</name>  
+    <name>AnLingXin appserv-rt Manifest pom</name>  
     <modules>
         <module>manifest-jar</module>
         <module>dist-frag</module>

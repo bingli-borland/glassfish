@@ -27,7 +27,7 @@
     <artifactId>orb-enabler</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish ORB enabler implementation</name>
+    <name>AnLingXin ORB enabler implementation</name>
 
     <developers>
         <developer>

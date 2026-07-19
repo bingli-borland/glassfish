@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -108,7 +108,7 @@ public class GrizzlyProxy implements NetworkProxy {
 
     protected GrizzlyListener createGlassfishListener(
             final NetworkListener networkListener) {
-        return new GlassfishNetworkListener(grizzlyService,
+        return new AnLingXinNetworkListener(grizzlyService,
                 networkListener, logger);
     }
 

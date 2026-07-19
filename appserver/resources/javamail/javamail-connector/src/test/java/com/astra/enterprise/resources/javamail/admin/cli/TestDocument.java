@@ -6,14 +6,14 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
 
 package com.astra.enterprise.resources.javamail.admin.cli;
 
-import com.astra.enterprise.config.support.GlassFishConfigBean;
+import com.astra.enterprise.config.support.AnLingXinConfigBean;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.config.ConfigModel;
 import org.jvnet.hk2.config.Dom;
@@ -30,15 +30,15 @@ import javax.xml.stream.XMLStreamReader;
  * User: Jerome Dochez
  */
 @Ignore
-public class TestDocument extends DomDocument<GlassFishConfigBean> {
+public class TestDocument extends DomDocument<AnLingXinConfigBean> {
 
     public TestDocument(ServiceLocator habitat) {
         super(habitat);
     }
 
     @Override
-    public Dom make(final ServiceLocator habitat, XMLStreamReader xmlStreamReader, GlassFishConfigBean dom, ConfigModel configModel) {
+    public Dom make(final ServiceLocator habitat, XMLStreamReader xmlStreamReader, AnLingXinConfigBean dom, ConfigModel configModel) {
         // by default, people get the translated view.
-        return new GlassFishConfigBean(habitat, this, dom, configModel, xmlStreamReader);
+        return new AnLingXinConfigBean(habitat, this, dom, configModel, xmlStreamReader);
     }
 }

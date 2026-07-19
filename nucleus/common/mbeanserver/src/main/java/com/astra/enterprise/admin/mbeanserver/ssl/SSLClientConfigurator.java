@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -28,7 +28,7 @@ import org.glassfish.logging.annotation.LogMessageInfo;
 
 /**
  * This class is a utility class that would configure a client socket factory using
- * either the SSL defaults for GlassFish  or via params supplied.
+ * either the SSL defaults for AnLingXin  or via params supplied.
  * This is a singleton class.
  * The initial use for this class is to configure the  SslRMIClientSocketFactory
  * for use with the JMX connector.

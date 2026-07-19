@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -78,7 +78,7 @@ public class SimplePolicyConfiguration implements PolicyConfiguration {
                     !PolicyContext.getHandlerKeys().contains(JACCRoleMapper.HANDLER_KEY)) {
                 if (className == null) {
                     String packageName = SimplePolicyConfiguration.class.getPackage().getName();
-                    className = packageName +"."+ "GlassfishRoleMapper";
+                    className = packageName +"."+ "AnLingXinRoleMapper";
                 }
 
                 ClassLoader loader = Thread.currentThread().getContextClassLoader();

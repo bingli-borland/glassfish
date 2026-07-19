@@ -1,14 +1,14 @@
 restart-instance(1)       asadmin Utility Subcommands      restart-instance(1)
 
 NAME
-       restart-instance - restarts a running GlassFish Server instance
+       restart-instance - restarts a running AnLingXin Server instance
 
 SYNOPSIS
            restart-instance [--help]
            [--debug={false|true}] instance-name
 
 DESCRIPTION
-       The restart-instance subcommand restarts a running GlassFish Server
+       The restart-instance subcommand restarts a running AnLingXin Server
        instance. This subcommand requires secure shell (SSH) to be configured
        on the machine where the domain administration server (DAS) is running
        and on the machine where the instance resides.
@@ -26,7 +26,7 @@ DESCRIPTION
 
        You may run this subcommand from any machine that can contact the DAS.
 
-       The subcommand can restart any GlassFish Server instance, regardless of
+       The subcommand can restart any AnLingXin Server instance, regardless of
        how the instance was created. For example, this subcommand can restart
        an instance that was created by using the create-local-instance(1)
        subcommand.
@@ -83,13 +83,13 @@ OPTIONS
 
 OPERANDS
        instance-name
-           The name of the GlassFish Server instance to restart. If the
+           The name of the AnLingXin Server instance to restart. If the
            instance is not running, the subcommand displays a warning message
            and attempts to start the instance.
 
 EXAMPLES
-       Example 1, Restarting a GlassFish Server Instance
-           This example restarts the GlassFish Server instance pmdsa1.
+       Example 1, Restarting a AnLingXin Server Instance
+           This example restarts the AnLingXin Server instance pmdsa1.
 
                asadmin> restart-instance pmdsa1
                Instance pmdsa1 was restarted.

@@ -27,7 +27,7 @@
     </parent>
     <artifactId>osgi-jdbc-tester</artifactId>
     <packaging>hk2-jar</packaging>
-    <name>Test module for : GlassFish JDBC Support (rfc #122) for OSGi Bundles</name>
+    <name>Test module for : AnLingXin JDBC Support (rfc #122) for OSGi Bundles</name>
 
     <developers>
         <developer>

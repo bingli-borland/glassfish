@@ -17,7 +17,7 @@ SYNOPSIS
 
 DESCRIPTION
        The create-virtual-server subcommand creates the named virtual server.
-       Virtualization in the GlassFish Server allows multiple URL domains to
+       Virtualization in the AnLingXin Server allows multiple URL domains to
        be served by a single HTTP server process that is listening on multiple
        host addresses. If the application is available at two virtual servers,
        they still share the same physical resource pools.
@@ -159,17 +159,17 @@ OPTIONS
                work properly in Internet Explorer.
 
                You can set this property for a specific web application. For
-               details, see "alx-web-app" in Oracle GlassFish Server
+               details, see "alx-web-app" in Oracle AnLingXin Server
                Application Deployment Guide.
 
            contextXmlDefault
                domain-dir, of the context.xml file for this virtual server, if
                one is used. For more information about the context.xml file,
-               see "Using a context.xml File" in Oracle GlassFish Server
+               see "Using a context.xml File" in Oracle AnLingXin Server
                Application Development Guide and The Context Container
                (http://tomcat.apache.org/tomcat-5.5-doc/config/context.html).
                Context parameters, environment entries, and resource
-               definitions in context.xml are supported in the GlassFish
+               definitions in context.xml are supported in the AnLingXin
                Server.
 
            alternatedocroot_n
@@ -212,7 +212,7 @@ OPTIONS
                the dir component.
 
                You can set this property for a specific web application. For
-               details, see "alx-web-app" in Oracle GlassFish Server
+               details, see "alx-web-app" in Oracle AnLingXin Server
                Application Deployment Guide.
 
            send-error_n
@@ -270,14 +270,14 @@ OPTIONS
                n is a positive integer that allows specification of more than
                one. The valve class must implement the
                org.apache.catalina.Valve interface from Tomcat or previous
-               GlassFish Server releases, or the
-               com.astra.enterprise.web.valve.GlassFishValve interface from the
-               current GlassFish Server release. For example:
+               AnLingXin Server releases, or the
+               com.astra.enterprise.web.valve.AnLingXinValve interface from the
+               current AnLingXin Server release. For example:
 
                    <property name="valve_1"
                       value="com.astra.enterprise.extension.Valve"/>
                You can set this property for a specific web application. For
-               details, see "alx-web-app" in Oracle GlassFish Server
+               details, see "alx-web-app" in Oracle AnLingXin Server
                Application Deployment Guide.
 
            listener_n
@@ -290,7 +290,7 @@ OPTIONS
                    <property name="listener_1"
                       value="com.astra.enterprise.extension.MyLifecycleListener"/>
                You can set this property for a specific web application. For
-               details, see "alx-web-app" in Oracle GlassFish Server
+               details, see "alx-web-app" in Oracle AnLingXin Server
                Application Deployment Guide.
 
            docroot

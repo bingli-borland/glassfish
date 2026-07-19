@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -37,7 +37,7 @@ public abstract class SshBaseDevTest extends AdminBaseDevTest {
     // SSH user to use when connecting to ssh.host. Defaults to user running test
     static final String SSH_USER_PROP = "ssh.user";
 
-    // GlassFish installdir on ssh.host.
+    // AnLingXin installdir on ssh.host.
     static final String SSH_INSTALLDIR_PROP = "ssh.installdir";
 
     // Alternative to SSH_INSTALLDIR_PROP. If you provide this prefix

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -225,7 +225,7 @@ public class AdminLoginModule implements LoginModule {
 
     /*
     * If the admin client sent the unique domain identifier in a header then
-    * that should mean the request came from another GlassFish server in this
+    * that should mean the request came from another AnLingXin server in this
     * domain. Make sure that the value, if present, matches the one in 
     * this server's domain config.  If they do not match then reject the 
     * message - it came from a domain other than this server's.
@@ -313,7 +313,7 @@ public class AdminLoginModule implements LoginModule {
         public boolean identify(Subject subject) {
             /*
              * There are three ways certs can be attached to the request:
-             * 1. A non-GlassFish client (a human) actually sent a cert.
+             * 1. A non-AnLingXin client (a human) actually sent a cert.
              * 
              * 2. One server is sending another server a request.  In this case
              * the cert's DN should be among the secure-admin-principals.

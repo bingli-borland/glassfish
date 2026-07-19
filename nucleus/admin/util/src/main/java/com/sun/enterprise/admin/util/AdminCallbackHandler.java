@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.sun.enterprise.admin.util;
 
 import com.sun.enterprise.config.serverbeans.SecureAdmin;
-import com.sun.enterprise.universal.GFBase64Decoder;
+import com.sun.enterprise.universal.ALXBase64Decoder;
 import java.io.IOException;
 import java.net.PasswordAuthentication;
 import java.security.Principal;
@@ -57,7 +57,7 @@ public class AdminCallbackHandler implements CallbackHandler {
     
     private Map<String,String> headers = null;
     
-    private static final GFBase64Decoder decoder = new GFBase64Decoder();
+    private static final ALXBase64Decoder decoder = new ALXBase64Decoder();
     private static final String BASIC = "Basic ";
 
     private final Principal clientPrincipal;

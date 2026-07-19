@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -169,9 +169,9 @@ public class LoggingHandlers {
             for (Map.Entry<String, Object> e : attrs.entrySet()) {
                 String key=e.getKey();
                 if ((key.equals("com.sun.enterprise.server.logging.SyslogHandler.useSystemLogging")|| 
-                      key.equals("com.sun.enterprise.server.logging.GFFileHandler.logtoConsole") ||
-                      key.equals("com.sun.enterprise.server.logging.GFFileHandler.multiLineMode") ||
-                     key.equals("com.sun.enterprise.server.logging.GFFileHandler.rotationOnDateChange" ))
+                      key.equals("com.sun.enterprise.server.logging.ALXFileHandler.logtoConsole") ||
+                      key.equals("com.sun.enterprise.server.logging.ALXFileHandler.multiLineMode") ||
+                     key.equals("com.sun.enterprise.server.logging.ALXFileHandler.rotationOnDateChange" ))
                         && (e.getValue() == null)) {
                     attrs.put(key, "false");
                 }

@@ -27,7 +27,7 @@
     <groupId>com.astra.enterprise.main.loadbalancer</groupId>
     <artifactId>load-balancer</artifactId>
     <packaging>pom</packaging>
-    <name>GlassFish Load-Balancer Plugin related modules</name>
+    <name>AnLingXin Load-Balancer Plugin related modules</name>
     <modules>
         <module>admin</module>
         <module>gf-load-balancer-connector</module>

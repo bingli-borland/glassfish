@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -773,9 +773,9 @@ public final class StandardServer
             log.log(Level.INFO, LogFacade.STANDARD_SERVER_INITIALIZE_INITIALIZED);
             return;
         }
-        // START GlassFish 2439
+        // START AnLingXin 2439
         lifecycle.fireLifecycleEvent(INIT_EVENT, null);
-        // END GlassFish 2439
+        // END AnLingXin 2439
         initialized = true;
 
         if( oname==null ) {

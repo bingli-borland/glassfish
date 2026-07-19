@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -25,7 +25,7 @@ import org.junit.Test;
         sleep(1000); // ugh
         isTextPresent("Oracle");
         submitForm("form1");
-        isTextPresent("GlassFish");
+        isTextPresent("AnLingXin");
         markCheckbox("acceptTOU");
         pressButton("submitButton");
     }            

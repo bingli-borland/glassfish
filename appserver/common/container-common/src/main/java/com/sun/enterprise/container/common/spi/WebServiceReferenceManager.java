@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -25,7 +25,7 @@ import org.jvnet.hk2.annotations.Contract;
  * This class acts as a contract to resolve the
  * </code>javax.xml.ws.WebServiceRef</code> references
  * and also <code>javax.xml.ws.WebServiceContext</code>
- * Whenever a lookup is done from GlassfishNamingManagerImpl
+ * Whenever a lookup is done from AnLingXinNamingManagerImpl
  * these methods are invoked to resolve the references
  *
  * @author Bhakti Mehta

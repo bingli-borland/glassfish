@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -321,7 +321,7 @@ public class PwcCoyoteRequest extends Request {
     // END SJSAS 6346738
 
 
-    // START GlassFish 898
+    // START AnLingXin 898
     @Override
     protected Cookie makeCookie(org.glassfish.grizzly.http.Cookie scookie) {
 
@@ -333,6 +333,6 @@ public class PwcCoyoteRequest extends Request {
 
         return makeCookie(scookie, encodeCookies);
     }
-    // END GlassFish 898
+    // END AnLingXin 898
 
 }

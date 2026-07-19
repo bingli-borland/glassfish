@@ -27,7 +27,7 @@
     <artifactId>javamail-runtime</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish JavaMail runtime</name>
+    <name>AnLingXin JavaMail runtime</name>
 
     <developers>
         <developer>

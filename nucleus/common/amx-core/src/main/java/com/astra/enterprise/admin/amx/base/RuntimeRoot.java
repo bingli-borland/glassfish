@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -24,7 +24,7 @@ import org.glassfish.external.arc.Stability;
 import org.glassfish.external.arc.Taxonomy;
 
 /**
-@since GlassFish V3
+@since AnLingXin V3
  */
 @Taxonomy(stability = Stability.UNCOMMITTED)
 @AMXMBeanMetadata(type="runtime",singleton=true, globalSingleton=true)

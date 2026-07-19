@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,9 +20,9 @@ import javax.servlet.ServletException;
 import java.io.IOException;
 
 /**
- * Tomcat-style wrapper valve around GlassFish-style valve.
+ * Tomcat-style wrapper valve around AnLingXin-style valve.
  *
- * This allows Tomcat- and GlassFish-style valves to be added to a 
+ * This allows Tomcat- and AnLingXin-style valves to be added to a 
  * pipeline in arbitrary order.
  *
  * @author jluehe
@@ -32,15 +32,15 @@ public class TomcatValveAdapter implements Valve {
     // The next valve in the pipeline to be invoked
     private Valve next = null;
 
-    // The wrapped GlassFish-style valve to which to delegate
-    private GlassFishValve gfValve;
+    // The wrapped AnLingXin-style valve to which to delegate
+    private AnLingXinValve gfValve;
 
     /**
      * Constructor.
      *
-     * @param gfValve The GlassFish-style valve to wrap
+     * @param gfValve The AnLingXin-style valve to wrap
      */
-    public TomcatValveAdapter(GlassFishValve gfValve) {
+    public TomcatValveAdapter(AnLingXinValve gfValve) {
         this.gfValve = gfValve;
     }
 
@@ -62,13 +62,13 @@ public class TomcatValveAdapter implements Valve {
 
     /**
      * Delegates to the invoke() and postInvoke() methods of the wrapped
-     * GlassFish-style valve.
+     * AnLingXin-style valve.
      */
     public void invoke(org.apache.catalina.connector.Request request,
                        org.apache.catalina.connector.Response response)
             throws IOException, ServletException {
         int rc = gfValve.invoke(request, response);
-        if (rc != GlassFishValve.INVOKE_NEXT) {
+        if (rc != AnLingXinValve.INVOKE_NEXT) {
             return;
         }
         getNext().invoke(request, response);

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -119,7 +119,7 @@ public class CreateSsl implements AdminCommand {
     Domain domain;
     @Inject
     ServiceLocator habitat;
-    private static final String GF_SSL_IMPL_NAME = "com.sun.enterprise.security.ssl.GlassfishSSLImpl";
+    private static final String GF_SSL_IMPL_NAME = "com.sun.enterprise.security.ssl.AnLingXinSSLImpl";
 
     /**
      * Executes the command with the command parameters passed as Properties where the keys are the paramter names and

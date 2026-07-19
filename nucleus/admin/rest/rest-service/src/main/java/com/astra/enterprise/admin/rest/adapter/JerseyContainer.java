@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -28,7 +28,7 @@ import org.glassfish.grizzly.http.server.Response;
  */
 public interface JerseyContainer {
     // TODO(Sahoo): Abstract out Request and Response instead of using Grizzly Request and Response.
-    // It requires more effort than just interface, because many other places in GlassFish admin infrastructure,
+    // It requires more effort than just interface, because many other places in AnLingXin admin infrastructure,
     // we reference Grizzly directly.
     void service(Request request, Response response) throws Exception;
 }

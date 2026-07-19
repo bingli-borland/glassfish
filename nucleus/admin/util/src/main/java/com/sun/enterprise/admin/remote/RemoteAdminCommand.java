@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -28,7 +28,7 @@ import com.astra.enterprise.api.admin.CommandModel.ParamModel;
 
 import com.sun.enterprise.universal.i18n.LocalStringsImpl;
 import com.sun.enterprise.universal.io.SmartFile;
-import com.sun.enterprise.universal.GFBase64Encoder;
+import com.sun.enterprise.universal.ALXBase64Encoder;
 import com.sun.enterprise.admin.util.CommandModelData.ParamModelData;
 import com.sun.enterprise.admin.util.AuthenticationInfo;
 import com.sun.enterprise.admin.util.CachedCommandModel;
@@ -1045,7 +1045,7 @@ public class RemoteAdminCommand {
         } else {
             passwordOptions.append(QUERY_STRING_SEPARATOR);
         }
-        GFBase64Encoder encoder = new GFBase64Encoder();
+        ALXBase64Encoder encoder = new ALXBase64Encoder();
         passwordOptions.append(name).append('=').append(
                 URLEncoder.encode(encoder.encode(option.getBytes()), "UTF-8"));
         return uriString;

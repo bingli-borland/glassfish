@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -263,7 +263,7 @@ public class InstallNodeSshCommand extends InstallNodeBaseCommand {
     /**
      * Recursively list install dir and identify "bin" directory. Change permissions
      * of files under "bin" directory.
-     * @param installDir GlassFish install root
+     * @param installDir AnLingXin install root
      * @param sftpClient ftp client handle
      * @throws SftpException
      */
@@ -301,7 +301,7 @@ public class InstallNodeSshCommand extends InstallNodeBaseCommand {
     }
     
     /**
-     * Determines if GlassFish is installed on remote host at specified location.
+     * Determines if AnLingXin is installed on remote host at specified location.
      * Uses SSH launcher to execute 'asadmin version'
      * @param host remote host
      * @throws JSchException

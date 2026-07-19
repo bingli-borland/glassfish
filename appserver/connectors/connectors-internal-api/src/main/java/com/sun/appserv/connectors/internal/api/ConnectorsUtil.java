@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -734,7 +734,7 @@ public class ConnectorsUtil {
     }
 
     /**
-     * GlassFish (Embedded) Uber jar will have .rar bundled in it.
+     * AnLingXin (Embedded) Uber jar will have .rar bundled in it.
      * This method will extract the .rar from the uber jar into specified directory.
      * As of now, this method is only used in EMBEDDED mode
      * @param fileName rar-directory-name

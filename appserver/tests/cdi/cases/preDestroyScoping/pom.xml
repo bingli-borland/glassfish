@@ -32,7 +32,7 @@
     <packaging>pom</packaging>
     <version>1.0</version>
 
-    <name>GlassFish CDI PreDestroyScoping Test</name>  
+    <name>AnLingXin CDI PreDestroyScoping Test</name>  
     <modules>
         <module>lib</module>
         <module>web</module>

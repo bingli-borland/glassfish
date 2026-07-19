@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -47,7 +47,7 @@ import org.glassfish.grizzly.http.util.CharChunk;
 import org.glassfish.grizzly.http.util.DataChunk;
 import org.glassfish.grizzly.http.util.MessageBytes;
 import org.glassfish.hk2.api.ServiceLocator;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 import com.astra.enterprise.web.valve.ServletContainerInterceptor;
 
 /**
@@ -255,7 +255,7 @@ public class CoyoteAdapter extends HttpHandler {
         }
         // END SJSAS 6331392
 
-////            "X-Powered-By" header is set by GlassfishHttpCodecFilter
+////            "X-Powered-By" header is set by AnLingXinHttpCodecFilter
 //        if (connector.isXpoweredBy()) {
 //            response.addHeader("X-Powered-By", POWERED_BY);
 //        }
@@ -294,7 +294,7 @@ public class CoyoteAdapter extends HttpHandler {
             }
             // END S1AS 6188932
 
-////            "Server" header is set by GlassfishHttpCodecFilter
+////            "Server" header is set by AnLingXinHttpCodecFilter
 //            if (serverName != null && !serverName.isEmpty()) {
 //                response.addHeader("Server", serverName);
 //            }
@@ -324,7 +324,7 @@ public class CoyoteAdapter extends HttpHandler {
                             host.hasCustomPipeline()) {
                         host.getPipeline().invoke(request, response);
                     } else {
-                        GlassFishValve hostValve = host.getPipeline().getBasic();
+                        AnLingXinValve hostValve = host.getPipeline().getBasic();
                         hostValve.invoke(request, response);
                         // Error handling
                         hostValve.postInvoke(request, response); 
@@ -378,7 +378,7 @@ public class CoyoteAdapter extends HttpHandler {
 //              return false;
 //            }
 
-            /* GlassFish Issue 2339
+            /* AnLingXin Issue 2339
             // Normalize decoded URI
             if (!normalize(req.decodedURI())) {
                 res.setStatus(400);
@@ -410,14 +410,14 @@ public class CoyoteAdapter extends HttpHandler {
 //             URI character decoding
 //            request.convertURI(decodedURI);
 
-            // START GlassFish Issue 2339
+            // START AnLingXin Issue 2339
             // Normalize decoded URI
 //            if (!normalize(decodedURI)) {
 //                res.setStatus(400);
 //                res.setMessage("Invalid URI");
 //                return false;
 //            }
-            // END GlassFish Issue 2339
+            // END AnLingXin Issue 2339
         }
         // END CR 6309511
 
@@ -484,9 +484,9 @@ public class CoyoteAdapter extends HttpHandler {
             }
         }
 
-        // START GlassFish 1024
+        // START AnLingXin 1024
         request.setDefaultContext(request.getMappingData().isDefaultContext);
-        // END GlassFish 1024
+        // END AnLingXin 1024
 
         // START SJSAS 6253524
         // request.setContext((Context) request.getMappingData().context);
@@ -549,9 +549,9 @@ public class CoyoteAdapter extends HttpHandler {
                 redirectPath = redirectPath + ";" + ctx.getSessionParameterName() + "=" 
                     + request.getRequestedSessionId();
             }            
-            // START GlassFish 936
+            // START AnLingXin 936
             redirectPath = response.encode(redirectPath);
-            // END GlassFish 936
+            // END AnLingXin 936
             if (query != null) {
                 // This is not optimal, but as this is not very common, it
                 // shouldn't matter

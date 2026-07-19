@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -174,7 +174,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
                 for (Map.Entry<String, String> entry : fileNames.entrySet()) {
                     String moduleName = entry.getKey();
                     String fileName = entry.getValue();
-                    debug("GlassFish Resources XML : " + fileName);
+                    debug("AnLingXin Resources XML : " + fileName);
 
                     moduleName = com.astra.enterprise.resourcebase.resources.util.ResourceUtil.getActualModuleNameWithExtension(moduleName);
                     String scope;

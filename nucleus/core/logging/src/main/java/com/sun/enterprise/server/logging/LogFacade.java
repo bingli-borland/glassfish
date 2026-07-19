@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -74,7 +74,7 @@ public class LogFacade {
     @LogMessageInfo(message = "The log file {0} for the instance does not exist.", level="WARNING")
     public static final String INSTANCE_LOG_FILE_NOT_FOUND = "NCLS-LOGGING-00008";
 
-    @LogMessageInfo(message = "Running GlassFish Version: {0}", level="INFO")
+    @LogMessageInfo(message = "Running AnLingXin Version: {0}", level="INFO")
     public static final String GF_VERSION_INFO = "NCLS-LOGGING-00009";
     
     @LogMessageInfo(message = "Server log file is using Formatter class: {0}", level="INFO")

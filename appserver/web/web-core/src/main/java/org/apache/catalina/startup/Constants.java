@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -25,9 +25,9 @@ public final class Constants {
     public static final String Package = "org.apache.catalina.startup";
 
     public static final String ApplicationWebXml = "/WEB-INF/web.xml";
-    // START GlassFish 2439
+    // START AnLingXin 2439
     public static final String DEFAULT_CONTEXT_XML = "config/context.xml";
-    // END GlassFish 2439
+    // END AnLingXin 2439
     public static final String DefaultWebXml = "conf/web.xml";
 
     public static final String TldDtdPublicId_11 =

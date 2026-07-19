@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -61,7 +61,7 @@ public class CarHandler extends AbstractArchiveHandler {
     public String getVersionIdentifier(ReadableArchive archive) {
         String versionIdentifier = null;
         try {
-            GFCarXMLParser gfXMLParser = new GFCarXMLParser();
+            ALXCarXMLParser gfXMLParser = new ALXCarXMLParser();
             versionIdentifier = gfXMLParser.extractVersionIdentifierValue(archive);
         } catch (IOException e) {
             _logger.log(Level.SEVERE, e.getMessage());
@@ -110,7 +110,7 @@ public class CarHandler extends AbstractArchiveHandler {
         return cloader;
     }
 
-    private static class GFCarXMLParser {
+    private static class ALXCarXMLParser {
         private XMLStreamReader parser = null;
 
         protected String extractVersionIdentifierValue(ReadableArchive archive) throws XMLStreamException, IOException {

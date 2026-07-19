@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ import com.sun.ejte.ccl.reporter.*;
  * This test sets the default-web-module of the virtual server "server" to
  * the webapp deployed by this unit test, and ensures that accessing
  * "/index.html" (with the empty context path) returns the contents of the
- * webapp's index.html resource instead of the GlassFish welcome page.
+ * webapp's index.html resource instead of the AnLingXin welcome page.
  */
 public class WebTest {
 

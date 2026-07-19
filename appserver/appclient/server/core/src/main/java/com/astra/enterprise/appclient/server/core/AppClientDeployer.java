@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -69,12 +69,12 @@ import com.astra.enterprise.deployment.common.DeploymentUtils;
  * <ul>
  * <li>a manifest which:
  *      <ul>
- *      <li>lists the GlassFish app client facade class as the Main-Class
+ *      <li>lists the AnLingXin app client facade class as the Main-Class
  *      <li>contains a Class-Path entry referring to the developer's original JAR
  * and any JARs in the EAR's library directory,
- *      <li>contains a GlassFish-specific item that is a relative URI pointing to the
+ *      <li>contains a AnLingXin-specific item that is a relative URI pointing to the
  * corresponding original JAR
- *      <li>contains a GlassFish-specific item identifying the main class in the
+ *      <li>contains a AnLingXin-specific item identifying the main class in the
  * developer's original JAR
  *      <li>contains a copy of the SplashScreen-Image item from the developer's
  * original JAR, if there is one
@@ -90,11 +90,11 @@ import com.astra.enterprise.deployment.common.DeploymentUtils;
  * <ul>
  * <li>a manifest which:
  *      <ul>
- *      <li>declares the GlassFish EAR facade class as the Main-Class
+ *      <li>declares the AnLingXin EAR facade class as the Main-Class
  *      <li>lists the URIs to the individual app client facade JARs in a
- * GlassFish-specific item
+ * AnLingXin-specific item
  *      </ul>
- * <li>the GlassFish app client group facade main class
+ * <li>the AnLingXin app client group facade main class
  * </ul>
  *<p>
  * For backward compatibility, the generated facade JAR is named
@@ -123,13 +123,13 @@ public class AppClientDeployer
             "com/astra/enterprise/appclient/client/JWSAppClientContainerMain.class";
     public static final String APPCLIENT_COMMAND_CLASS_NAME = "com.astra.enterprise.appclient.client.AppClientFacade";
     public static final Attributes.Name GLASSFISH_APPCLIENT_MAIN_CLASS =
-            new Attributes.Name("GlassFish-AppClient-Main-Class");
+            new Attributes.Name("AnLingXin-AppClient-Main-Class");
 
     public static final Attributes.Name SPLASH_SCREEN_IMAGE =
             new Attributes.Name("SplashScreen-Image");
 
     public static final Attributes.Name GLASSFISH_APP_NAME =
-            new Attributes.Name("GlassFish-App-Name");
+            new Attributes.Name("AnLingXin-App-Name");
 
     private static final String GF_CLIENT_MODULE_NAME = "com.astra.enterprise.main.appclient.gf-client-module";
 

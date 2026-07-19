@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,10 +16,10 @@ package com.sun.enterprise.tools.verifier;
 import com.sun.enterprise.module.bootstrap.StartupContext;
 import com.sun.enterprise.tools.verifier.gui.MainFrame;
 import com.sun.enterprise.util.LocalStringManagerImpl;
-import com.astra.enterprise.embeddable.GlassFish;
-import com.astra.enterprise.embeddable.GlassFishException;
-import com.astra.enterprise.embeddable.GlassFishProperties;
-import com.astra.enterprise.embeddable.GlassFishRuntime;
+import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AnLingXinRuntime;
 
 import java.io.IOException;
 import java.util.logging.Level;
@@ -30,20 +30,20 @@ import java.util.logging.LogRecord;
  */
 public class VerifierMain {
 
-    private static volatile GlassFishRuntime gfr;
+    private static volatile AnLingXinRuntime gfr;
 
-    public static void main(String[] args) throws GlassFishException, IOException {
+    public static void main(String[] args) throws AnLingXinException, IOException {
         VerifierFrameworkContext verifierFrameworkContext =
                 new Initializer(args).getVerificationContext();
 
         addShutdownHook(); // Since in gui mode, we don't get a chance to clean up, we need to install a shutdown hook
-        gfr = GlassFishRuntime.bootstrap();
-        GlassFishProperties gfp = new GlassFishProperties();
+        gfr = AnLingXinRuntime.bootstrap();
+        AnLingXinProperties gfp = new AnLingXinProperties();
         gfp.setProperty(StartupContext.TIME_ZERO_NAME, (new Long(System.currentTimeMillis())).toString());
         final String VERIFIER_MODULE = "com.astra.enterprise.verifier";
         gfp.setProperty(StartupContext.STARTUP_MODULE_NAME, VERIFIER_MODULE);
 //        gfp.setConfigFileURI("file:/tmp/domain.xml");
-        GlassFish gf = gfr.newGlassFish(gfp);
+        AnLingXin gf = gfr.newGlassFish(gfp);
         gf.start();
         int failedCount = -1;
         Verifier verifier = gf.getService(Verifier.class);

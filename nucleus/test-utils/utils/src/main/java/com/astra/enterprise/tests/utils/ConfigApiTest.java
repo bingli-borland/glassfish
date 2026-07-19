@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -92,7 +92,7 @@ public abstract class ConfigApiTest {
                     return (Subject) getSubjectMethod.invoke(adminIdentity);
                 } catch (Exception ex) {
                     // ignore - fallback to creating a subject explicitly that
-                    // should match the GlassFish admin identity
+                    // should match the AnLingXin admin identity
                 }
             }
         }

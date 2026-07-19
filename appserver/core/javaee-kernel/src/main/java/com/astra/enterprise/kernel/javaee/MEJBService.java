@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -22,7 +22,7 @@ import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.internal.api.InitRunLevel;
 import com.astra.enterprise.internal.api.Globals;
-import com.astra.enterprise.api.naming.GlassfishNamingManager;
+import com.astra.enterprise.api.naming.AnLingXinNamingManager;
 
 import com.sun.logging.LogDomains;
 
@@ -46,13 +46,13 @@ public class MEJBService implements PostConstruct {
     ServiceLocator habitat;
 
     @Inject 
-    Provider<GlassfishNamingManager> gfNamingManagerProvider;
+    Provider<AnLingXinNamingManager> gfNamingManagerProvider;
 
     private static final Logger _logger = LogDomains.getLogger(
         MEJBService.class, LogDomains.EJB_LOGGER);
   
     public void postConstruct() {
-        GlassfishNamingManager gfNamingManager =
+        AnLingXinNamingManager gfNamingManager =
             gfNamingManagerProvider.get();
 
         MEJBNamingObjectProxy mejbProxy = 

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,7 +16,7 @@ package com.sun.enterprise.glassfish.bootstrap;
 import java.util.Properties;
 import com.astra.enterprise.embeddable.CommandResult;
 import com.astra.enterprise.embeddable.CommandRunner;
-import com.astra.enterprise.embeddable.GlassFishException;
+import com.astra.enterprise.embeddable.AnLingXinException;
 import org.glassfish.hk2.api.ServiceLocator;
 
 /**
@@ -33,7 +33,7 @@ class ConfiguratorImpl implements Configurator {
     }
 
     @Override
-    public void configure(Properties props) throws GlassFishException {
+    public void configure(Properties props) throws AnLingXinException {
         CommandRunner commandRunner = null;
         for (Object obj : props.keySet()) {
             String key = (String) obj;
@@ -45,7 +45,7 @@ class ConfiguratorImpl implements Configurator {
                 CommandResult result = commandRunner.run("set",
                         key.substring(CONFIG_PROP_PREFIX.length()) + "=" + props.getProperty(key));
                 if (result.getExitStatus() != CommandResult.ExitStatus.SUCCESS) {
-                    throw new GlassFishException(result.getOutput());
+                    throw new AnLingXinException(result.getOutput());
                 }
             }
         }

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -261,7 +261,7 @@ public abstract class RestAdapter extends HttpHandler implements ProxiedRestAdap
     /**
      * dynamically load the class that contains all references to Jersey APIs
      * so that Jersey is not loaded when the RestAdapter is loaded at boot time
-     * gain a few 100 millis at GlassFish startup time
+     * gain a few 100 millis at AnLingXin startup time
      */
     protected JerseyContainer exposeContext() throws EndpointRegistrationException {
         Set<Class<?>> classes = getRestResourceProvider().getResourceClasses(habitat);

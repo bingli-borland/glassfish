@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -16,7 +16,7 @@ package org.apache.catalina.valves;
 import org.apache.catalina.*;
 import org.apache.catalina.core.ContainerBase;
 import org.apache.catalina.util.LifecycleSupport;
-import com.astra.enterprise.web.valve.GlassFishValve;
+import com.astra.enterprise.web.valve.AnLingXinValve;
 
 import javax.management.MalformedObjectNameException;
 import javax.management.ObjectName;
@@ -43,7 +43,7 @@ public abstract class ValveBase
     implements Contained, Valve {
 */
 // START CR 6411114
-    implements Contained, Lifecycle, Valve, GlassFishValve {
+    implements Contained, Lifecycle, Valve, AnLingXinValve {
 // END CR 6411114
     protected static final Logger log = LogFacade.getLogger();
     protected static final ResourceBundle rb = log.getResourceBundle();
@@ -364,7 +364,7 @@ public abstract class ValveBase
             return null;
         ContainerBase containerBase=(ContainerBase)container;
         Pipeline pipe=containerBase.getPipeline();
-        GlassFishValve valves[]=pipe.getValves();
+        AnLingXinValve valves[]=pipe.getValves();
 
         /* Compute the "parent name" part */
         String parentName="";

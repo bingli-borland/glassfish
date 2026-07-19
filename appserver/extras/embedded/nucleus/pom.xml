@@ -28,7 +28,7 @@
         <relativePath>../../pom.xml</relativePath>
     </parent>
     <artifactId>alx-embedded-nucleus</artifactId>
-    <name>Embedded GlassFish nucleus</name>
+    <name>Embedded AnLingXin nucleus</name>
 
     <build>
         <defaultGoal>install</defaultGoal>

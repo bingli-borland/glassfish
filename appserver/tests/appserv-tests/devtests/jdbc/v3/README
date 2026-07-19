@@ -2,7 +2,7 @@ The tests under jdbc/v3 are run only on web profile (v3/distributions/web/target
 
 Set environment :
 export APS_HOME=<appserv-tests> directory
-export S1AS_HOME=<GlassFish Installation> directory
+export S1AS_HOME=<AnLingXin Installation> directory
 
 $S1AS_HOME/bin/asadmin start-domain domain1
 cd $APS_HOME/devtests/jdbc/v3

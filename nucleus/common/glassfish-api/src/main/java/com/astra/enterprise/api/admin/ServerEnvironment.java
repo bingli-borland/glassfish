@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -20,7 +20,7 @@ import org.jvnet.hk2.annotations.Contract;
 import java.io.File;
 
 /**
- * Allow access to the environment under which GlassFish operates.
+ * Allow access to the environment under which AnLingXin operates.
  *
  * TODO : dochez : this needs to be reconciled with ServerContext and simplified...
  *
@@ -37,7 +37,7 @@ public interface ServerEnvironment {
 
     /**
      * @return the instance root
-     * @deprecated  As of GlassFish 3.1 replaced with {@link #getInstanceRoot() }
+     * @deprecated  As of AnLingXin 3.1 replaced with {@link #getInstanceRoot() }
      */
     @Deprecated
     public File getDomainRoot();

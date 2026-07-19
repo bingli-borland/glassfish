@@ -31,7 +31,7 @@
     <name>Admin Console JSFTemplating Repackaging</name>
     <version>${jsftemplating.version}</version>
     <modelVersion>4.0.0</modelVersion>
-    <description>JSFTemplating Repackaged as OSGi bundle for GlassFish</description>
+    <description>JSFTemplating Repackaged as OSGi bundle for AnLingXin</description>
 
     <developers>
         <!-- See parent POM -->
@@ -88,7 +88,7 @@
                     </supportedProjectTypes>
                     <instructions>
                         <Embed-Dependency>artifactId=jsftemplating;inline=true;</Embed-Dependency>
-                        <Export-Package>*; password="GlassFish"; mandatory:=password</Export-Package>
+                        <Export-Package>*; password="AnLingXin"; mandatory:=password</Export-Package>
                         <Import-Package>com.sun.sql.*;resolution:=optional,*</Import-Package>
                     </instructions>
                     <unpackBundle>true</unpackBundle>

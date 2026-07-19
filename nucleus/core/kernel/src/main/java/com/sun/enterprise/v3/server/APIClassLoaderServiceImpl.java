@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -57,7 +57,7 @@ public class APIClassLoaderServiceImpl implements PostConstruct {
      * in a single classpath mode.
      * 2. APIClassLoader maintains a blacklist, i.e., classes and resources that could not be loaded to avoid
      * unnecessary delegation. It flushes that list everytime a new bundle is installed in the system.
-     * This takes care of performance problem in typical production use of GlassFish.
+     * This takes care of performance problem in typical production use of AnLingXin.
      *
      * TODO:
      * 1. We need to add an upper threshold for blacklist to avoid excessive use of memory.
@@ -73,7 +73,7 @@ public class APIClassLoaderServiceImpl implements PostConstruct {
      * This is the module that we delegate to.
      */
     private static final String APIExporterModuleName =
-            "GlassFish-Application-Common-Module"; // NOI18N
+            "AnLingXin-Application-Common-Module"; // NOI18N
     private static final String MAILCAP = "META-INF/mailcap";
     private static final String META_INF_SERVICES = "META-INF/services/"; // NOI18N
 

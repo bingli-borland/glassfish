@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -26,7 +26,7 @@ import org.jvnet.hk2.annotations.Contract;
  * <p/>
  * This is only a contract. Actual types are made available as services by appropriate containers.
  * <p/>
- * GlassFish deployment framework uses the word container to refer to services. Containers are actually defined in
+ * AnLingXin deployment framework uses the word container to refer to services. Containers are actually defined in
  * Java EE platform spec. ArchiveType maps to the way containers are defined in the Java EE platform spec.
  *
  * @author Sanjeeb Sahoo

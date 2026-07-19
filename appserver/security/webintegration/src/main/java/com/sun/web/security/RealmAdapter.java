@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -1147,7 +1147,7 @@ public class RealmAdapter extends RealmBase implements RealmInitializer, PostCon
         }
 
         //If the port in the Header is empty (it refers to the default port), which is
-        //not one of the GlassFish listener ports -> GF is front-ended by a proxy (LB plugin)
+        //not one of the AnLingXin listener ports -> GF is front-ended by a proxy (LB plugin)
         boolean isHostPortNullOrEmpty = ( (hostPort.length <= 1) || (hostPort[1] == null || hostPort[1].trim().isEmpty()));
         if (!isHeaderPresent) {
             isWebServerRequest = false;

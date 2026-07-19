@@ -24,7 +24,7 @@
     <artifactId>web</artifactId>
     <packaging>pom</packaging>
     <version>1.0</version>
-    <name>GlassFish Web Embedded Tests</name>  
+    <name>AnLingXin Web Embedded Tests</name>  
     <modules>
         <module>web-api</module>
     </modules>

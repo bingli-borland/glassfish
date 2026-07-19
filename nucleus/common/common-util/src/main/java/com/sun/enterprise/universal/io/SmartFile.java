@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -19,7 +19,7 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 import com.sun.enterprise.util.StringUtils;
-import com.sun.enterprise.universal.glassfish.GFLauncherUtils;
+import com.sun.enterprise.universal.glassfish.ALXLauncherUtils;
 
 /**
  * A class for sanitizing Files.
@@ -133,7 +133,7 @@ public class SmartFile {
     }
 
     private void convert(String oldPath) {
-        if (GFLauncherUtils.isWindows())
+        if (ALXLauncherUtils.isWindows())
             convertWindows(oldPath);
         else
             convertNix(oldPath);

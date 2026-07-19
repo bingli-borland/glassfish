@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -48,7 +48,7 @@ import com.astra.enterprise.appclient.client.acc.config.LogService;
  */
 public class ACCLogger extends Logger {
 
-    private static final String ACC_LOGGER_NAME = "GlassFish.ACC";
+    private static final String ACC_LOGGER_NAME = "AnLingXin.ACC";
     
     private static final Level DEFAULT_ACC_LOG_LEVEL = Level.INFO;
 

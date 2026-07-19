@@ -30,7 +30,7 @@
 
     <artifactId>osgi-main</artifactId>
     
-    <name>GlassFish UberJar OSGI Main Module</name>
+    <name>AnLingXin UberJar OSGI Main Module</name>
 
     <dependencies>
         <dependency>

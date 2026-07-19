@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -39,7 +39,7 @@ public class LogEventListenerTest {
 
     private static final String TEST_EVENTS_LOG =  BASE_PATH + FILE_SEP + "test-events.log";
 
-    private static GFFileHandler gfFileHandler;
+    private static ALXFileHandler gfFileHandler;
 
     private static final String LOGGER_NAME = "javax.enterprise.test.logging.events";
 
@@ -52,7 +52,7 @@ public class LogEventListenerTest {
         File testLog = new File(TEST_EVENTS_LOG);
         
         // Add a file handler with UniformLogFormatter
-        gfFileHandler = new GFFileHandler();
+        gfFileHandler = new ALXFileHandler();
         gfFileHandler.changeFileName(testLog);
         UniformLogFormatter formatter = new UniformLogFormatter();
         formatter.setLogEventBroadcaster(gfFileHandler);

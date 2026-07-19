@@ -29,7 +29,7 @@
     <artifactId>ejb-container</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>GlassFish Core EJB container implementation</name>
+    <name>AnLingXin Core EJB container implementation</name>
 
     <developers>
         <developer>

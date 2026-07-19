@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -14,7 +14,7 @@
 package com.astra.enterprise.web.ha.authenticator;
 
 import com.sun.enterprise.container.common.spi.util.JavaEEIOUtils;
-import com.sun.enterprise.security.web.GlassFishSingleSignOn;
+import com.sun.enterprise.security.web.AnLingXinSingleSignOn;
 
 import org.apache.catalina.Session;
 import org.apache.catalina.authenticator.SingleSignOnEntry;
@@ -30,7 +30,7 @@ import java.security.Principal;
 /**
  * @author Shing Wai Chan
  */
-public class HASingleSignOn extends GlassFishSingleSignOn {
+public class HASingleSignOn extends AnLingXinSingleSignOn {
     private static final Logger logger = LogFacade.getLogger();
 
     private BackingStore<String, HASingleSignOnEntryMetadata> ssoEntryMetadataBackingStore = null;

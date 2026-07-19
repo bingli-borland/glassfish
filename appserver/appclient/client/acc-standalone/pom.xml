@@ -127,7 +127,7 @@ this or the downstream JARs and so attempts to find things fail.
                             </manifest>
                             <manifestEntries>
                                 <PreMain-Class>com.astra.enterprise.appclient.client.acc.agent.AppClientContainerAgent</PreMain-Class>
-				<GlassFish-ServerExcluded>true</GlassFish-ServerExcluded>
+				<AnLingXin-ServerExcluded>true</AnLingXin-ServerExcluded>
                             </manifestEntries>
                         </archive>
                     </configuration>

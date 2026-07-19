@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -30,7 +30,7 @@ import com.sun.enterprise.admin.util.AdminConstants;
 import com.sun.enterprise.security.store.PasswordAdapter;
 
 //import com.sun.enterprise.admin.common.Status;
-//import com.sun.enterprise.util.system.GFSystem;
+//import com.sun.enterprise.util.system.ALXSystem;
 import java.io.*;
 
 import java.util.*;
@@ -567,16 +567,16 @@ public class RepositoryManager extends MasterPasswordFileManager {
      * addition java.security.auth.login.config must be setup. String oldRoot =
      * System.getProperty(SystemPropertyConstants.INSTANCE_ROOT_PROPERTY);
      * String oldConf = System.getProperty("java.security.auth.login.config");
-     * GFSystem.setProperty(SystemPropertyConstants.INSTANCE_ROOT_PROPERTY,
+     * ALXSystem.setProperty(SystemPropertyConstants.INSTANCE_ROOT_PROPERTY,
      * layout.getRepositoryDir().getAbsolutePath());
-     * GFSystem.setProperty("java.security.auth.login.config",
+     * ALXSystem.setProperty("java.security.auth.login.config",
      * layout.getLoginConf().getAbsolutePath());
      * RealmConfig.createRealms(realmName, new AuthRealm[]
      * {security.getAuthRealmByName(realmName)}); //Restore previous values just
      * in case. if (oldRoot != null) {
-     * GFSystem.setProperty(SystemPropertyConstants.INSTANCE_ROOT_PROPERTY,
+     * ALXSystem.setProperty(SystemPropertyConstants.INSTANCE_ROOT_PROPERTY,
      * oldRoot); } if (oldConf != null) {
-     * GFSystem.setProperty("java.security.auth.login.config", oldConf); }
+     * ALXSystem.setProperty("java.security.auth.login.config", oldConf); }
      * //Finally do the authentication of user and password final
      * ASJMXAuthenticator authenticator = new ASJMXAuthenticator();
      * authenticator.setRealmName(realmName); authenticator.setLoginDriver(new

@@ -6,7 +6,7 @@
  *                                Modification       Tracking
  * Author (Email ID)              Date               Number               Description
  * -------------------------------------------------------------------------------------------
- * jiangjun.guo                   2026-03-25                              Initial version
+ * bing.li                            2026-07-17                              Initial version
  *
  */
 
@@ -39,7 +39,7 @@ import java.util.logging.Logger;
 
 /**
  * Represents a connector application, one per resource-adapter.
- * GlassFish kernel will call start/stop of connector application during start/stop of server and
+ * AnLingXin kernel will call start/stop of connector application during start/stop of server and
  * deploy/undeploy of the resource-adapter.
  *
  * @author Jagadish Ramu
