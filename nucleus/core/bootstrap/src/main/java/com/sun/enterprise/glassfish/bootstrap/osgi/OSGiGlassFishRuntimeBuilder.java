@@ -40,7 +40,7 @@ import static org.osgi.framework.Constants.FRAMEWORK_STORAGE_CLEAN_ONFIRSTINIT;
 import com.sun.enterprise.glassfish.bootstrap.LogFacade;
 
 /**
- * This RuntimeBuilder can only handle GlassFish_Platform of following types:
+ * This RuntimeBuilder can only handle AnLingXin_Platform of following types:
  * <p/>
  * {@link Constants.Platform#Felix},
  * {@link Constants.Platform#Equinox},

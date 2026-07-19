@@ -22,14 +22,14 @@
 
   It must include a DOCTYPE of the following form:
 
-  <!DOCTYPE glassfish-application PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 Java EE Application 6.0//EN" "http://glassfish.org/dtds/glassfish-application_6_0-1.dtd">
+  <!DOCTYPE alx-application PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Java EE Application 6.0//EN" "http://anlingxin.com/dtds/alx-application_6_0-1.dtd">
 
 -->
 
 <!--
 This is the root element of the runtime descriptor document.
 -->
-<!ELEMENT glassfish-application (web*, pass-by-reference?, unique-id?, security-role-mapping*, realm?, ejb-ref*, resource-ref*, resource-env-ref*, service-ref*, message-destination-ref*, message-destination*, archive-name?, compatibility?, keep-state?, version-identifier?) >
+<!ELEMENT alx-application (web*, pass-by-reference?, unique-id?, security-role-mapping*, realm?, ejb-ref*, resource-ref*, resource-env-ref*, service-ref*, message-destination-ref*, message-destination*, archive-name?, compatibility?, keep-state?, version-identifier?) >
 
 <!ELEMENT web (web-uri, context-root)>
 <!ELEMENT web-uri (#PCDATA)>
@@ -39,7 +39,7 @@ This is the root element of the runtime descriptor document.
      which will be the default mode of operation. This can be set 
      to true for non-compliant and possibly higher performance. 
      For a stand-alone, this can be set at this level. By setting 
-     a similarly named element at glassfish-application, it can apply to 
+     a similarly named element at alx-application, it can apply to 
      all the enclosed ejb modules. Allowed values are true and 
      false. Default will be false.
  -->

@@ -43,7 +43,7 @@ public class GFWebBundleRuntimeNode extends WebBundleRuntimeNode {
      */
     @Override
     protected XMLElement getXMLRootTag() {
-        return new XMLElement(RuntimeTagNames.GF_WEB_RUNTIME_TAG);
+        return new XMLElement(RuntimeTagNames.ALX_WEB_RUNTIME_TAG);
     }    
     
     /** 
@@ -74,6 +74,6 @@ public class GFWebBundleRuntimeNode extends WebBundleRuntimeNode {
                                         Map<String, List<Class>> versionUpgrades) {
        publicIDToDTD.put(DTDRegistry.GF_WEBAPP_301_DTD_PUBLIC_ID, DTDRegistry.GF_WEBAPP_301_DTD_SYSTEM_ID);
        
-       return RuntimeTagNames.GF_WEB_RUNTIME_TAG;       
+       return RuntimeTagNames.ALX_WEB_RUNTIME_TAG;       
    }    
 }

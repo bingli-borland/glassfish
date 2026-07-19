@@ -158,7 +158,7 @@
   <!--   classpath           What class path should I use while compiling   -->
   <!--                       generated servlets?  [Created dynamically      -->
   <!--                       based on the current web application]          -->
-  <!--                       [Ignored in Glassfish]                         -->
+  <!--                       [Ignored in AnLingXin]                         -->
   <!--                                                                      -->
   <!--   development         Is Jasper used in development mode? If true,   -->
   <!--                       the frequency at which JSPs are checked for    -->

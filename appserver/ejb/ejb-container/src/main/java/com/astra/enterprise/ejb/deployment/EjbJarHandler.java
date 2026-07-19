@@ -212,10 +212,10 @@ public class EjbJarHandler extends AbstractArchiveHandler {
                     input = archive.getEntry("META-INF/alx-ejb-jar.xml");
                 }
 
-                rootElement = "glassfish-ejb-jar";
+                rootElement = "alx-ejb-jar";
                 if (input != null) {
 
-                    // parse elements only from glassfish-ejb
+                    // parse elements only from alx-ejb
                     parser = getXMLInputFactory().createXMLStreamReader(input);
 
                     int event = 0;
@@ -257,7 +257,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
 
             int event = 0;
             boolean done = false;
-            skipRoot("glassfish-ejb-jar");
+            skipRoot("alx-ejb-jar");
 
             while (!done && (event = parser.next()) != END_DOCUMENT) {
 

@@ -54,7 +54,7 @@
 
     <target name="build" depends="compile">
         <antcall target="build-ear-common">
-            <param name="glassfish-resources-ear.xml" value="descriptor/alx-resources.xml"/>
+            <param name="alx-resources-ear.xml" value="descriptor/alx-resources.xml"/>
             <param name="ejbjar.classes"
                    value="**/*.class"/>
             <param name="appclientjar.classes"

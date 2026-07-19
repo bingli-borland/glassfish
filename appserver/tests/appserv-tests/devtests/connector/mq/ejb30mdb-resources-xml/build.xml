@@ -50,7 +50,7 @@
               value="**/*Bean*.class,**/*Hello*" />
             <param name="appclientjar.classes" 
               value="**/*Client*.class" />
-            <param name="glassfish-resources-ear.xml" value="descriptor/alx-resources.xml"/>
+            <param name="alx-resources-ear.xml" value="descriptor/alx-resources.xml"/>
         </antcall>
     </target> 
     

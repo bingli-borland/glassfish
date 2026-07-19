@@ -17,11 +17,11 @@
 
 -->
 
-<!DOCTYPE glassfish-web-app PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 Servlet 3.0//EN" "http://glassfish.org/dtds/glassfish-web-app_3_0-1.dtd">
-<glassfish-web-app>
+<!DOCTYPE alx-web-app PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Servlet 3.0//EN" "http://anlingxin.com/dtds/alx-web-app_3_0-1.dtd">
+<alx-web-app>
   <security-role-mapping>
     <role-name>javaee</role-name>
     <principal-name>javaee</principal-name>
     <group-name>javaee</group-name>
   </security-role-mapping>
-</glassfish-web-app>
+</alx-web-app>

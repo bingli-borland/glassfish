@@ -603,7 +603,7 @@ public class WarHandler extends AbstractArchiveHandler {
 
         @Override
         protected String getRootElementName() {
-            return "glassfish-web-app";
+            return "alx-web-app";
         }
     }
 

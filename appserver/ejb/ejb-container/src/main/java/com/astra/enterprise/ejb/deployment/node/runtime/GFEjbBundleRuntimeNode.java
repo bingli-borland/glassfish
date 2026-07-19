@@ -37,7 +37,7 @@ public class GFEjbBundleRuntimeNode extends EjbBundleRuntimeNode {
 
     @Override
     protected XMLElement getXMLRootTag() {
-        return new XMLElement(RuntimeTagNames.GF_EJB_RUNTIME_TAG);
+        return new XMLElement(RuntimeTagNames.ALX_EJB_RUNTIME_TAG);
     }
 
     @Override
@@ -58,6 +58,6 @@ public class GFEjbBundleRuntimeNode extends EjbBundleRuntimeNode {
     */
    public static String registerBundle(Map publicIDToDTD) {    
        publicIDToDTD.put(DTDRegistry.GF_EJBJAR_311_DTD_PUBLIC_ID, DTDRegistry.GF_EJBJAR_311_DTD_SYSTEM_ID);
-       return RuntimeTagNames.GF_EJB_RUNTIME_TAG;       
+       return RuntimeTagNames.ALX_EJB_RUNTIME_TAG;       
    }
 }

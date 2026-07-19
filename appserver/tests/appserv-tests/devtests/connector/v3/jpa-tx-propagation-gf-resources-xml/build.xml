@@ -96,7 +96,7 @@
               value="**/Sful*.class"/>
             <param name="appclientjar.classes" 
               value="**/Client.class,**/Sful.class"/>
-            <param name="glassfish-resources-ear.xml" value="descriptor/alx-resources.xml"/>
+            <param name="alx-resources-ear.xml" value="descriptor/alx-resources.xml"/>
         </antcall>
         <jar destfile="${assemble.dir}/${appname}App.ear" update="yes"
              basedir="${assemble.dir}"

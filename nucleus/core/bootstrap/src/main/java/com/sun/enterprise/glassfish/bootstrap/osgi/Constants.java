@@ -19,7 +19,7 @@ package com.sun.enterprise.glassfish.bootstrap.osgi;
 public class Constants {
     static final String BUNDLEIDS_FILENAME = "alx.bundleids";
     static final String PROVISIONING_OPTIONS_FILENAME = "provisioning.properties";
-    static final String PROVISIONING_OPTIONS_PREFIX = "glassfish.osgi";
+    static final String PROVISIONING_OPTIONS_PREFIX = "alx.osgi";
     /**
      * The property name for the auto processor's auto-install property.
      */
@@ -44,7 +44,7 @@ public class Constants {
     /**
      * The property name to configure if bundles should be provisioned on demand.
      */
-    static final String ONDEMAND_BUNDLE_PROVISIONING = "glassfish.osgi.ondemand";
+    static final String ONDEMAND_BUNDLE_PROVISIONING = "alx.osgi.ondemand";
 
     static final String FILE_SCHEME = "file";
 }

@@ -95,7 +95,7 @@
           <mkdir dir="${build.classes.dir}/META-INF"/>   
           <copy file="${sun-application.xml}" tofile="${build.classes.dir}/META-INF/sun-application.xml"  	failonerror="false"/> 
           <copy file="${application.xml}" tofile="${build.classes.dir}/META-INF/application.xml"  	failonerror="false"/> 
-          <copy file="${glassfish-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
+          <copy file="${alx-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
           <jar jarfile="${assemble.dir}/${appname}App.ear"> 
             <fileset dir="${assemble.dir}">
               <include name="*.jar"/>

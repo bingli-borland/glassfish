@@ -22,14 +22,14 @@
 
   It must include a DOCTYPE of the following form:
 
-  <!DOCTYPE glassfish-ejb-jar PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 EJB 3.1//EN" "http://glassfish.org/dtds/glassfish-ejb-jar_3_1-1.dtd">
+  <!DOCTYPE alx-ejb-jar PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 EJB 3.1//EN" "http://anlingxin.com/dtds/alx-ejb-jar_3_1-1.dtd">
 
 -->
 
 <!--
 This is the root element of the ejb module descriptor document.
 -->
-<!ELEMENT glassfish-ejb-jar (security-role-mapping*, enterprise-beans, compatibility?, disable-nonportable-jndi-names?, keep-state?, version-identifier?) >
+<!ELEMENT alx-ejb-jar (security-role-mapping*, enterprise-beans, compatibility?, disable-nonportable-jndi-names?, keep-state?, version-identifier?) >
 
 <!-- 
 System unique object id. Automatically generated and updated at deployment/redeployment 

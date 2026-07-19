@@ -20,7 +20,7 @@ import java.util.logging.Logger;
 
 public final class LogFacade {
 
-    @LoggerInfo(subsystem = "GlassFish-EJB", description = "GlassFish EJB Container Logger", publish = true)
+    @LoggerInfo(subsystem = "AnLingXin-EJB", description = "GlassFish EJB Container Logger", publish = true)
     private static final String EJB_LOGGER_NAME = "javax.enterprise.ejb.container";
 
     @LogMessagesResourceBundle

@@ -23,19 +23,19 @@
 
   It must include a DOCTYPE of the following form:
 
-  <!DOCTYPE glassfish-web-app PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 Servlet 3.0//EN" "http://glassfish.org/dtds/glassfish-web-app_3_0-1.dtd">
+  <!DOCTYPE alx-web-app PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Servlet 3.0//EN" "http://anlingxin.com/dtds/alx-web-app_3_0-1.dtd">
 
 -->
 
 <!ENTITY % boolean "(yes | no | on | off | 1 | 0 | true | false)">
 
 <!-- root element for vendor specific web application (module) configuration -->
-<!ELEMENT glassfish-web-app (context-root?, security-role-mapping*, servlet*, idempotent-url-pattern*, session-config?,
+<!ELEMENT alx-web-app (context-root?, security-role-mapping*, servlet*, idempotent-url-pattern*, session-config?,
                        ejb-ref*, resource-ref*, resource-env-ref*,  service-ref*,
                        message-destination-ref*, cache?, class-loader?,
                        jsp-config?, locale-charset-info?, parameter-encoding?,
                        property*, valve*, message-destination*, webservice-description*, keep-state?, version-identifier?)>
-<!ATTLIST glassfish-web-app error-url CDATA ""
+<!ATTLIST alx-web-app error-url CDATA ""
                       httpservlet-security-provider CDATA #IMPLIED>
 
 <!--

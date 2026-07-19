@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE glassfish-ejb-jar PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 EJB 3.1//EN" "http://glassfish.org/dtds/glassfish-ejb-jar_3_1-1.dtd">
+<!DOCTYPE alx-ejb-jar PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 EJB 3.1//EN" "http://anlingxin.com/dtds/alx-ejb-jar_3_1-1.dtd">
 <!--
 
     Copyright (c) 2017, 2018 Oracle and/or its affiliates. All rights reserved.
@@ -18,7 +18,7 @@
 
 -->
 
-<glassfish-ejb-jar>
+<alx-ejb-jar>
 <enterprise-beans>
    <ejb>
      <ejb-name>MessageBean</ejb-name>
@@ -28,4 +28,4 @@
      </bean-pool>
    </ejb>
    </enterprise-beans>
-</glassfish-ejb-jar>
+</alx-ejb-jar>

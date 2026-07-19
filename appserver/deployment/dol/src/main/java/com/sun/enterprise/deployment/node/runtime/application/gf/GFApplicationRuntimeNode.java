@@ -35,7 +35,7 @@ public class GFApplicationRuntimeNode extends ApplicationRuntimeNode {
      * @return the XML tag associated with this XMLNode
      */
     protected XMLElement getXMLRootTag() {
-        return new XMLElement(RuntimeTagNames.GF_APPLICATION_RUNTIME_TAG);
+        return new XMLElement(RuntimeTagNames.ALX_APPLICATION_RUNTIME_TAG);
     }    
     
     /** 
@@ -60,6 +60,6 @@ public class GFApplicationRuntimeNode extends ApplicationRuntimeNode {
     */
    public static String registerBundle(Map publicIDToDTD) {    
        publicIDToDTD.put(DTDRegistry.GF_APPLICATION_601_DTD_PUBLIC_ID, DTDRegistry.GF_APPLICATION_601_DTD_SYSTEM_ID);
-       return RuntimeTagNames.GF_APPLICATION_RUNTIME_TAG;       
+       return RuntimeTagNames.ALX_APPLICATION_RUNTIME_TAG;       
    }    
 }

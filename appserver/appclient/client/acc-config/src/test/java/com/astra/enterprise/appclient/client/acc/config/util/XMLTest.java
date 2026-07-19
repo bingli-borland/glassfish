@@ -149,7 +149,7 @@ public class XMLTest {
                 "-//Sun Microsystems Inc.//DTD Application Server 8.0 Application Client Container//EN",
                 "dtds/sun-application-client-container_1_2.dtd"),
             GLASSFISH_ACC(
-                "-//GlassFish.org//DTD GlassFish Application Server 3.1 Application Client Container//EN",
+                "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Application Client Container//EN",
                 "dtds/alx-application-client-container_1_3.dtd");
             
             private static final String SYSTEM_ID_PREFIX = "http://glassfish.org/";
@@ -168,13 +168,13 @@ public class XMLTest {
         private static final String SUN_ACC_PUBLIC_ID =
                 "-//Sun Microsystems Inc.//DTD Application Server 8.0 Application Client Container//EN";
         private static final String GLASSFISH_ACC_PUBLIC_ID =
-                "-//GlassFish.org//DTD GlassFish Application Server 3.1 Application Client Container//EN";
+                "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Application Client Container//EN";
         private static final String SYSTEM_ID_PREFIX =
                 "http://glassfish.org/";
         private static final URI SUN_ACC_SYSTEM_ID_URI = 
                 URI.create(SYSTEM_ID_PREFIX + "dtds/sun-application-client-container_1_2.dtd");
         private static final URI GLASSFISH_ACC_SYSTEM_ID_URI = 
-                URI.create(SYSTEM_ID_PREFIX + "dtds/glassfish-application-client-container_1_3.dtd");
+                URI.create(SYSTEM_ID_PREFIX + "dtds/alx-application-client-container_1_3.dtd");
         
         private static final String LOCAL_PATH_PREFIX = "/glassfish/lib/";
 

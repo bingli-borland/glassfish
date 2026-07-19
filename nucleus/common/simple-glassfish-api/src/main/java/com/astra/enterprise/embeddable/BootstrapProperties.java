@@ -39,7 +39,7 @@ public class BootstrapProperties {
      * This method does not take a copy of the passed in properties object; instead it just maintains a reference to
      * it, so all semantics of "pass-by-reference" applies.
      * <p/>
-     * <p/>Custom properties can include GlassFish_Platform,
+     * <p/>Custom properties can include AnLingXin_Platform,
      * com.sun.aas.installRoot, com.sun.aas.installRootURI
      * <p/>
      * <p/>Custom properties can also include additional properties which are required

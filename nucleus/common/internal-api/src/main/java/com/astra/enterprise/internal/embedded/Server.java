@@ -168,7 +168,7 @@ public class Server {
     private static final Logger logger = Logger.getAnonymousLogger();
 
     private void setBootstrapProperties(BootstrapProperties props, EmbeddedFileSystem fs) {
-        props.setProperty("GlassFish_Platform", "Static");
+        props.setProperty("AnLingXin_Platform", "Static");
         if (fs != null) {
             String instanceRoot = fs.instanceRoot != null ? fs.instanceRoot.getAbsolutePath() : null;
             String installRoot = fs.installRoot != null ? fs.installRoot.getAbsolutePath() : instanceRoot;

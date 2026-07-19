@@ -114,7 +114,7 @@
 
 [#|2012-10-19T15:27:29.007-0400|INFO|44.0|javax.enterprise.web|_ThreadID=72;_ThreadName=Thread-12;_TimeMillis=1350674849007;_LevelValue=800;_MessageID=AS-WEB-00024;|Created virtual server __asadmin|#]
 
-[#|2012-10-19T15:27:29.666-0400|INFO|44.0|org.apache.catalina.realm.JAASRealm|_ThreadID=72;_ThreadName=Thread-12;_TimeMillis=1350674849666;_LevelValue=800;|Setting JAAS app name glassfish-web|#]
+[#|2012-10-19T15:27:29.666-0400|INFO|44.0|org.apache.catalina.realm.JAASRealm|_ThreadID=72;_ThreadName=Thread-12;_TimeMillis=1350674849666;_LevelValue=800;|Setting JAAS app name alx-web|#]
 
 [#|2012-10-19T15:27:29.667-0400|INFO|44.0|javax.enterprise.web|_ThreadID=72;_ThreadName=Thread-12;_TimeMillis=1350674849667;_LevelValue=800;_MessageID=AS-WEB-00025;|Virtual server server loaded default web module |#]
 

@@ -72,7 +72,7 @@
             <param name="war.classes"
                    value="**/servlet/*.class"/>
             <param  name="hasWebclient" value="true"/>
-            <param name="glassfish-resources-ear.xml" value="descriptor/alx-resources.xml"/>
+            <param name="alx-resources-ear.xml" value="descriptor/alx-resources.xml"/>
 
         </antcall>
 

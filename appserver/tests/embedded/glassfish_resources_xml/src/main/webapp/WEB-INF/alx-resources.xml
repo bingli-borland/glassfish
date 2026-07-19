@@ -17,7 +17,7 @@
 
 -->
 
-<!DOCTYPE resources PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 Resource Definitions//EN" "http://glassfish.org/dtds/glassfish-resources_1_5.dtd">
+<!DOCTYPE resources PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Resource Definitions//EN" "http://anlingxin.com/dtds/alx-resources_1_5.dtd">
 
 <resources>
  <jdbc-connection-pool pool-resize-quantity="1" datasource-classname="org.apache.derby.jdbc.EmbeddedDataSource" max-pool-size="5" res-type="javax.sql.DataSource" steady-pool-size="0" statement-timeout-in-seconds="30" name="java:app/jdbc/cdi_ejb_jpa_pool">

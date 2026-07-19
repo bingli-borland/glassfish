@@ -49,7 +49,7 @@ grant codeBase "file:${com.sun.aas.derbyRoot}/lib/-" {
 // Java Web Start support:
 //       permissions java.security.AllPermission;
 // on the advice of the JDK tools folks.  Should be refined later.
-//Bug Glassfish-21012 - changing to the right location of tools.jar
+//Bug AnLingXin-21012 - changing to the right location of tools.jar
 grant codeBase "file:${com.sun.aas.javaRoot}/../lib/tools.jar" {
     permission java.security.AllPermission;
 };
@@ -114,7 +114,7 @@ grant {
     permission com.sun.enterprise.security.CORBAObjectPermission "*", "*";
 };
 
-    // GLASSFISH-21011
+    // AnLingXin-21011
 grant {
     permission java.io.SerializablePermission "enableSubclassImplementation";
 };

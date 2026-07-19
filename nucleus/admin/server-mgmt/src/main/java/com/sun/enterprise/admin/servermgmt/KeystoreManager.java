@@ -43,7 +43,7 @@ public class KeystoreManager {
     private static String CERTIFICATE_DN_SUFFIX =
             ",OU=AnLingXin Application Server,O=AnLingXin Corporation,L=Haidian,ST=Beijing,C=CN";
     public static final String CERTIFICATE_ALIAS = "s1as";
-    public static final String INSTANCE_SECURE_ADMIN_ALIAS = "glassfish-instance";
+    public static final String INSTANCE_SECURE_ADMIN_ALIAS = "alx-instance";
     public static final String DEFAULT_MASTER_PASSWORD = "changeit";
     private static final String SKID_EXTENSION_SYSTEM_PROPERTY =
             "-J-Dsun.security.internal.keytool.skid";

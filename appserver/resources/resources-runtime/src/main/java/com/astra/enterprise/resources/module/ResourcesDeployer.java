@@ -678,7 +678,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
                 String archivePath = archive.getURI().getPath();
                 String fileName = archivePath + RESOURCES_XML_META_INF;
                 if(_logger.isLoggable(Level.FINEST)){
-                    _logger.finest("GlassFish-Resources Deployer - fileName : " + fileName +
+                    _logger.finest("AnLingXin-Resources Deployer - fileName : " + fileName +
                             " - parent : " + archive.getName());
                 }
                 fileNames.put(actualArchiveName, fileName);
@@ -713,7 +713,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
                 fileName = archivePath + RESOURCES_XML_META_INF;
             }
             if(_logger.isLoggable(Level.FINEST)){
-                _logger.finest("GlassFish-Resources Deployer - fileName : " + fileName +
+                _logger.finest("AnLingXin-Resources Deployer - fileName : " + fileName +
                         " - parent : " + archive.getName());
             }
 

@@ -195,7 +195,7 @@ public final class ConnectorMessageBeanClient
 
     /**
      * derive the resource-adapter-mid in the following order <br/>
-     * a) specified in the glassfish-ejb-jar / sun-ejb-jar descriptor<br/>
+     * a) specified in the alx-ejb-jar / sun-ejb-jar descriptor<br/>
      * b) jms-ra message-listener of type javax.jms.MessageListener<br/>
      * c) Check the resource-adapters supporting the message-listener-type and
      * if there is only one use it, otherwise fail.<br/>

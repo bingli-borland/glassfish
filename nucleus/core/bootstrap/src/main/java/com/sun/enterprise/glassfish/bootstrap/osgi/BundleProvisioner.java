@@ -508,7 +508,7 @@ public class BundleProvisioner {
      * This is default implementation of {@link Customizer} which uses the URI of the Jar as location.
      * The default customizer uses following configuration properties:
      * <p/>
-     * glassfish.osgi.auto.install:
+     * alx.osgi.auto.install:
      * <p/>
      * This contains white space delimited list of absolute URIs to be installed.
      * If a URI represents a directory location, then it will be treated as if all the jar files from that
@@ -516,18 +516,18 @@ public class BundleProvisioner {
      * Bundles will be installed in the same order they are specified.
      * <p/>
      * <p/>
-     * glassfish.osgi.auto.start:
+     * alx.osgi.auto.start:
      * This contains white space delimited list of absolute URIs to be started.
      * If a URI represents a directory location, then it will be treated as if all the jar files from that
      * directory location (non-recursive) were specified instead. Although bundles will be started in the order
      * they are specified in this list, their eventual activation order depends on start level and/or activation policy.
      * <p/>
      * <p/>
-     * glassfish.osgi.auto.start.level.N, where N is > 0
+     * alx.osgi.auto.start.level.N, where N is > 0
      * This contains list of bundle URIs to be started at start level N.
      * <p/>
      * <p/>
-     * glassfish.osgi.auto.start.option:
+     * alx.osgi.auto.start.option:
      * This specifies the options used to start bundles. It is an integer and must confirm to the format accepted by
      * {@link Bundle#start(int)} method. The default is to use {@link Bundle#START_ACTIVATION_POLICY}. It also means
      * bundles will be started persistently by default. To start transiently, one has to specify explicitly.

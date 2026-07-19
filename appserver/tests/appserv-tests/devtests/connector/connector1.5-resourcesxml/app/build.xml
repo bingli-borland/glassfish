@@ -38,7 +38,7 @@
    <antcall target="ear-common">
 	<param name="appname" value="simplemdb"/>
 	<param name="application.xml" value="META-INF/application.xml"/>
-	<param name="glassfish-resources-ear.xml" value="src/META-INF/alx-resources.xml"/>
+	<param name="alx-resources-ear.xml" value="src/META-INF/alx-resources.xml"/>
    </antcall>
   </target>
 

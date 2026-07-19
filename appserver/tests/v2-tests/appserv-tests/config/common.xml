@@ -423,7 +423,7 @@ Variables Used:
   <mkdir dir="${build.classes.dir}/META-INF"/>   
   <copy file="${sun-application.xml}" tofile="${build.classes.dir}/META-INF/sun-application.xml"  	failonerror="false"/> 
   <copy file="${application.xml}" tofile="${build.classes.dir}/META-INF/application.xml"  	failonerror="false"/> 
-  <copy file="${glassfish-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
+  <copy file="${alx-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
   <jar jarfile="${assemble.dir}/${appname}App.ear"> 
     <fileset dir="${assemble.dir}">
       <include name="*.jar"/>
@@ -447,7 +447,7 @@ Variables Used:
   <mkdir dir="${assemble.dir}"/>
   <mkdir dir="${build.classes.dir}/META-INF"/>    
   <copy file="${sun-application.xml}" tofile="${build.classes.dir}/META-INF/sun-application.xml"  	failonerror="false"/> 
-  <copy file="${glassfish-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
+  <copy file="${alx-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
   <ear earfile="${assemble.dir}/${appname}App.ear" 
     appxml="${application.xml}">
     <fileset dir="${assemble.dir}">
@@ -1855,7 +1855,7 @@ AS_ADMIN_MASTERPASSWORD=${master.password}
 
     <target name="start-server-unix" if="isUnix">
         <exec executable="${env.S1AS_HOME}/bin/asadmin">
-            <env key="GlassFish_Platform" value="Felix"/>
+            <env key="AnLingXin_Platform" value="Felix"/>
             <arg value="start-domain"/>
         </exec>
         <sleep seconds="10"/>
@@ -1863,7 +1863,7 @@ AS_ADMIN_MASTERPASSWORD=${master.password}
 
     <target name="start-server-windows" if="isWindows">
         <exec executable="cmd" spawn="true">
-            <env key="GlassFish_Platform" value="Felix"/>
+            <env key="AnLingXin_Platform" value="Felix"/>
             <arg value="/c"/>
             <arg value="${env.S1AS_HOME}\bin\asadmin.bat"/>
             <arg value="start-domain"/>

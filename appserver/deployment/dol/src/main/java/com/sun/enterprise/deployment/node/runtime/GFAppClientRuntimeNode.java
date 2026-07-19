@@ -38,7 +38,7 @@ public class GFAppClientRuntimeNode extends AppClientRuntimeNode {
      * @return the XML tag associated with this XMLNode
      */
     protected XMLElement getXMLRootTag() {
-        return new XMLElement(RuntimeTagNames.GF_APPCLIENT_RUNTIME_TAG);
+        return new XMLElement(RuntimeTagNames.ALX_APPCLIENT_RUNTIME_TAG);
     }    
     
     /** 
@@ -63,6 +63,6 @@ public class GFAppClientRuntimeNode extends AppClientRuntimeNode {
     */
    public static String registerBundle(Map publicIDToDTD) {    
        publicIDToDTD.put(DTDRegistry.GF_APPCLIENT_602_DTD_PUBLIC_ID, DTDRegistry.GF_APPCLIENT_602_DTD_SYSTEM_ID);
-       return RuntimeTagNames.GF_APPCLIENT_RUNTIME_TAG;       
+       return RuntimeTagNames.ALX_APPCLIENT_RUNTIME_TAG;       
    }    
 }

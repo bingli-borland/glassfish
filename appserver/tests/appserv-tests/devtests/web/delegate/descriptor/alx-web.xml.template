@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE glassfish-web-app PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 Servlet 3.0//EN" "http://glassfish.org/dtds/glassfish-web-app_3_0-1.dtd">
 <!--
 
-    Copyright (c) 2017, 2018 Oracle and/or its affiliates. All rights reserved.
+    Copyright (c) 2010, 2018 Oracle and/or its affiliates. All rights reserved.
 
     This program and the accompanying materials are made available under the
     terms of the Eclipse Public License v. 2.0, which is available at
@@ -18,11 +17,9 @@
 
 -->
 
-<glassfish-web-app>
-  <context-root>altwar</context-root>
-  <session-config>
-    <session-manager/>
-  </session-config>
-  <class-loader delegate="true"/>
-  <jsp-config/>
-</glassfish-web-app>
+<!DOCTYPE alx-web-app PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Servlet 3.0//EN" "http://anlingxin.com/dtds/alx-web-app_3_0-1.dtd">
+
+<alx-web-app>
+    <description>tomcat-test</description>
+    <class-loader delegate="false"/>
+</alx-web-app>

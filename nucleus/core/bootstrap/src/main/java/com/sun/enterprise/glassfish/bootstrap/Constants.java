@@ -17,7 +17,7 @@ package com.sun.enterprise.glassfish.bootstrap;
  * @author Sanjeeb.Sahoo@Sun.COM
  */
 public final class Constants {
-    public final static String PLATFORM_PROPERTY_KEY = "GlassFish_Platform";
+    public final static String PLATFORM_PROPERTY_KEY = "AnLingXin_Platform";
     // bundle containing module startup
     public final static String GF_KERNEL = "com.astra.enterprise.core.kernel";
     public static final String ARGS_PROP = "com.sun.enterprise.glassfish.bootstrap.args";

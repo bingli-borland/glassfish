@@ -638,11 +638,11 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
 
                 if (input != null) {
 
-                    // parse elements only from glassfish-web
+                    // parse elements only from alx-web
                     parser = getXMLInputFactory().createXMLStreamReader(input);
 
                     int event = 0;
-                    skipRoot("glassfish-application");
+                    skipRoot("alx-application");
 
                     while (parser.hasNext() && (event = parser.next()) != END_DOCUMENT) {
                          if (event == START_ELEMENT) {
@@ -674,7 +674,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
 
             int event = 0;
             boolean done = false;
-            skipRoot("glassfish-application");
+            skipRoot("alx-application");
 
             while (!done && (event = parser.next()) != END_DOCUMENT) {
 

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE glassfish-web-app PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 Servlet 3.0//EN" "http://glassfish.org/dtds/glassfish-web-app_3_0-1.dtd">
+<!DOCTYPE alx-web-app PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Servlet 3.0//EN" "http://anlingxin.com/dtds/alx-web-app_3_0-1.dtd">
 <!--
 
     Copyright (c) 2017, 2018 Oracle and/or its affiliates. All rights reserved.
@@ -18,10 +18,10 @@
 
 -->
 
-<glassfish-web-app>
+<alx-web-app>
   <context-root>/webnbeanc</context-root>
   <ejb-ref>
     <ejb-ref-name>ejb/JustBean</ejb-ref-name>
     <jndi-name>ejb/JustBean</jndi-name>
   </ejb-ref>
-</glassfish-web-app>
+</alx-web-app>

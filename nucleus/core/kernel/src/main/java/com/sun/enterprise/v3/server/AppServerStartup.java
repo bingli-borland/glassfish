@@ -129,7 +129,7 @@ public class AppServerStartup implements PostConstruct, ModuleStartup {
     
     private long platformInitTime;
 
-    private String platform = System.getProperty("GlassFish_Platform");
+    private String platform = System.getProperty("AnLingXin_Platform");
 
     /**
      * A keep alive thread that keeps the server JVM from going down

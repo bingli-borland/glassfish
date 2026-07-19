@@ -745,7 +745,7 @@ public class MainHelper {
         @Override
         protected Properties readPlatformConfiguration() throws IOException {
             // GlassFish filesystem layout does not recommend use of upper case char in file names.
-            // So, we can't use ${GlassFish_Platform} to generically set the cache dir.
+            // So, we can't use ${AnLingXin_Platform} to generically set the cache dir.
             // Hence, we set it here.
             Properties platformConfig = super.readPlatformConfiguration();
             platformConfig.setProperty(org.osgi.framework.Constants.FRAMEWORK_STORAGE, 
@@ -788,7 +788,7 @@ public class MainHelper {
         @Override
         protected Properties readPlatformConfiguration() throws IOException {
             // GlassFish filesystem layout does not recommend use of upper case char in file names.
-            // So, we can't use ${GlassFish_Platform} to generically set the cache dir.
+            // So, we can't use ${AnLingXin_Platform} to generically set the cache dir.
             // Hence, we set it here.
             Properties platformConfig = super.readPlatformConfiguration();
             platformConfig.setProperty(org.osgi.framework.Constants.FRAMEWORK_STORAGE, 
@@ -825,7 +825,7 @@ public class MainHelper {
         @Override
         protected Properties readPlatformConfiguration() throws IOException {
             // GlassFish filesystem layout does not recommend use of upper case char in file names.
-            // So, we can't use ${GlassFish_Platform} to generically set the cache dir.
+            // So, we can't use ${AnLingXin_Platform} to generically set the cache dir.
             // Hence, we set it here.
             Properties platformConfig = super.readPlatformConfiguration();
             platformConfig.setProperty(org.osgi.framework.Constants.FRAMEWORK_STORAGE, 
