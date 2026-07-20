@@ -1263,6 +1263,12 @@ public class PECoyoteConnector extends Connector {
             }
             sslProtocolsBuf.append("TLSv1.2");
         }
+        if (Boolean.valueOf(sslConfig.getTls13Enabled())) {
+            if (needComma) {
+                sslProtocolsBuf.append(", ");
+            }
+            sslProtocolsBuf.append("TLSv1.3");
+        }
         if (Boolean.valueOf(sslConfig.getSsl3Enabled()) ||
                 Boolean.valueOf(sslConfig.getTlsEnabled())) {
             sslProtocolsBuf.append(", SSLv2Hello");

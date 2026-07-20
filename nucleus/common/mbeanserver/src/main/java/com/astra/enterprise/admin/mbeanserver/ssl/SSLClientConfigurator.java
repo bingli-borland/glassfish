@@ -399,6 +399,15 @@ public class SSLClientConfigurator {
         if (sslParams.getTlsEnabled()) {
             tmpSSLArtifactsList.add("TLSv1");
         }
+        if (sslParams.getTlsEnabled()) {
+            tmpSSLArtifactsList.add("TLSv1");
+        }
+        if (sslParams.getTls12Enabled()) {
+            tmpSSLArtifactsList.add("TLSv1.2");
+        }
+        if (sslParams.getTls13Enabled()) {
+            tmpSSLArtifactsList.add("TLSv1.3");
+        }
         if (sslParams.getSsl3Enabled() || sslParams.getTlsEnabled()) {
             tmpSSLArtifactsList.add("SSLv2Hello");
         }

@@ -34,6 +34,8 @@ import com.astra.enterprise.grizzly.config.dom.Protocol;
 import com.astra.enterprise.grizzly.config.dom.Ssl;
 import com.astra.enterprise.grizzly.config.ssl.SSLImplementation;
 import com.astra.enterprise.grizzly.config.ssl.ServerSocketFactory;
+import static com.astra.enterprise.grizzly.config.dom.Ssl.TLS12;
+import static com.astra.enterprise.grizzly.config.dom.Ssl.TLS13;
 import org.glassfish.grizzly.localization.LogMessages;
 import org.glassfish.grizzly.ssl.SSLContextConfigurator;
 import org.glassfish.grizzly.ssl.SSLEngineConfigurator;
@@ -52,11 +54,45 @@ public class SSLConfigurator extends SSLEngineConfigurator {
      */
     private final Ssl ssl;
     protected final Provider<SSLImplementation> sslImplementation;
+    private String sniCertAlias;
+
+    /**
+     * Static constants for initializeSSLContext
+     */
+    //Keystore properties
+    public static final String KEYSTORE_ATTR = "keystore";
+    public static final String KEYSTORE_PROP = "javax.net.ssl.keyStore";
+    public static final String KEYSTORE_TYPE_ATTR = "keystoreType";
+    public static final String KEYSTORE_TYPE_PROP =  "javax.net.ssl.keyStoreType";
+    public static final String KEYSTORE_PASS_ATTR = "keystorePass";
+    public static final String KEYSTORE_PASS_PROP = "javax.net.ssl.keyStorePassword";
+    public static final String ADDITIONAL_KEY_STORES_ATTR = "additionalKeystores";
+    public static final String ADDITIONAL_KEY_STORES_PROP = "fish.payara.ssl.additionalKeyStores";
+
+    //Truststore properties
+    public static final String TRUSTSTORE_ATTR = "truststore";
+    public static final String TRUSTSTORE_PROP = "javax.net.ssl.trustStore";
+    public static final String ADDITIONAL_TRUST_STORES_ATTR = "additionalTrustStores";
+    public static final String ADDITIONAL_TRUST_STORES_PROP = "fish.payara.ssl.additionalTrustStores";
+    public static final String TRUSTSTORE_TYPE_ATTR = "truststoreType";
+    public static final String TRUSTSTORE_TYPE_PROP =  "javax.net.ssl.trustStoreType";
+    public static final String TRUSTSTORE_PASS_ATTR = "truststorePass";
+    public static final String TRUSTSTORE_PASS_PROP = "javax.net.ssl.trustStorePassword";
+
+    //TLS properties
+    public static final String TLS_SESSION_TIMEOUT_ATTR = "tlsSessionTimeout";
+    public static final String TLS_SESSION_TIMEOUT_PROP = "javax.net.ssl.sessionTimeout";
+    public static final String TLS_SESSION_CACHE_SIZE_ATTR = "tlsSessionCacheSize";
+    public static final String TLS_SESSION_CACHE_SIZE_PROP = "javax.net.ssl.sessionCacheSize";
+
+    //Default value properties
+    public static final String DEFAULT_KEYSTORE_TYPE = "JKS";
+    public static final String DEFAULT_KEYSTORE_PASSWORD = "changeit";
 
     @SuppressWarnings("unchecked")
     public SSLConfigurator(final ServiceLocator habitat, final Ssl ssl) {
         this.ssl = ssl;
-        
+
         Provider<SSLImplementation> sslImplementationLocal;
         final ServiceHandle<SSLImplementation> handle = habitat.getServiceHandle(SSLImplementation.class, ssl.getClassname());
         if (handle != null) {
@@ -93,7 +129,14 @@ public class SSLConfigurator extends SSLEngineConfigurator {
     public SSLImplementation getSslImplementation() {
         return sslImplementation.get();
     }
-    
+
+    /**
+     * Set the cert override
+     */
+    public void setSNICertAlias(String alias) {
+        sniCertAlias = alias;
+    }
+
     /**
      * Configures the SSL properties on the given PECoyoteConnector from the SSL config of the given HTTP listener.
      */
@@ -110,24 +153,12 @@ public class SSLConfigurator extends SSLEngineConfigurator {
 //                    needClientAuth = true;
 //                }
                 // ssl protocol variants
-                if (Boolean.parseBoolean(ssl.getSsl2Enabled())) {
-                    tmpSSLArtifactsList.add("SSLv2");
-                }
-                if (Boolean.parseBoolean(ssl.getSsl3Enabled())) {
-                    tmpSSLArtifactsList.add("SSLv3");
-                }
-                if (Boolean.parseBoolean(ssl.getTlsEnabled())) {
-                    tmpSSLArtifactsList.add("TLSv1");
-                }
-                if (Boolean.parseBoolean(ssl.getTls11Enabled())) {
-                    tmpSSLArtifactsList.add("TLSv1.1");
-                }
+
                 if (Boolean.parseBoolean(ssl.getTls12Enabled())) {
-                    tmpSSLArtifactsList.add("TLSv1.2");
+                    tmpSSLArtifactsList.add(TLS12);
                 }
-                if (Boolean.parseBoolean(ssl.getSsl3Enabled())
-                        || Boolean.parseBoolean(ssl.getTlsEnabled())) {
-                    tmpSSLArtifactsList.add("SSLv2Hello");
+                if (Boolean.parseBoolean(ssl.getTls13Enabled())) {
+                    tmpSSLArtifactsList.add(TLS13);
                 }
                 if (tmpSSLArtifactsList.isEmpty()) {
                     logEmptyWarning(ssl, "WEB0307: All SSL protocol variants disabled for network-listener {0},"
@@ -170,13 +201,13 @@ public class SSLConfigurator extends SSLEngineConfigurator {
                     enabledCipherSuites = ciphers;
                 }
             }
-            
+
             if (LOGGER.isLoggable(Level.FINE)) {
                 LOGGER.log(Level.FINE, "Enabled secure protocols={0}"
                         + "" + " ciphers={1}", new Object[]
                         {Arrays.toString(enabledProtocols), Arrays.toString(enabledCipherSuites)});
             }
-            
+
             return newSslContext;
         } catch (Exception e) {
             if (LOGGER.isLoggable(Level.WARNING)) {
@@ -204,22 +235,41 @@ public class SSLConfigurator extends SSLEngineConfigurator {
                     setAttribute(serverSF, "algorithm", ssl.getKeyAlgorithm(), null, null);
                 }
                 setAttribute(serverSF, "trustMaxCertLength", ssl.getTrustMaxCertLength(), null, null);
+
+                //key store settings
+                setAttribute(serverSF, KEYSTORE_ATTR, ssl.getKeyStore(), KEYSTORE_PROP, null);
+                setAttribute(serverSF, ADDITIONAL_KEY_STORES_ATTR, ssl.getKeyStore(), ADDITIONAL_KEY_STORES_PROP, null);
+                setAttribute(serverSF, KEYSTORE_TYPE_ATTR, ssl.getKeyStoreType(), KEYSTORE_TYPE_PROP, DEFAULT_KEYSTORE_TYPE);
+                setAttribute(serverSF, KEYSTORE_PASS_ATTR, getKeyStorePassword(ssl), KEYSTORE_PASS_PROP, DEFAULT_KEYSTORE_PASSWORD);
+
+                //trust store settings
+                setAttribute(serverSF, TRUSTSTORE_ATTR, ssl.getTrustStore(), TRUSTSTORE_PROP, null);
+                setAttribute(serverSF, ADDITIONAL_TRUST_STORES_ATTR, ssl.getTrustStore(), ADDITIONAL_TRUST_STORES_PROP, null);
+                setAttribute(serverSF, TRUSTSTORE_TYPE_ATTR, ssl.getTrustStoreType(), TRUSTSTORE_TYPE_PROP, DEFAULT_KEYSTORE_TYPE);
+                setAttribute(serverSF, TRUSTSTORE_PASS_ATTR , getTrustStorePassword(ssl), TRUSTSTORE_PASS_PROP, DEFAULT_KEYSTORE_PASSWORD);
+                setAttribute(serverSF, TLS_SESSION_TIMEOUT_ATTR, ssl.getTlsSessionTimeout(), TLS_SESSION_TIMEOUT_PROP, null);
+                setAttribute(serverSF, TLS_SESSION_CACHE_SIZE_ATTR, ssl.getTlsSessionCacheSize(), TLS_SESSION_CACHE_SIZE_PROP, null);
+            } else {
+                //key store settings
+                setAttribute(serverSF, KEYSTORE_ATTR, null, KEYSTORE_PROP, null);
+                setAttribute(serverSF, ADDITIONAL_KEY_STORES_ATTR, null, ADDITIONAL_KEY_STORES_PROP, null);
+                setAttribute(serverSF, KEYSTORE_TYPE_ATTR, null, KEYSTORE_TYPE_PROP, DEFAULT_KEYSTORE_TYPE);
+                setAttribute(serverSF, KEYSTORE_PASS_ATTR, null, KEYSTORE_PASS_PROP, DEFAULT_KEYSTORE_PASSWORD);
+
+                //trust store settings
+                setAttribute(serverSF, TRUSTSTORE_ATTR, null, TRUSTSTORE_PROP, null);
+                setAttribute(serverSF, ADDITIONAL_TRUST_STORES_ATTR, null, ADDITIONAL_TRUST_STORES_PROP, null);
+                setAttribute(serverSF, TRUSTSTORE_TYPE_ATTR, null, TRUSTSTORE_TYPE_PROP, DEFAULT_KEYSTORE_TYPE);
+                setAttribute(serverSF, TRUSTSTORE_PASS_ATTR , null, TRUSTSTORE_PASS_PROP , DEFAULT_KEYSTORE_PASSWORD);
+
             }
-            // key store settings
-            setAttribute(serverSF, "keystore", ssl != null ? ssl.getKeyStore() : null, "javax.net.ssl.keyStore", null);
-            setAttribute(serverSF, "keystoreType", ssl != null ? ssl.getKeyStoreType() : null, "javax.net.ssl.keyStoreType",
-                    "JKS");
-            setAttribute(serverSF, "keystorePass", ssl != null ? getKeyStorePassword(ssl) : null,
-                    "javax.net.ssl.keyStorePassword", "changeit");
-            // trust store settings
-            setAttribute(serverSF, "truststore", ssl != null ? ssl.getTrustStore() : null, "javax.net.ssl.trustStore",
-                    null);
-            setAttribute(serverSF, "truststoreType", ssl != null ? ssl.getTrustStoreType() : null,
-                    "javax.net.ssl.trustStoreType", "JKS");
-            setAttribute(serverSF, "truststorePass", ssl != null ? getTrustStorePassword(ssl) : null,
-                    "javax.net.ssl.trustStorePassword", "changeit");
+
             // cert nick name
-            serverSF.setAttribute("keyAlias", ssl != null ? ssl.getCertNickname() : null);
+            String certAlias = ssl != null ? ssl.getCertNickname() : null;
+            if (sniCertAlias != null) {
+                certAlias = sniCertAlias;
+            }
+            serverSF.setAttribute("keyAlias", certAlias);
             serverSF.init();
             newSslContext = serverSF.getSSLContext();
             CipherInfo.updateCiphers(newSslContext);
@@ -251,7 +301,7 @@ public class SSLConfigurator extends SSLEngineConfigurator {
     }
 
     private static void setAttribute(final ServerSocketFactory serverSF, final String name, final String value,
-            final String property, final String defaultValue) {
+                                     final String property, final String defaultValue) {
         serverSF.setAttribute(name, value == null ? System.getProperty(property, defaultValue) : value);
     }
 
@@ -363,6 +413,12 @@ public class SSLConfigurator extends SSLEngineConfigurator {
             return configureSSL();
         }
 
+        // Grizzly 2.3.28 introduced a new method on the base class which must be overridden
+        @Override
+        public SSLContext createSSLContext(boolean throwException) {
+            return configureSSL();
+        }
+
         @Override
         public boolean validateConfiguration(boolean needsKeyStore) {
             return super.validateConfiguration(needsKeyStore);
@@ -438,10 +494,6 @@ public class SSLConfigurator extends SSLEngineConfigurator {
             throw new IllegalStateException("The configuration is immutable");
         }
 
-        @Override
-        public SSLContext createSSLContext(final boolean throwException) {
-            return configureSSL();
-        }
     }
 
     private String getKeyStorePassword(Ssl ssl) {
@@ -464,7 +516,7 @@ public class SSLConfigurator extends SSLEngineConfigurator {
         try {
             final SecurePasswordProvider provider =
                     (SecurePasswordProvider) Utils.newInstance(storePasswordProvider);
-            
+
             assert provider != null;
             return provider.getPassword();
         } catch (Exception e) {
@@ -488,18 +540,18 @@ public class SSLConfigurator extends SSLEngineConfigurator {
         private static final short TLS = 0x4;
         // The old names mapped to the standard names as existed
         private static final String[][] OLD_CIPHER_MAPPING = {
-            // IWS 6.x or earlier
-            {"rsa_null_md5", "SSL_RSA_WITH_NULL_MD5"},
-            {"rsa_null_sha", "SSL_RSA_WITH_NULL_SHA"},
-            {"rsa_rc4_40_md5", "SSL_RSA_EXPORT_WITH_RC4_40_MD5"},
-            {"rsa_rc4_128_md5", "SSL_RSA_WITH_RC4_128_MD5"},
-            {"rsa_rc4_128_sha", "SSL_RSA_WITH_RC4_128_SHA"},
-            {"rsa_3des_sha", "SSL_RSA_WITH_3DES_EDE_CBC_SHA"},
-            {"fips_des_sha", "SSL_RSA_WITH_DES_CBC_SHA"},
-            {"rsa_des_sha", "SSL_RSA_WITH_DES_CBC_SHA"},
-            // backward compatible with AS 9.0 or earlier
-            {"SSL_RSA_WITH_NULL_MD5", "SSL_RSA_WITH_NULL_MD5"},
-            {"SSL_RSA_WITH_NULL_SHA", "SSL_RSA_WITH_NULL_SHA"}
+                // IWS 6.x or earlier
+                {"rsa_null_md5", "SSL_RSA_WITH_NULL_MD5"},
+                {"rsa_null_sha", "SSL_RSA_WITH_NULL_SHA"},
+                {"rsa_rc4_40_md5", "SSL_RSA_EXPORT_WITH_RC4_40_MD5"},
+                {"rsa_rc4_128_md5", "SSL_RSA_WITH_RC4_128_MD5"},
+                {"rsa_rc4_128_sha", "SSL_RSA_WITH_RC4_128_SHA"},
+                {"rsa_3des_sha", "SSL_RSA_WITH_3DES_EDE_CBC_SHA"},
+                {"fips_des_sha", "SSL_RSA_WITH_DES_CBC_SHA"},
+                {"rsa_des_sha", "SSL_RSA_WITH_DES_CBC_SHA"},
+                // backward compatible with AS 9.0 or earlier
+                {"SSL_RSA_WITH_NULL_MD5", "SSL_RSA_WITH_NULL_MD5"},
+                {"SSL_RSA_WITH_NULL_SHA", "SSL_RSA_WITH_NULL_SHA"}
         };
 
         private static final Map<String,CipherInfo> ciphers =
@@ -526,8 +578,8 @@ public class SSLConfigurator extends SSLEngineConfigurator {
          * @param protocolVersion
          */
         private CipherInfo(final String configName,
-                final String cipherName,
-                final short protocolVersion) {
+                           final String cipherName,
+                           final short protocolVersion) {
             this.configName = configName;
             this.cipherName = cipherName;
             this.protocolVersion = protocolVersion;
@@ -536,7 +588,7 @@ public class SSLConfigurator extends SSLEngineConfigurator {
         public static void updateCiphers(final SSLContext sslContext) {
             SSLServerSocketFactory factory = sslContext.getServerSocketFactory();
             String[] supportedCiphers = factory.getDefaultCipherSuites();
-            
+
             ciphersLock.writeLock().lock();
             try {
                 for (int i = 0, len = supportedCiphers.length; i < len; i++) {

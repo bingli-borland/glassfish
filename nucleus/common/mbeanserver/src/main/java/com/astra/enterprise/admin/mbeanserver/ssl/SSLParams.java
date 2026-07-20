@@ -55,9 +55,11 @@ public class SSLParams {
     private String crlFile;
     private String ssl2Ciphers;
     private Boolean ssl2Enabled = false;
-    private Boolean ssl3Enabled = true;
+    private Boolean ssl3Enabled = false;
     private String ssl3TlsCiphers;
-    private Boolean tlsEnabled=true;
+    private Boolean tlsEnabled=false;
+    private Boolean tls12Enabled=true;
+    private Boolean tls13Enabled=true;
     private Boolean tlsRollBackEnabled=false;
 
 
@@ -296,6 +298,21 @@ public class SSLParams {
         this.tlsEnabled = Boolean.parseBoolean(tlsEnabled);
     }
 
+    public Boolean getTls12Enabled() {
+        return tls12Enabled;
+    }
+
+    public void setTls12Enabled(Boolean tls12Enabled) {
+        this.tls12Enabled = tls12Enabled;
+    }
+
+    public Boolean getTls13Enabled() {
+        return tls13Enabled;
+    }
+
+    public void setTls13Enabled(Boolean tls13Enabled) {
+        this.tls13Enabled = tls13Enabled;
+    }
 
     /**
      * Determines whether TLS rollback is enabled. TLS rollback should be enabled for Microsoft Internet Explorer 5.0
