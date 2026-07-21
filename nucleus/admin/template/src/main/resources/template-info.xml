@@ -17,7 +17,7 @@
 
 -->
 
-<domain-template-info xmlns="http://xmlns.anlingxin.com/cie/alx/domain-template"
+<domain-template-info xmlns="http://xmlns.astra.com/cie/astra/domain-template"
     version="4.0.0.0"
     type="Domain Template"
     name="Basic Nucleus Domain"

@@ -164,7 +164,7 @@ public final class TestEnv {
     private static final String INFO_DIRECTORY = "init-info";
     /** The file name stores the basic domain information. */
     private static final String DOMAIN_INFO_XML = "domain-info.xml";
-    private final static String DEFUALT_TEMPLATE_RELATIVE_PATH = "common" + File.separator + "templates" + File.separator + "alx";
+    private final static String DEFUALT_TEMPLATE_RELATIVE_PATH = "common" + File.separator + "templates" + File.separator + "astra";
 
     static {
         isHadas = Boolean.getBoolean("HADAS")

@@ -32,7 +32,7 @@ import java.util.zip.ZipEntry;
 
 public class ModuleExtractor {
 
-    private static final Logger logger = Logger.getLogger("embedded-alx");
+    private static final Logger logger = Logger.getLogger("embedded-astra");
 
     private static String MODULES_DIR_PREFIX = "modules";
     private static String MODULES_DIR_SUFFIX = "_jar/";

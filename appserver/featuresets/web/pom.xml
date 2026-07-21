@@ -59,7 +59,7 @@
         <!-- glassfish-common -->
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-naming</artifactId>
+            <artifactId>astra-naming</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -252,7 +252,7 @@
         <!-- glassfish-grizzly-full -->
         <dependency>
             <groupId>com.astra.enterprise.main.grizzly</groupId>
-            <artifactId>alx-grizzly-extra-all</artifactId>
+            <artifactId>astra-grizzly-extra-all</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -451,7 +451,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.loadbalancer</groupId>
-            <artifactId>alx-load-balancer-connector</artifactId>
+            <artifactId>astra-load-balancer-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -747,7 +747,7 @@
       -->
         <dependency>
             <groupId>com.astra.enterprise.main.connectors</groupId>
-            <artifactId>alx-connectors-connector</artifactId>
+            <artifactId>astra-connectors-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -824,7 +824,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-ee-api</artifactId>
+            <artifactId>astra-ee-api</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -861,7 +861,7 @@
         <!-- glassfish-web -->
         <dependency>
             <groupId>com.astra.enterprise.main.web</groupId>
-            <artifactId>alx-web-connector</artifactId>
+            <artifactId>astra-web-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -1271,7 +1271,7 @@
         </dependency>
        <dependency>
            <groupId>com.astra.enterprise.main.persistence</groupId>
-           <artifactId>alx-jpa-connector</artifactId>
+           <artifactId>astra-jpa-connector</artifactId>
            <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -1293,7 +1293,7 @@
         </dependency>
         <dependency>
            <groupId>com.astra.enterprise.main.persistence</groupId>
-           <artifactId>alx-oracle-jdbc-driver-packages</artifactId>
+           <artifactId>astra-oracle-jdbc-driver-packages</artifactId>
            <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -1410,7 +1410,7 @@
         <!-- glassfish-ejb-lite -->
         <dependency>
             <groupId>com.astra.enterprise.main.ejb</groupId>
-            <artifactId>alx-ejb-connector</artifactId>
+            <artifactId>astra-ejb-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -1594,7 +1594,7 @@
         </dependency>
         <dependency>
               <groupId>com.astra.enterprise.main.web</groupId>
-            <artifactId>alx-weld-connector</artifactId>
+            <artifactId>astra-weld-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -1767,7 +1767,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.admingui.connector</groupId>
-            <artifactId>alx-admingui-connector</artifactId>
+            <artifactId>astra-admingui-connector</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>

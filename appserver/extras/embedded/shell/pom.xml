@@ -27,7 +27,7 @@
         <relativePath>../../pom.xml</relativePath>
     </parent>
 
-    <artifactId>alx-embedded-shell-jar</artifactId>
+    <artifactId>astra-embedded-shell-jar</artifactId>
     <version>1.0</version>
     <modelVersion>4.0.0</modelVersion>
 

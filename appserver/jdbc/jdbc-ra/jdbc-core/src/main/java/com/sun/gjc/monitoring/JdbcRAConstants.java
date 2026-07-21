@@ -44,7 +44,7 @@ public interface JdbcRAConstants {
     /**
      * Represents module provider name.
      */
-    public static final String Astra = "alx";
+    public static final String Astra = "astra";
 
     /**
      * Represents the module name

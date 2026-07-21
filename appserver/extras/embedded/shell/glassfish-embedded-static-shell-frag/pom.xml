@@ -26,7 +26,7 @@
         <relativePath>../../../pom.xml</relativePath>
     </parent>
 
-    <artifactId>alx-embedded-static-shell-frag</artifactId>
+    <artifactId>astra-embedded-static-shell-frag</artifactId>
     <name>Embedded Astra Static Shell dist. fragment</name>
     <modelVersion>4.0.0</modelVersion>
 
@@ -76,7 +76,7 @@
                         <configuration>
                             <tasks>
                                 <!-- place the manifest-only jar into the location we want, relative to target/classes  -->
-                                <resolveArtifact artifactId="alx-embedded-static-shell" tofile="target/classes/as/lib/embedded/alx-embedded-static-shell.jar" />
+                                <resolveArtifact artifactId="astra-embedded-static-shell" tofile="target/classes/as/lib/embedded/astra-embedded-static-shell.jar" />
                             </tasks>
                         </configuration>
                         <goals>
@@ -91,7 +91,7 @@
     <dependencies>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>alx-embedded-static-shell</artifactId>
+            <artifactId>astra-embedded-static-shell</artifactId>
 	    <version>${project.version}</version>
 	    <optional>true</optional>
         </dependency>

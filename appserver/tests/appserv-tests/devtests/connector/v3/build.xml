@@ -209,7 +209,7 @@
 
     <target name="clean-file">
         <delete  file="connector.output" failonerror="false"/>
-        <delete  file="alx-resources-xml-tests.output" failonerror="false"/>
+        <delete  file="astra-resources-xml-tests.output" failonerror="false"/>
     </target>
 
     <target name="connector_group_1">
@@ -323,8 +323,8 @@
         <echo message="@@## rar-accessibility ##@@"/>
         <ant dir="rar-accessibility" target="all"/>
 
-        <echo message="@@## alx-resources-xml tests ##@@"/>
-        <antcall target="alx-resources-xml-tests"/>
+        <echo message="@@## astra-resources-xml tests ##@@"/>
+        <antcall target="astra-resources-xml-tests"/>
 
         <echo message="@@## osgi-resources-test ##@@"/>
         <ant dir="osgi-resources-test" target="all"/>
@@ -494,10 +494,10 @@
         <record name="connector.output" action="stop"/>
     </target>
 
-    <target name="alx-resources-xml-tests">
+    <target name="astra-resources-xml-tests">
 
-        <delete  file="alx-resources-xml-tests.output" failonerror="false"/>
-        <record name="alx-resources-xml-tests.output" action="start"/>
+        <delete  file="astra-resources-xml-tests.output" failonerror="false"/>
+        <record name="astra-resources-xml-tests.output" action="start"/>
 
         <echo message="@@## connector1.5-resourcesxml ##@@"/>
         <ant dir="../connector1.5-resourcesxml" target="all"/>
@@ -547,7 +547,7 @@
         <!--echo message="@@## markconnectionasbad.xa.resources-xml ##@@"/>
         <ant dir="./../markconnectionasbad.xa.resources-xml" target="all"/-->
 
-        <record name="alx-resources-xml-tests.output" action="stop"/>
+        <record name="astra-resources-xml-tests.output" action="stop"/>
 
     </target>
 
@@ -579,7 +579,7 @@
     </target>
 
     <target name="clean-all">
-        <delete  file="alx-resources-xml-tests.output" failonerror="false"/>
+        <delete  file="astra-resources-xml-tests.output" failonerror="false"/>
         <delete  file="connector.output" failonerror="false"/>
         <record name="connector.output" action="start"/>
 

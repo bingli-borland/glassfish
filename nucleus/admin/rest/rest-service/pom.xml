@@ -38,7 +38,7 @@
         
         <dependency>
             <groupId>com.astra.enterprise.main.admin</groupId>
-            <artifactId>alx-restadmin-connector</artifactId>
+            <artifactId>astra-restadmin-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -66,7 +66,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
             <scope>provided</scope>
         </dependency>

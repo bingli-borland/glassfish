@@ -21,7 +21,7 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>alx-parent</artifactId>
+        <artifactId>astra-parent</artifactId>
         <version>1.0</version>
     </parent>
     <packaging>pom</packaging>
@@ -55,7 +55,7 @@
         <stage.dir>${project.build.directory}/${stage.dir.name}</stage.dir>
         <temp.dir>${project.build.directory}/dependency</temp.dir>
         <include.group.ids>com.astra.enterprise.main.packager,com.astra.enterprise.main.registration</include.group.ids>
-        <template.jar>${stage.dir}/${install.dir.name}/as/common/templates/alx/appserver-domain.jar</template.jar>
+        <template.jar>${stage.dir}/${install.dir.name}/as/common/templates/astra/appserver-domain.jar</template.jar>
         <create-domain.args>--user admin create-domain --template=${template.jar} --nopassword --savelogin=true --checkports=false --adminport 4848 --instanceport 8080 --keytooloptions CN=localhost domain1</create-domain.args>
     </properties>
 

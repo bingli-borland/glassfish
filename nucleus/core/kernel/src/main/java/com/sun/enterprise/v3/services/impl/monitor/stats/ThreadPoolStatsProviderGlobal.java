@@ -33,7 +33,7 @@ public class ThreadPoolStatsProviderGlobal extends ThreadPoolStatsProvider {
         super(name);
     }
 
-    @ProbeListener("alx:kernel:thread-pool:setMaxThreadsEvent")
+    @ProbeListener("astra:kernel:thread-pool:setMaxThreadsEvent")
     public void setMaxThreadsEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -42,7 +42,7 @@ public class ThreadPoolStatsProviderGlobal extends ThreadPoolStatsProvider {
         maxThreadsCount.setCount(maxNumberOfThreads);
     }
 
-    @ProbeListener("alx:kernel:thread-pool:setCoreThreadsEvent")
+    @ProbeListener("astra:kernel:thread-pool:setCoreThreadsEvent")
     public void setCoreThreadsEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -51,7 +51,7 @@ public class ThreadPoolStatsProviderGlobal extends ThreadPoolStatsProvider {
         coreThreadsCount.setCount(coreNumberOfThreads);
     }
 
-    @ProbeListener("alx:kernel:thread-pool:threadAllocatedEvent")
+    @ProbeListener("astra:kernel:thread-pool:threadAllocatedEvent")
     public void threadAllocatedEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -60,7 +60,7 @@ public class ThreadPoolStatsProviderGlobal extends ThreadPoolStatsProvider {
         currentThreadCount.increment();
     }
 
-    @ProbeListener("alx:kernel:thread-pool:threadReleasedEvent")
+    @ProbeListener("astra:kernel:thread-pool:threadReleasedEvent")
     public void threadReleasedEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -69,7 +69,7 @@ public class ThreadPoolStatsProviderGlobal extends ThreadPoolStatsProvider {
         currentThreadCount.decrement();
     }
 
-    @ProbeListener("alx:kernel:thread-pool:threadDispatchedFromPoolEvent")
+    @ProbeListener("astra:kernel:thread-pool:threadDispatchedFromPoolEvent")
     public void threadDispatchedFromPoolEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,
@@ -78,7 +78,7 @@ public class ThreadPoolStatsProviderGlobal extends ThreadPoolStatsProvider {
         currentThreadsBusy.increment();
     }
 
-    @ProbeListener("alx:kernel:thread-pool:threadReturnedToPoolEvent")
+    @ProbeListener("astra:kernel:thread-pool:threadReturnedToPoolEvent")
     public void threadReturnedToPoolEvent(
             @ProbeParam("monitoringId") String monitoringId,
             @ProbeParam("threadPoolName") String threadPoolName,

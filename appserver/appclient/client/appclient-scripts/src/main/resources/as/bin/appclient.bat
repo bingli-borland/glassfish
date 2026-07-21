@@ -77,6 +77,6 @@ rem for /F statement below will work correctly.  Spaces cause
 rem it great troubles.
 rem
 for %%a in ("%JAVA%") do set ACCJava=%%~sa%
-for %%a in ("%_AS_INSTALL%/lib/alx-client.jar") do set XCLASSPATH=%%~sa
+for %%a in ("%_AS_INSTALL%/lib/astra-client.jar") do set XCLASSPATH=%%~sa
 for /F "usebackq tokens=*" %%a in (`%ACCJava% -classpath %XCLASSPATH% com.astra.enterprise.appclient.client.CLIBootstrap`) do set javaCmd=%%a
 %javaCmd%

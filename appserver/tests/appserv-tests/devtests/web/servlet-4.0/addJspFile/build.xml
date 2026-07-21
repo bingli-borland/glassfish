@@ -82,7 +82,7 @@
            <pathelement location="${env.APS_HOME}/lib/reportbuilder.jar"/>
            <pathelement location="${env.APS_HOME}/lib/webtest.jar"/>
            <pathelement location="${env.S1AS_HOME}/modules/nucleus-grizzly-all.jar"/>
-           <pathelement location="${env.S1AS_HOME}/modules/alx-grizzly-extra-all.jar"/>
+           <pathelement location="${env.S1AS_HOME}/modules/astra-grizzly-extra-all.jar"/>
            <pathelement location="."/>
          </classpath>
         </java>

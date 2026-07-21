@@ -77,7 +77,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -107,17 +107,17 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.web</groupId>
-            <artifactId>alx-web-connector</artifactId>
+            <artifactId>astra-web-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.ejb</groupId>
-            <artifactId>alx-ejb-connector</artifactId>
+            <artifactId>astra-ejb-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.connectors</groupId>
-            <artifactId>alx-connectors-connector</artifactId>
+            <artifactId>astra-connectors-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

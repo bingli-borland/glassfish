@@ -2,7 +2,7 @@ This sample tests Server Sent Events. To test
 
 * Deploy the target/videoplayer.war file to the server avatar distribution
 
-$cd appserver/distributions/avatar/target/stage/alx/as/bin
+$cd appserver/distributions/avatar/target/stage/astra/as/bin
 $./asadmin start-domain
 $./asadmin deploy videoplayer.war
 

@@ -24,7 +24,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeParam;
  * @author Jagadish Ramu.
  */
 
-@ProbeProvider(moduleProviderName="alx", moduleName = "jca", probeProviderName = "work-management")
+@ProbeProvider(moduleProviderName="astra", moduleName = "jca", probeProviderName = "work-management")
 public class WorkManagementProbeProvider {
 
 

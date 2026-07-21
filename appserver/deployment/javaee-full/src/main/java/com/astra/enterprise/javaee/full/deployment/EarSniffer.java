@@ -113,7 +113,7 @@ public class EarSniffer extends GenericSniffer {
         final List<String> result = new ArrayList<String>();
         result.add("META-INF/application.xml");
         result.add("META-INF/sun-application.xml");
-        result.add("META-INF/alx-application.xml");
+        result.add("META-INF/astra-application.xml");
         result.add("META-INF/weblogic-application.xml");
         return result;
     }

@@ -365,7 +365,7 @@ public class SaxParserHandler extends DefaultHandler {
 
     protected static String localDTDFileName(String dtdFileName) {
       if (dtdFileName.startsWith("glassfish-")) {
-        return "alx-" + dtdFileName.substring("glassfish-".length());
+        return "astra-" + dtdFileName.substring("glassfish-".length());
       }
       return dtdFileName;
     }

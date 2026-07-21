@@ -35,7 +35,7 @@ import java.util.ArrayList;
  * In this case run the test like this:
  * #
  * ant -Dteststorun=sshnode -Dssh.host=adc2101159.us.oracle.com
- *    "-Dssh.installdir=/export/alx" all
+ *    "-Dssh.installdir=/export/astra" all
  *
  * If you want to use a different user for SSH login you can set ssh.user:
  *     -Dssh.user=hudson

@@ -1,12 +1,12 @@
-# Contributing to Eclipse AnLingXin
+# Contributing to Eclipse Astra
 
 Thanks for your interest in this project.
 
 ## Project description
 
-Eclipse AnLingXin is a complete application server that implements the Jakarta
-EE specification. AnLingXin includes implementations of all required and
-optional Jakarta EE APIs, and passes all Jakarta EE TCKs. AnLingXin also
+Eclipse Astra is a complete application server that implements the Jakarta
+EE specification. Astra includes implementations of all required and
+optional Jakarta EE APIs, and passes all Jakarta EE TCKs. Astra also
 includes a complete administration console, clustering support, and other
 developer and production focused tools and features.
 

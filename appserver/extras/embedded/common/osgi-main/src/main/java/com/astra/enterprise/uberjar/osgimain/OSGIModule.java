@@ -22,7 +22,7 @@ import java.util.logging.Logger;
 
 public class OSGIModule {
 
-    private static final Logger logger = Logger.getLogger("embedded-alx");
+    private static final Logger logger = Logger.getLogger("embedded-astra");
 
     private String location;
     private InputStream contentStream;

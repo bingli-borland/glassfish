@@ -23,10 +23,10 @@ import org.glassfish.external.probe.provider.annotations.ProbeParam;
 // The point is just to demonstrate how to listen to Astra probes
 
 public class ConnectionProbeListener {
-    private static final String ACCEPT = "alx:kernel:connection-queue:connectionAcceptedEvent";
+    private static final String ACCEPT = "astra:kernel:connection-queue:connectionAcceptedEvent";
 
     // this is what ProberServlet shows at runtime:
-    // alx:kernel:connection-queue:connectionAcceptedEvent (java.lang.String listenerName,
+    // astra:kernel:connection-queue:connectionAcceptedEvent (java.lang.String listenerName,
     // int connection, java.lang.String address)
     @ProbeListener(ACCEPT)
     public void accepted(
@@ -41,10 +41,10 @@ public class ConnectionProbeListener {
     }
 
     // this is what ProberServlet shows at runtime:
-    //alx:web:http-service:requestStartEvent (java.lang.String appName,
+    //astra:web:http-service:requestStartEvent (java.lang.String appName,
     // java.lang.String hostName, java.lang.String serverName,
     //int serverPort, java.lang.String contextPath, java.lang.String servletPath)
-    private static final String REQUEST = "alx:web:http-service:requestStartEvent";
+    private static final String REQUEST = "astra:web:http-service:requestStartEvent";
     @ProbeListener(REQUEST)
     public void startEvent(
             @ProbeParam("appName") String appName,

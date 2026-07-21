@@ -5,7 +5,7 @@ Steps for running EJB Development Tests
 1. Set the following variables:
 
 APS_HOME to the location of where v2/appserv-tests are checked out
-S1AS_HOME to <Astra install location>/alx/as
+S1AS_HOME to <Astra install location>/astra/as
 
 2. Make sure ant is in your path.  
 

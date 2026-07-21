@@ -45,7 +45,7 @@ import static org.junit.Assert.*;
  */
 public class XMLTest {
 
-    private static final String[] SAMPLE_XML_PATH = {"/sun-acc.xml", "/alx-acc.xml"};
+    private static final String[] SAMPLE_XML_PATH = {"/sun-acc.xml", "/astra-acc.xml"};
     
     private static final String FIRST_HOST = "glassfish.dev.java.net";
     private static final int FIRST_PORT = 3701;
@@ -149,8 +149,8 @@ public class XMLTest {
                 "-//Sun Microsystems Inc.//DTD Application Server 8.0 Application Client Container//EN",
                 "dtds/sun-application-client-container_1_2.dtd"),
             GLASSFISH_ACC(
-                "-//anlingxin.com//DTD Astra Application Server 3.1 Application Client Container//EN",
-                "dtds/alx-application-client-container_1_3.dtd");
+                "-//astra.com//DTD Astra Application Server 3.1 Application Client Container//EN",
+                "dtds/astra-application-client-container_1_3.dtd");
             
             private static final String SYSTEM_ID_PREFIX = "http://glassfish.org/";
             
@@ -168,13 +168,13 @@ public class XMLTest {
         private static final String SUN_ACC_PUBLIC_ID =
                 "-//Sun Microsystems Inc.//DTD Application Server 8.0 Application Client Container//EN";
         private static final String GLASSFISH_ACC_PUBLIC_ID =
-                "-//anlingxin.com//DTD Astra Application Server 3.1 Application Client Container//EN";
+                "-//astra.com//DTD Astra Application Server 3.1 Application Client Container//EN";
         private static final String SYSTEM_ID_PREFIX =
                 "http://glassfish.org/";
         private static final URI SUN_ACC_SYSTEM_ID_URI = 
                 URI.create(SYSTEM_ID_PREFIX + "dtds/sun-application-client-container_1_2.dtd");
         private static final URI GLASSFISH_ACC_SYSTEM_ID_URI = 
-                URI.create(SYSTEM_ID_PREFIX + "dtds/alx-application-client-container_1_3.dtd");
+                URI.create(SYSTEM_ID_PREFIX + "dtds/astra-application-client-container_1_3.dtd");
         
         private static final String LOCAL_PATH_PREFIX = "/glassfish/lib/";
 

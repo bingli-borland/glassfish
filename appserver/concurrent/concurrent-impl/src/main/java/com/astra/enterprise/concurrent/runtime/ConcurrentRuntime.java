@@ -298,7 +298,7 @@ public class ConcurrentRuntime implements PostConstruct, PreDestroy {
 
     private void scheduleInternalTimer() {
         if (internalScheduler == null) {
-            String name = "alx-internal";
+            String name = "astra-internal";
             ManagedThreadFactoryImpl managedThreadFactory = new ManagedThreadFactoryImpl(
                     name + "-managedThreadFactory",
                     null,

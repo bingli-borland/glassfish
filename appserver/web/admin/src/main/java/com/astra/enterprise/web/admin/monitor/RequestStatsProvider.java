@@ -115,7 +115,7 @@ public class RequestStatsProvider {
         return processingTime;
     }
 
-    @ProbeListener("alx:web:http-service:requestStartEvent")
+    @ProbeListener("astra:web:http-service:requestStartEvent")
     public void requestStartEvent(
             @ProbeParam("appName") String appName,
             @ProbeParam("hostName") String hostName,
@@ -160,7 +160,7 @@ public class RequestStatsProvider {
         }
     }
 
-    @ProbeListener("alx:web:http-service:requestEndEvent")
+    @ProbeListener("astra:web:http-service:requestEndEvent")
     public void requestEndEvent(
             @ProbeParam("appName") String appName,
             @ProbeParam("hostName") String hostName,

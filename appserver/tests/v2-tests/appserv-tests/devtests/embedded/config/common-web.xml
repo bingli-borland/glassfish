@@ -137,18 +137,18 @@ Variables Used:
   <mkdir dir="${build.classes.dir}/tmp/WEB-INF/classes"/>
   <mkdir dir="${build.classes.dir}/tmp/WEB-INF/lib"/>
   <mkdir dir="lib"/>
-  <copy file="${alx-web.xml}"
-      tofile="${build.classes.dir}/tmp/WEB-INF/alx-web.xml" failonerror="false"/>
+  <copy file="${astra-web.xml}"
+      tofile="${build.classes.dir}/tmp/WEB-INF/astra-web.xml" failonerror="false"/>
   <copy file="${sun-web.xml}" 
       tofile="${build.classes.dir}/tmp/WEB-INF/sun-web.xml" failonerror="false"/>
-  <copy file="${alx-ejb-jar.xml}"
-      tofile="${build.classes.dir}/tmp/WEB-INF/alx-ejb-jar.xml" failonerror="false"/>
+  <copy file="${astra-ejb-jar.xml}"
+      tofile="${build.classes.dir}/tmp/WEB-INF/astra-ejb-jar.xml" failonerror="false"/>
   <copy file="${sun-ejb-jar.xml}" 
       tofile="${build.classes.dir}/tmp/WEB-INF/sun-ejb-jar.xml" failonerror="false"/>
   <copy file="${weblogic.xml}" 
       tofile="${build.classes.dir}/tmp/WEB-INF/weblogic.xml" failonerror="false"/>
-  <copy file="${alx-resources.xml}"
-      tofile="${build.classes.dir}/tmp/WEB-INF/alx-resources.xml" failonerror="false"/>
+  <copy file="${astra-resources.xml}"
+      tofile="${build.classes.dir}/tmp/WEB-INF/astra-resources.xml" failonerror="false"/>
   <copy todir="${build.classes.dir}/tmp/WEB-INF/lib" failonerror="false">
       <fileset dir="lib">
           <include name="**/*.jar"/>
@@ -208,9 +208,9 @@ Variables Used:
     </fileset>
     <fileset dir="${build.classes.dir}/tmp/" casesensitive="true">
       <include name="WEB-INF/web.xml"/>
-      <include name="WEB-INF/alx-web.xml"/>
-      <include name="WEB-INF/alx-ejb-jar.xml"/>
-      <include name="WEB-INF/alx-resources.xml"/>
+      <include name="WEB-INF/astra-web.xml"/>
+      <include name="WEB-INF/astra-ejb-jar.xml"/>
+      <include name="WEB-INF/astra-resources.xml"/>
       <include name="WEB-INF/sun-web.xml"/>
       <include name="WEB-INF/sun-ejb-jar.xml"/>
       <include name="WEB-INF/beans.xml"/>
@@ -252,7 +252,7 @@ Variables Used:
     ${beans.xml}
     ${persistence-orm.xml}    
     ${sun-ejb-jar.xml}    
-    ${alx-ejb-jar.xml}
+    ${astra-ejb-jar.xml}
     ${sun-cmp-mappings.xml}    
     ${metainf.dir}    
     ${ejbjar.files}
@@ -276,11 +276,11 @@ Variables Used:
   <copy file="${sun-ejb-jar.xml}" 
     tofile="${build.classes.dir}/META-INF/sun-ejb-jar.xml"
     failonerror="false"/>
-  <copy file="${alx-ejb-jar.xml}"
-    tofile="${build.classes.dir}/META-INF/alx-ejb-jar.xml"
+  <copy file="${astra-ejb-jar.xml}"
+    tofile="${build.classes.dir}/META-INF/astra-ejb-jar.xml"
     failonerror="false"/>
-  <copy file="${alx-resources.xml}"
-    tofile="${build.classes.dir}/META-INF/alx-resources.xml"
+  <copy file="${astra-resources.xml}"
+    tofile="${build.classes.dir}/META-INF/astra-resources.xml"
     failonerror="false"/>
   <copy file="${sun-cmp-mappings.xml}"
     tofile="${build.classes.dir}/META-INF/sun-cmp-mappings.xml"
@@ -296,8 +296,8 @@ Variables Used:
       <include name="persistence-orm.xml"/>
       <include name="webservices.xml"/>
       <include name="sun-ejb-jar.xml"/>
-      <include name="alx-resources.xml"/>
-      <include name="alx-ejb-jar.xml"/>
+      <include name="astra-resources.xml"/>
+      <include name="astra-ejb-jar.xml"/>
       <include name="sun-cmp-mappings.xml"/>
       <include name="beans.xml"/>
     </metainf>
@@ -389,7 +389,7 @@ Variables Used:
   <mkdir dir="${build.classes.dir}/META-INF"/>   
   <copy file="${sun-application.xml}" tofile="${build.classes.dir}/META-INF/sun-application.xml"  	failonerror="false"/> 
   <copy file="${application.xml}" tofile="${build.classes.dir}/META-INF/application.xml"  	failonerror="false"/> 
-  <copy file="${alx-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
+  <copy file="${astra-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/astra-resources.xml" failonerror="false"  filtering="true"/>
   <jar jarfile="${assemble.dir}/${appname}App.ear"> 
     <fileset dir="${assemble.dir}">
       <include name="*.jar"/>
@@ -398,7 +398,7 @@ Variables Used:
     <fileset dir="${build.classes.dir}">
 	<include name="META-INF/sun-application.xml"/>
 	<include name="META-INF/application.xml"/>
-        <include name="META-INF/alx-resources.xml"/>
+        <include name="META-INF/astra-resources.xml"/>
     </fileset>
     <fileset dir="${env.APS_HOME}" includes="lib/reporter.jar"/>
   </jar>        
@@ -413,7 +413,7 @@ Variables Used:
   <mkdir dir="${assemble.dir}"/>
   <mkdir dir="${build.classes.dir}/META-INF"/>    
   <copy file="${sun-application.xml}" tofile="${build.classes.dir}/META-INF/sun-application.xml"  	failonerror="false"/> 
-  <copy file="${alx-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
+  <copy file="${astra-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/astra-resources.xml" failonerror="false"  filtering="true"/>
   <ear earfile="${assemble.dir}/${appname}App.ear" 
     appxml="${application.xml}">
     <fileset dir="${assemble.dir}">
@@ -422,7 +422,7 @@ Variables Used:
     </fileset>
     <fileset dir="${build.classes.dir}">
 	<include name="META-INF/sun-application.xml"/>
-        <include name="META-INF/alx-resources.xml"/>
+        <include name="META-INF/astra-resources.xml"/>
     </fileset>
     <fileset dir="${env.APS_HOME}" includes="lib/reporter.jar"/>
   </ear>        
@@ -1180,7 +1180,7 @@ AS_ADMIN_MASTERPASSWORD=${master.password}
 
 <!-- run appclient in AppServ  -->
 <target name="runclient-common" depends="init-common">
-  <echo message="appclient -client ${assemble.dir}/${appname}AppClient.jar -name ${appname}Client -textauth -user j2ee -password j2ee -xml ${admin.domain.dir}/${admin.domain}/config/alx-acc.xml ${appclient.application.args}"/>
+  <echo message="appclient -client ${assemble.dir}/${appname}AppClient.jar -name ${appname}Client -textauth -user j2ee -password j2ee -xml ${admin.domain.dir}/${admin.domain}/config/astra-acc.xml ${appclient.application.args}"/>
   <exec executable="${APPCLIENT}" failonerror="false">
     <!-- set APPCPATH to include reporter.jar so that all app clients
          don't have to package the test framework in their apps -->
@@ -1190,7 +1190,7 @@ AS_ADMIN_MASTERPASSWORD=${master.password}
     <arg line="-textauth"/>
     <arg line="-user j2ee"/>
     <arg line="-password j2ee"/>
-    <arg line="-xml ${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+    <arg line="-xml ${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
     <arg line="${appclient.application.args}"/>
   </exec>
 
@@ -1400,7 +1400,7 @@ AS_ADMIN_MASTERPASSWORD=${master.password}
     <echo message="So you are using Enterprise Edition"/>
     <property name="ee" value="Enterprise Edition"/>
     <property file="${env.APS_HOME}/eeconfig/ee-config.properties"/>
-    <loadfile property="target-server-port" srcFile="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+    <loadfile property="target-server-port" srcFile="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
     <condition property="orbPortSet" value="true">
         <contains string="${target-server-port}" substring="${orb.port}"/>
     </condition>
@@ -1409,7 +1409,7 @@ AS_ADMIN_MASTERPASSWORD=${master.password}
 
 <target name="change-orb-port" unless="orbPortSet">
     <echo message="changing orb port from the default [3700] to ${orb.port}"/>
-    <replace file="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml" token="3700" value="${orb.port}"/>
+    <replace file="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml" token="3700" value="${orb.port}"/>
 </target>
 
 

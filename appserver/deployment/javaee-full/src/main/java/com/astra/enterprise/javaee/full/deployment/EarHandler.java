@@ -291,7 +291,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
             String compatProp = context.getAppProps().getProperty(
                 DeploymentProperties.COMPATIBILITY);
             // if user does not specify the compatibility property
-            // let's see if it's defined in alx-application.xml
+            // let's see if it's defined in astra-application.xml
             if (compatProp == null) {
                 AstraApplicationXmlParser gfApplicationXmlParser =
                     new AstraApplicationXmlParser(context.getSource());
@@ -594,7 +594,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
                 DOLUtils.validateRuntimeAltDDPath(runtimeAltDDFile.getPath());
                 input = new FileInputStream(runtimeAltDDFile);
             } else {
-                input = archive.getEntry("META-INF/alx-application.xml");
+                input = archive.getEntry("META-INF/astra-application.xml");
             }
 
             if (input != null) {
@@ -633,16 +633,16 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
                     DOLUtils.validateRuntimeAltDDPath(runtimeAltDDFile.getPath());
                     input = new FileInputStream(runtimeAltDDFile);
                 } else {
-                    input = archive.getEntry("META-INF/alx-application.xml");
+                    input = archive.getEntry("META-INF/astra-application.xml");
                 }
 
                 if (input != null) {
 
-                    // parse elements only from alx-web
+                    // parse elements only from astra-web
                     parser = getXMLInputFactory().createXMLStreamReader(input);
 
                     int event = 0;
-                    skipRoot("alx-application");
+                    skipRoot("astra-application");
 
                     while (parser.hasNext() && (event = parser.next()) != END_DOCUMENT) {
                          if (event == START_ELEMENT) {
@@ -674,7 +674,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
 
             int event = 0;
             boolean done = false;
-            skipRoot("alx-application");
+            skipRoot("astra-application");
 
             while (!done && (event = parser.next()) != END_DOCUMENT) {
 
@@ -730,7 +730,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
                 try {
                     read(input);
                 } catch (Throwable t) {
-                    String msg = localStrings.getLocalString("exception_parsing_sunapplicationxml", "Error in parsing alx-application.xml for archive [{0}]: {1}", baseDir.getPath(), t.getMessage());
+                    String msg = localStrings.getLocalString("exception_parsing_sunapplicationxml", "Error in parsing astra-application.xml for archive [{0}]: {1}", baseDir.getPath(), t.getMessage());
                     throw new RuntimeException(msg);
                 } finally {
                     if (parser != null) {

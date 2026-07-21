@@ -37,7 +37,7 @@ import java.util.logging.Logger;
 
 public class Util {
 
-    private static Logger logger = Logger.getLogger("embedded-alx");
+    private static Logger logger = Logger.getLogger("embedded-astra");
 
     public static Logger getLogger() {
         return logger;

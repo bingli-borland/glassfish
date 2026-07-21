@@ -63,7 +63,7 @@
 
         <ear destfile="${all.ear}" basedir="${archivedir}"
             appxml="descriptor/application.xml" includes="**/*.jar, *.war">
-            <metainf file="descriptor/alx-application.xml"/>
+            <metainf file="descriptor/astra-application.xml"/>
         </ear>
     </target>
 

@@ -405,7 +405,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.core</groupId>
-            <artifactId>alx-extra-jre-packages</artifactId>
+            <artifactId>astra-extra-jre-packages</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -427,7 +427,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.core</groupId>
-            <artifactId>alx</artifactId>
+            <artifactId>astra</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -558,7 +558,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -602,7 +602,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>simple-alx-api</artifactId>
+            <artifactId>simple-astra-api</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>
@@ -744,7 +744,7 @@
         <!-- nucleus-jmx -->
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-mbeanserver</artifactId>
+            <artifactId>astra-mbeanserver</artifactId>
             <version>${project.version}</version>
             <exclusions>
                 <exclusion>

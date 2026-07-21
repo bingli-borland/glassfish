@@ -499,16 +499,16 @@
     </target>
     <target depends="init,compile,compile-jsps,-pre-dist,-do-dist-with-manifest,-do-dist-without-manifest" name="do-dist"/>
     <target depends="init" if="dist.ear.dir" name="library-inclusion-in-manifest">
-        <basename file="${file.reference.alx-api-10.0-SNAPSHOT.jar-4}" property="included.lib.file.reference.alx-api-10.0-SNAPSHOT.jar-4"/>
-        <copy-ear-war file="${file.reference.alx-api-10.0-SNAPSHOT.jar-4}" propname="included.lib.file.reference.alx-api-10.0-SNAPSHOT.jar-4.X"/>
+        <basename file="${file.reference.astra-api-10.0-SNAPSHOT.jar-4}" property="included.lib.file.reference.astra-api-10.0-SNAPSHOT.jar-4"/>
+        <copy-ear-war file="${file.reference.astra-api-10.0-SNAPSHOT.jar-4}" propname="included.lib.file.reference.astra-api-10.0-SNAPSHOT.jar-4.X"/>
         <mkdir dir="${build.web.dir}/META-INF"/>
         <manifest file="${build.web.dir}/META-INF/MANIFEST.MF" mode="update">
-            <attribute name="Class-Path" value="${included.lib.file.reference.alx-api-10.0-SNAPSHOT.jar-4} "/>
+            <attribute name="Class-Path" value="${included.lib.file.reference.astra-api-10.0-SNAPSHOT.jar-4} "/>
         </manifest>
         <delete dir="${dist.ear.dir}/temp"/>
     </target>
     <target depends="init" name="library-inclusion-in-archive" unless="dist.ear.dir">
-        <copy file="${file.reference.alx-api-10.0-SNAPSHOT.jar-4}" todir="${build.web.dir}/WEB-INF/lib"/>
+        <copy file="${file.reference.astra-api-10.0-SNAPSHOT.jar-4}" todir="${build.web.dir}/WEB-INF/lib"/>
     </target>
     <target depends="init,compile,compile-jsps,-pre-dist,library-inclusion-in-manifest" name="do-ear-dist">
         <dirname file="${dist.ear.war}" property="dist.jar.dir"/>

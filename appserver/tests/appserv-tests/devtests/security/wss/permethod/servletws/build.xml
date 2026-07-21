@@ -195,7 +195,7 @@
         	<arg value="j2ee"/>
        		<arg value="-password"/>
         	<arg value="j2ee"/>
-        <arg line="-xml ${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+        <arg line="-xml ${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
         	<arg line="${hello-endpoint-url}"/>
       </exec>
    </target>

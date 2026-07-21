@@ -17,13 +17,13 @@
 
 -->
 
-<stringsubs-definition name="em" version="1.0.0.0" xmlns="http://xmlns.anlingxin.com/cie/alx/stringsubs">
+<stringsubs-definition name="em" version="1.0.0.0" xmlns="http://xmlns.astra.com/cie/astra/stringsubs">
     <component id="Astra Core">
-        <group-ref name="alx-core-sub"/>
+        <group-ref name="astra-core-sub"/>
     </component>
-    <group id="alx-core-sub" mode="forward">
+    <group id="astra-core-sub" mode="forward">
     <file-entry name="$DOMAIN_DIR$/config/domain.xml"/>
-        <file-entry name="$DOMAIN_DIR$/config/alx-acc.xml"/>
+        <file-entry name="$DOMAIN_DIR$/config/astra-acc.xml"/>
         <file-entry name="$DOMAIN_DIR$/docroot/index.html"/>
         <change-pair-ref name="VERSION"/>
         <change-pair-ref name="INSTALL_ROOT"/>

@@ -22,7 +22,7 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>org.glassfish</groupId>
-        <artifactId>alx-parent</artifactId>
+        <artifactId>astra-parent</artifactId>
         <version>3.1-SNAPSHOT</version>
     </parent>
     <artifactId>osgi-jdbc-tester</artifactId>

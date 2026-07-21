@@ -24,7 +24,7 @@
         <version>1.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
-    <artifactId>alx-naming</artifactId>
+    <artifactId>astra-naming</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Glassfish Naming</name>
@@ -60,7 +60,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

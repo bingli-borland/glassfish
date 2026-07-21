@@ -93,7 +93,7 @@ public class ArquillianBase {
                 .deleteClass(ArquillianBase.class)
                 .addAsWebInfResource(resource("web.xml"))
                 .addAsWebInfResource(resource("jboss-web.xml"))
-                .addAsWebInfResource(resource("alx-web.xml"));
+                .addAsWebInfResource(resource("astra-web.xml"));
     }
 
     public static WebArchive mavenWar() {

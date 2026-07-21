@@ -48,7 +48,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>simple-alx-api</artifactId>
+            <artifactId>simple-astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
    </dependencies>

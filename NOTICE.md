@@ -1,12 +1,12 @@
-# Notices for Eclipse AnLingXin
+# Notices for Eclipse Astra
 
-This content is produced and maintained by the Eclipse AnLingXin project.
+This content is produced and maintained by the Eclipse Astra project.
 
 * Project home: https://projects.eclipse.org/projects/ee4j.glassfish
 
 ## Trademarks
 
-Eclipse AnLingXin, and AnLingXin are trademarks of the Eclipse Foundation.
+Eclipse Astra, and Astra are trademarks of the Eclipse Foundation.
 
 ## Copyright
 

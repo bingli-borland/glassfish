@@ -327,7 +327,7 @@ public final class DistributionCleaner {
     }
 
     private static ShadeResult relocateJar(byte[] sourceJar, String jarName) throws IOException {
-        Path tempDir = Files.createTempDirectory("alx-shade-");
+        Path tempDir = Files.createTempDirectory("astra-shade-");
         try {
             Path inputJar = tempDir.resolve("input.jar");
             Path outputJar = tempDir.resolve("output.jar");
@@ -344,7 +344,7 @@ public final class DistributionCleaner {
             request.setShadeSourcesContent(true);
 
             DefaultShader shader = new DefaultShader();
-            shader.enableLogging(new ConsoleLogger(Logger.LEVEL_WARN, "alx-shade"));
+            shader.enableLogging(new ConsoleLogger(Logger.LEVEL_WARN, "astra-shade"));
             try {
                 shader.shade(request);
             } catch (Exception ex) {
@@ -442,7 +442,7 @@ public final class DistributionCleaner {
             return relocateManifestContent(content);
         }
         byte[] relocatedContent = relocateTextContent(content);
-        if (jarName.replace('\\', '/').endsWith("/jersey-alx-ejb.jar")
+        if (jarName.replace('\\', '/').endsWith("/jersey-astra-ejb.jar")
                 && "META-INF/services/com.astra.enterprise.jersey.server.spi.ComponentProvider"
                         .equals(normalizedEntryName)) {
             return removeTextResourceLines(relocatedContent,
@@ -521,7 +521,7 @@ public final class DistributionCleaner {
             return;
         }
         addManifestClause(attributes, "HK2-Import-Bundles",
-                "com.astra.enterprise.main.common.alx-ee-api");
+                "com.astra.enterprise.main.common.astra-ee-api");
     }
 
     private static void deduplicateManifestClauses(Attributes attributes, String attributeName) {
@@ -581,12 +581,12 @@ public final class DistributionCleaner {
 
     private static void fixLegacyAppservLifecycleApiManifest(Attributes attributes) {
         String symbolicName = bundleSymbolicName(attributes);
-        if ("com.astra.enterprise.main.common.alx-api".equals(symbolicName)) {
+        if ("com.astra.enterprise.main.common.astra-api".equals(symbolicName)) {
             removeManifestClauses(attributes, "Export-Package",
                     Collections.singleton("com.astra.enterprise.server"));
             addManifestClause(attributes, "Export-Package",
                     "com.sun.appserv.server;uses:=\"javax.naming\";version=\"1.0\"");
-        } else if ("com.astra.enterprise.main.common.alx-ee-api".equals(symbolicName)) {
+        } else if ("com.astra.enterprise.main.common.astra-ee-api".equals(symbolicName)) {
             removeManifestClauses(attributes, "Export-Package",
                     Collections.singleton("com.astra.enterprise.security"));
             addManifestClause(attributes, "Export-Package",
@@ -595,7 +595,7 @@ public final class DistributionCleaner {
             addManifestClause(attributes, "Import-Package",
                     "com.sun.appserv.server;version=\"[1.0,2)\"");
         }
-        if (!"com.astra.enterprise.main.common.alx-ee-api".equals(symbolicName)
+        if (!"com.astra.enterprise.main.common.astra-ee-api".equals(symbolicName)
                 && importsPackage(attributes, "com.astra.enterprise.security")) {
             addManifestClause(attributes, "Import-Package",
                     "com.sun.appserv.security;version=\"[1.0,2)\"");
@@ -853,7 +853,7 @@ public final class DistributionCleaner {
     }
 
     private static boolean isBootstrapBundleManifest(Attributes attributes) {
-        return "com.astra.enterprise.main.core.alx".equals(bundleSymbolicName(attributes));
+        return "com.astra.enterprise.main.core.astra".equals(bundleSymbolicName(attributes));
     }
 
     private static String bundleSymbolicName(Attributes attributes) {

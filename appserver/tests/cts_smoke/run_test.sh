@@ -62,7 +62,7 @@ test_run_cts_smoke(){
     -e "s/^work\.dir=\/files/work\.dir=\/tmp/g" \
     -e "s/^report\.dir=\/files/report\.dir=\/tmp/g" \
     -e "s/^tz=.*/tz=US\/Pacific/g" \
-    -e "s/modules\/alx-client.jar/lib\/alx-client.jar/g" \
+    -e "s/modules\/astra-client.jar/lib\/astra-client.jar/g" \
     -e "s/\${pathsep}\${ri\.modules}\/javax\.jms\.jar/\${pathsep}\${ri\.modules}\/javax\.jms-api\.jar\${pathsep}\$\{ri\.modules}\/javax\.jms\.jar/g" \
     -e "s/\${pathsep}\${s1as\.modules}\/javax\.jms\.jar/\${pathsep}\${s1as\.modules}\/javax\.jms-api\.jar\${pathsep}\$\{s1as\.modules}\/javax\.jms\.jar/g" \
     -e "s/implementation\.classes\.ri=/implementation\.classes\.ri=\${ri\.modules}\/cdi-api\.jar\${pathsep}\${ri\.modules}\/cdi-api-fragment\.jar\${pathsep}/g" \
@@ -159,7 +159,7 @@ test_run_servlet_tck(){
   -e "s/^mailFrom=.*/mailFrom=${USER:-root}@localhost/g" \
   -e "s/orb.host.ri=/orb.host.ri=localhost/g" \
   -e "s/^work\.dir=\/files/work\.dir=\/tmp/g" -e "s/^report\.dir=\/files/report\.dir=\/tmp/g" \
-  -e "s/^tz=.*/tz=US\/Pacific/g" -e "s/modules\/alx-client.jar/lib\/alx-client.jar/g" \
+  -e "s/^tz=.*/tz=US\/Pacific/g" -e "s/modules\/astra-client.jar/lib\/astra-client.jar/g" \
   -e "s/\${pathsep}\${ri\.modules}\/javax\.jms\.jar/\${pathsep}\${ri\.modules}\/javax\.jms-api\.jar\${pathsep}\$\{ri\.modules}\/javax\.jms\.jar/g" \
   -e "s/\${pathsep}\${s1as\.modules}\/javax\.jms\.jar/\${pathsep}\${s1as\.modules}\/javax\.jms-api\.jar\${pathsep}\$\{s1as\.modules}\/javax\.jms\.jar/g" \
   -e "s/implementation\.classes\.ri=/implementation\.classes\.ri=\${ri\.modules}\/cdi-api\.jar\${pathsep}\${ri\.modules}\/cdi-api-fragment\.jar\${pathsep}/g" \
@@ -260,7 +260,7 @@ cts_to_junit(){
 
 delete_workspace(){
   printf "\n%s \n\n" "===== DELETE WORKSPACE ====="
-    rm -rf ${WORKSPACE}/alx > /dev/null || true
+    rm -rf ${WORKSPACE}/astra > /dev/null || true
     rm -rf ${WORKSPACE}/servlettck > /dev/null  || true
     rm ${WORKSPACE}/servlettck.zip > /dev/null || true
     rm -rf ${WORKSPACE}/javaee-smoke > /dev/null || true

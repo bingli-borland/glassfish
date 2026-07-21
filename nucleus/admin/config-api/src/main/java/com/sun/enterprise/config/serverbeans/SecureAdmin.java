@@ -112,7 +112,7 @@ public interface SecureAdmin extends ConfigBeanProxy {
 
     class Duck {
 
-        public final static String DEFAULT_INSTANCE_ALIAS = "alx-instance";
+        public final static String DEFAULT_INSTANCE_ALIAS = "astra-instance";
         public final static String DEFAULT_ADMIN_ALIAS = "s1as";
 
         public static String getInstanceAlias(final SecureAdmin secureAdmin) {

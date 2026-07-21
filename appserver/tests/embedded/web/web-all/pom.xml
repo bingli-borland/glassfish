@@ -27,7 +27,7 @@
     -->
     <!--<parent>-->
     <!--<groupId>org.glassfish</groupId>-->
-    <!--<artifactId>alx-parent</artifactId>-->
+    <!--<artifactId>astra-parent</artifactId>-->
     <!--<version>1.0</version>-->
     <!--</parent>-->
 
@@ -44,10 +44,10 @@
     <dependencies>
         <dependency>
             <groupId>org.glassfish.extras</groupId>
-            <artifactId>alx-embedded-web</artifactId>
+            <artifactId>astra-embedded-web</artifactId>
             <version>${project.version}</version>
             <scope>system</scope>
-            <systemPath>${project.build.directory}/alx-embedded-web.jar</systemPath>
+            <systemPath>${project.build.directory}/astra-embedded-web.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>junit</groupId>
@@ -98,7 +98,7 @@
                             <artifactItems>
                                 <artifactItem>
                                     <groupId>org.glassfish.extras</groupId>
-                                    <artifactId>alx-embedded-web</artifactId>
+                                    <artifactId>astra-embedded-web</artifactId>
                                     <version>${project.version}</version>
                                     <type>jar</type>
                                 </artifactItem>
@@ -120,7 +120,7 @@
             <dependencies>
                 <dependency>
                     <groupId>org.glassfish.extras</groupId>
-                    <artifactId>alx-embedded-all</artifactId>
+                    <artifactId>astra-embedded-all</artifactId>
                     <version>1.0</version>
                 </dependency>                
             </dependencies>
@@ -136,10 +136,10 @@
             <dependencies>
                 <dependency>
                     <groupId>org.glassfish.extras</groupId>
-                    <artifactId>alx-embedded-static-shell</artifactId>
+                    <artifactId>astra-embedded-static-shell</artifactId>
                     <version>${project.version}</version>
                     <scope>system</scope>
-                    <systemPath>${env.S1AS_HOME}/lib/embedded/alx-embedded-static-shell.jar
+                    <systemPath>${env.S1AS_HOME}/lib/embedded/astra-embedded-static-shell.jar
                     </systemPath>
                 </dependency>
             </dependencies>

@@ -52,7 +52,7 @@
                    value="**/*.class"/>
             <param name="appclientjar.classes"
                    value="**/SimpleBMP.class, **/SimpleBMPHome.class,**/*Client*.class"/>
-            <param name="alx-resources-ear.xml" value="descriptor/alx-resources.xml"/>
+            <param name="astra-resources-ear.xml" value="descriptor/astra-resources.xml"/>
         </antcall>
     </target>
 

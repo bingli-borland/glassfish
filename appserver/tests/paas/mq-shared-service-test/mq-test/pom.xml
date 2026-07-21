@@ -94,10 +94,10 @@
         </dependency>
         <dependency>
             <groupId>org.glassfish.extras</groupId>
-            <artifactId>alx-embedded-static-shell</artifactId>
+            <artifactId>astra-embedded-static-shell</artifactId>
             <version>${project.version}</version>
             <scope>system</scope>
-            <systemPath>${env.S1AS_HOME}/lib/embedded/alx-embedded-static-shell.jar
+            <systemPath>${env.S1AS_HOME}/lib/embedded/astra-embedded-static-shell.jar
             </systemPath>
         </dependency>
 

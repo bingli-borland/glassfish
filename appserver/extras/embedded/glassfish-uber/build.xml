@@ -22,17 +22,17 @@
     <target name="all">
         <taskdef name="unjar" classname="org.jvnet.maven.plugin.antrun.UnJarTask"/>
         <unjar dest="target/classes/modules/@filebasename@_jar">
-            <fileset dir="target/module_jars/alx/as/modules">
+            <fileset dir="target/module_jars/astra/as/modules">
                 <include name="*.jar"/>
             </fileset>
         </unjar>
         <unjar dest="target/classes/modules/autostart/@filebasename@_jar">
-            <fileset dir="target/module_jars/alx/as/modules/autostart">
+            <fileset dir="target/module_jars/astra/as/modules/autostart">
                 <include name="*.jar"/>
             </fileset>
         </unjar>
         <unjar dest="target/classes/modules/endorsed/@filebasename@_jar">
-            <fileset dir="target/module_jars/alx/as/modules/endorsed">
+            <fileset dir="target/module_jars/astra/as/modules/endorsed">
                 <include name="*.jar"/>
             </fileset>
         </unjar>

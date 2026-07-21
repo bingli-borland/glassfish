@@ -114,7 +114,7 @@
 
 [#|2012-10-19T15:27:29.007-0400|INFO|44.0|javax.enterprise.web|_ThreadID=72;_ThreadName=Thread-12;_TimeMillis=1350674849007;_LevelValue=800;_MessageID=AS-WEB-00024;|Created virtual server __asadmin|#]
 
-[#|2012-10-19T15:27:29.666-0400|INFO|44.0|org.apache.catalina.realm.JAASRealm|_ThreadID=72;_ThreadName=Thread-12;_TimeMillis=1350674849666;_LevelValue=800;|Setting JAAS app name alx-web|#]
+[#|2012-10-19T15:27:29.666-0400|INFO|44.0|org.apache.catalina.realm.JAASRealm|_ThreadID=72;_ThreadName=Thread-12;_TimeMillis=1350674849666;_LevelValue=800;|Setting JAAS app name astra-web|#]
 
 [#|2012-10-19T15:27:29.667-0400|INFO|44.0|javax.enterprise.web|_ThreadID=72;_ThreadName=Thread-12;_TimeMillis=1350674849667;_LevelValue=800;_MessageID=AS-WEB-00025;|Virtual server server loaded default web module |#]
 
@@ -200,7 +200,7 @@
 
 [#|2012-10-19T15:27:48.265-0400|SEVERE|44.0|com.astra.enterprise.admingui|_ThreadID=90;_ThreadName=admin-listener(7);_TimeMillis=1350674868265;_LevelValue=1000;|RestResponse.getResponse() gives FAILURE.  endpoint = 'http://localhost:4848/management/domain/location'; attrs = '{}'|#]
 
-[#|2012-10-19T15:27:48.629-0400|WARNING|44.0|com.astra.enterprise.admingui|_ThreadID=95;_ThreadName=Thread-20;_TimeMillis=1350674868629;_LevelValue=900;|Cannot create update center Image for /scratch/sanshriv/software/alx; Update Center functionality will not be available in Admin Console|#]
+[#|2012-10-19T15:27:48.629-0400|WARNING|44.0|com.astra.enterprise.admingui|_ThreadID=95;_ThreadName=Thread-20;_TimeMillis=1350674868629;_LevelValue=900;|Cannot create update center Image for /scratch/sanshriv/software/astra; Update Center functionality will not be available in Admin Console|#]
 
 [#|2012-10-19T15:27:55.484-0400|WARNING|44.0|javax.enterprise.resource.webcontainer.jsf.context|_ThreadID=89;_ThreadName=admin-listener(6);_TimeMillis=1350674875484;_LevelValue=900;_MessageID=jsf.externalcontext.no.mime.type.found;|JSF1091: No mime type could be found for file /common/applications/applications.jsp.  To resolve this, add a mime-type mapping to the applications web.xml.|#]
 

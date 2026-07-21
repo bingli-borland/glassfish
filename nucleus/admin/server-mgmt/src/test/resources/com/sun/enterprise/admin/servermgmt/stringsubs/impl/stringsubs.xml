@@ -18,7 +18,7 @@
 -->
 
 <stringsubs-definition name="test" version="1.0.0.0"
-	xmlns="http://xmlns.anlingxin.com/cie/alx/stringsubs">
+	xmlns="http://xmlns.astra.com/cie/astra/stringsubs">
 	<component id="valid_component">
 		<group-ref name="valid_group"/>
 	</component>

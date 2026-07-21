@@ -23,12 +23,12 @@
 
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>alx-parent</artifactId>
+        <artifactId>astra-parent</artifactId>
         <version>1.0</version>
         <relativePath>../../../pom.xml</relativePath>
     </parent>
     <groupId>org.glassfish.extras</groupId>
-    <artifactId>alx-uber</artifactId>
+    <artifactId>astra-uber</artifactId>
     <name>Astra v3 UberJar Distribution</name>
     <description>This pom describes how to assemble the Astra v3 UberJar Distribution</description>
 
@@ -47,7 +47,7 @@
                             <artifactItems>
                                 <artifactItem>
                                     <groupId>org.glassfish.distributions</groupId>
-                                    <artifactId>alx</artifactId>
+                                    <artifactId>astra</artifactId>
                                     <version>${project.version}</version>
                                     <type>zip</type>
                                     <overWrite>false</overWrite>

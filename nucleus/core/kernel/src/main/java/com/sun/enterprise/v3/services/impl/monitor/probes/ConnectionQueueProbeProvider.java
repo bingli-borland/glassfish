@@ -22,7 +22,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
  *
  * @author Alexey Stashok
  */
-@ProbeProvider(moduleProviderName="alx", moduleName = "kernel", probeProviderName = "connection-queue")
+@ProbeProvider(moduleProviderName="astra", moduleName = "kernel", probeProviderName = "connection-queue")
 public class ConnectionQueueProbeProvider {
 
     @Probe(name = "connectionAcceptedEvent")

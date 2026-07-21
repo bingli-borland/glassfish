@@ -20,7 +20,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
 /**
  * Probe provider interface for thread pool related events.
  */
-@ProbeProvider (moduleProviderName="alx", moduleName="kernel", probeProviderName="thread-pool")
+@ProbeProvider (moduleProviderName="astra", moduleName="kernel", probeProviderName="thread-pool")
 public class ThreadPoolProbeProvider {
 
     @Probe(name="setMaxThreadsEvent")

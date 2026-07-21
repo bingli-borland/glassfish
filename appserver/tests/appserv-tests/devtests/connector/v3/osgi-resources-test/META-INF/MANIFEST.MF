@@ -11,10 +11,10 @@ Implementation-Version: 3.1-SNAPSHOT
 Bundle-SymbolicName: com.astra.enterprise.osgi_resources_test
 Class-Path: hk2-api.jar hk2.jar hk2-core.jar class-model.jar config.jar auto-depen
  ds.jar asm-all-repackaged.jar tiger-types.jar bean-validator.jar jtyp
- e.jar osgi-javaee-base.jar alx-api.jar config-types.jar grizzly
+ e.jar osgi-javaee-base.jar astra-api.jar config-types.jar grizzly
  -utils.jar grizzly-lzma.jar management-api.jar internal-api.jar confi
  g-api.jar common-util.jar grizzly-config.jar osgi-adapter.jar deploym
- ent-common.jar gmbal.jar jms-api.jar alx-client-module.jar
+ ent-common.jar gmbal.jar jms-api.jar astra-client-module.jar
 Tool: Bnd-0.0.357
 Bundle-Name: Test module for : OSGi Resources bundle test module 
 Bundle-Vendor: Astra Community

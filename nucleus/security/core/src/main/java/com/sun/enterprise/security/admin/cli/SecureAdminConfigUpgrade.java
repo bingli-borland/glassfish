@@ -66,10 +66,10 @@ import org.jvnet.hk2.config.TransactionFailure;
  * always:
  * <ol>
  * <li>Create the secure-admin element.
- * <li>Add the alx-instance private key to the keystore and the 
+ * <li>Add the astra-instance private key to the keystore and the 
  * corresponding self-signed cert to the truststore.
  * <li>Add secure-admin-principal children to secure-admin, one for alias s1as and
- * one for alx-instance.
+ * one for astra-instance.
  * <li>Add the Grizzly config for the non-DAS admin listener configurations to use port unification
  * and redirection (and SSL).
  * <li>If it seems the user has configured the old domain to use secure admin
@@ -172,8 +172,8 @@ public class SecureAdminConfigUpgrade extends SecureAdminUpgradeHelper implement
             KeyStoreException, UnrecoverableKeyException, ProcessManagerException, TransactionFailure, RetryableException, PropertyVetoException {
         /*
          * In 3.1.2 the default config has a secure-admin element with child secure-admin-principal
-         * elements for the s1as and alx-instance aliases.  The keystore
-         * contains private keys for s1as and alx-instance (new in 3.x)
+         * elements for the s1as and astra-instance aliases.  The keystore
+         * contains private keys for s1as and astra-instance (new in 3.x)
          * and the truststore contains the self-signed certs for those two
          * aliases.
          */
@@ -309,7 +309,7 @@ public class SecureAdminConfigUpgrade extends SecureAdminUpgradeHelper implement
 
     private void ensureKeyPairForInstanceAlias() throws IOException, NoSuchAlgorithmException, CertificateException, KeyStoreException, UnrecoverableKeyException, ProcessManagerException {
         /*
-         * No need to add alx-instance to the keystore if it already exists.
+         * No need to add astra-instance to the keystore if it already exists.
          */
         final KeyStore ks = sslUtils().getKeyStore();
         if (ks.containsAlias(SecureAdmin.Duck.DEFAULT_INSTANCE_ALIAS)) {

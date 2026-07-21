@@ -28,9 +28,9 @@
 
     <fileSets>
 
-        <!-- alx-common -->
+        <!-- astra-common -->
         <fileSet>
-            <directory>${temp.dir}/alx-common/${install.dir.name}</directory>
+            <directory>${temp.dir}/astra-common/${install.dir.name}</directory>
             <fileMode>755</fileMode>
             <includes>
                 <include>bin/**</include>
@@ -38,7 +38,7 @@
             <outputDirectory>${install.dir.name}</outputDirectory>
         </fileSet>
         <fileSet>
-            <directory>${temp.dir}/alx-common/${install.dir.name}</directory>
+            <directory>${temp.dir}/astra-common/${install.dir.name}</directory>
             <excludes>
                 <exclude>bin/**</exclude>
             </excludes>
@@ -189,7 +189,7 @@
                 <include>nucleus-domain.jar</include>
                 <include>appserver-domain.jar</include>
             </includes>
-            <outputDirectory>${install.dir.name}/as/common/templates/alx</outputDirectory>
+            <outputDirectory>${install.dir.name}/as/common/templates/astra</outputDirectory>
         </fileSet>
 
         <!-- lib/asadmin/ -->
@@ -235,8 +235,8 @@
         <fileSet>
             <directory>${temp.dir}</directory>
             <includes>
-                <include>alx-embedded-shell.jar</include>
-                <include>alx-embedded-static-shell.jar</include>
+                <include>astra-embedded-shell.jar</include>
+                <include>astra-embedded-static-shell.jar</include>
             </includes>
             <outputDirectory>${install.dir.name}/as/lib/embedded</outputDirectory>
         </fileSet>
@@ -256,7 +256,7 @@
             <includes>
                 <include>javaee.jar</include>
                 <include>appserv-rt.jar</include>
-                <include>alx-client.jar</include>
+                <include>astra-client.jar</include>
             </includes>
             <outputDirectory>${install.dir.name}/as/lib</outputDirectory>
         </fileSet>
@@ -343,14 +343,14 @@
                 <exclude>cli-optional.jar</exclude>
                 <exclude>appserver-cli.jar</exclude>
                 <exclude>cluster-cli.jar</exclude>
-                <exclude>alx-embedded-shell.jar</exclude>
-                <exclude>alx-embedded-static-shell.jar</exclude>
+                <exclude>astra-embedded-shell.jar</exclude>
+                <exclude>astra-embedded-static-shell.jar</exclude>
                 <exclude>javaee.jar</exclude>
                 <exclude>appserv-rt.jar</exclude>
                 <exclude>descriptors.jar</exclude>
                 <exclude>templates.jar</exclude>
                 <exclude>sun-as-jsr88-dm.jar</exclude>
-                <exclude>alx-client.jar</exclude>
+                <exclude>astra-client.jar</exclude>
                 <exclude>glassfish-corba-csiv2-idl.jar</exclude>
                 <exclude>glassfish-corba-internal-api.jar</exclude>
                 <exclude>glassfish-corba-omgapi.jar</exclude>
@@ -372,42 +372,42 @@
         <file>
             <source>${temp.dir}/mq-distribution/mq/lib/glassfish-api.jar</source>
             <outputDirectory>${install.dir.name}/mq/lib</outputDirectory>
-            <destName>alx-api.jar</destName>
+            <destName>astra-api.jar</destName>
         </file>
         <file>
             <source>${temp.dir}/glassfish-corba-csiv2-idl.jar</source>
             <outputDirectory>${install.dir.name}/as/modules</outputDirectory>
-            <destName>alx-corba-csiv2-idl.jar</destName>
+            <destName>astra-corba-csiv2-idl.jar</destName>
         </file>
         <file>
             <source>${temp.dir}/glassfish-corba-internal-api.jar</source>
             <outputDirectory>${install.dir.name}/as/modules</outputDirectory>
-            <destName>alx-corba-internal-api.jar</destName>
+            <destName>astra-corba-internal-api.jar</destName>
         </file>
         <file>
             <source>${temp.dir}/glassfish-corba-omgapi.jar</source>
             <outputDirectory>${install.dir.name}/as/modules</outputDirectory>
-            <destName>alx-corba-omgapi.jar</destName>
+            <destName>astra-corba-omgapi.jar</destName>
         </file>
         <file>
             <source>${temp.dir}/glassfish-corba-orb.jar</source>
             <outputDirectory>${install.dir.name}/as/modules</outputDirectory>
-            <destName>alx-corba-orb.jar</destName>
+            <destName>astra-corba-orb.jar</destName>
         </file>
         <file>
             <source>${temp.dir}/jersey-gf-ejb.jar</source>
             <outputDirectory>${install.dir.name}/as/modules</outputDirectory>
-            <destName>jersey-alx-ejb.jar</destName>
+            <destName>jersey-astra-ejb.jar</destName>
         </file>
         <file>
             <source>${temp.dir}/tyrus-container-glassfish-cdi.jar</source>
             <outputDirectory>${install.dir.name}/as/modules</outputDirectory>
-            <destName>tyrus-container-alx-cdi.jar</destName>
+            <destName>tyrus-container-astra-cdi.jar</destName>
         </file>
         <file>
             <source>${temp.dir}/tyrus-container-glassfish-ejb.jar</source>
             <outputDirectory>${install.dir.name}/as/modules</outputDirectory>
-            <destName>tyrus-container-alx-ejb.jar</destName>
+            <destName>tyrus-container-astra-ejb.jar</destName>
         </file>
     </files>
 </assembly>

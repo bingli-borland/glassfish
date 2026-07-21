@@ -73,7 +73,7 @@ final class InstanceDirUtils{
         final File nodeParentDir = (
                 installDir == null
                     ? serverContext.getInstallRoot()
-                    : new File(installDir, "alx"));
+                    : new File(installDir, "astra"));
         return new File(nodeParentDir, "nodes");
     }
 }

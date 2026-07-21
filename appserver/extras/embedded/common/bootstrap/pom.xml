@@ -23,7 +23,7 @@
 
   <parent>
     <groupId>com.astra.enterprise.main.extras</groupId>
-    <artifactId>alx-embedded-common</artifactId>
+    <artifactId>astra-embedded-common</artifactId>
     <version>1.0</version>
     <relativePath>../pom.xml</relativePath>
   </parent>
@@ -47,7 +47,7 @@
                             <artifactItems>
                                 <artifactItem>
                                     <groupId>com.astra.enterprise.main.common</groupId>
-                                    <artifactId>simple-alx-api</artifactId>
+                                    <artifactId>simple-astra-api</artifactId>
                                     <version>${project.version}</version>
                                     <type>jar</type>
                                     <overWrite>false</overWrite>
@@ -56,7 +56,7 @@
                                 </artifactItem>
                                 <artifactItem>
                                     <groupId>com.astra.enterprise.main.core</groupId>
-                                    <artifactId>alx</artifactId>
+                                    <artifactId>astra</artifactId>
                                     <version>${project.version}</version>
                                     <type>jar</type>
                                     <overWrite>false</overWrite>
@@ -85,13 +85,13 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.core</groupId>
-            <artifactId>alx</artifactId>
+            <artifactId>astra</artifactId>
             <version>1.0</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>simple-alx-api</artifactId>
+            <artifactId>simple-astra-api</artifactId>
             <version>${project.version}</version>
             <scope>provided</scope>
         </dependency>

@@ -21,7 +21,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
 /**
  * Provider interface for servlet related probes.
  */
-@ProbeProvider(moduleProviderName="alx", moduleName="web", probeProviderName="servlet")
+@ProbeProvider(moduleProviderName="astra", moduleName="web", probeProviderName="servlet")
 public class ServletProbeProvider {
 
     /**

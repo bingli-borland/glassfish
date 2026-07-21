@@ -36,8 +36,8 @@ import org.jvnet.hk2.annotations.Service;
  *
  * <div class="codeblock">
  * $ curl --user admin:admin123 -v \
- *   -H Accept:application/vnd.alx+json \
- *   -H Content-Type:application/vnd.alx+json \
+ *   -H Accept:application/vnd.astra+json \
+ *   -H Content-Type:application/vnd.astra+json \
  *   -H X-Requested-By:MyClient \
  *   http://localhost:4848/management/jobs
  *

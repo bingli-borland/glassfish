@@ -52,7 +52,7 @@ public class EarDetector implements ArchiveDetector {
 
     private static final String APPLICATION_XML = "META-INF/application.xml";
     private static final String SUN_APPLICATION_XML = "META-INF/sun-application.xml";
-    private static final String GF_APPLICATION_XML = "META-INF/alx-application.xml";
+    private static final String GF_APPLICATION_XML = "META-INF/astra-application.xml";
     private static final String EAR_EXTENSION = ".ear";
     private static final String EXPANDED_WAR_SUFFIX = "_war";
     private static final String EXPANDED_RAR_SUFFIX = "_rar";

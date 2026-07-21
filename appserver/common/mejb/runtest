@@ -20,9 +20,9 @@ export OPTIONS="-Djava.security.auth.login.config=$CONFIG_FILE"
 echo $OPTIONS
 echo ""
 
-export V3M=/v3/alx/as/modules
+export V3M=/v3/astra/as/modules
 export MAIN=com.astra.enterprise.admin.mejb.test.MEJBTest
 
-java $OPTIONS -cp $V3M/alx-client.jar:$V3M/javax.management.j2ee.jar:target/MEJB.jar:target/test-classes $MAIN
+java $OPTIONS -cp $V3M/astra-client.jar:$V3M/javax.management.j2ee.jar:target/MEJB.jar:target/test-classes $MAIN
 
 

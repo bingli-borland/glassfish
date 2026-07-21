@@ -126,7 +126,7 @@ public abstract class EjbMonitoringStatsProvider {
         }
     }
 
-    @ProbeListener("alx:ejb:bean:methodStartEvent")
+    @ProbeListener("astra:ejb:bean:methodStartEvent")
     public void ejbMethodStartEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -142,7 +142,7 @@ public abstract class EjbMonitoringStatsProvider {
         }
     }
 
-    @ProbeListener("alx:ejb:bean:methodEndEvent")
+    @ProbeListener("astra:ejb:bean:methodEndEvent")
     public void ejbMethodEndEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -159,7 +159,7 @@ public abstract class EjbMonitoringStatsProvider {
         }
     }
 
-    @ProbeListener("alx:ejb:bean:beanCreatedEvent")
+    @ProbeListener("astra:ejb:bean:beanCreatedEvent")
     public void ejbBeanCreatedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -171,7 +171,7 @@ public abstract class EjbMonitoringStatsProvider {
         }
     }
 
-    @ProbeListener("alx:ejb:bean:beanDestroyedEvent")
+    @ProbeListener("astra:ejb:bean:beanDestroyedEvent")
     public void ejbBeanDestroyedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,

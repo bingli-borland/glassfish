@@ -120,8 +120,8 @@ public class CarHandler extends AbstractArchiveHandler {
             String rootElement = null;
 
             try {
-                rootElement = "alx-application-client";
-                input = archive.getEntry("META-INF/alx-application-client.xml");
+                rootElement = "astra-application-client";
+                input = archive.getEntry("META-INF/astra-application-client.xml");
                 if (input != null) {
                     parser = getXMLInputFactory().createXMLStreamReader(input);
 

@@ -39,7 +39,7 @@
             <param name="appname" value="connector16"/>
             <param name="application.xml" value="META-INF/application.xml"/>
             <param name="sun-application.xml" value="META-INF/sun-application.xml"/>
-            <param name="alx-resources-ear.xml" value="META-INF/alx-resources.xml"/>
+            <param name="astra-resources-ear.xml" value="META-INF/astra-resources.xml"/>
         </antcall>
     </target>
 

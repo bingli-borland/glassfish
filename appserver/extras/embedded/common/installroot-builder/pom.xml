@@ -22,7 +22,7 @@
     <modelVersion>4.0.0</modelVersion>
   <parent>
     <groupId>com.astra.enterprise.main.extras</groupId>
-    <artifactId>alx-embedded-common</artifactId>
+    <artifactId>astra-embedded-common</artifactId>
     <version>1.0</version>
     <relativePath>../pom.xml</relativePath>
   </parent>
@@ -46,7 +46,7 @@
                             <artifactItems>
                                 <artifactItem>
                                     <groupId>com.astra.enterprise.main.distributions</groupId>
-                                    <artifactId>alx</artifactId>
+                                    <artifactId>astra</artifactId>
                                     <version>${project.version}</version>
                                     <type>zip</type>
                                     <overWrite>false</overWrite>

@@ -27,11 +27,11 @@
     </parent>
     
     <groupId>com.astra.enterprise.main</groupId>
-    <artifactId>alx-main-aggregator</artifactId>
+    <artifactId>astra-main-aggregator</artifactId>
     <version>1.0</version>
     <packaging>pom</packaging>
     
-    <name>AnLingXin Project</name>
+    <name>Astra Project</name>
     
     <description>Glassfish Project</description>
     <url>https://projects.eclipse.org/projects/ee4j.glassfish</url>

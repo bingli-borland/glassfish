@@ -67,7 +67,7 @@
     <dependencies>
         <dependency>
             <groupId>com.astra.enterprise.main.extras</groupId>
-            <artifactId>alx-embedded-all</artifactId>
+            <artifactId>astra-embedded-all</artifactId>
             <version>1.0</version>
         </dependency>
         <dependency>

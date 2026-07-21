@@ -117,8 +117,8 @@
   <copy file="${application.xml}" 
         tofile="${build.classes.dir}/META-INF/application.xml" 
         failonerror="false"/>
-  <copy file="${alx-resources.xml}"
-        tofile="${build.classes.dir}/META-INF/alx-resources.xml"
+  <copy file="${astra-resources.xml}"
+        tofile="${build.classes.dir}/META-INF/astra-resources.xml"
         failonerror="false"/>
   <jar jarfile="${assemble.dir}/${appname}App.ear">
     <fileset dir="${assemble.dir}">
@@ -127,7 +127,7 @@
     </fileset>
     <fileset dir="${build.classes.dir}">
         <include name="META-INF/application.xml"/>
-        <include name="META-INF/alx-resources.xml"/>
+        <include name="META-INF/astra-resources.xml"/>
     </fileset>
     <fileset dir="${env.APS_HOME}" includes="lib/reporter.jar"/>
   </jar>

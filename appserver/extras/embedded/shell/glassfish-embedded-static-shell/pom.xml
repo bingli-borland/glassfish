@@ -26,7 +26,7 @@
         <relativePath>../../../pom.xml</relativePath>
     </parent>
 
-    <artifactId>alx-embedded-static-shell</artifactId>
+    <artifactId>astra-embedded-static-shell</artifactId>
     <version>1.0</version>
     <name>Embedded Astra Static Shell</name>
     <packaging>jar</packaging>
@@ -180,7 +180,7 @@
         <!-- glassfish-common -->
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-naming</artifactId>
+            <artifactId>astra-naming</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -327,13 +327,13 @@
        </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.batch</groupId>
-            <artifactId>alx-batch-commands</artifactId>
+            <artifactId>astra-batch-commands</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.batch</groupId>
-            <artifactId>alx-batch-connector</artifactId>
+            <artifactId>astra-batch-connector</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -463,7 +463,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.ejb</groupId>
-            <artifactId>alx-ejb-connector</artifactId>
+            <artifactId>astra-ejb-connector</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -626,13 +626,13 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.connectors</groupId>
-            <artifactId>alx-connectors-connector</artifactId>
+            <artifactId>astra-connectors-connector</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-ee-api</artifactId>
+            <artifactId>astra-ee-api</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -680,7 +680,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.web</groupId>
-            <artifactId>alx-weld-connector</artifactId>
+            <artifactId>astra-weld-connector</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -735,13 +735,13 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.jms</groupId>
-            <artifactId>alx-jms-connector</artifactId>
+            <artifactId>astra-jms-connector</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.jms</groupId>
-            <artifactId>alx-jms-injection</artifactId>
+            <artifactId>astra-jms-injection</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -765,13 +765,13 @@
         <!-- glassfish-jpa -->
         <dependency>
             <groupId>com.astra.enterprise.main.persistence</groupId>
-            <artifactId>alx-jpa-connector</artifactId>
+            <artifactId>astra-jpa-connector</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.persistence</groupId>
-            <artifactId>alx-oracle-jdbc-driver-packages</artifactId>
+            <artifactId>astra-oracle-jdbc-driver-packages</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -864,7 +864,7 @@
         <!-- glassfish-management -->
         <dependency>
             <groupId>com.astra.enterprise.main.admin</groupId>
-            <artifactId>alx-restadmin-connector</artifactId>
+            <artifactId>astra-restadmin-connector</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -942,7 +942,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -966,7 +966,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>simple-alx-api</artifactId>
+            <artifactId>simple-astra-api</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -1007,7 +1007,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.core</groupId>
-            <artifactId>alx</artifactId>
+            <artifactId>astra</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
@@ -1059,7 +1059,7 @@
         <!-- glassfish-web -->
         <dependency>
             <groupId>com.astra.enterprise.main.web</groupId>
-            <artifactId>alx-web-connector</artifactId>
+            <artifactId>astra-web-connector</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>

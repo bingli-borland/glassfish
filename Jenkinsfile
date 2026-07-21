@@ -178,7 +178,7 @@ spec:
     }
   }
   environment {
-    S1AS_HOME = "${WORKSPACE}/alx/as"
+    S1AS_HOME = "${WORKSPACE}/astra/as"
     APS_HOME = "${WORKSPACE}/appserver/tests/appserv-tests"
     TEST_RUN_LOG = "${WORKSPACE}/tests-run.log"
     GF_INTERNAL_ENV = credentials('gf-internal-env')

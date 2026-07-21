@@ -76,7 +76,7 @@ public abstract class AppClientDeployerHelper {
 
     private final static String PERSISTENCE_XML_PATH = "META-INF/persistence.xml";
     
-    final static String GF_CLIENT_MODULE_PATH ="alx-client-module.jar";
+    final static String GF_CLIENT_MODULE_PATH ="astra-client-module.jar";
     
     final static String[] CLIENT_POLICY_FILE_NAMES = {"javaee.client.policy","restrict.client.policy"};
     final static String CLIENT_POLICY_PATH_IN_JAR = "META-INF/";

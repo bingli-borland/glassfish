@@ -61,7 +61,7 @@ public final class SMFService extends ServiceAdapter {
     public static final String NO_START_INSTANCES_PROPERTY = "startinstances=false";
     public static final String SVCCFG = "/usr/sbin/svccfg";
     public static final String SVCADM = "/usr/sbin/svcadm";
-    public static final String MANIFEST_HOME = "/var/svc/manifest/application/alx/";
+    public static final String MANIFEST_HOME = "/var/svc/manifest/application/astra/";
     private static final String NULL_VALUE = "null";
     private static final StringManager sm = StringManager.getManager(SMFService.class);
     private static final String nullArgMsg = sm.getString("null_arg");

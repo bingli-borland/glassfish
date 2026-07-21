@@ -145,7 +145,7 @@ public class ServletInstanceStatsProvider {
         return requestCount;
     }
 
-    @ProbeListener("alx:web:servlet:beforeServiceEvent")
+    @ProbeListener("astra:web:servlet:beforeServiceEvent")
     public void beforeServiceEvent(
                     @ProbeParam("servletName") String servletName,
                     @ProbeParam("appName") String appName,
@@ -161,7 +161,7 @@ public class ServletInstanceStatsProvider {
         }   
     }
 
-    @ProbeListener("alx:web:servlet:afterServiceEvent")
+    @ProbeListener("astra:web:servlet:afterServiceEvent")
     public void afterServiceEvent(
                     @ProbeParam("servletName") String servletName,
                     @ProbeParam("responseStatus") int responseStatus,

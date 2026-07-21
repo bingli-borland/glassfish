@@ -56,26 +56,26 @@ public class EjbSecurityStatsProvider {
 
 
 
-   @ProbeListener("alx:security:ejb:securityManagerCreationEvent")
+   @ProbeListener("astra:security:ejb:securityManagerCreationEvent")
     public void securityManagerCreationEvent(@ProbeParam("appName")String appName){
        //deploymentTime.setStartTime(System.currentTimeMillis());
        ejbSMCount.increment();
     }
 
-    @ProbeListener("alx:security:ejb:securityManagerDestructionEvent")
+    @ProbeListener("astra:security:ejb:securityManagerDestructionEvent")
     public void securityManagerDestructionEvent(@ProbeParam("appName")String appName){
       ejbSMCount.decrement();
     }
 
 
 
-    @ProbeListener("alx:security:ejbpolicy:policyCreationEvent")
+    @ProbeListener("astra:security:ejbpolicy:policyCreationEvent")
     public void policyCreationEvent(@ProbeParam("contextId")String contextId){
         ejbPCCount.increment();
 
     }
 
-    @ProbeListener("alx:security:ejb:policyDestructionEvent")
+    @ProbeListener("astra:security:ejb:policyDestructionEvent")
     public void policyDestructionEvent(@ProbeParam("contextId")String contextId){
        ejbPCCount.decrement();
     }

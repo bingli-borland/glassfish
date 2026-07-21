@@ -68,7 +68,7 @@ public class StatefulSessionBeanStatsProvider extends EjbMonitoringStatsProvider
         return passiveCount;
     }
 
-    @ProbeListener("alx:ejb:bean:methodReadyAddEvent")
+    @ProbeListener("astra:ejb:bean:methodReadyAddEvent")
     public void methodReadyAddEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -80,7 +80,7 @@ public class StatefulSessionBeanStatsProvider extends EjbMonitoringStatsProvider
         }
     }
 
-    @ProbeListener("alx:ejb:bean:methodReadyRemoveEvent")
+    @ProbeListener("astra:ejb:bean:methodReadyRemoveEvent")
     public void methodReadyRemoveEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -92,7 +92,7 @@ public class StatefulSessionBeanStatsProvider extends EjbMonitoringStatsProvider
         }
     }
 
-    @ProbeListener("alx:ejb:cache:beanPassivatedEvent")
+    @ProbeListener("astra:ejb:cache:beanPassivatedEvent")
     public void ejbBeanPassivatedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -105,7 +105,7 @@ public class StatefulSessionBeanStatsProvider extends EjbMonitoringStatsProvider
         }
     }
 
-    @ProbeListener("alx:ejb:cache:expiredSessionsRemovedEvent")
+    @ProbeListener("astra:ejb:cache:expiredSessionsRemovedEvent")
     public void ejbExpiredSessionsRemovedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,

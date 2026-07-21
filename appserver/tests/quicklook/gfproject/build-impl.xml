@@ -46,10 +46,10 @@
     <path id="run.testng.classpath">
         <fileset dir="${glassfish.home}/modules">
             <include name="**/hk2*.jar"/>
-            <include name="**/alx-api.jar"/>
+            <include name="**/astra-api.jar"/>
             <include name="**/amx-core.jar"/>
             <include name="**/amx-javaee.jar"/>
-            <include name="**/alx-client.jar"/>
+            <include name="**/astra-client.jar"/>
         </fileset>
 	<fileset dir="${maven.repo.local}/com/beust/jcommander">
 	    <include name="**/1.72/jcommander-1.72.jar"/>
@@ -381,7 +381,7 @@
 
     <path id="embedded.testng.classpath">
         <fileset dir="${glassfish.home}/lib/embedded">
-            <include name="**/alx-embedded-static-shell.jar"/>
+            <include name="**/astra-embedded-static-shell.jar"/>
         </fileset>
         <pathelement location="${class.output}"/>
         <pathelement location="${test.class.output}"/>

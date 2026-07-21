@@ -104,7 +104,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-ee-api</artifactId>
+            <artifactId>astra-ee-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -114,7 +114,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -154,7 +154,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.connectors</groupId>
-            <artifactId>alx-connectors-connector</artifactId>
+            <artifactId>astra-connectors-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

@@ -25,7 +25,7 @@ import java.util.logging.Logger;
 
 public class AstraOSGiModuleUninstaller implements BundleActivator, BundleListener {
 
-    private static Logger logger = Logger.getLogger("embedded-alx");
+    private static Logger logger = Logger.getLogger("embedded-astra");
 
     private final String uberSymbolicName = "com.astra.enterprise.embedded.glassfish-activator";
     private Bundle myself;

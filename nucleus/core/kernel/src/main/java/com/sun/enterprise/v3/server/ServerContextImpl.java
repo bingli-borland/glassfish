@@ -113,7 +113,7 @@ public class ServerContextImpl implements ServerContext, PostConstruct {
     }
 
     public String getDefaultDomainName() {
-        return "alx-web";
+        return "astra-web";
     }
     /**
      * Returns the default services for this instance

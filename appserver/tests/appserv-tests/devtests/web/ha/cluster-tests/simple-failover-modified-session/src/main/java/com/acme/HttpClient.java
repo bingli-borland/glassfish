@@ -19,7 +19,7 @@ import java.util.StringTokenizer;
 
 public class HttpClient {
 
-    private static final String ASADMIN = "/home/rajiv/Software/alx/as/bin/asadmin";
+    private static final String ASADMIN = "/home/rajiv/Software/astra/as/bin/asadmin";
     private static String appName = "SFSBModifiedSession";
     private static String servletName = "SFSBDriverServlet";
 

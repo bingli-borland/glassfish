@@ -42,12 +42,12 @@ public class RealmStatsProvider {
         return realmCount;
     }
     
-    @ProbeListener("alx:security:realm:realmAddedEvent")
+    @ProbeListener("astra:security:realm:realmAddedEvent")
     public void realmAddedEvent(@ProbeParam("realmName")String realmName){
        realmCount.increment();
     }
     
-   @ProbeListener("alx:security:realm:realmRemovedEvent")
+   @ProbeListener("astra:security:realm:realmRemovedEvent")
     public void realmRemovedEvent(@ProbeParam("realmName")String realmName){
        realmCount.decrement();
     }

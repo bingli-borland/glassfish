@@ -37,7 +37,7 @@
     <dependencies>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>alx-ejb-connector</artifactId>
+            <artifactId>astra-ejb-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

@@ -24,7 +24,7 @@
         <artifactId>distributions</artifactId>
         <version>1.0</version>
     </parent>
-    <artifactId>alx</artifactId>
+    <artifactId>astra</artifactId>
     <name>Glassfish Distribution</name>
     <packaging>glassfish-distribution</packaging>
 
@@ -58,26 +58,26 @@
     <dependencies>
         <dependency>
             <groupId>com.astra.enterprise.main.featuresets</groupId>
-            <artifactId>alx</artifactId>
+            <artifactId>astra</artifactId>
             <version>${project.version}</version>
             <type>pom</type>
             <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.extras</groupId>
-            <artifactId>alx-embedded-shell</artifactId>
+            <artifactId>astra-embedded-shell</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.extras</groupId>
-            <artifactId>alx-embedded-static-shell</artifactId>
+            <artifactId>astra-embedded-static-shell</artifactId>
             <version>${project.version}</version>
             <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.distributions</groupId>
-            <artifactId>alx-common</artifactId>
+            <artifactId>astra-common</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
             <optional>true</optional>

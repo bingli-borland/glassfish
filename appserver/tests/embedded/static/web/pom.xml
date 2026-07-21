@@ -22,7 +22,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <parent>
         <groupId>org.glassfish</groupId>
-        <artifactId>alx-parent</artifactId>
+        <artifactId>astra-parent</artifactId>
         <version>1.0</version>
     </parent>
 
@@ -69,7 +69,7 @@
     <dependencies>
         <dependency>
             <groupId>com.astra.enterprise.main.extras</groupId>
-            <artifactId>alx-embedded-shell</artifactId>
+            <artifactId>astra-embedded-shell</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

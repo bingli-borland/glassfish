@@ -20,8 +20,8 @@
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
            elementFormDefault="qualified"
            attributeFormDefault="unqualified"
-           targetNamespace="http://xmlns.anlingxin.com/cie/alx/domain-template"
-           xmlns:t="http://xmlns.anlingxin.com/cie/alx/domain-template">
+           targetNamespace="http://xmlns.astra.com/cie/astra/domain-template"
+           xmlns:t="http://xmlns.astra.com/cie/astra/domain-template">
 
   <xs:element name="domain-template-info" type="t:TemplateInfo"/>
 
@@ -31,7 +31,7 @@
     <xs:attribute name="author" type="xs:string" use="required"/>
     <xs:attribute name="category" type="xs:string" use="optional"/>
     <xs:attribute name="type" type="t:TemplateType" use="required" fixed="Domain Template"/>
-    <xs:attribute name="server-type" type="xs:string" use="optional" fixed="alx"/>
+    <xs:attribute name="server-type" type="xs:string" use="optional" fixed="astra"/>
     <xs:attribute name="description" type="xs:string" use="optional"/>
   </xs:complexType>
 

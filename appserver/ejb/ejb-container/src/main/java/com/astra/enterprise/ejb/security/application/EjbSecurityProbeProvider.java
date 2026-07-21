@@ -21,7 +21,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
  *
  * @author nithyasubramanian
  */
-@ProbeProvider(moduleProviderName="alx",moduleName="security", probeProviderName="ejb")
+@ProbeProvider(moduleProviderName="astra",moduleName="security", probeProviderName="ejb")
 public class EjbSecurityProbeProvider {
     
     @Probe(name="securityManagerCreationEvent")

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE alx-web-app PUBLIC "-//anlingxin.com//DTD Astra Application Server 3.1 Servlet 3.0//EN" "http://anlingxin.com/dtds/alx-web-app_3_0-1.dtd">
+<!DOCTYPE astra-web-app PUBLIC "-//astra.com//DTD Astra Application Server 3.1 Servlet 3.0//EN" "http://astra.com/dtds/astra-web-app_3_0-1.dtd">
 <!--
 
     Copyright (c) 2017, 2018 Oracle and/or its affiliates. All rights reserved.
@@ -18,11 +18,11 @@
 
 -->
 
-<alx-web-app>
+<astra-web-app>
   <context-root>altwar</context-root>
   <session-config>
     <session-manager/>
   </session-config>
   <class-loader delegate="true"/>
   <jsp-config/>
-</alx-web-app>
+</astra-web-app>

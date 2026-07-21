@@ -22,23 +22,23 @@ import org.glassfish.external.probe.provider.annotations.ProbeParam;
  */
 public class ProbeClient {
 	
-	@ProbeListener("alx:ejb:ejb-container:onDeploy")
+	@ProbeListener("astra:ejb:ejb-container:onDeploy")
 	public void fooOnDeploy2(@ProbeParam("appName") String param1, @ProbeParam("beanName") String param2) {
 		System.out.println("Got callback: " + param1 + " : " + param2);
 	}
-	@ProbeListener("alx:ejb:ejb-container:onDeploy")
+	@ProbeListener("astra:ejb:ejb-container:onDeploy")
 	public void fooOnDeploy1(@ProbeParam("appName") String param1, @ProbeParam("beanName") String param2) {
 		System.out.println("Got callback: " + param1 + " : " + param2);
-	}@ProbeListener("alx:ejb:ejb-container:onDeploy")
+	}@ProbeListener("astra:ejb:ejb-container:onDeploy")
 	public void fooOnDeploy(@ProbeParam("appName") String param1, @ProbeParam("beanName") String param2) {
 		System.out.println("Got callback: " + param1 + " : " + param2);
-	}	@ProbeListener("alx:ejb:ejb-container:onCreate")
+	}	@ProbeListener("astra:ejb:ejb-container:onCreate")
 	public void fooOnCreate(@ProbeParam("appName") String param1, @ProbeParam("beanName") String param2) {
 		System.out.println("Got callback: " + param1 + " : " + param2);
-	}	@ProbeListener("alx:ejb:ejb-container:onShutdown")
+	}	@ProbeListener("astra:ejb:ejb-container:onShutdown")
 	public void fooOnShutdown(@ProbeParam("appName") String param1, @ProbeParam("beanName") String param2) {
 		System.out.println("Got callback: " + param1 + " : " + param2);
-	}	@ProbeListener("alx:ejb:ejb-container:onUndeploy")
+	}	@ProbeListener("astra:ejb:ejb-container:onUndeploy")
 	public void fooOnUnDeploy(@ProbeParam("appName") String param1, @ProbeParam("beanName") String param2) {
 		System.out.println("Got callback: " + param1 + " : " + param2);
 	}

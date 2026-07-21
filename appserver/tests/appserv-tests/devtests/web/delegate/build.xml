@@ -31,7 +31,7 @@
     &testproperties;
     &run;
 
-    <target name="all" depends="setup-appserv,test-sun-web-xml,test-alx-web-xml,restore-appserv"/>
+    <target name="all" depends="setup-appserv,test-sun-web-xml,test-astra-web-xml,restore-appserv"/>
 
     <target name="clean" depends="init-common">
       <antcall target="clean-common"/>
@@ -54,8 +54,8 @@
         <antcall target="undeploy"/>
     </target>
 
-    <target name="test-alx-web-xml">
-        <antcall target="copy-alx-web-xml"/>
+    <target name="test-astra-web-xml">
+        <antcall target="copy-astra-web-xml"/>
         <antcall target="build"/>
         <antcall target="deploy"/>
         <antcall target="run"/>
@@ -70,14 +70,14 @@
 
     <target name="copy-sun-web-xml" depends="init-common">
         <delete file="${sun-web.xml}" failonerror="false"/>
-        <delete file="${alx-web.xml}" failonerror="false"/>
+        <delete file="${astra-web.xml}" failonerror="false"/>
         <copy file="${sun-web.xml}.template" tofile="${sun-web.xml}"/>
     </target>
 
-    <target name="copy-alx-web-xml" depends="init-common">
+    <target name="copy-astra-web-xml" depends="init-common">
         <delete file="${sun-web.xml}" failonerror="false"/>
-        <delete file="${alx-web.xml}" failonerror="false"/>
-        <copy file="${alx-web.xml}.template" tofile="${alx-web.xml}"/>
+        <delete file="${astra-web.xml}" failonerror="false"/>
+        <copy file="${astra-web.xml}.template" tofile="${astra-web.xml}"/>
     </target>
 
     <target name="build" depends="compile">
@@ -93,7 +93,7 @@
             includes="WebTest.java"/>
 
         <delete file="${sun-web.xml}" failonerror="false"/>
-        <delete file="${alx-web.xml}" failonerror="false"/>
+        <delete file="${astra-web.xml}" failonerror="false"/>
     </target> 
     
     <target name="build-publish-war" depends="build, publish-war-common" />

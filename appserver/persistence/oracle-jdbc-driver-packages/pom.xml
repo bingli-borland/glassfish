@@ -25,7 +25,7 @@
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-    <artifactId>alx-oracle-jdbc-driver-packages</artifactId>
+    <artifactId>astra-oracle-jdbc-driver-packages</artifactId>
     <packaging>jar</packaging>
     <name>Astra Oracle JDBC Packages</name>
     <description>This bundle extends System Bundle to provide access to additional classes available in oracle jdbc driver.</description>

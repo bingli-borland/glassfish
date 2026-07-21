@@ -73,19 +73,19 @@ public class EjbTimedObjectStatsProvider {
         }
     }
 
-    @ProbeListener("alx:ejb:timers:timerCreatedEvent")
+    @ProbeListener("astra:ejb:timers:timerCreatedEvent")
     public void ejbTimerCreatedEvent() {
         _logger.fine("=== timerCreatedEvent");
         timerCreateStat.increment();
     }
 
-    @ProbeListener("alx:ejb:timers:timerRemovedEvent")
+    @ProbeListener("astra:ejb:timers:timerRemovedEvent")
     public void ejbTimerRemovedEvent() {
         _logger.fine("=== timerRemovedEvent");
         timerRemoveStat.increment();
     }
 
-    @ProbeListener("alx:ejb:timers:timerDeliveredEvent")
+    @ProbeListener("astra:ejb:timers:timerDeliveredEvent")
     public void ejbTimerDeliveredEvent() {
         _logger.fine("=== timerDeliveredEvent");
         timerDeliveredStat.increment();

@@ -46,7 +46,7 @@ import com.astra.enterprise.appclient.client.acc.UserError;
  * java \
  *   (user-specified JVM options except -jar) \
  *   (settings for java.ext.dirs and java.endorsed.dirs) \
- *   -javaagent:(path-to-alx-client.jar)=(option string for our agent) \
+ *   -javaagent:(path-to-astra-client.jar)=(option string for our agent) \
  *   (main class setting: "-jar x.jar" or "a.b.Main" or "path-to-file.class")
  *   (arguments to be passed to the client)
  * }</pre>
@@ -1075,11 +1075,11 @@ public class CLIBootstrap {
 
         File configxml() {
                         /*
-             * Try using alx-acc.xml.  If that does not exist then the user
+             * Try using astra-acc.xml.  If that does not exist then the user
              * might have done an in-place upgrade from an earlier version that
              * used sun-acc.xml.
              */
-            final File configXMLFile = new File(new File(home, ACC_CONFIG_PREFIX), "alx-acc.xml");
+            final File configXMLFile = new File(new File(home, ACC_CONFIG_PREFIX), "astra-acc.xml");
             if (configXMLFile.canRead()) {
                 return configXMLFile;
             }
@@ -1089,7 +1089,7 @@ public class CLIBootstrap {
             }
             /*
              * We found neither, but when an error is reported we want it to
-             * report the alx-acc.xml file is missing.
+             * report the astra-acc.xml file is missing.
              */
             return configXMLFile;
         }
@@ -1105,7 +1105,7 @@ public class CLIBootstrap {
         }
 
         String agentJarPath() {
-            return new File(lib, "alx-client.jar").getAbsolutePath();
+            return new File(lib, "astra-client.jar").getAbsolutePath();
         }
 
         File securityPolicy() {

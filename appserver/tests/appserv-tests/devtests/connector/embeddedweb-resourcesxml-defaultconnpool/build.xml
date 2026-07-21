@@ -184,7 +184,7 @@
       <include name="*.rar"/>
     </fileset>
     <fileset dir="${basedir}">
-      <include name="META-INF/alx-resources.xml"/>
+      <include name="META-INF/astra-resources.xml"/>
     </fileset>
     </ear>
     </target> 

@@ -48,10 +48,10 @@
             <fileset dir="." includes="*.jsp"/>
         </war>
         <jar destfile="${deployplan.jar}">
-            <fileset dir="${basedir}" includes="alx-web.xml"/>
+            <fileset dir="${basedir}" includes="astra-web.xml"/>
         </jar>
         <war destfile="${all.war}" webxml="web.xml">
-            <webinf dir="." includes="alx-web.xml"/>
+            <webinf dir="." includes="astra-web.xml"/>
             <fileset dir="." includes="*.jsp"/>
         </war>
     </target>

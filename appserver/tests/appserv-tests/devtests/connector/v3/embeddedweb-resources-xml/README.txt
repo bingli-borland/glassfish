@@ -1,1 +1,1 @@
-@test : alx-resources.xml test for embedded RAR
+@test : astra-resources.xml test for embedded RAR

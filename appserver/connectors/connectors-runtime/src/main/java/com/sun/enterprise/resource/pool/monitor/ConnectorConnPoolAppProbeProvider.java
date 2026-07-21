@@ -24,7 +24,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
  *
  * @author Shalini M
  */
-@ProbeProvider(moduleProviderName="alx", moduleName="connector-pool", probeProviderName="applications")
+@ProbeProvider(moduleProviderName="astra", moduleName="connector-pool", probeProviderName="applications")
 public class ConnectorConnPoolAppProbeProvider extends ConnectionPoolAppProbeProvider {
     /**
      * Emits probe event/notification that the given connector connection pool

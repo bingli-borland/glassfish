@@ -110,7 +110,7 @@ public class JdbcConnPoolStatsProvider {
     private CountStatisticImpl waitQueueLength = new CountStatisticImpl(
             "WaitQueueLength", StatisticImpl.UNIT_COUNT, 
             "Number of connection requests in the queue waiting to be serviced.");
-    private static final String JDBC_PROBE_LISTENER = "alx:jdbc:connection-pool:";
+    private static final String JDBC_PROBE_LISTENER = "astra:jdbc:connection-pool:";
 
 
     public JdbcConnPoolStatsProvider(PoolInfo poolInfo, Logger logger) {
@@ -560,7 +560,7 @@ public class JdbcConnPoolStatsProvider {
      * @param stackTrace
      */
     //TODO V3 need this?
-    /*@ProbeListener("alx:connector:jdbc-connection-pool:toString")
+    /*@ProbeListener("astra:connector:jdbc-connection-pool:toString")
     public void toString(@ProbeParam("poolName") String poolName,
             @ProbeParam("stackTrace") StringBuffer stackTrace) {
         logger.finest("toString(poolName) event received. " +

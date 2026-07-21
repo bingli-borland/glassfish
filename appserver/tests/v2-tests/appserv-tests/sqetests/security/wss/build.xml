@@ -61,8 +61,8 @@
 	<!-- *** The following is commented as message security level is being provided at application level. Uncomment only to test with default provider at server level policies. **
 	<antcall target="enable-wss-message-security-provider"/>
 	<antcall target="enable-wss-client-message-security-provider"/>
-	<copy failonerror="false" file="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"
-                tofile="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml.baseconfig"/>
+	<copy failonerror="false" file="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"
+                tofile="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml.baseconfig"/>
 	-->
 	<antcall target="setup-client-cert-s1as"/>
 	<antcall target="create-users"/>
@@ -76,33 +76,33 @@
   </target>
 
   <target name="enable-wss-client-message-security-provider-pe" unless="isEE">
-	<copy  failonerror="false" file="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"
-                tofile="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml.sqe"/>
-        <copy overwrite="true"   failonerror="false" file="config/alx-acc.xml"
-                tofile="config/alx-acc.xml.org"/>
-        <replace token="localhost" value="${admin.host}" file="config/alx-acc.xml"/>
-        <replace token="3700" value="${orb.port}" file="config/alx-acc.xml"/>
-        <replace token="WSS-CLIENT-CONFIG" value="${env.S1AS_HOME}/lib/appclient/wss-client-config-2.0.xml" file="config/alx-acc.xml"/>
-        <copy overwrite="true"  failonerror="false" file="config/alx-acc.xml"
+	<copy  failonerror="false" file="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"
+                tofile="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml.sqe"/>
+        <copy overwrite="true"   failonerror="false" file="config/astra-acc.xml"
+                tofile="config/astra-acc.xml.org"/>
+        <replace token="localhost" value="${admin.host}" file="config/astra-acc.xml"/>
+        <replace token="3700" value="${orb.port}" file="config/astra-acc.xml"/>
+        <replace token="WSS-CLIENT-CONFIG" value="${env.S1AS_HOME}/lib/appclient/wss-client-config-2.0.xml" file="config/astra-acc.xml"/>
+        <copy overwrite="true"  failonerror="false" file="config/astra-acc.xml"
                 todir="${admin.domain.dir}/${admin.domain}/config"/>
-        <copy overwrite="true" file="config/alx-acc.xml.org"
-                tofile="config/alx-acc.xml"/>
+        <copy overwrite="true" file="config/astra-acc.xml.org"
+                tofile="config/astra-acc.xml"/>
   </target>
 
  <target name="enable-wss-client-message-security-provider-ee" depends="init-common" if="isEE">
-        <copy  file="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"
-                tofile="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml.sqe"/>
-        <copy overwrite="true" file="config/alx-acc.xml.ee"
-                tofile="config/alx-acc.xml.ee.org"/>
-        <replace token="localhost" value="${admin.host}" file="config/alx-acc.xml.ee"/>
-        <replace token="3700" value="${orb.port}" file="config/alx-acc.xml.ee"/>
-        <replace token="WSS-CLIENT-CONFIG" value="${env.S1AS_HOME}/lib/appclient/wss-client-config-2.0.xml" file="config/alx-acc.xml.ee"/>
-        <replace token="CERTDB-PATH" value="${admin.domain.dir}/${admin.domain}/config" file="config/alx-acc.xml.ee"/>
-        <replace token="CERTDB-PWD" value="${ssl.password}" file="config/alx-acc.xml.ee"/>
-        <copy overwrite="true" file="config/alx-acc.xml.ee"
-                tofile="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
-        <copy overwrite="true" file="config/alx-acc.xml.ee.org"
-                tofile="config/alx-acc.xml.ee"/>
+        <copy  file="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"
+                tofile="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml.sqe"/>
+        <copy overwrite="true" file="config/astra-acc.xml.ee"
+                tofile="config/astra-acc.xml.ee.org"/>
+        <replace token="localhost" value="${admin.host}" file="config/astra-acc.xml.ee"/>
+        <replace token="3700" value="${orb.port}" file="config/astra-acc.xml.ee"/>
+        <replace token="WSS-CLIENT-CONFIG" value="${env.S1AS_HOME}/lib/appclient/wss-client-config-2.0.xml" file="config/astra-acc.xml.ee"/>
+        <replace token="CERTDB-PATH" value="${admin.domain.dir}/${admin.domain}/config" file="config/astra-acc.xml.ee"/>
+        <replace token="CERTDB-PWD" value="${ssl.password}" file="config/astra-acc.xml.ee"/>
+        <copy overwrite="true" file="config/astra-acc.xml.ee"
+                tofile="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
+        <copy overwrite="true" file="config/astra-acc.xml.ee.org"
+                tofile="config/astra-acc.xml.ee"/>
 
         <antcall target="update-wss-client-alias"/>
   </target>
@@ -116,10 +116,10 @@
 	<!-- *** The following is commented as message security level is being provided at application level. Uncomment only to test with default provider at server level policies. **
 
         <antcall target="disable-wss-message-security-provider"/>
-	<copy overwrite="true" failonerror="false" file="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml.sqe"
-		tofile="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
-	<delete file="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml.sqe" failonerror="false"/>
-	<delete file="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml.baseconfig" failonerror="false"/>
+	<copy overwrite="true" failonerror="false" file="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml.sqe"
+		tofile="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
+	<delete file="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml.sqe" failonerror="false"/>
+	<delete file="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml.baseconfig" failonerror="false"/>
 	-->
 	<antcall target="unsetup-client-cert-s1as"/>
 	<antcall target="delete-users"/>
@@ -264,7 +264,7 @@
 		 file="${env.S1AS_HOME}/lib/appclient/wss-client-config-2.0.xml"/>
 	<replace token="&quot;WARNING&quot;" 
                  value="&quot;INFO&quot;"
-		 file="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+		 file="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
  </target>
 
  <target name="disable-wss-log" depends="init-common">
@@ -276,7 +276,7 @@
 		 file="${env.S1AS_HOME}/lib/appclient/wss-client-config-2.0.xml"/>
 	<replace token="&quot;INFO&quot;" 
                  value="&quot;WARNING&quot;"
-		 file="${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+		 file="${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
  </target>
 
  <target name="create-users" depends="init-common">

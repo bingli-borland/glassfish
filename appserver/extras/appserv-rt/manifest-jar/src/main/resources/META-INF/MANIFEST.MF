@@ -2,5 +2,5 @@ Manifest-Version: 1.0
 Archiver-Version: Plexus Archiver
 Created-By: Apache Maven
 Build-Jdk: 
-Class-Path: ../lib/alx-client.jar
+Class-Path: ../lib/astra-client.jar
 Astra-ServerExcluded: true

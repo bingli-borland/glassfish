@@ -42,8 +42,8 @@ public class ACCConfigContent {
     public ACCConfigContent(File domainConfig, File installLibAppclient) throws FileNotFoundException, IOException {
 
         sunACC = SunACCPairedFiles.newSunACCPairedFiles(
-                new File(domainConfig, "alx-acc.xml"),
-                new File(domainConfig, "alx-acc.jws.xml"));
+                new File(domainConfig, "astra-acc.xml"),
+                new File(domainConfig, "astra-acc.jws.xml"));
 
         appClientLogin = PairedFiles.newPairedFiles(
                 new File(installLibAppclient, "appclientlogin.conf"),
@@ -159,7 +159,7 @@ public class ACCConfigContent {
         protected String loadContent(File f) throws FileNotFoundException, IOException {
             String origContent = super.loadContent(f);
             /*
-             * Replace the value in the alx-acc.xml content for the
+             * Replace the value in the astra-acc.xml content for the
              * security.config property with a placeholder that the client
              * will recognize and replace with a temp file constructed on
              * the client.

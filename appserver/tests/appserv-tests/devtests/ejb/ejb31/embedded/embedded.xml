@@ -25,7 +25,7 @@
   </or>
 </condition>
 
-<condition property="uber.jar" value="${uber.jar.repo}/repository/com/astra/enterprise/extras/glassfish-embedded-all/3.1-SNAPSHOT/alx-embedded-all-3.1-SNAPSHOT.jar">
+<condition property="uber.jar" value="${uber.jar.repo}/repository/com/astra/enterprise/extras/glassfish-embedded-all/3.1-SNAPSHOT/astra-embedded-all-3.1-SNAPSHOT.jar">
     <and>
   	<isset property="uber.mode"/>
         <not>
@@ -34,7 +34,7 @@
     </and>
 </condition>
 
-<condition property="embedded.classpath" value="${uber.jar}" else="${env.S1AS_HOME}/lib/embedded/alx-embedded-static-shell.jar">
+<condition property="embedded.classpath" value="${uber.jar}" else="${env.S1AS_HOME}/lib/embedded/astra-embedded-static-shell.jar">
   <isset property="uber.mode"/>
 </condition>
 

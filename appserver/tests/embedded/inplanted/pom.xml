@@ -22,7 +22,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>alx-parent</artifactId>
+        <artifactId>astra-parent</artifactId>
         <version>1.0</version>
     </parent>
 
@@ -74,7 +74,7 @@
             <dependencies>
                 <dependency>
                     <groupId>com.astra.enterprise.main.extras</groupId>
-                    <artifactId>alx-embedded-all</artifactId>
+                    <artifactId>astra-embedded-all</artifactId>
                     <version>1.0</version>
                 </dependency>                
             </dependencies>
@@ -90,10 +90,10 @@
             <dependencies>                
                 <dependency>
                     <groupId>com.astra.enterprise.main.extras</groupId>
-                    <artifactId>alx-embedded-static-shell</artifactId>
+                    <artifactId>astra-embedded-static-shell</artifactId>
                     <version>${project.version}</version>
                     <scope>system</scope>
-                    <systemPath>${env.S1AS_HOME}/lib/embedded/alx-embedded-static-shell.jar
+                    <systemPath>${env.S1AS_HOME}/lib/embedded/astra-embedded-static-shell.jar
                     </systemPath>
                 </dependency>
             </dependencies>

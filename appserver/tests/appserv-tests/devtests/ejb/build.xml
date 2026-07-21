@@ -37,7 +37,7 @@
       <include name="ejb-full-container.jar"/>
       <include name="ejb-container.jar"/>
       <include name="ejb-internal-api.jar"/>
-      <include name="alx-ejb-connector.jar"/>
+      <include name="astra-ejb-connector.jar"/>
     </patternset>
 
     <target name="all">

@@ -49,7 +49,7 @@
             <param name="src" value="war"/>
         </antcall>
 
-	    <javac classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/alx-client.jar:${build.classes.dir}:${env.APS_HOME}/lib/reporter.jar" srcdir="client" destdir="${build.classes.dir}" debug="on" failonerror="true">
+	    <javac classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/astra-client.jar:${build.classes.dir}:${env.APS_HOME}/lib/reporter.jar" srcdir="client" destdir="${build.classes.dir}" debug="on" failonerror="true">
           <compilerarg line="-endorseddirs ${env.S1AS_HOME}/modules/endorsed"/>
         </javac>
     </target>
@@ -94,7 +94,7 @@
         <mkdir dir="${assemble.dir}"/>
         <mkdir dir="${build.classes.dir}/META-INF"/>
         <copy file="${sun-application.xml}" tofile="${build.classes.dir}/META-INF/sun-application.xml"  	failonerror="false"/>
-        <copy file="${alx-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="false"  filtering="true"/>
+        <copy file="${astra-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/astra-resources.xml" failonerror="false"  filtering="true"/>
         <ear earfile="${assemble.dir}/${appname}App.ear"
              appxml="${application.xml}" >
           <fileset dir="${assemble.dir}">
@@ -103,7 +103,7 @@
           </fileset>
           <fileset dir="${build.classes.dir}">
 	        <include name="META-INF/sun-application.xml"/>
-            <include name="META-INF/alx-resources.xml"/>
+            <include name="META-INF/astra-resources.xml"/>
           </fileset>
 <!--
     <fileset dir="${env.APS_HOME}" includes="lib/reporter.jar"/>
@@ -121,7 +121,7 @@
     <target name="run" depends="init-common">
        <java  fork="on" 
               failonerror="true"
-              classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/alx-client.jar:${build.classes.dir}:${env.APS_HOME}/lib/reporter.jar"
+              classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/astra-client.jar:${build.classes.dir}:${env.APS_HOME}/lib/reporter.jar"
               classname="${se.client}">
            <arg line="${contextroot}"/>
            <arg line="${http.host}"/>

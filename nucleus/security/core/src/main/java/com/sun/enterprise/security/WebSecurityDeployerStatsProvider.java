@@ -76,35 +76,35 @@ public class WebSecurityDeployerStatsProvider {
     public CountStatistic getPCCount() {
         return policyConfCount;
     }
-/*   @ProbeListener("alx:core:web:webDeploymentStartedEvent")
+/*   @ProbeListener("astra:core:web:webDeploymentStartedEvent")
     public void webDeploymentStartedEvent(@ProbeParam("appName")String appName){
        deploymentTime.setStartTime(System.currentTimeMillis());
     }
 
-    @ProbeListener("alx:core:web:webDeploymentEndedEvent")
+    @ProbeListener("astra:core:web:webDeploymentEndedEvent")
     public void webDeploymentEndedEvent(@ProbeParam("appName")String appName){
 
     }*/
 
-    @ProbeListener("alx:security:web:securityManagerCreationEvent")
+    @ProbeListener("astra:security:web:securityManagerCreationEvent")
     public void securityManagerCreationEvent(
             @ProbeParam("appName") String appName) {
         secMgrCount.increment();
     }
 
-    @ProbeListener("alx:security:web:securityManagerDestructionEvent")
+    @ProbeListener("astra:security:web:securityManagerDestructionEvent")
     public void securityManagerDestructionEvent(
             @ProbeParam("appName") String appName) {
         secMgrCount.decrement();
     }
 
-    @ProbeListener("alx:security:web:policyCreationEvent")
+    @ProbeListener("astra:security:web:policyCreationEvent")
     public void policyConfigurationCreationEvent(
             @ProbeParam("contextId") String contextId) {
         policyConfCount.increment();
     }
 
-    @ProbeListener("alx:security:web:policyDestructionEvent")
+    @ProbeListener("astra:security:web:policyDestructionEvent")
     public void policyConfigurationDestructionEvent(
             @ProbeParam("contextId") String contextId) {
         policyConfCount.decrement();

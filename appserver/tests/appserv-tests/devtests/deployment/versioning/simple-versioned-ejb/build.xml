@@ -38,7 +38,7 @@
     <property name="versionInfos" value="version-infos.properties"/>
     <property name="testPackage" value="versionedejb"/>
         
-    <property name="gfDDFile" value="alx-ejb-jar.xml"/>
+    <property name="gfDDFile" value="astra-ejb-jar.xml"/>
     <property name="gfDDDir" value="META-INF"/>
 
     <loadproperties srcFile="../build.properties"/>

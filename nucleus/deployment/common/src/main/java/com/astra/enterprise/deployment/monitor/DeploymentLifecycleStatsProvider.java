@@ -125,7 +125,7 @@ public class DeploymentLifecycleStatsProvider {
         return appsInfoStat;
     }
 
-    @ProbeListener("alx:deployment:lifecycle:applicationDeployedEvent")
+    @ProbeListener("astra:deployment:lifecycle:applicationDeployedEvent")
     public void applicationDeployedEvent(
                     @ProbeParam("appName") String appName,
                     @ProbeParam("appType") String appType,
@@ -147,7 +147,7 @@ public class DeploymentLifecycleStatsProvider {
         totalApplicationsDeployedCount.increment();
     }
    
-    @ProbeListener("alx:deployment:lifecycle:applicationUndeployedEvent")
+    @ProbeListener("astra:deployment:lifecycle:applicationUndeployedEvent")
     public void applicationUndeployedEvent(
                     @ProbeParam("appName") String appName,
                     @ProbeParam("appType") String appType) {

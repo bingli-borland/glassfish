@@ -133,7 +133,7 @@ public class SessionStatsProvider{
         return activatedSessionsTotal;
     }
     
-    @ProbeListener("alx:web:session:sessionCreatedEvent")
+    @ProbeListener("astra:web:session:sessionCreatedEvent")
     public void sessionCreatedEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -150,7 +150,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("alx:web:session:sessionDestroyedEvent")
+    @ProbeListener("astra:web:session:sessionDestroyedEvent")
     public void sessionDestroyedEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -166,7 +166,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("alx:web:session:sessionRejectedEvent")
+    @ProbeListener("astra:web:session:sessionRejectedEvent")
     public void sessionRejectedEvent(
         @ProbeParam("maxThresholdSize") int maxSessions,
         @ProbeParam("appName") String appName,
@@ -182,7 +182,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("alx:web:session:sessionExpiredEvent")
+    @ProbeListener("astra:web:session:sessionExpiredEvent")
     public void sessionExpiredEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -198,7 +198,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("alx:web:session:sessionPersistedStartEvent")
+    @ProbeListener("astra:web:session:sessionPersistedStartEvent")
     public void sessionPersistedStartEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -211,7 +211,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("alx:web:session:sessionPersistedEndEvent")
+    @ProbeListener("astra:web:session:sessionPersistedEndEvent")
     public void sessionPersistedEndEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -227,7 +227,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("alx:web:session:sessionActivatedStartEvent")
+    @ProbeListener("astra:web:session:sessionActivatedStartEvent")
     public void sessionActivatedStartEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -240,7 +240,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("alx:web:session:sessionActivatedEndEvent")
+    @ProbeListener("astra:web:session:sessionActivatedEndEvent")
     public void sessionActivatedEndEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -257,7 +257,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("alx:web:session:sessionPassivatedStartEvent")
+    @ProbeListener("astra:web:session:sessionPassivatedStartEvent")
     public void sessionPassivatedStartEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,
@@ -270,7 +270,7 @@ public class SessionStatsProvider{
         }
     }
 
-    @ProbeListener("alx:web:session:sessionPassivatedEndEvent")
+    @ProbeListener("astra:web:session:sessionPassivatedEndEvent")
     public void sessionPassivatedEndEvent(
         @ProbeParam("sessionId") String sessionId,
         @ProbeParam("appName") String appName,

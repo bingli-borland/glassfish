@@ -23,7 +23,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
  * 
  * @author Shalini M
  */
-@ProbeProvider(moduleProviderName="alx", moduleName="jca", probeProviderName="connection-pool")
+@ProbeProvider(moduleProviderName="astra", moduleName="jca", probeProviderName="connection-pool")
 public class ConnectorConnPoolProbeProvider extends ConnectionPoolProbeProvider {
 
     /**

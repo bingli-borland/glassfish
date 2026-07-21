@@ -25,7 +25,7 @@
         <version>1.0</version>
       <relativePath>../../admingui/pom.xml</relativePath>
     </parent>
-    <artifactId>alx-osgi-console-plugin</artifactId>
+    <artifactId>astra-osgi-console-plugin</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Astra OSGi Console Plugin</name>

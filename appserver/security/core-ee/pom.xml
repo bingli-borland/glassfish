@@ -166,7 +166,7 @@
         </dependency>
         <dependency> <!-- for AuditModule -->
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-ee-api</artifactId>
+            <artifactId>astra-ee-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -223,7 +223,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

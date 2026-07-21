@@ -26,7 +26,7 @@
         <version>1.0</version>
     </parent>
 
-    <artifactId>alx-embedded-shell</artifactId>
+    <artifactId>astra-embedded-shell</artifactId>
     <version>1.0</version>
     <name>Embedded Astra Shell</name>
     <build>
@@ -64,12 +64,12 @@
         </dependency>
         <dependency>
             <groupId>org.glassfish.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>org.glassfish.core</groupId>
-            <artifactId>alx</artifactId>
+            <artifactId>astra</artifactId>
             <version>${project.version}</version>
         </dependency>
     </dependencies>

@@ -59,7 +59,7 @@
     <dependencies>
         <dependency>
             <groupId>com.astra.enterprise.main.jms</groupId>
-            <artifactId>alx-jms-connector</artifactId>
+            <artifactId>astra-jms-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -69,7 +69,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-mbeanserver</artifactId>
+            <artifactId>astra-mbeanserver</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -99,7 +99,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.ejb</groupId>
-            <artifactId>alx-ejb-connector</artifactId>
+            <artifactId>astra-ejb-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
     	<dependency>

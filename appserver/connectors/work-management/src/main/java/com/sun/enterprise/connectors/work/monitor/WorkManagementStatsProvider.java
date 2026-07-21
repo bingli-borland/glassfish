@@ -36,7 +36,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeParam;
 public class WorkManagementStatsProvider {
 
     private String moduleName; //ra-name
-    private static final String DOTTED_NAME = "alx:jca:work-management:";
+    private static final String DOTTED_NAME = "astra:jca:work-management:";
 
     public WorkManagementStatsProvider(String moduleName) {
         this.moduleName = moduleName;

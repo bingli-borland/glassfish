@@ -315,7 +315,7 @@ public class MainHelper {
     /* package */
 
     static File findInstallRoot() {
-        File bootstrapFile = findBootstrapFile(); // glassfish/modules/alx.jar
+        File bootstrapFile = findBootstrapFile(); // glassfish/modules/astra.jar
         return bootstrapFile.getParentFile().getParentFile(); // glassfish/
     }
 
@@ -495,7 +495,7 @@ public class MainHelper {
      *
      * We could have merged all the jars into one class loader and called it the launcher class loader, but
      * then such a loader, when set as the bundle parent loader for all OSGi classloading delegations, would make
-     * more things visible than desired. Please note, alx.jar has a very long dependency chain. See
+     * more things visible than desired. Please note, astra.jar has a very long dependency chain. See
      * glassfish issue 13287 for the kinds of problems it can create.
      *
      * @see #createOSGiFrameworkLauncherCL(java.util.Properties, ClassLoader)
@@ -505,7 +505,7 @@ public class MainHelper {
         try {
             ClassLoader osgiFWLauncherCL = createOSGiFrameworkLauncherCL(ctx, delegate);
             ClassLoaderBuilder clb = new ClassLoaderBuilder(ctx, osgiFWLauncherCL);
-            clb.addLauncherJar(); // alx.jar
+            clb.addLauncherJar(); // astra.jar
             return clb.build();
         } catch (IOException e) {
             throw new Error(e);
@@ -516,10 +516,10 @@ public class MainHelper {
      * This method is responsible for setting up the what we call "OSGi framework launcher class loader." It has
      * the following classes/jars in its search path:
      *  - OSGi framework classes,
-     *  - Astra bootstrap apis (simple-alx-api.jar)
+     *  - Astra bootstrap apis (simple-astra-api.jar)
      *  - jdk tools.jar classpath.
      * OSGi framework classes are there because we want to launch the framework.
-     * simple-alx-api.jar is needed, because we need those classes higher up in the class loader chain otherwise
+     * simple-astra-api.jar is needed, because we need those classes higher up in the class loader chain otherwise
      * {@link com.sun.enterprise.glassfish.bootstrap.AstraMain.Launcher} won't be able to see the same copy that's
      * used by rest of the system.
      * tools.jar is needed because its packages, which are exported via system bundle, are consumed by EJBC.
@@ -534,7 +534,7 @@ public class MainHelper {
         try {
             ClassLoaderBuilder clb = new ClassLoaderBuilder(ctx, delegate);
             clb.addFrameworkJars();
-            clb.addBootstrapApiJar(); // simple-alx-api.jar
+            clb.addBootstrapApiJar(); // simple-astra-api.jar
             clb.addJDKToolsJar();
             return clb.build();
         } catch (IOException e) {
@@ -620,11 +620,11 @@ public class MainHelper {
         }
 
         public void addLauncherJar() throws IOException {
-            cpb.addJar(new File(glassfishDir, "modules/alx.jar"));
+            cpb.addJar(new File(glassfishDir, "modules/astra.jar"));
         }
 
         public void addBootstrapApiJar() throws IOException {
-            cpb.addJar(new File(glassfishDir, "modules/simple-alx-api.jar"));
+            cpb.addJar(new File(glassfishDir, "modules/simple-astra-api.jar"));
         }
     }
 

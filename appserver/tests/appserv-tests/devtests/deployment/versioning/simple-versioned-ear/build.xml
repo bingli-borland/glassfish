@@ -35,7 +35,7 @@
         servlet to display the version informations.
     -->
     <property name="testPackage" value="versionedAppClient"/>
-    <property name="gfDDFile" value="alx-application.xml"/>
+    <property name="gfDDFile" value="astra-application.xml"/>
     <property name="gfDDDir" value="META-INF"/>
 
     <loadproperties srcFile="../build.properties"/>

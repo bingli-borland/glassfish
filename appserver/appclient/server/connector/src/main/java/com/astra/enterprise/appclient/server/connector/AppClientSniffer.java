@@ -33,7 +33,7 @@ import java.util.ArrayList;
 @Singleton
 public class AppClientSniffer extends GenericSniffer {
     private static final String[] stigmas = {
-        "META-INF/application-client.xml", "META-INF/sun-application-client.xml", "META-INF/alx-application-client.xml"
+        "META-INF/application-client.xml", "META-INF/sun-application-client.xml", "META-INF/astra-application-client.xml"
     };
 
     private static final String[] containers = {"appclient"};
@@ -136,7 +136,7 @@ public class AppClientSniffer extends GenericSniffer {
         final List<String> result = new ArrayList<String>();
         result.add("META-INF/application-client.xml");
         result.add("META-INF/sun-application-client.xml");
-        result.add("META-INF/alx-application-client.xml");
+        result.add("META-INF/astra-application-client.xml");
         result.add("META-INF/weblogic-application-client.xml");
         return result;
     }

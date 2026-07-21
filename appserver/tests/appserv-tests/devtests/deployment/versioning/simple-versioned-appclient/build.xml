@@ -38,7 +38,7 @@
   <property name="versionInfos" value="version-infos.properties"/>
   <property name="testPackage" value="versionedappclient"/>
   <property name="preparatorClassName" value="${testPackage}.client.GetJWSClientStubs"/>
-  <property name="gfDDFile" value="alx-application-client.xml"/>
+  <property name="gfDDFile" value="astra-application-client.xml"/>
   <property name="gfDDDir" value="META-INF"/>
   <!-- untaggedName: the name of the application, its the version's prefix -->
   <property name="untaggedName" value="simple-versioned-appclient"/>
@@ -52,8 +52,8 @@
   <property name="classRunclient" value="com.astra.enterprise.appclient.client.AppClientFacade"/>
 
   <!-- some properties to build the jvm.arguments property -->
-  <property name="gfClientJar" value="${inst}/lib/alx-client.jar"/>
-  <property name="sunAccXml" value="${inst}/domains/domain1/config/alx-acc.xml"/>
+  <property name="gfClientJar" value="${inst}/lib/astra-client.jar"/>
+  <property name="sunAccXml" value="${inst}/domains/domain1/config/astra-acc.xml"/>
   <property name="appClientStubsFile" value="${build}/${untaggedName}Client.jar"/>
 
   <!-- the jvm args used in the runclient target -->

@@ -20,11 +20,11 @@
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
            elementFormDefault="qualified"
            attributeFormDefault="unqualified"
-           targetNamespace="http://xmlns.anlingxin.com/cie/alx/domain-info"
-           xmlns:d="http://xmlns.anlingxin.com/cie/alx/domain-info"
-           xmlns:t="http://xmlns.anlingxin.com/cie/alx/domain-template">
+           targetNamespace="http://xmlns.astra.com/cie/astra/domain-info"
+           xmlns:d="http://xmlns.astra.com/cie/astra/domain-info"
+           xmlns:t="http://xmlns.astra.com/cie/astra/domain-template">
 
-  <xs:import namespace="http://xmlns.anlingxin.com/cie/alx/domain-template" schemaLocation="template-info.xsd"/>
+  <xs:import namespace="http://xmlns.astra.com/cie/astra/domain-template" schemaLocation="template-info.xsd"/>
 
   <xs:element name="domain-info" type="d:DomainInfo"/>
 

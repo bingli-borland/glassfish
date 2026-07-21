@@ -39,7 +39,7 @@
         <param name="ejb-jar.xml" value="META-INF/ejb-jar.xml" />
         <param name="ejbjar.classes" value="mdb/*.class, beans/*.class, connector/*.class" />
         <param name="sun-ejb-jar.xml" value="META-INF/sun-ejb-jar.xml" />
-        <param name="alx-resources.xml" value="META-INF/ejb-gf-resources.xml" />
+        <param name="astra-resources.xml" value="META-INF/ejb-gf-resources.xml" />
         <param name="appname" value="simplemdb" />
     </antcall>
 

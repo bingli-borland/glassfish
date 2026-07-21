@@ -21,12 +21,12 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>alx-parent</artifactId>
+        <artifactId>astra-parent</artifactId>
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
     <groupId>com.astra.enterprise.main.flashlight</groupId>
-    <artifactId>alx-flashlight</artifactId>
+    <artifactId>astra-flashlight</artifactId>
     <packaging>pom</packaging>
     <name>Flashlight</name>  
     <modules>

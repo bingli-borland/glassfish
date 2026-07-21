@@ -88,7 +88,7 @@
         <jar destfile="${assemble.dir}/lib/${appname}-par1.jar">
              <metainf file="descriptor/persistence.xml"/>
         </jar>
-<!-- <copy file="descriptor/alx-resources.xml" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="true"  filtering="true">
+<!-- <copy file="descriptor/astra-resources.xml" tofile="${build.classes.dir}/META-INF/astra-resources.xml" failonerror="true"  filtering="true">
           </copy>-->
 
         <antcall target="build-ear-common">
@@ -96,7 +96,7 @@
               value="**/Sful*.class"/>
             <param name="appclientjar.classes" 
               value="**/Client.class,**/Sful.class"/>
-            <param name="alx-resources-ear.xml" value="descriptor/alx-resources.xml"/>
+            <param name="astra-resources-ear.xml" value="descriptor/astra-resources.xml"/>
         </antcall>
         <jar destfile="${assemble.dir}/${appname}App.ear" update="yes"
              basedir="${assemble.dir}"
@@ -126,7 +126,7 @@
     <target name="runclient-standalone" depends="clean-db">
        <java  fork="on"
               failonerror="true"
-              classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/alx-client.jar:${build.classes.dir}:${env.APS_HOME}/lib/reporter.jar"
+              classpath="${env.S1AS_HOME}/lib/javaee.jar:${env.S1AS_HOME}/lib/astra-client.jar:${build.classes.dir}:${env.APS_HOME}/lib/reporter.jar"
               classname="${simple.client}">
               <sysproperty key="org.omg.CORBA.ORBInitialPort" value="${orb.port}"/>
         </java>

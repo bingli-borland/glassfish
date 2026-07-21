@@ -558,7 +558,7 @@ public class PEFileLayout
     }
 
     
-    public static final String ACC_XML_TEMPLATE = "alx-acc.xml";
+    public static final String ACC_XML_TEMPLATE = "astra-acc.xml";
     
     public Map<File,File> getAppClientContainerTemplateAndXml() {
         final Map<File,File> result = new HashMap<File,File>();
@@ -566,7 +566,7 @@ public class PEFileLayout
         return result;
     }
     
-    public static final String ACC_XML = "alx-acc.xml";
+    public static final String ACC_XML = "astra-acc.xml";
     
     public static final String SESSION_STORE = "session-store";
     public File getSessionStore()

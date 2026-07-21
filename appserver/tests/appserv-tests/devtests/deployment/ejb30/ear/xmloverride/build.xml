@@ -118,7 +118,7 @@
             <arg line="-textauth"/>
             <arg line="-user j2ee"/>
             <arg line="-password j2ee"/>
-            <arg line="-xml ${env.S1AS_HOME}/domains/${admin.domain}/config/alx-acc.xml"/>
+            <arg line="-xml ${env.S1AS_HOME}/domains/${admin.domain}/config/astra-acc.xml"/>
         </exec>
         <antcall target="processResult">
             <param name="result" value="${result}"/>

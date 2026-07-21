@@ -63,5 +63,5 @@ class AstraInstanceLauncher extends AstraLauncher{
     }
     
     private static final String MAIN_CLASS = "com.sun.enterprise.glassfish.bootstrap.ASMain";
-    private static final String BOOTSTRAP_JAR = "alx.jar";
+    private static final String BOOTSTRAP_JAR = "astra.jar";
 }

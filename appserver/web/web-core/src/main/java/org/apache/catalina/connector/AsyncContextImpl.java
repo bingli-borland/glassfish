@@ -731,7 +731,7 @@ class AsyncContextImpl implements AsyncContext {
         public Thread newThread(Runnable r) {
 
             final Thread t = defaultFactory.newThread(r);
-            t.setName("alx-web-async-thread-" + counter.incrementAndGet());
+            t.setName("astra-web-async-thread-" + counter.incrementAndGet());
             return t;
 
         }

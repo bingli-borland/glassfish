@@ -151,7 +151,7 @@
         <echo message="adding EJBTimer"/>
 	<copy file="${jardir}/as/lib/install/applications/ejb-timer-service-app.war" todir= "${rootdir}/temp"/>
 <!--
-        <jar jarfile="${finaljar}" update="true"  basedir="${jardir}/alx/as/lib/install/applications" includes="ejb-timer-service-app.war"/>
+        <jar jarfile="${finaljar}" update="true"  basedir="${jardir}/astra/as/lib/install/applications" includes="ejb-timer-service-app.war"/>
 -->
    </target>
 

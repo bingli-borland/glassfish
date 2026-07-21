@@ -165,7 +165,7 @@ public class ConnectionQueueStatsProvider implements StatsProvider {
     }
 
     // ---------------- Connection related listeners -----------
-    @ProbeListener("alx:kernel:connection-queue:connectionAcceptedEvent")
+    @ProbeListener("astra:kernel:connection-queue:connectionAcceptedEvent")
     public void connectionAcceptedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("connection") int connectionId,
@@ -178,13 +178,13 @@ public class ConnectionQueueStatsProvider implements StatsProvider {
     }
 
 // We're not interested in client connections, created via Grizzly
-//    @ProbeListener("alx:kernel:connection-queue:connectionConnectedEvent")
+//    @ProbeListener("astra:kernel:connection-queue:connectionConnectedEvent")
 //    public void connectionConnectedEvent(
 //            @ProbeParam("listenerName") String listenerName,
 //            @ProbeParam("connection") int connectionId,
 //            @ProbeParam("address") String address) {
 //    }
-    @ProbeListener("alx:kernel:connection-queue:connectionClosedEvent")
+    @ProbeListener("astra:kernel:connection-queue:connectionClosedEvent")
     public void connectionClosedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("connection") int connectionId) {
@@ -195,7 +195,7 @@ public class ConnectionQueueStatsProvider implements StatsProvider {
 
     // -----------------------------------------------------------------------
 
-    @ProbeListener("alx:kernel:connection-queue:setMaxTaskQueueSizeEvent")
+    @ProbeListener("astra:kernel:connection-queue:setMaxTaskQueueSizeEvent")
     public void setMaxTaskQueueSizeEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("size") int size) {
@@ -204,7 +204,7 @@ public class ConnectionQueueStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("alx:kernel:connection-queue:onTaskQueuedEvent")
+    @ProbeListener("astra:kernel:connection-queue:onTaskQueuedEvent")
     public void onTaskQueuedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("task") String taskId) {
@@ -230,7 +230,7 @@ public class ConnectionQueueStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("alx:kernel:connection-queue:onTaskDequeuedEvent")
+    @ProbeListener("astra:kernel:connection-queue:onTaskDequeuedEvent")
     public void onTaskDequeuedEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("task") String taskId) {
@@ -239,7 +239,7 @@ public class ConnectionQueueStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("alx:kernel:connection-queue:onTaskQueueOverflowEvent")
+    @ProbeListener("astra:kernel:connection-queue:onTaskQueueOverflowEvent")
     public void onTaskQueueOverflowEvent(
             @ProbeParam("listenerName") String listenerName) {
         if (name.equals(listenerName)) {

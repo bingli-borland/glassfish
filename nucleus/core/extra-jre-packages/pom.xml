@@ -25,7 +25,7 @@
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-    <artifactId>alx-extra-jre-packages</artifactId>
+    <artifactId>astra-extra-jre-packages</artifactId>
     <packaging>jar</packaging>
     <name>Astra Extra JRE Packages</name>
     <description>This bundle extends System Bundle to provide access to additional classes available in JRE</description>

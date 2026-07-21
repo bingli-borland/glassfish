@@ -52,7 +52,7 @@ public class JdbcConnPoolAppStatsProvider {
     private CountStatisticImpl numConnReleased = new CountStatisticImpl(
             "NumConnReleased", StatisticImpl.UNIT_COUNT, "Number of logical " +
             "connections released to the pool.");
-    private static final String JDBC_APP_PROBE_LISTENER = "alx:jdbc-pool:applications:";
+    private static final String JDBC_APP_PROBE_LISTENER = "astra:jdbc-pool:applications:";
     private String appName;
     private String poolName;
 

@@ -108,7 +108,7 @@ public class WebSniffer  extends GenericSniffer {
         final List<String> result = new ArrayList<String>();
         result.add("WEB-INF/web.xml");
         result.add("WEB-INF/sun-web.xml");
-        result.add("WEB-INF/alx-web.xml");
+        result.add("WEB-INF/astra-web.xml");
         result.add("WEB-INF/weblogic.xml");
         return result;
     }

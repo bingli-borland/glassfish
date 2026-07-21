@@ -61,7 +61,7 @@
     </target>
 
     <target name="build" depends="compile">
-          <copy file="descriptor/alx-resources.xml" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="true"  filtering="true">
+          <copy file="descriptor/astra-resources.xml" tofile="${build.classes.dir}/META-INF/astra-resources.xml" failonerror="true"  filtering="true">
           </copy>
 
         <antcall target="build-ear-common">
@@ -72,7 +72,7 @@
             <param name="war.classes"
                    value="**/servlet/*.class"/>
             <param  name="hasWebclient" value="true"/>
-            <param name="alx-resources-ear.xml" value="descriptor/alx-resources.xml"/>
+            <param name="astra-resources-ear.xml" value="descriptor/astra-resources.xml"/>
 
         </antcall>
 

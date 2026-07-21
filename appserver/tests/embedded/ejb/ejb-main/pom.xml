@@ -77,7 +77,7 @@
             </dependency>
             <dependency>
                 <groupId>com.astra.enterprise.main.extras</groupId>
-                <artifactId>alx-embedded-web</artifactId>
+                <artifactId>astra-embedded-web</artifactId>
                 <version>${project.version}</version>
                 <scope>test</scope>
             </dependency>

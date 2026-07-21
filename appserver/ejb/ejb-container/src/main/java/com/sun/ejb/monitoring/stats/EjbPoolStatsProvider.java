@@ -131,7 +131,7 @@ public class EjbPoolStatsProvider {
         return jmsStat;
     }
 
-    @ProbeListener("alx:ejb:pool:objectAddedEvent")
+    @ProbeListener("astra:ejb:pool:objectAddedEvent")
     public void ejbObjectAddedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -144,7 +144,7 @@ public class EjbPoolStatsProvider {
         }
     }
 
-    @ProbeListener("alx:ejb:pool:objectAddFailedEvent")
+    @ProbeListener("astra:ejb:pool:objectAddFailedEvent")
     public void ejbObjectAddFailedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -157,7 +157,7 @@ public class EjbPoolStatsProvider {
         }
     }
 
-    @ProbeListener("alx:ejb:pool:objectDestroyedEvent")
+    @ProbeListener("astra:ejb:pool:objectDestroyedEvent")
     public void ejbObjectDestroyedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,

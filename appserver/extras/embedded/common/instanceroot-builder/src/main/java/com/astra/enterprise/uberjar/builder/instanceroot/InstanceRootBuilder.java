@@ -28,7 +28,7 @@ import java.util.logging.Logger;
 
 public class InstanceRootBuilder implements BundleActivator {
 
-    private static final Logger logger = Logger.getLogger("embedded-alx");
+    private static final Logger logger = Logger.getLogger("embedded-astra");
     private static String resourceroot = "glassfish5/glassfish/domains/domain1/";
 
     public void start(BundleContext context) throws Exception {

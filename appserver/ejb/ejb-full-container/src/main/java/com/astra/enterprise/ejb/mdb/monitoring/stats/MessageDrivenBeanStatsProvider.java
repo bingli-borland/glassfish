@@ -42,7 +42,7 @@ public class MessageDrivenBeanStatsProvider extends EjbMonitoringStatsProvider {
         return messageCount;
     }
 
-    @ProbeListener("alx:ejb:bean:messageDeliveredEvent")
+    @ProbeListener("astra:ejb:bean:messageDeliveredEvent")
     public void messageDeliveredEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,

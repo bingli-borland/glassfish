@@ -41,8 +41,8 @@ public class ResourceUtil {
     public static final String LOGGER = "javax.enterprise.resources.util";
     private static final Logger _logger = Logger.getLogger(LOGGER, LOGMESSAGE_RESOURCE);
 
-    private static final String RESOURCES_XML_META_INF = "META-INF/alx-resources.xml";
-    private static final String RESOURCES_XML_WEB_INF = "WEB-INF/alx-resources.xml";
+    private static final String RESOURCES_XML_META_INF = "META-INF/astra-resources.xml";
+    private static final String RESOURCES_XML_WEB_INF = "WEB-INF/astra-resources.xml";
 
     public static BindableResource getBindableResourceByName(Resources resources, String name) {
         Collection<BindableResource> typedResources = resources.getResources(BindableResource.class);

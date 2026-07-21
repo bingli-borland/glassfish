@@ -21,7 +21,7 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>alx-parent</artifactId>
+        <artifactId>astra-parent</artifactId>
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>  
@@ -49,13 +49,13 @@
 
         <dependency>
           <groupId>com.astra.enterprise.main.common</groupId>
-          <artifactId>simple-alx-api</artifactId>
+          <artifactId>simple-astra-api</artifactId>
           <version>${project.version}</version>
         </dependency>
 
         <dependency>
           <groupId>com.astra.enterprise.main.common</groupId>
-          <artifactId>alx-api</artifactId>
+          <artifactId>astra-api</artifactId>
           <version>${project.version}</version>
         </dependency>
 

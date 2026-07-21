@@ -33,10 +33,10 @@ public interface RuntimeTagNames extends TagNames {
     public final static String WLS_WEB_RUNTIME_TAG = "weblogic-web-app";
     public final static String WLS_CONNECTOR_RUNTIME_TAG = "weblogic-connector";
 
-    public final static String Astra_EJB_RUNTIME_TAG = "alx-ejb-jar";
-    public final static String Astra_APPCLIENT_RUNTIME_TAG = "alx-application-client";
-    public final static String Astra_APPLICATION_RUNTIME_TAG = "alx-application";
-    public final static String Astra_WEB_RUNTIME_TAG = "alx-web-app";
+    public final static String Astra_EJB_RUNTIME_TAG = "astra-ejb-jar";
+    public final static String Astra_APPCLIENT_RUNTIME_TAG = "astra-application-client";
+    public final static String Astra_APPLICATION_RUNTIME_TAG = "astra-application";
+    public final static String Astra_WEB_RUNTIME_TAG = "astra-web-app";
 
     String AS_CONTEXT = "as-context";
     String AUTH_METHOD = "auth-method";

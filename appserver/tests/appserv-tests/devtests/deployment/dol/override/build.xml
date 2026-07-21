@@ -51,7 +51,7 @@
     <target name="assemble" depends="prepare">
         <copy file="${build}/override/OverrideTestServlet.class" todir="${web.build.dir}/WEB-INF/classes"/>
         <copy file="web.xml" todir="${web.build.dir}/WEB-INF"/>
-        <copy file="alx-web.xml"
+        <copy file="astra-web.xml"
                   todir="${web.build.dir}/WEB-INF"
                   failonerror="false"/>
     </target>

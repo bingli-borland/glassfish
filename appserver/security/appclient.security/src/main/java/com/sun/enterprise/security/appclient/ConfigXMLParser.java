@@ -40,7 +40,7 @@ import com.astra.enterprise.internal.api.Globals;
 
 
 /**
- * Parser for message-security-config in  alx-acc.xml
+ * Parser for message-security-config in  astra-acc.xml
  */
 public class ConfigXMLParser implements ConfigParser { 
     private static Logger _logger=null;
@@ -52,7 +52,7 @@ public class ConfigXMLParser implements ConfigParser {
     private Map configMap = new HashMap();
     private Set<String> layersWithDefault = new HashSet<String>();
     private List<MessageSecurityConfig> msgSecConfigs = null;
-    private static final String ACC_XML = "alx-acc.xml.url";
+    private static final String ACC_XML = "astra-acc.xml.url";
 
     public ConfigXMLParser() throws IOException {
     }
@@ -212,7 +212,7 @@ public class ConfigXMLParser implements ConfigParser {
     }
 
     public void initialize(Object config) throws IOException {
-        String sun_acc = System.getProperty(ACC_XML, "alx-acc.xml");
+        String sun_acc = System.getProperty(ACC_XML, "astra-acc.xml");
         List<MessageSecurityConfig> msgconfigs = null;
         if (Globals.getDefaultHabitat() == null && sun_acc != null) {
             InputStream is = null;

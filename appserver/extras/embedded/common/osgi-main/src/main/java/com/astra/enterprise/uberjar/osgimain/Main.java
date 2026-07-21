@@ -43,7 +43,7 @@ public class Main implements BundleActivator {
 
     HashMap<String, Bundle> autostartBundles = new HashMap();
 
-    private static final Logger logger = Logger.getLogger("embedded-alx");
+    private static final Logger logger = Logger.getLogger("embedded-astra");
 
     public void start(final BundleContext context) throws Exception {
         logger.logp(Level.FINER, "Main", "start", "Start has been called. BundleContext = {0}", context);

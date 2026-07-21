@@ -82,14 +82,14 @@
 
     <mkdir dir="${build.classes.dir}/META-INF"/> 
     <copy file="${application.xml}" tofile="${build.classes.dir}/META-INF/application.xml" failonerror="false"/> 
-    <copy file="${alx-application.xml}" tofile="${build.classes.dir}/META-INF/alx-application.xml" failonerror="false"/>
+    <copy file="${astra-application.xml}" tofile="${build.classes.dir}/META-INF/astra-application.xml" failonerror="false"/>
     <jar jarfile="${assemble.dir}/${appname}App.ear"> 
       <fileset dir="${assemble.dir}">
         <include name="*.war"/>
       </fileset>
       <fileset dir="${build.classes.dir}">
         <include name="META-INF/application.xml"/>
-        <include name="META-INF/alx-application.xml"/>
+        <include name="META-INF/astra-application.xml"/>
       </fileset>
     </jar>   
 

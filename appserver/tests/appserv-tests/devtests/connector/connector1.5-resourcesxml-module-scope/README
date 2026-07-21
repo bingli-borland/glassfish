@@ -1,6 +1,6 @@
-Connector 1.5 standalone RAR with resources defined in alx-resources.xml
+Connector 1.5 standalone RAR with resources defined in astra-resources.xml
 
 @Test : testing "java:app" scope in RAR
 @Test : testing "java:module" scope in ear
-@Test : There is only "module" level alx-resources.xml in ear
+@Test : There is only "module" level astra-resources.xml in ear
 

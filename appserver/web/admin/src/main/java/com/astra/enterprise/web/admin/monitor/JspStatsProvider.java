@@ -95,7 +95,7 @@ public class JspStatsProvider {
         return jspErrorCount;
     }
     
-    @ProbeListener("alx:web:jsp:jspLoadedEvent")
+    @ProbeListener("astra:web:jsp:jspLoadedEvent")
     public void jspLoadedEvent(
             @ProbeParam("jspUri") String jspUri,
             @ProbeParam("appName") String appName,
@@ -109,7 +109,7 @@ public class JspStatsProvider {
         }
     }
 
-    @ProbeListener("alx:web:jsp:jspReloadedEvent")
+    @ProbeListener("astra:web:jsp:jspReloadedEvent")
     public void jspReloadedEvent(
             @ProbeParam("jspUri") String jspUri,
             @ProbeParam("appName") String appName,
@@ -119,7 +119,7 @@ public class JspStatsProvider {
         }
     }
 
-    @ProbeListener("alx:web:jsp:jspDestroyedEvent")
+    @ProbeListener("astra:web:jsp:jspDestroyedEvent")
     public void jspDestroyedEvent(
             @ProbeParam("jspUri") String jspUri,
             @ProbeParam("appName") String appName,
@@ -132,7 +132,7 @@ public class JspStatsProvider {
         }
     }
 
-    @ProbeListener("alx:web:jsp:jspErrorEvent")
+    @ProbeListener("astra:web:jsp:jspErrorEvent")
     public void jspErrorEvent(
             @ProbeParam("jspUri") String jspUri,
             @ProbeParam("appName") String appName,

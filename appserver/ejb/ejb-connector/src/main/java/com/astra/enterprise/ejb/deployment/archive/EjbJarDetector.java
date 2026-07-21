@@ -55,7 +55,7 @@ public class EjbJarDetector implements ArchiveDetector {
 
     private static final String EJB_JAR_XML = "META-INF/ejb-jar.xml";
     private static final String SUN_EJB_JAR_XML = "META-INF/sun-ejb-jar.xml";
-    private static final String GF_EJB_JAR_XML = "META-INF/alx-ejb-jar.xml";
+    private static final String GF_EJB_JAR_XML = "META-INF/astra-ejb-jar.xml";
     @Override
     public int rank() {
         return Integer.getInteger(EJB_JAR_DETECTOR_RANK_PROP, DEFAULT_EJB_JAR_DETECTOR_RANK);

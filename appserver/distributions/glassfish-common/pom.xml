@@ -24,7 +24,7 @@
         <artifactId>distributions</artifactId>
         <version>1.0</version>
     </parent>
-    <artifactId>alx-common</artifactId>
+    <artifactId>astra-common</artifactId>
     <packaging>distribution-fragment</packaging>
     <name>Astra distribution Common module</name>
 
@@ -34,14 +34,14 @@
                 <directory>src/main/resources</directory>
                 <filtering>true</filtering>
                 <includes>
-                    <include>**/alx-version.properties</include>
+                    <include>**/astra-version.properties</include>
                 </includes>
             </resource>
             <resource>
                 <directory>src/main/resources</directory>
                 <filtering>false</filtering>
                 <excludes>
-                    <exclude>**/alx-version.properties</exclude>
+                    <exclude>**/astra-version.properties</exclude>
                 </excludes>
             </resource>
         </resources>

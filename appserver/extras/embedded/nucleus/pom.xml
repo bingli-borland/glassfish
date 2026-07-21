@@ -27,7 +27,7 @@
         <version>1.0</version>
         <relativePath>../../pom.xml</relativePath>
     </parent>
-    <artifactId>alx-embedded-nucleus</artifactId>
+    <artifactId>astra-embedded-nucleus</artifactId>
     <name>Embedded Astra nucleus</name>
 
     <build>
@@ -66,7 +66,7 @@
                             <tasks>
                                 <ant dir="." antfile="../build.xml" target="create.distribution">
                                     <property name="bundlename" value="com.astra.enterprise.main.embedded.nucleus" />
-                                    <property name="finaljar" value="${project.build.directory}/alx-embedded-nucleus.jar" />
+                                    <property name="finaljar" value="${project.build.directory}/astra-embedded-nucleus.jar" />
                                     <property name="install.dir.name" value="${install.dir.name}" />
                                 </ant>
                             </tasks>
@@ -263,7 +263,7 @@
       </dependency>
       <dependency>
           <groupId>com.astra.enterprise.main.common</groupId>
-          <artifactId>alx-api</artifactId>
+          <artifactId>astra-api</artifactId>
           <version>${project.version}</version>
           <optional>true</optional>
       </dependency>
@@ -287,7 +287,7 @@
       </dependency>
       <dependency>
           <groupId>com.astra.enterprise.main.common</groupId>
-          <artifactId>simple-alx-api</artifactId>
+          <artifactId>simple-astra-api</artifactId>
           <version>${project.version}</version>
           <optional>true</optional>
       </dependency>
@@ -328,7 +328,7 @@
       </dependency>
       <dependency>
           <groupId>com.astra.enterprise.main.core</groupId>
-          <artifactId>alx</artifactId>
+          <artifactId>astra</artifactId>
           <version>${project.version}</version>
           <optional>true</optional>
       </dependency>

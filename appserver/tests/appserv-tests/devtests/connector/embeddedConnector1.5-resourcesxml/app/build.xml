@@ -36,7 +36,7 @@
   <target name="all" depends="init-common, clean-common">
    <ant dir="src" inheritAll="false" target="all"/>
    <antcall target="build-ear">
-        <param name="alx-resources-ear.xml" value="META-INF/alx-resources.xml"/>
+        <param name="astra-resources-ear.xml" value="META-INF/astra-resources.xml"/>
    </antcall>
   </target>
 
@@ -46,14 +46,14 @@
    <antcall target="ear-common">
         <param name="appname" value="generic-embedded"/>
         <param name="application.xml" value="META-INF/application.xml"/>
-        <param name="alx-resources-ear.xml" value="META-INF/alx-resources.xml"/>
+        <param name="astra-resources-ear.xml" value="META-INF/astra-resources.xml"/>
    </antcall>
 
 <!--     <delete file="${assemble.dir}/generic-embeddedApp.ear"/>-->
 
      <mkdir dir="${assemble.dir}"/>
      <mkdir dir="${build.classes.dir}/META-INF"/>
-<copy file="${alx-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/alx-resources.xml" failonerror="true"  filtering="true">
+<copy file="${astra-resources-ear.xml}" tofile="${build.classes.dir}/META-INF/astra-resources.xml" failonerror="true"  filtering="true">
           </copy>
      <ear earfile="${assemble.dir}/generic-embeddedApp.ear"
        appxml="META-INF/application.xml">

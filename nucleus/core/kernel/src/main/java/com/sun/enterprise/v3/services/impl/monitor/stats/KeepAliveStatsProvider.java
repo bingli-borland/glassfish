@@ -111,7 +111,7 @@ public class KeepAliveStatsProvider implements StatsProvider {
         return timeoutsCount;
     }
 
-    @ProbeListener("alx:kernel:connections-keep-alive:setMaxCountRequestsEvent")
+    @ProbeListener("astra:kernel:connections-keep-alive:setMaxCountRequestsEvent")
     public void setMaxCountRequestsEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("maxRequests") int max) {
@@ -120,7 +120,7 @@ public class KeepAliveStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("alx:kernel:connections-keep-alive:setTimeoutInSecondsEvent")
+    @ProbeListener("astra:kernel:connections-keep-alive:setTimeoutInSecondsEvent")
     public void setTimeoutInSecondsEvent(
             @ProbeParam("listenerName") String listenerName,
             @ProbeParam("timeoutInSeconds") int timeoutInSeconds) {
@@ -129,7 +129,7 @@ public class KeepAliveStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("alx:kernel:connections-keep-alive:incrementCountConnectionsEvent")
+    @ProbeListener("astra:kernel:connections-keep-alive:incrementCountConnectionsEvent")
     public void incrementCountConnectionsEvent(@ProbeParam("listenerName") String listenerName) {
         if (name.equals(listenerName)) {
             keepAliveConnectionsCount.increment();
@@ -137,35 +137,35 @@ public class KeepAliveStatsProvider implements StatsProvider {
         }
     }
 
-    @ProbeListener("alx:kernel:connections-keep-alive:decrementCountConnectionsEvent")
+    @ProbeListener("astra:kernel:connections-keep-alive:decrementCountConnectionsEvent")
     public void decrementCountConnectionsEvent(@ProbeParam("listenerName") String listenerName) {
         if (name.equals(listenerName)) {
             keepAliveConnectionsCount.decrement();
         }
     }
 
-    @ProbeListener("alx:kernel:connections-keep-alive:incrementCountFlushesEvent")
+    @ProbeListener("astra:kernel:connections-keep-alive:incrementCountFlushesEvent")
     public void incrementCountFlushesEvent(@ProbeParam("listenerName") String listenerName) {
 //        if (name.equals(listenerName)) {
 //            flushesCount.increment();
 //        }
     }
 
-    @ProbeListener("alx:kernel:connections-keep-alive:incrementCountHitsEvent")
+    @ProbeListener("astra:kernel:connections-keep-alive:incrementCountHitsEvent")
     public void incrementCountHitsEvent(@ProbeParam("listenerName") String listenerName) {
         if (name.equals(listenerName)) {
             hitsCount.increment();
         }
     }
 
-    @ProbeListener("alx:kernel:connections-keep-alive:incrementCountRefusalsEvent")
+    @ProbeListener("astra:kernel:connections-keep-alive:incrementCountRefusalsEvent")
     public void incrementCountRefusalsEvent(@ProbeParam("listenerName") String listenerName) {
         if (name.equals(listenerName)) {
             refusalsCount.increment();
         }
     }
 
-    @ProbeListener("alx:kernel:connections-keep-alive:incrementCountTimeoutsEvent")
+    @ProbeListener("astra:kernel:connections-keep-alive:incrementCountTimeoutsEvent")
     public void incrementCountTimeoutsEvent(@ProbeParam("listenerName") String listenerName) {
         if (name.equals(listenerName)) {
             timeoutsCount.increment();

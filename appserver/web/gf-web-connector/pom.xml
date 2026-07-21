@@ -25,7 +25,7 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
     <modelVersion>4.0.0</modelVersion>
-    <artifactId>alx-web-connector</artifactId>
+    <artifactId>astra-web-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Connector for Astra Web Container</name>
@@ -54,7 +54,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

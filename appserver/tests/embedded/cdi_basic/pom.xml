@@ -57,7 +57,7 @@
             <dependencies>
                 <dependency>
                     <groupId>com.astra.enterprise.main.extras</groupId>
-                    <artifactId>alx-embedded-all</artifactId>
+                    <artifactId>astra-embedded-all</artifactId>
                     <version>1.0</version>
                 </dependency>
                 <dependency>
@@ -83,10 +83,10 @@
                 </dependency>
                 <dependency>
                     <groupId>com.astra.enterprise.main.extras</groupId>
-                    <artifactId>alx-embedded-static-shell</artifactId>
+                    <artifactId>astra-embedded-static-shell</artifactId>
                     <version>${project.version}</version>
                     <scope>system</scope>
-                    <systemPath>${env.S1AS_HOME}/lib/embedded/alx-embedded-static-shell.jar
+                    <systemPath>${env.S1AS_HOME}/lib/embedded/astra-embedded-static-shell.jar
                     </systemPath>
                 </dependency>
             </dependencies>

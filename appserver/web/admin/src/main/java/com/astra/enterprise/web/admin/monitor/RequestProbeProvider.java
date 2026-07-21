@@ -19,7 +19,7 @@ import org.glassfish.grizzly.Buffer;
 /**
  * Provider interface for HTTP request/response related probes.
  */
-@ProbeProvider(moduleProviderName="alx", moduleName="web", probeProviderName="http-service")
+@ProbeProvider(moduleProviderName="astra", moduleName="web", probeProviderName="http-service")
 public class RequestProbeProvider {
 
     @Probe(name="requestStartEvent")

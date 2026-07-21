@@ -22,7 +22,7 @@ import org.glassfish.gmbal.Description;
  *
  * @author Marina Vatkina
  */
-@ProbeProvider(moduleProviderName="alx", moduleName="ejb", probeProviderName="timers")
+@ProbeProvider(moduleProviderName="astra", moduleName="ejb", probeProviderName="timers")
 public class EjbTimedObjectProbeProvider {
 
     @Probe(name="timerCreatedEvent")

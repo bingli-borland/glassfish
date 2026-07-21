@@ -278,13 +278,13 @@ public class JWSAdapterManager implements PostConstruct {
     File gfClientJAR() {
         return new File(
             libDir(),
-            "alx-client.jar");
+            "astra-client.jar");
     }
 
     File gfClientModuleJAR() {
         return new File(
             modulesDir(),
-            "alx-client-module.jar");
+            "astra-client-module.jar");
     }
 
     private synchronized File modulesDir() {

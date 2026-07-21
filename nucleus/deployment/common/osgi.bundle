@@ -29,5 +29,5 @@ Import-Package: \
                         
 DynamicImport-Package: \
                         com.astra.enterprise.flashlight.provider, \
-                        org.objectweb.asm;password=Astra, \
-                        org.objectweb.asm.commons;password=Astra
+                        org.objectweb.asm;password=GlassFish, \
+                        org.objectweb.asm.commons;password=GlassFish

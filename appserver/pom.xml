@@ -21,11 +21,11 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>alx-nucleus-parent</artifactId>
+        <artifactId>astra-nucleus-parent</artifactId>
         <version>1.0</version>
         <relativePath>../nucleus/pom.xml</relativePath>
     </parent>
-    <artifactId>alx-parent</artifactId>
+    <artifactId>astra-parent</artifactId>
     <packaging>pom</packaging>
     <name>Astra Appserver Parent Project</name>
 
@@ -65,7 +65,7 @@
 
         <product.name>Astra Application Server</product.name>
         <brief_product_name>Astra Server</brief_product_name>
-        <abbrev_product_name>alx</abbrev_product_name>
+        <abbrev_product_name>astra</abbrev_product_name>
         <admin_client_command_name>asadmin</admin_client_command_name>
         <default_domain_template>appserver-domain.jar</default_domain_template>
         <version_prefix />
@@ -73,7 +73,7 @@
         <major_version>1</major_version>
         <minor_version>0</minor_version>
         <update_version>-1</update_version>
-        <install.dir.name>alx</install.dir.name>
+        <install.dir.name>astra</install.dir.name>
 
         <javaee.major_version>8</javaee.major_version>
         <javaee.version_qualifier>-b${build.id}</javaee.version_qualifier>

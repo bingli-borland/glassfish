@@ -183,7 +183,7 @@
         <arg value="munta"/>
         <arg value="-password"/>
         <arg value="munta"/>
-        <arg line="-xml &quot;${admin.domain.dir}/${admin.domain}/config/alx-acc.xml&quot;"/>
+        <arg line="-xml &quot;${admin.domain.dir}/${admin.domain}/config/astra-acc.xml&quot;"/>
         <arg line="${statetax-ejb-endpoint-url} ${fedtax-ejb-endpoint-url}"/>
       </exec>
       <!-- confirming report generation... -->
@@ -210,7 +210,7 @@
         <arg value="munta"/>
         <arg value="-password"/>
         <arg value="munta"/>
-        <arg line="-xml &quot;${admin.domain.dir}/${admin.domain}/config/alx-acc.xml&quot;"/>
+        <arg line="-xml &quot;${admin.domain.dir}/${admin.domain}/config/astra-acc.xml&quot;"/>
         <arg line="${statetax-ejb-endpoint-url} ${fedtax-ejb-endpoint-url}"/>
       </exec>
       <!-- confirming report generation... -->
@@ -237,7 +237,7 @@
         <arg value="munta"/>
         <arg value="-password"/>
         <arg value="munta"/>
-        <arg line="-xml ${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+        <arg line="-xml ${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
         <arg line="${statetax-ejb-endpoint-url} ${fedtax-ejb-endpoint-url}"/>
       </exec>
       <!-- confirming report generation... -->
@@ -264,7 +264,7 @@
         <arg value="munta"/>
         <arg value="-password"/>
         <arg value="munta"/>
-        <arg line="-xml ${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+        <arg line="-xml ${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
         <arg line="${statetax-ejb-endpoint-url} ${fedtax-ejb-endpoint-url}"/>
       </exec>
       <!-- confirming report generation... -->

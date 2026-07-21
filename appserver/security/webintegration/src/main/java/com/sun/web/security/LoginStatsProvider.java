@@ -44,12 +44,12 @@ public class LoginStatsProvider {
         return failedLoginCount;
     }
     
-    @ProbeListener("alx:security:login:loginSuccessfulEvent")
+    @ProbeListener("astra:security:login:loginSuccessfulEvent")
     public void loginSuccessfulEvent(@ProbeParam("username")String userName){
        successLoginCount.increment();
     }
         
-    @ProbeListener("alx:security:login:loginFailedEvent")
+    @ProbeListener("astra:security:login:loginFailedEvent")
     public void loginFailedEvent(@ProbeParam("username")String userName){
        failedLoginCount.increment();
     }

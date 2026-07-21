@@ -94,7 +94,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
             String compatProp = context.getAppProps().getProperty(
                     DeploymentProperties.COMPATIBILITY);
             // if user does not specify the compatibility property
-            // let's see if it's defined in alx-ejb-jar.xml
+            // let's see if it's defined in astra-ejb-jar.xml
             if (compatProp == null) {
                 AstraEjbJarXMLParser gfEjbJarXMLParser =
                         new AstraEjbJarXMLParser(context.getSource());
@@ -167,7 +167,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
                 DOLUtils.validateRuntimeAltDDPath(runtimeAltDDFile.getPath());
                 input = new FileInputStream(runtimeAltDDFile);
             } else {
-                input = archive.getEntry("META-INF/alx-ejb-jar.xml");
+                input = archive.getEntry("META-INF/astra-ejb-jar.xml");
             }
 
             if (input != null) {
@@ -175,7 +175,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
                     read(input);
                 } catch (Throwable t) {
                     String msg = localStrings.getLocalString("ejb.deployment.exception_parsing_glassfishejbjarxml", 
-                            "Error in parsing alx-ejb-jar.xml for archive [{0}]: {1}",
+                            "Error in parsing astra-ejb-jar.xml for archive [{0}]: {1}",
                             archive.getURI(), t.getMessage());
                     throw new RuntimeException(msg);
                 }
@@ -209,13 +209,13 @@ public class EjbJarHandler extends AbstractArchiveHandler {
                     DOLUtils.validateRuntimeAltDDPath(runtimeAltDDFile.getPath());
                     input = new FileInputStream(runtimeAltDDFile);
                 } else {
-                    input = archive.getEntry("META-INF/alx-ejb-jar.xml");
+                    input = archive.getEntry("META-INF/astra-ejb-jar.xml");
                 }
 
-                rootElement = "alx-ejb-jar";
+                rootElement = "astra-ejb-jar";
                 if (input != null) {
 
-                    // parse elements only from alx-ejb
+                    // parse elements only from astra-ejb
                     parser = getXMLInputFactory().createXMLStreamReader(input);
 
                     int event = 0;
@@ -257,7 +257,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
 
             int event = 0;
             boolean done = false;
-            skipRoot("alx-ejb-jar");
+            skipRoot("astra-ejb-jar");
 
             while (!done && (event = parser.next()) != END_DOCUMENT) {
 

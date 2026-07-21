@@ -31,7 +31,7 @@ import com.astra.enterprise.appclient.server.core.jws.NamingConventions;
  */
 public abstract class TokenHelper {
 
-    private static final String AGENT_JAR = "alx-client.jar";
+    private static final String AGENT_JAR = "astra-client.jar";
     private static final String DYN_PREFIX = "___dyn/";
     private static final String GROUP_JAR_ELEMENT_PROPERTY_NAME = "group.facade.jar.element";
 

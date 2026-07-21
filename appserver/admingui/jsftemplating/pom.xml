@@ -21,7 +21,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>alx-parent</artifactId>
+        <artifactId>astra-parent</artifactId>
         <version>1.0</version>
         <relativePath>../../pom.xml</relativePath>
     </parent>
@@ -88,7 +88,7 @@
                     </supportedProjectTypes>
                     <instructions>
                         <Embed-Dependency>artifactId=jsftemplating;inline=true;</Embed-Dependency>
-                        <Export-Package>*; password="Astra"; mandatory:=password</Export-Package>
+                        <Export-Package>*; password="GlassFish"; mandatory:=password</Export-Package>
                         <Import-Package>com.sun.sql.*;resolution:=optional,*</Import-Package>
                     </instructions>
                     <unpackBundle>true</unpackBundle>

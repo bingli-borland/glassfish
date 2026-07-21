@@ -21,7 +21,7 @@
 
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>alx-nucleus-parent</artifactId>
+        <artifactId>astra-nucleus-parent</artifactId>
         <version>1.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>

@@ -91,7 +91,7 @@ public class ResourcesXMLParser implements EntityResolver
     private static final String publicID_ges30 = "Sun Microsystems, Inc.//DTD Astra Application Server 3.0 Resource Definitions";
     private static final String publicID_ges31 = "Astra.org//DTD Astra Application Server 3.1 Resource Definitions";
 
-    private static final String DTD_1_5 = "alx-resources_1_5.dtd";
+    private static final String DTD_1_5 = "astra-resources_1_5.dtd";
     private static final String DTD_1_4 = "sun-resources_1_4.dtd";
     private static final String DTD_1_3 = "sun-resources_1_3.dtd";
     private static final String DTD_1_2 = "sun-resources_1_2.dtd";

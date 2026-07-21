@@ -156,7 +156,7 @@ public class EjbCacheStatsProvider {
         return passivationSuccess;
     }
 
-    @ProbeListener("alx:ejb:cache:beanPassivatedEvent")
+    @ProbeListener("astra:ejb:cache:beanPassivatedEvent")
     public void ejbBeanPassivatedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,
@@ -173,7 +173,7 @@ public class EjbCacheStatsProvider {
         }
     }
 
-    @ProbeListener("alx:ejb:cache:expiredSessionsRemovedEvent")
+    @ProbeListener("astra:ejb:cache:expiredSessionsRemovedEvent")
     public void ejbExpiredSessionsRemovedEvent(
             @ProbeParam("beanId") long beanId,
             @ProbeParam("appName") String appName,

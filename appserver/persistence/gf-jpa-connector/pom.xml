@@ -26,7 +26,7 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>alx-jpa-connector</artifactId>
+    <artifactId>astra-jpa-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Connector for JPA runtime in glassfish</name>
@@ -80,7 +80,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

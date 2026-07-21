@@ -24,7 +24,7 @@
         <version>1.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
-    <artifactId>alx</artifactId>
+    <artifactId>astra</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Appserver Core Bootstraping Classes</name>
@@ -67,7 +67,7 @@
             </plugin>
             <plugin>
                 <!-- We package simple-glassfish-api classes in this bundle for embedded scenario,
-                     we expect user to just bootstrap the runtime by installing alx.jar alone
+                     we expect user to just bootstrap the runtime by installing astra.jar alone
                 -->
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-dependency-plugin</artifactId>
@@ -81,7 +81,7 @@
                             <artifactItems>
                                 <artifactItem>
                                     <groupId>com.astra.enterprise.main.common</groupId>
-                                    <artifactId>simple-alx-api</artifactId>
+                                    <artifactId>simple-astra-api</artifactId>
                                     <version>${project.version}</version>
                                     <type>jar</type>
                                     <overWrite>false</overWrite>
@@ -111,14 +111,14 @@
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <!-- Although we package simple-glassfish-api bundle's content in alx.jar,
+            <!-- Although we package simple-glassfish-api bundle's content in astra.jar,
                  in standalone mode, we have to create a launcher classloader that has the 
                  launching APIs and OSGi APIs in same level. SO, we need this jar to be
                  part of distribution. Making it a compile scoped dependency forces this jar
                  to be part of all distribution.
             -->
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>simple-alx-api</artifactId>
+            <artifactId>simple-astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

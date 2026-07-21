@@ -12,7 +12,7 @@
 
     <parent>
         <groupId>com.astra.enterprise.main</groupId>
-        <artifactId>alx-main-aggregator</artifactId>
+        <artifactId>astra-main-aggregator</artifactId>
         <version>1.0</version>
     </parent>
 
@@ -23,7 +23,7 @@
     <dependencies>
         <dependency>
             <groupId>com.astra.enterprise.main.distributions</groupId>
-            <artifactId>alx</artifactId>
+            <artifactId>astra</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
@@ -65,11 +65,11 @@
                             <artifactItems>
                                 <artifactItem>
                                     <groupId>com.astra.enterprise.main.distributions</groupId>
-                                    <artifactId>alx</artifactId>
+                                    <artifactId>astra</artifactId>
                                     <version>${project.version}</version>
                                     <type>zip</type>
                                     <outputDirectory>${project.build.directory}</outputDirectory>
-                                    <destFileName>alx-original.zip</destFileName>
+                                    <destFileName>astra-original.zip</destFileName>
                                 </artifactItem>
                             </artifactItems>
                         </configuration>
@@ -90,8 +90,8 @@
                         <configuration>
                             <mainClass>com.astra.enterprise.packaging.DistributionCleaner</mainClass>
                             <arguments>
-                                <argument>${project.build.directory}/alx-original.zip</argument>
-                                <argument>${project.build.directory}/alx.zip</argument>
+                                <argument>${project.build.directory}/astra-original.zip</argument>
+                                <argument>${project.build.directory}/astra.zip</argument>
                             </arguments>
                         </configuration>
                     </execution>
@@ -111,7 +111,7 @@
                         <configuration>
                             <artifacts>
                                 <artifact>
-                                    <file>${project.build.directory}/alx.zip</file>
+                                    <file>${project.build.directory}/astra.zip</file>
                                     <type>zip</type>
                                     <classifier>distribution</classifier>
                                 </artifact>

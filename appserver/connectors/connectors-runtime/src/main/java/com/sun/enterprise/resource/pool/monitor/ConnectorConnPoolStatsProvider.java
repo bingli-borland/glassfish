@@ -112,7 +112,7 @@ public class ConnectorConnPoolStatsProvider {
     private CountStatisticImpl waitQueueLength = new CountStatisticImpl(
             "WaitQueueLength", StatisticImpl.UNIT_COUNT, 
             "Number of connection requests in the queue waiting to be serviced.");    
-    private static final String JCA_PROBE_LISTENER = "alx:jca:connection-pool:";
+    private static final String JCA_PROBE_LISTENER = "astra:jca:connection-pool:";
 
     public ConnectorConnPoolStatsProvider(PoolInfo poolInfo, Logger logger) {
         this.poolInfo = poolInfo;
@@ -556,7 +556,7 @@ public class ConnectorConnPoolStatsProvider {
      * @param stackTrace
      */
     //TODO V3 : need this?
-    /*@ProbeListener("alx:connector:connector-connection-pool:toString")
+    /*@ProbeListener("astra:connector:connector-connection-pool:toString")
     public void toString(@ProbeParam("poolName") String poolName,
             @ProbeParam("stackTrace") StringBuffer stackTrace) {
         logger.finest("toString(poolName) event received. " +

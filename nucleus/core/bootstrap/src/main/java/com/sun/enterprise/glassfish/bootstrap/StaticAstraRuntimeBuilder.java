@@ -43,7 +43,7 @@ public class StaticAstraRuntimeBuilder implements RuntimeBuilder {
 
     private static Logger logger = Util.getLogger();
     private static final String JAR_EXT = ".jar";
-    final List<String> moduleExcludes = Arrays.asList("jsftemplating.jar", "alx-client-module.jar");
+    final List<String> moduleExcludes = Arrays.asList("jsftemplating.jar", "astra-client-module.jar");
 
     public AstraRuntime build(BootstrapProperties bsProps) throws AstraException {
         /* Step 1. Build the classloader. */
@@ -52,7 +52,7 @@ public class StaticAstraRuntimeBuilder implements RuntimeBuilder {
         if (installRoot != null) {
             System.setProperty("com.astra.enterprise.embeddable.installRoot", installRoot);
         }
-        // Required to add moduleJarURLs to support 'java -jar modules/alx.jar case'
+        // Required to add moduleJarURLs to support 'java -jar modules/astra.jar case'
         List<URL> moduleJarURLs = getModuleJarURLs(installRoot);
         ClassLoader cl = getClass().getClassLoader();
         if (!moduleJarURLs.isEmpty()) {

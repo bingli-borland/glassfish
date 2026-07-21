@@ -16,7 +16,7 @@
 
 # For embeddable packages, we use semantic versioning.
 # Since they have not changed since 3.1.1, they are exported with that old version even now.
-# These packages are also duplicated and exported by alx.jar (built from nuclues/core/bootstrap)
+# These packages are also duplicated and exported by astra.jar (built from nuclues/core/bootstrap)
 # so that anyone can provision glassfish in an existing OSGi runtime using just that bundle.
 # That's our ease of use feature, but the duplication has added an overhead as well.
 # Everytime we change here, we need to change there as well and vice-versa.

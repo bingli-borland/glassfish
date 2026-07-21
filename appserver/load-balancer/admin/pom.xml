@@ -87,7 +87,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -118,7 +118,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.loadbalancer</groupId>
-            <artifactId>alx-load-balancer-connector</artifactId>
+            <artifactId>astra-load-balancer-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
     </dependencies>

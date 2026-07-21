@@ -23,7 +23,7 @@
     <groupId>org.glassfish.tests.paas</groupId>
     <artifactId>appscoped-db-with-resources-xml</artifactId>
     <version>1.0</version>
-    <name>Appscoped DB Service with alx-resources.xml sample</name>
+    <name>Appscoped DB Service with astra-resources.xml sample</name>
     <packaging>war</packaging>
     <build>
         <finalName>appscoped_db_with_resources_xml</finalName>
@@ -72,10 +72,10 @@
         </dependency>
         <dependency>
             <groupId>org.glassfish.extras</groupId>
-            <artifactId>alx-embedded-static-shell</artifactId>
+            <artifactId>astra-embedded-static-shell</artifactId>
             <version>${project.version}</version>
             <scope>system</scope>
-            <systemPath>${env.S1AS_HOME}/lib/embedded/alx-embedded-static-shell.jar
+            <systemPath>${env.S1AS_HOME}/lib/embedded/astra-embedded-static-shell.jar
             </systemPath>
         </dependency>
     </dependencies>

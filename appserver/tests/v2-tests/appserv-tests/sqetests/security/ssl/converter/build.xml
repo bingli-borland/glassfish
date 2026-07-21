@@ -76,7 +76,7 @@
         <arg value="temp"/>
         <arg value="-password"/>
         <arg value="temp"/>
-	<arg line="-xml &quot;${admin.domain.dir}/${admin.domain}/config/alx-acc.xml&quot;"/>
+	<arg line="-xml &quot;${admin.domain.dir}/${admin.domain}/config/astra-acc.xml&quot;"/>
       </exec>
       <!-- confirming report generation... -->
       <antcall target="checkReporting-common">
@@ -100,7 +100,7 @@
         <arg value="temp"/>
         <arg value="-password"/>
         <arg value="temp"/>
-	<arg line="-xml ${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+	<arg line="-xml ${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
       </exec>
       <!-- confirming report generation... -->
       <antcall target="checkReporting-common">
@@ -127,7 +127,7 @@
         <arg value="temp"/>
         <arg value="-password"/>
         <arg value="temp"/>
-	<arg line="-xml ${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+	<arg line="-xml ${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
       </exec>
       <!-- confirming report generation... -->
       <antcall target="checkReporting-common">
@@ -152,7 +152,7 @@
         <arg value="temp"/>
         <arg value="-password"/>
         <arg value="temp"/>
-	<arg line="-xml ${admin.domain.dir}/${admin.domain}/config/alx-acc.xml"/>
+	<arg line="-xml ${admin.domain.dir}/${admin.domain}/config/astra-acc.xml"/>
       </exec>
       <!-- confirming report generation... -->
       <antcall target="checkReporting-common">

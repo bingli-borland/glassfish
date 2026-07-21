@@ -26,14 +26,14 @@ import com.astra.enterprise.embeddable.AstraProperties;
 
 /**
  *
- * This is a main class for 'java -jar alx-uber.jar'
+ * This is a main class for 'java -jar astra-uber.jar'
  * 
  * @author bhavanishankar@dev.java.net
  */
 
 public class UberJarMain {
 
-    private static Logger logger = Logger.getLogger("embedded-alx");
+    private static Logger logger = Logger.getLogger("embedded-astra");
 
     public static void main(String... args) throws Exception {
         new UberJarMain().start();

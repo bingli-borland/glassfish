@@ -1,7 +1,7 @@
-AnLingXin Server
+Astra Server
 =================
 
-AnLingXin is the reference implementation of Java EE.
+Astra is the reference implementation of Java EE.
 
 Building
 --------
@@ -27,18 +27,18 @@ Locate staged distributions:
 
 Testing
 --------
-Running AnLingXin QuickLook tests:
+Running Astra QuickLook tests:
 
-`mvn -f appserver/tests/quicklook/pom.xml test -Dglassfish.home=appserver/distributions/glassfish/target/stage/alx/as`
+`mvn -f appserver/tests/quicklook/pom.xml test -Dglassfish.home=appserver/distributions/glassfish/target/stage/astra/as`
 
 For more details, see [QuickLook_Test_Instructions](https://github.com/eclipse-ee4j/glassfish/blob/master/appserver/tests/quicklook/QuickLook_Test_Instructions.html)
 
-Starting AnLingXin
+Starting Astra
 ------------------
 
 `glassfish5/bin/asadmin start-domain`
 
-Stopping AnLingXin
+Stopping Astra
 ------------------
 
 `glassfish5/bin/asadmin stop-domain`

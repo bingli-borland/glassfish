@@ -88,7 +88,7 @@
     	</dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.web</groupId>
-            <artifactId>alx-web-connector</artifactId>
+            <artifactId>astra-web-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

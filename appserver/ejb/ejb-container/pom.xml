@@ -159,7 +159,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-naming</artifactId>
+            <artifactId>astra-naming</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -169,7 +169,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.common</groupId>
-            <artifactId>alx-api</artifactId>
+            <artifactId>astra-api</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -194,7 +194,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.ejb</groupId>
-            <artifactId>alx-ejb-connector</artifactId>
+            <artifactId>astra-ejb-connector</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

@@ -46,7 +46,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
  * @author Bhakti Mehta
  * @author Rama Pulavarthi
  */
-@ProbeProvider(moduleProviderName="alx", moduleName = "webservices", probeProviderName = "servlet-109")
+@ProbeProvider(moduleProviderName="astra", moduleName = "webservices", probeProviderName = "servlet-109")
 public class JAXWSServlet extends HttpServlet {
 
     private static final Logger logger = LogUtils.getLogger();

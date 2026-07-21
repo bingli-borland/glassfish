@@ -22,7 +22,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
  * 
  * @author Alexey Stashok
  */
-@ProbeProvider (moduleProviderName="alx", moduleName="kernel", probeProviderName="connections-keep-alive")
+@ProbeProvider (moduleProviderName="astra", moduleName="kernel", probeProviderName="connections-keep-alive")
 public class KeepAliveProbeProvider {
     @Probe(name="setMaxCountRequestsEvent")
     public void setMaxCountRequestsEvent(

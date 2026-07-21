@@ -20,7 +20,7 @@ import org.glassfish.external.probe.provider.annotations.ProbeProvider;
 /**
  * Provider interface for deployment lifecycle related probe events.
  */
-@ProbeProvider(moduleProviderName="alx", moduleName="deployment", probeProviderName="lifecycle")
+@ProbeProvider(moduleProviderName="astra", moduleName="deployment", probeProviderName="lifecycle")
 public class DeploymentLifecycleProbeProvider {
 
     /*

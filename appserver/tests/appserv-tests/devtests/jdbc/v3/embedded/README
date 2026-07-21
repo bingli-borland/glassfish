@@ -11,7 +11,7 @@ cp $APS_HOME/devtests/embedded/config/run.xml $APS_HOME/config
 
 4. Set CLASSPATH environment variable:
 
-export CLASSPATH=$S1AS_HOME/lib/embedded/alx-embedded-static-shell.jar:/tmp/ant-tasks-3.1.jar:$CLASSPATH
+export CLASSPATH=$S1AS_HOME/lib/embedded/astra-embedded-static-shell.jar:/tmp/ant-tasks-3.1.jar:$CLASSPATH
 
 5. Run the tests:
 

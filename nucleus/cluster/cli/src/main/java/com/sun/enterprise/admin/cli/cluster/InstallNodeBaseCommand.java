@@ -144,7 +144,7 @@ abstract class InstallNodeBaseCommand extends NativeRemoteCommandsBase {
             if (!zipFileLocation.canWrite()) {
                 zipFileLocation = new File(System.getProperty("java.io.tmpdir"));
             }
-            glassFishZipFile = File.createTempFile("alx", ".zip", zipFileLocation);
+            glassFishZipFile = File.createTempFile("astra", ".zip", zipFileLocation);
             String filePath = glassFishZipFile.getCanonicalPath();
             filePath = filePath.replaceAll("\\\\", "/");
             archiveName = filePath.substring(filePath.lastIndexOf("/") + 1, filePath.length());

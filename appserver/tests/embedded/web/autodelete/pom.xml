@@ -78,7 +78,7 @@
     <dependencies>
         <dependency>
             <groupId>org.glassfish.extras</groupId>
-            <artifactId>alx-embedded-web</artifactId>
+            <artifactId>astra-embedded-web</artifactId>
             <version>${project.version}</version>
             <scope>test</scope>
         </dependency>

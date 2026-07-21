@@ -31,7 +31,7 @@ import java.util.logging.Logger;
 
 public class InstanceRootBuilderUtil {
 
-    private static final Logger logger = Logger.getLogger("embedded-alx");
+    private static final Logger logger = Logger.getLogger("embedded-astra");
     private static String resourceroot = "glassfish5/glassfish/domains/domain1/";
 
     public static void buildInstanceRoot(String instanceroot, String configFileURI) throws Exception {

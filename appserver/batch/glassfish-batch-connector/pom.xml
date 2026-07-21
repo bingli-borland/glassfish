@@ -26,7 +26,7 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>alx-batch-connector</artifactId>
+    <artifactId>astra-batch-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
     <name>Batch Connector for Glassfish</name>

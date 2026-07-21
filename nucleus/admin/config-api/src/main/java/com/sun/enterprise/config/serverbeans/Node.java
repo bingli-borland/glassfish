@@ -260,7 +260,7 @@ public interface Node extends ConfigBeanProxy, Named, ReferenceContainer, RefCon
             // node-dir is relative. Make it absolute. We root it under the
             // Astra root install directory.
             String installDir = node.getInstallDir();
-            File installRootFile = new File(installDir, "alx");
+            File installRootFile = new File(installDir, "astra");
             File absoluteNodeDirFile = new File(installRootFile, nodeDir);
             return absoluteNodeDirFile.getPath();
         }

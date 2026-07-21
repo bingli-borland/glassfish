@@ -34,7 +34,7 @@
     <ant dir="src" inheritAll="false" target="all"/>
 
     <jar jarfile="generic-ra.rar" basedir="."
-         includes="generic-ra.jar, META-INF/ra.xml, META-INF/alx-resources.xml" />
+         includes="generic-ra.jar, META-INF/ra.xml, META-INF/astra-resources.xml" />
   </target>
 
   <target name="deploy" depends="init-common">

@@ -66,7 +66,7 @@ public class ApplicationVerifier extends BaseVerifier {
     protected String[] getDDString() {
         String dd[] = {"META-INF/sun-application.xml", // NOI18N
                        "META-INF/application.xml", 
-                       "META-INF/alx-application.xml"}; // NOI18N
+                       "META-INF/astra-application.xml"}; // NOI18N
         return dd;
     }
 

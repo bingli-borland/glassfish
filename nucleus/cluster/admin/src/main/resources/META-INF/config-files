@@ -23,7 +23,7 @@ cacerts.jks
 client-jnlp-config.properties
 default-web.xml
 domain-passwords
-alx-acc.xml
+astra-acc.xml
 keyfile
 keystore.jks
 login.conf

@@ -102,7 +102,7 @@
         <path id="class.path">
             <pathelement location="${env.APS_HOME}/lib/reportbuilder.jar"/>
             <pathelement location="build"/>
-            <pathelement location="${env.S1AS_HOME}/lib/alx-client.jar"/>
+            <pathelement location="${env.S1AS_HOME}/lib/astra-client.jar"/>
             <pathelement location="${env.S1AS_HOME}/modules/common-util.jar"/>
         </path>
         <pathconvert refid="class.path" property="THE_CLASSPATH"/>
@@ -465,11 +465,11 @@
         <echo message="gfurl == ${gfurl}"/>
         <setproxy proxyhost=""/>
         <get verbose="${verbose}" src="${gfurl}" dest="${asinstall_dir}/glassfish.zip"/>
-        <delete dir="${asinstall_dir}/alx" includeemptydirs="true"/>
+        <delete dir="${asinstall_dir}/astra" includeemptydirs="true"/>
         <unzip src="${asinstall_dir}/glassfish.zip" dest="${asinstall_dir}"/>
-        <chmod perm="a+x" file="${asinstall_dir}/alx/bin/asadmin"/>
-        <chmod perm="a+x" file="${asinstall_dir}/alx/as/bin/asadmin"/>
-        <chmod perm="a+x" file="${asinstall_dir}/alx/as/lib/nadmin"/>
+        <chmod perm="a+x" file="${asinstall_dir}/astra/bin/asadmin"/>
+        <chmod perm="a+x" file="${asinstall_dir}/astra/as/bin/asadmin"/>
+        <chmod perm="a+x" file="${asinstall_dir}/astra/as/lib/nadmin"/>
     </target>
 
     <!--

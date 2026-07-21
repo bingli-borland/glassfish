@@ -163,7 +163,7 @@
         </dependency>
         <dependency>
             <groupId>com.astra.enterprise.main.admingui.connector</groupId>
-            <artifactId>alx-admingui-connector</artifactId>
+            <artifactId>astra-admingui-connector</artifactId>
             <version>${project.version}</version>
             <scope>provided</scope>
         </dependency>

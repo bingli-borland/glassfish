@@ -33,47 +33,47 @@ public class FileCacheStatsProviderGlobal extends FileCacheStatsProvider {
         super(name);
     }
 
-    @ProbeListener("alx:kernel:file-cache:countHitEvent")
+    @ProbeListener("astra:kernel:file-cache:countHitEvent")
     public void countHitEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         hitsCount.increment();
     }
 
-    @ProbeListener("alx:kernel:file-cache:countMissEvent")
+    @ProbeListener("astra:kernel:file-cache:countMissEvent")
     public void countMissEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         missesCount.increment();
     }
 
-    @ProbeListener("alx:kernel:file-cache:countInfoHitEvent")
+    @ProbeListener("astra:kernel:file-cache:countInfoHitEvent")
     public void countInfoHitEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         infoHitsCount.increment();
     }
 
-    @ProbeListener("alx:kernel:file-cache:countInfoMissEvent")
+    @ProbeListener("astra:kernel:file-cache:countInfoMissEvent")
     public void countInfoMissEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         infoMissesCount.increment();
     }
 
-    @ProbeListener("alx:kernel:file-cache:countContentHitEvent")
+    @ProbeListener("astra:kernel:file-cache:countContentHitEvent")
     public void countContentHitEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         contentHitsCount.increment();
     }
 
-    @ProbeListener("alx:kernel:file-cache:countContentMissEvent")
+    @ProbeListener("astra:kernel:file-cache:countContentMissEvent")
     public void countContentMissEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         contentMissesCount.increment();
     }
 
-    @ProbeListener("alx:kernel:file-cache:incOpenCacheEntriesEvent")
+    @ProbeListener("astra:kernel:file-cache:incOpenCacheEntriesEvent")
     public void incOpenCacheEntriesEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         openCacheEntriesCount.increment();
     }
 
-    @ProbeListener("alx:kernel:file-cache:decOpenCacheEntriesEvent")
+    @ProbeListener("astra:kernel:file-cache:decOpenCacheEntriesEvent")
     public void decOpenCacheEntriesEvent(@ProbeParam("fileCacheName") String fileCacheName) {
         openCacheEntriesCount.decrement();
     }
 
-    @ProbeListener("alx:kernel:file-cache:addHeapSizeEvent")
+    @ProbeListener("astra:kernel:file-cache:addHeapSizeEvent")
     public void addHeapSizeEvent(@ProbeParam("fileCacheName") String fileCacheName,
             @ProbeParam("size") long size) {
         final long newSize = heapSize.addAndGet(size);
@@ -89,13 +89,13 @@ public class FileCacheStatsProviderGlobal extends FileCacheStatsProvider {
         }
     }
 
-    @ProbeListener("alx:kernel:file-cache:subHeapSizeEvent")
+    @ProbeListener("astra:kernel:file-cache:subHeapSizeEvent")
     public void subHeapSizeEvent(@ProbeParam("fileCacheName") String fileCacheName,
             @ProbeParam("size") long size) {
         heapSize.addAndGet(-size);
     }
 
-    @ProbeListener("alx:kernel:file-cache:addMappedMemorySizeEvent")
+    @ProbeListener("astra:kernel:file-cache:addMappedMemorySizeEvent")
     public void addMappedMemorySizeEvent(
             @ProbeParam("fileCacheName") String fileCacheName,
             @ProbeParam("size") long size) {
@@ -112,7 +112,7 @@ public class FileCacheStatsProviderGlobal extends FileCacheStatsProvider {
         }
     }
 
-    @ProbeListener("alx:kernel:file-cache:subMappedMemorySizeEvent")
+    @ProbeListener("astra:kernel:file-cache:subMappedMemorySizeEvent")
     public void subMappedMemorySizeEvent(
             @ProbeParam("fileCacheName") String fileCacheName,
             @ProbeParam("size") long size) {

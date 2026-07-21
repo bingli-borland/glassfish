@@ -16,6 +16,6 @@
 
 
 -exportcontents: \
-                        com.sun.enterprise.transaction; password="Astra"; mandatory:=password; version=${project.osgi.version}
+                        com.sun.enterprise.transaction; password="GlassFish"; mandatory:=password; version=${project.osgi.version}
 # dependent flashlight package resolved at runtime
 DynamicImport-Package: com.astra.enterprise.flashlight.provider

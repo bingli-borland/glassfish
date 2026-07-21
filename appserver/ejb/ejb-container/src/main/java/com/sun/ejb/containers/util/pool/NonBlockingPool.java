@@ -57,7 +57,7 @@ public class NonBlockingPool
     private boolean	  maintainSteadySize = false;
 
     /**
-     * If alx-ejb-jar.xml <enterprise-beans><property>singleton-bean-pool is
+     * If astra-ejb-jar.xml <enterprise-beans><property>singleton-bean-pool is
      * true, steadyPoolSize is 1, and maxPoolSize is 1, then this field is set
      * to true, and only 1 bean instance is created.  The pool size at any given
      * time may be 0 or 1.  Both PoolResizeTimerTask and ReSizeWork are skipped.

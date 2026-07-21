@@ -27,11 +27,11 @@ import static com.sun.enterprise.glassfish.bootstrap.osgi.Constants.AUTO_INSTALL
 import static com.sun.enterprise.glassfish.bootstrap.osgi.Constants.AUTO_START_PROP;
 
 /**
- * This activator is used when alx.jar is installed and started
+ * This activator is used when astra.jar is installed and started
  * in an existing OSGi runtime. It expects install root and instance root
  * to be set via framework context properties called com.sun.aas.installRoot and com.sun.aas.instanceRoot
  * respectively. The former one refers to the directory where glassfish is installed.
- * (e.g., /tmp/alx/as)
+ * (e.g., /tmp/astra/as)
  * The latter one refers to the domain directory - this is a directory containing
  * configuration information and deployed applications, etc.
  * If instance root is not set, it defaults to $installRoot/domains/domain1/.
@@ -183,8 +183,8 @@ public class AstraMainActivator implements BundleActivator {
         try {
             final URI uri = URI.create(location);
             File f = new File(uri);
-            // We can't assume it is glassfish/modules/alx.jar.
-            // Bare nucleus is installed as nucleus/modules/alx.jar.
+            // We can't assume it is glassfish/modules/astra.jar.
+            // Bare nucleus is installed as nucleus/modules/astra.jar.
             if (f.exists() && f.isFile() && f.getParentFile().getCanonicalPath().endsWith("modules")) {
                 return f.getParentFile().getParentFile().getAbsolutePath();
             }
