@@ -285,7 +285,7 @@ public class LogFilter {
                         + File.separator + targetServerName;
                 loggingFile = logFileDetailsForInstance.replace("${com.sun.aas.instanceRoot}", loggingDir);
             } else if (logFileDetailsForInstance.contains("${com.sun.aas.instanceRoot}/logs") && node.getInstallDir() != null) {
-                loggingDir = node.getInstallDir() + File.separator + "alx" + File.separator + "nodes"
+                loggingDir = node.getInstallDir() + File.separator + "as" + File.separator + "nodes"
                         + File.separator + serverNode + File.separator + targetServerName;
                 loggingFile = logFileDetailsForInstance.replace("${com.sun.aas.instanceRoot}", loggingDir);
             } else {
