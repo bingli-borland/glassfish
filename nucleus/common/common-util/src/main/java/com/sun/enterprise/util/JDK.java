@@ -49,7 +49,7 @@ public final class JDK {
         }
     }
     /**
-     * See if the current JDK is legal for running AnLingXin
+     * See if the current JDK is legal for running Astra
      * @return true if the JDK is >= 1.6.0
      */
     public static boolean ok() {

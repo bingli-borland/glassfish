@@ -14,7 +14,7 @@
 package org.apache.catalina;
 
 
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 
 import javax.servlet.ServletException;
 import java.io.IOException;
@@ -49,7 +49,7 @@ public interface Pipeline {
      * <p>Return the Valve instance that has been distinguished as the basic
      * Valve for this Pipeline (if any).
      */
-    public AnLingXinValve getBasic();
+    public AstraValve getBasic();
 
 
     /**
@@ -64,7 +64,7 @@ public interface Pipeline {
      *
      * @param valve Valve to be distinguished as the basic Valve
      */
-    public void setBasic(AnLingXinValve valve);
+    public void setBasic(AstraValve valve);
 
 
     /**
@@ -96,7 +96,7 @@ public interface Pipeline {
      * @exception IllegalStateException if the specified Valve is already
      *  associated with a different Container
      */
-    public void addValve(AnLingXinValve valve);
+    public void addValve(AstraValve valve);
 
 
     /**
@@ -112,7 +112,7 @@ public interface Pipeline {
      * Container, including the basic Valve (if any).  If there are no
      * such Valves, a zero-length array is returned.
      */
-    public AnLingXinValve[] getValves();
+    public AstraValve[] getValves();
 
 
     /**
@@ -141,7 +141,7 @@ public interface Pipeline {
      *
      * @param valve Valve to be removed
      */
-    public void removeValve(AnLingXinValve valve);
+    public void removeValve(AstraValve valve);
 
 
 }

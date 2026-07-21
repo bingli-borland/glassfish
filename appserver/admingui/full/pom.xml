@@ -29,7 +29,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console Full distribution plugin</name>
-    <description>Plugin bundle for AnLingXin v3 Admin Console common-full package</description>
+    <description>Plugin bundle for Astra v3 Admin Console common-full package</description>
 
     <developers>
         <!-- See parent POM -->

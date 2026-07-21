@@ -30,7 +30,7 @@
 
     <artifactId>bootstrap</artifactId>
     
-    <name>AnLingXin UberJar Activator</name>
+    <name>Astra UberJar Activator</name>
 
     <build>
         <plugins>

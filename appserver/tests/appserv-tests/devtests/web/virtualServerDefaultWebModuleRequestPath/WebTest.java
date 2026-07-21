@@ -19,7 +19,7 @@ import com.sun.ejte.ccl.reporter.*;
  * Unit test for:
  *
  *  https://glassfish.dev.java.net/issues/show_bug.cgi?id=3710
- *  ("Restore Virtual Server's Root Context Behavior from AnLingXin v1")
+ *  ("Restore Virtual Server's Root Context Behavior from Astra v1")
  *
  * and
  *
@@ -45,7 +45,7 @@ public class WebTest {
     }
     
     public static void main(String[] args) {
-        stat.addDescription("Unit test for AnLingXin Issue 3710");
+        stat.addDescription("Unit test for Astra Issue 3710");
         WebTest webTest = new WebTest(args);
         webTest.doTest();
         stat.printSummary(TEST_NAME);

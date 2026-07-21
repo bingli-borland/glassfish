@@ -43,10 +43,10 @@
                     <orb use-thread-pool-ids="thread-pool-1"></orb>
                     <iiop-listener port="${IIOP_LISTENER_PORT}" id="orb-listener-1" address="0.0.0.0"></iiop-listener>
                     <iiop-listener port="${IIOP_SSL_LISTENER_PORT}" id="SSL" address="0.0.0.0" security-enabled="true">
-                      <ssl classname="com.sun.enterprise.security.ssl.AnLingXinSSLImpl" cert-nickname="s1as"></ssl>
+                      <ssl classname="com.sun.enterprise.security.ssl.AstraSSLImpl" cert-nickname="s1as"></ssl>
                     </iiop-listener>
                     <iiop-listener port="${IIOP_SSL_MUTUALAUTH_PORT}" id="SSL_MUTUALAUTH" address="0.0.0.0" security-enabled="true">
-                      <ssl classname="com.sun.enterprise.security.ssl.AnLingXinSSLImpl" cert-nickname="s1as" client-auth-enabled="true"></ssl>
+                      <ssl classname="com.sun.enterprise.security.ssl.AstraSSLImpl" cert-nickname="s1as" client-auth-enabled="true"></ssl>
                     </iiop-listener>
                   </iiop-service>
 

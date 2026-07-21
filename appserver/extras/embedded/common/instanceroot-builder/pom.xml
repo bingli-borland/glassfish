@@ -29,7 +29,7 @@
 
     <artifactId>instanceroot-builder</artifactId>
     
-    <name>AnLingXin UberJar InstanceRoot Builder Module</name>
+    <name>Astra UberJar InstanceRoot Builder Module</name>
 
     <build>
         <plugins>

@@ -22,7 +22,7 @@ import com.sun.enterprise.v3.admin.PrivateAdminAdapter;
 import com.sun.enterprise.v3.admin.PublicAdminAdapter;
 import com.sun.enterprise.v3.admin.adapter.AdminConsoleAdapter;
 import com.sun.enterprise.v3.server.DomainXmlPersistence;
-import com.sun.enterprise.v3.server.ALXDomainXml;
+import com.sun.enterprise.v3.server.AstraDomainXml;
 
 import javax.inject.Inject;
 
@@ -55,7 +55,7 @@ public class EmbeddedInhabitantsParser implements PopulatorPostProcessor {
 //            parser.drop(LogManagerService.class);
 //            parser.drop(PrivateAdminAdapter.class);
 //        }
-//        parser.replace(ALXDomainXml.class, EmbeddedDomainXml.class);
+//        parser.replace(AstraDomainXml.class, EmbeddedDomainXml.class);
 //        
 //        parser.replace(DomainXmlPersistence.class, EmbeddedDomainPersistence.class);
 //
@@ -86,7 +86,7 @@ public class EmbeddedInhabitantsParser implements PopulatorPostProcessor {
 			}
 		}
 
-		if (ALXDomainXml.class.getCanonicalName().equals(
+		if (AstraDomainXml.class.getCanonicalName().equals(
 				descriptorImpl.getImplementation())) {
 			descriptorImpl.setImplementation(EmbeddedDomainXml.class
 					.getCanonicalName());

@@ -92,7 +92,7 @@ public abstract class ConfigApiTest {
                     return (Subject) getSubjectMethod.invoke(adminIdentity);
                 } catch (Exception ex) {
                     // ignore - fallback to creating a subject explicitly that
-                    // should match the AnLingXin admin identity
+                    // should match the Astra admin identity
                 }
             }
         }

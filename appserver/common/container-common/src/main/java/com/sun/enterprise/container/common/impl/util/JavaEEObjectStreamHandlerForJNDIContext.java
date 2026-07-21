@@ -14,7 +14,7 @@
 package com.sun.enterprise.container.common.impl.util;
 
 import com.sun.enterprise.container.common.spi.util.JavaEEObjectStreamHandler;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import javax.inject.Inject;
 import org.jvnet.hk2.annotations.Service;
 
@@ -33,7 +33,7 @@ public class JavaEEObjectStreamHandlerForJNDIContext
         implements JavaEEObjectStreamHandler {
 
     @Inject
-    AnLingXinNamingManager gfNM;
+    AstraNamingManager gfNM;
 
     public Object replaceObject(Object obj)
             throws IOException {

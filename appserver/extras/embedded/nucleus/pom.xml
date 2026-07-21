@@ -28,7 +28,7 @@
         <relativePath>../../pom.xml</relativePath>
     </parent>
     <artifactId>alx-embedded-nucleus</artifactId>
-    <name>Embedded AnLingXin nucleus</name>
+    <name>Embedded Astra nucleus</name>
 
     <build>
         <defaultGoal>install</defaultGoal>

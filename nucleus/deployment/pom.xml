@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.deployment</groupId>
     <artifactId>nucleus-deployment</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Nucleus Deployment Related Modules</name>  
+    <name>Astra Nucleus Deployment Related Modules</name>  
     <modules>
         <module>common</module>
         <module>admin</module>

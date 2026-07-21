@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.security</groupId>
     <artifactId>securitymodule</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Security Parent</name>
+    <name>Astra Security Parent</name>
     <description>Security Infrastructure and Technology Integration Modules</description>
     <modules>
         <module>webintegration</module>

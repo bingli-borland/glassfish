@@ -17,7 +17,7 @@ package com.sun.enterprise.glassfish.bootstrap;
  * @author Sanjeeb.Sahoo@Sun.COM
  */
 public final class Constants {
-    public final static String PLATFORM_PROPERTY_KEY = "AnLingXin_Platform";
+    public final static String PLATFORM_PROPERTY_KEY = "Astra_Platform";
     // bundle containing module startup
     public final static String GF_KERNEL = "com.astra.enterprise.core.kernel";
     public static final String ARGS_PROP = "com.sun.enterprise.glassfish.bootstrap.args";
@@ -33,7 +33,7 @@ public final class Constants {
     public static final String INSTANCE_ROOT_URI_PROP_NAME = "com.sun.aas.instanceRootURI";
     public static final String HK2_CACHE_DIR = "com.sun.enterprise.hk2.cacheDir";
     public static final String INHABITANTS_CACHE = "inhabitants";
-    public static final String BUILDER_NAME_PROPERTY = "AnLingXin.BUILDER_NAME";
+    public static final String BUILDER_NAME_PROPERTY = "Astra.BUILDER_NAME";
     public static final String NO_FORCED_SHUTDOWN = "--noforcedshutdown";
 
     private Constants(){}

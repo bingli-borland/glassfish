@@ -37,14 +37,14 @@ import org.junit.Test;
  */
 public class EmbeddedSetDefaultWebXmlTest {
 
-    static AnLingXin glassfish;
+    static Astra glassfish;
     static WebContainer embedded;
     static File root;
     static String contextRoot = "test";
 
     @BeforeClass
     public static void setupServer() throws Exception {
-        glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
+        glassfish = AstraRuntime.bootstrap().newGlassFish();
         glassfish.start();
         embedded = glassfish.getService(WebContainer.class);
         System.out.println("================ EmbeddedSetDefaultWebXml Test");
@@ -86,7 +86,7 @@ public class EmbeddedSetDefaultWebXmlTest {
      }
 
     @AfterClass
-    public static void shutdownServer() throws AnLingXinException {
+    public static void shutdownServer() throws AstraException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

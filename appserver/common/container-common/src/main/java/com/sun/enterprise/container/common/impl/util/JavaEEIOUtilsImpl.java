@@ -19,8 +19,8 @@ import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.ServiceLocator;
 
-import com.sun.enterprise.container.common.spi.util.AnLingXinOutputStreamHandler;
-import com.sun.enterprise.container.common.spi.util.AnLingXinInputStreamHandler;
+import com.sun.enterprise.container.common.spi.util.AstraOutputStreamHandler;
+import com.sun.enterprise.container.common.spi.util.AstraInputStreamHandler;
 import com.sun.enterprise.container.common.spi.util.JavaEEIOUtils;
 import com.sun.logging.LogDomains;
 
@@ -50,18 +50,18 @@ public class JavaEEIOUtilsImpl implements JavaEEIOUtils {
 	@Inject
 	ServiceLocator habitat;
 
-	private Collection<AnLingXinOutputStreamHandler> outputHandlers = new HashSet<AnLingXinOutputStreamHandler>();
+	private Collection<AstraOutputStreamHandler> outputHandlers = new HashSet<AstraOutputStreamHandler>();
 
-	private Collection<AnLingXinInputStreamHandler> inputHandlers = new HashSet<AnLingXinInputStreamHandler>();
+	private Collection<AstraInputStreamHandler> inputHandlers = new HashSet<AstraInputStreamHandler>();
 
 	public ObjectInputStream createObjectInputStream(InputStream is,
 			boolean resolveObject, ClassLoader loader) throws Exception {
-		return new AnLingXinObjectInputStream(inputHandlers, is, loader, resolveObject);
+		return new AstraObjectInputStream(inputHandlers, is, loader, resolveObject);
 	}
 
 	public ObjectOutputStream createObjectOutputStream(OutputStream os,
 			boolean replaceObject) throws IOException {
-		return new AnLingXinObjectOutputStream(outputHandlers, os, replaceObject);
+		return new AstraObjectOutputStream(outputHandlers, os, replaceObject);
 	}
 
 	public byte[] serializeObject(Object obj, boolean replaceObject)
@@ -126,22 +126,22 @@ public class JavaEEIOUtilsImpl implements JavaEEIOUtils {
 		return obj;
 	}
 
-	public void addGlassFishOutputStreamHandler(AnLingXinOutputStreamHandler handler) {
+	public void addGlassFishOutputStreamHandler(AstraOutputStreamHandler handler) {
 		outputHandlers.add(handler);
 
 	}
 
-	public void removeGlassFishOutputStreamHandler(AnLingXinOutputStreamHandler handler) {
+	public void removeGlassFishOutputStreamHandler(AstraOutputStreamHandler handler) {
 		outputHandlers.remove(handler);
 	}
 
 	public void addGlassFishInputStreamHandler(
-			AnLingXinInputStreamHandler handler) {
+			AstraInputStreamHandler handler) {
 		inputHandlers.add(handler);
 	}
 
 	public void removeGlassFishInputStreamHandler(
-			AnLingXinInputStreamHandler handler) {
+			AstraInputStreamHandler handler) {
 		inputHandlers.remove(handler);
 	}
 

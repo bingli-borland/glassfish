@@ -64,7 +64,7 @@ import com.sun.corba.ee.org.omg.CSIIOP.TAG_NULL_TAG ;
 import com.sun.corba.ee.org.omg.CSIIOP.TAG_CSI_SEC_MECH_LIST ;
 import com.sun.corba.ee.org.omg.CSIIOP.TAG_TLS_SEC_TRANS ;
 import com.sun.corba.ee.org.omg.CSIIOP.TransportAddress ;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import org.omg.CORBA.INV_POLICY;
 import org.omg.PortableInterceptor.IORInfo;
 
@@ -74,7 +74,7 @@ import com.astra.enterprise.iiop.impl.CSIv2Policy;
  * This is the class that manages the CSIV2 tagged component information
  * in the IORs.
  * Note: For supporting FLOB in a cluster/EE mode we need to register the CSIV2TaggedComponentHandlerImpl
- * with the AnLingXinORBManager.
+ * with the AstraORBManager.
  * @author Vivek Nagar
  * @author Harpreet Singh
  * @author Ken Cavanaugh
@@ -103,7 +103,7 @@ public final class CSIV2TaggedComponentInfo
  //   private byte[] _realm_name_bytes = null;
     private ORB orb;
     private int sslMutualAuthPort;
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
     
     
     public CSIV2TaggedComponentInfo(ORB orb) {
@@ -205,9 +205,9 @@ public final class CSIV2TaggedComponentInfo
 	try {
 	    Properties props = orbHelper.getCSIv2Props();
 	    boolean sslRequired = getBooleanValue(props,
-		AnLingXinORBHelper.ORB_SSL_SERVER_REQUIRED);
+		AstraORBHelper.ORB_SSL_SERVER_REQUIRED);
 	    boolean clientAuthRequired = getBooleanValue(props,
-		AnLingXinORBHelper.ORB_CLIENT_AUTH_REQUIRED);
+		AstraORBHelper.ORB_CLIENT_AUTH_REQUIRED);
 
 	    CompoundSecMech[] mechList = new CompoundSecMech[1]; 
 

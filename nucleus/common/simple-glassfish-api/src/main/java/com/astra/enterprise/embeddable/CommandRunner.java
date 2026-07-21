@@ -14,19 +14,19 @@
 package com.astra.enterprise.embeddable;
 
 /**
- * AnLingXin has a very sophisticated command line interface (CLI) viz., 
+ * Astra has a very sophisticated command line interface (CLI) viz., 
  * 'asadmin' to executive administrative commands.
  *
  * <p/>This is a programmatic interface equivalent to 'asadmin'.
  *
  * <p/>This interface allows the execution of the adminstrative commands
- * from an application which embeds AnLingXin.
+ * from an application which embeds Astra.
  *
  * <p/>A command runner is obtained by calling
- * {@link com.astra.enterprise.embeddable.AnLingXin#getCommandRunner()}.
+ * {@link com.astra.enterprise.embeddable.Astra#getCommandRunner()}.
  *
  * <p/>A command runner is a per-lookup type object, which means each time
- * {@link AnLingXin#getCommandRunner()} is called, it returns a new instance of command runner.
+ * {@link Astra#getCommandRunner()} is called, it returns a new instance of command runner.
  *
  * Command specific options are passed in the var-args argument of {@link #run(String, String...)} method.
  *
@@ -35,9 +35,9 @@ package com.astra.enterprise.embeddable;
 public interface CommandRunner {
 
     /**
-     * Execute an administrative command in {@link AnLingXin} using the supplied
-     * command arguments. Refer to AnLingXin Administration Guide to know about the commands supported
-     * in AnLingXin and their usage.
+     * Execute an administrative command in {@link Astra} using the supplied
+     * command arguments. Refer to Astra Administration Guide to know about the commands supported
+     * in Astra and their usage.
      *
      * <p/>Example: To add an additional http listener 9090 :
      *

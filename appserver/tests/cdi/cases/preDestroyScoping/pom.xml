@@ -32,7 +32,7 @@
     <packaging>pom</packaging>
     <version>1.0</version>
 
-    <name>AnLingXin CDI PreDestroyScoping Test</name>  
+    <name>Astra CDI PreDestroyScoping Test</name>  
     <modules>
         <module>lib</module>
         <module>web</module>

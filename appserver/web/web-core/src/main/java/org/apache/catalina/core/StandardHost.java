@@ -20,7 +20,7 @@ import org.apache.catalina.deploy.ErrorPage;
 import static com.sun.logging.LogCleanerUtil.neutralizeForLog;
 import org.apache.catalina.util.RequestUtil;
 import org.apache.catalina.valves.ValveBase;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 
 import javax.management.Notification;
 import javax.management.NotificationBroadcasterSupport;
@@ -642,7 +642,7 @@ public class StandardHost
     }
 
 
-    // START AnLingXin 862
+    // START Astra 862
     /**
      * Returns the context deployed at the given context root.
      *
@@ -654,7 +654,7 @@ public class StandardHost
     public Container findChild(String contextRoot) {
         return super.findChild(RequestUtil.urlDecode(contextRoot, "UTF-8"));
     }
-    // END AnLingXin 862
+    // END Astra 862
 
 
     /**
@@ -1111,7 +1111,7 @@ public class StandardHost
 
 
     @Override
-    public void addValve(AnLingXinValve valve) {
+    public void addValve(AstraValve valve) {
         super.addValve(valve);
         if (valve instanceof SingleSignOn) {
             sso = (SingleSignOn) valve;
@@ -1120,7 +1120,7 @@ public class StandardHost
 
 
     @Override
-    public void removeValve(AnLingXinValve valve) {
+    public void removeValve(AstraValve valve) {
         super.removeValve(valve);
         if (valve instanceof SingleSignOn) {
             sso = null;
@@ -1168,7 +1168,7 @@ public class StandardHost
      public String [] getValveNames()
          throws Exception
     {
-         AnLingXinValve [] valves = this.getValves();
+         AstraValve [] valves = this.getValves();
          String [] mbeanNames = new String[valves.length];
          for (int i = 0; i < valves.length; i++) {
              if( valves[i] == null ) continue;
@@ -1244,7 +1244,7 @@ public class StandardHost
         if ((errorReportValveClass != null)
             && !"".equals(errorReportValveClass)) {
             try {
-                AnLingXinValve valve = (AnLingXinValve)
+                AstraValve valve = (AstraValve)
                     loadInstance(errorReportValveClass);
                 /* START SJSAS 6374691
                 addValve(valve);

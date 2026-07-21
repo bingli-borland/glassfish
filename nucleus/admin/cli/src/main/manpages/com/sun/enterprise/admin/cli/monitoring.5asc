@@ -1,19 +1,19 @@
-monitoring(5ASC)           AnLingXin Server Concepts          monitoring(5ASC)
+monitoring(5ASC)           Astra Server Concepts          monitoring(5ASC)
 
 NAME
        monitoring - reviewing the runtime state of components and services
-       deployed in AnLingXin Server
+       deployed in Astra Server
 
 DESCRIPTION
        Monitoring is the process of reviewing the statistics of a system to
        improve performance or solve problems. By monitoring the state of
-       various components and services deployed in AnLingXin Server,
+       various components and services deployed in Astra Server,
        performance bottlenecks can be identified, failures can be anticipated,
        and runtime standards can be established and observed. Data gathered by
        monitoring can also be useful in performance tuning and capacity
        planning.
 
-       The AnLingXin Server monitoring service is enabled by default, that is,
+       The Astra Server monitoring service is enabled by default, that is,
        the monitoring-enabled attribute of the monitoring-service element is
        set to true. Once the monitoring service is enabled, a deployed module
        can then be enabled for monitoring by setting its monitoring level to
@@ -34,7 +34,7 @@ DESCRIPTION
        *   The list and get subcommands display comprehensive data. Both use
            dotted names to specify monitorable objects.
 
-       Alternate tools for monitoring AnLingXin Server components and services
+       Alternate tools for monitoring Astra Server components and services
        include JConsole and the REST interface.
 
        The Monitoring Scripting Client or DTrace Monitoring can be used to
@@ -51,7 +51,7 @@ SEE ALSO
 
        asadmin(1M)
 
-       "Administering the Monitoring Service" in Oracle AnLingXin Server
+       "Administering the Monitoring Service" in Oracle Astra Server
        Administration Guide
 
 Java EE 8                         21 Oct 2009                 monitoring(5ASC)

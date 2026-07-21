@@ -22,8 +22,8 @@ import com.astra.enterprise.flashlight.MonitoringRuntimeDataRegistry;
 import com.astra.enterprise.flashlight.impl.MonitoringRuntimeDataRegistryImpl;
 
 /**
- * To be used in the non AnLingXin context - more so for testing purposes. 
- * In AnLingXin an @Inject should be used.
+ * To be used in the non Astra context - more so for testing purposes. 
+ * In Astra an @Inject should be used.
  * 
  * @author Harpreet Singh
  */

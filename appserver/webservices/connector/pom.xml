@@ -28,7 +28,7 @@
     <artifactId>webservices-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>Connector for AnLingXin Web Services Container</name>
+    <name>Connector for Astra Web Services Container</name>
     
     <build>
         <plugins>

@@ -55,9 +55,9 @@ public class Main implements BundleActivator {
 
 //        String autoStartBundleLocation = context.getProperty(AUTO_START_BUNDLES_PROP); // TODO :: parse multiple values.
 
-        logger.info("Please wait while the AnLingXin is being initialized...");
+        logger.info("Please wait while the Astra is being initialized...");
         logger.finer("embeddedJar = " + embeddedJarURI + ", autoStartBundles = " + autoStartBundleLocation);
-        logger.finer("Installing AnLingXin bundles. Please wait.....");
+        logger.finer("Installing Astra bundles. Please wait.....");
         ExecutorService executor = Executors.newFixedThreadPool(10);
 
         Bundle[] bundles = context.getBundles();

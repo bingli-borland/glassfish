@@ -244,14 +244,14 @@ public class DeployCommand extends DeployCommandParameters implements AdminComma
             }
 
             boolean isUntagged = VersioningUtils.isUntagged(name);
-            // no AnLingXin versioning support for OSGi budles
+            // no Astra versioning support for OSGi budles
             if ( name != null && !isUntagged && type != null && type.equals("osgi") ) {
                 ActionReport.MessagePart msgPart = context.getActionReport().getTopMessagePart();
                 msgPart.setChildrenType("WARNING");
                 ActionReport.MessagePart childPart = msgPart.addChild();
                 childPart.setMessage(VersioningUtils.LOCALSTRINGS.getLocalString(
                         "versioning.deployment.osgi.warning",
-                        "OSGi bundles will not use the AnLingXin versioning, any version information embedded as part of the name option will be ignored"));
+                        "OSGi bundles will not use the Astra versioning, any version information embedded as part of the name option will be ignored"));
                 name = VersioningUtils.getUntaggedName(name);
             }
 
@@ -386,7 +386,7 @@ public class DeployCommand extends DeployCommandParameters implements AdminComma
                     report.failure(logger,
                             VersioningUtils.LOCALSTRINGS.getLocalString(
                                 "versioning.deployment.dual.inplace",
-                                "AnLingXin do not support versioning for directory deployment when using the same directory. The directory {0} is already assigned to the version {1}.",
+                                "Astra do not support versioning for directory deployment when using the same directory. The directory {0} is already assigned to the version {1}.",
                                 source.getPath(),
                                 versionFromSameDir));
                     return;

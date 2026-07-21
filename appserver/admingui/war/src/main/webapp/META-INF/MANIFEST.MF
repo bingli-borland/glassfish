@@ -3,8 +3,8 @@ Archiver-Version: Plexus Archiver
 Created-By: Apache Maven
 Built-By: anilam
 Build-Jdk: 1.5.0_13
-AnLingXin-require-repository: console-plugins=${com.sun.aas.installRoo
+Astra-require-repository: console-plugins=${com.sun.aas.installRoo
  t}/lib/console-plugins
-AnLingXin-require-services: com.astra.enterprise.api.admingui.ConsoleProvider
+Astra-require-services: com.astra.enterprise.api.admingui.ConsoleProvider
 HK2-Import-Bundles: com.astra.enterprise.admingui.console-common,com.sun.enterprise.hk2,com.astra.enterprise.admingui.console-plugin-service, com.astra.enterprise.deployment.deployment-client, com.astra.enterprise.javax.servlet, jakarta.servlet.jsp, com.astra.enterprise.jsftemplating, com.astra.enterprise.admingui.dataprovider
 s

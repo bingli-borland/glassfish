@@ -31,8 +31,8 @@ public class BASE64DecoderTest {
      */
     @Test
     public void testEncodeDecode() throws IOException{
-        ALXBase64Encoder encoder = new ALXBase64Encoder();
-        ALXBase64Decoder decoder = new ALXBase64Decoder();
+        AstraBase64Encoder encoder = new AstraBase64Encoder();
+        AstraBase64Decoder decoder = new AstraBase64Decoder();
         
         for(String s : ss) {
             byte[] stringAsByteBuf = s.getBytes();
@@ -48,10 +48,10 @@ public class BASE64DecoderTest {
      */
     @Test
     public void testEncodeDecodeAgainstSun() throws IOException{
-        com.sun.enterprise.universal.ALXBase64Encoder gfEncoder = 
-                new com.sun.enterprise.universal.ALXBase64Encoder();
-        com.sun.enterprise.universal.ALXBase64Decoder gfDecoder = 
-                new com.sun.enterprise.universal.ALXBase64Decoder();
+        com.sun.enterprise.universal.AstraBase64Encoder gfEncoder = 
+                new com.sun.enterprise.universal.AstraBase64Encoder();
+        com.sun.enterprise.universal.AstraBase64Decoder gfDecoder = 
+                new com.sun.enterprise.universal.AstraBase64Decoder();
         sun.misc.BASE64Decoder sunDecoder = new sun.misc.BASE64Decoder();
         sun.misc.BASE64Encoder sunEncoder = new sun.misc.BASE64Encoder();
         

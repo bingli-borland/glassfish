@@ -17,7 +17,7 @@
 
 -->
 
-<!DOCTYPE sun-web-app PUBLIC "-//Sun Microsystems, Inc.//DTD AnLingXin Application Server 3.0 Servlet 3.0//EN" "http://www.sun.com/software/appserver/dtds/sun-web-app_3_0-0.dtd">
+<!DOCTYPE sun-web-app PUBLIC "-//Sun Microsystems, Inc.//DTD Astra Application Server 3.0 Servlet 3.0//EN" "http://www.sun.com/software/appserver/dtds/sun-web-app_3_0-0.dtd">
 <sun-web-app error-url="">
   <context-root>/hellojsf</context-root>
   <class-loader delegate="true"/>

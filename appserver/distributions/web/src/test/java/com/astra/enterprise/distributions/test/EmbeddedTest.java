@@ -17,9 +17,9 @@ import com.astra.enterprise.distributions.test.ejb.SampleEjb;
 import com.astra.enterprise.embeddable.CommandResult;
 import com.astra.enterprise.embeddable.CommandRunner;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinException;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraException;
+import com.astra.enterprise.embeddable.AstraRuntime;
 import com.astra.enterprise.embeddable.web.WebContainer;
 import com.astra.enterprise.embeddable.web.HttpListener;
 import com.astra.enterprise.embeddable.web.WebListener;
@@ -39,11 +39,11 @@ import java.util.Collection;
 
 public class EmbeddedTest {
 
-    static AnLingXin glassfish;
+    static Astra glassfish;
 
     @BeforeClass
-    public static void setup() throws AnLingXinException {
-        glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
+    public static void setup() throws AstraException {
+        glassfish = AstraRuntime.bootstrap().newGlassFish();
         glassfish.start();
 
         WebContainer webcontainer =
@@ -73,7 +73,7 @@ public class EmbeddedTest {
     }
 
     @Test
-    public void testAll() throws AnLingXinException {
+    public void testAll() throws AstraException {
         /*
         Set<Sniffer> sniffers = new HashSet<Sniffer>();
         for (EmbeddedContainer c : server.getContainers()) {
@@ -87,7 +87,7 @@ public class EmbeddedTest {
     }
 
     @Test
-    public void testEjb() throws AnLingXinException {
+    public void testEjb() throws AstraException {
         Deployer deployer = glassfish.getDeployer();
         
         URL source = SampleEjb.class.getClassLoader().getResource(
@@ -119,7 +119,7 @@ public class EmbeddedTest {
     }
 
     @Test
-    public void testWeb() throws AnLingXinException {
+    public void testWeb() throws AstraException {
         System.out.println("Starting testWeb " + glassfish);
 
         Deployer deployer = glassfish.getDeployer();
@@ -175,7 +175,7 @@ public class EmbeddedTest {
     }
 
     @Test
-    public void commandTest() throws AnLingXinException {
+    public void commandTest() throws AstraException {
         CommandRunner commandRunner = glassfish.getCommandRunner();
 
         CommandResult commandResult = commandRunner.run("list-modules");
@@ -187,7 +187,7 @@ public class EmbeddedTest {
     }
 
     @AfterClass
-    public static void close() throws AnLingXinException {
+    public static void close() throws AstraException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

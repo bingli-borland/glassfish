@@ -58,10 +58,10 @@ public class SeleniumTest {
         selenium.click("//a/b[2]");*/
         selenium.waitForPageToLoad("30000");
         //verifyTrue(selenium.isTextPresent("JRuby"));
-        //verifyEquals("alx: AnLingXin Community", selenium.getTitle());
+        //verifyEquals("alx: Astra Community", selenium.getTitle());
         
         
-        //Assert.assertEquals("", selenium.getText("//img[@alt='AnLingXin V2']"));
+        //Assert.assertEquals("", selenium.getText("//img[@alt='Astra V2']"));
         
         selenium.open("/login.jsf");
         selenium.waitForPageToLoad("30000");

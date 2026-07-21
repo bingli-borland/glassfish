@@ -45,7 +45,7 @@ import com.sun.enterprise.security.EmbeddedSecurity;
 import com.sun.enterprise.module.bootstrap.Which;
 
 /**
- * AnLingXin implementation of the EJBContainerProvider.
+ * Astra implementation of the EJBContainerProvider.
  *
  * @author Marina Vatkina
  */
@@ -81,7 +81,7 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
     private static final Object lock = new Object();
 
     private static EJBContainerImpl container;
-    private static AnLingXinRuntime runtime;
+    private static AstraRuntime runtime;
     private static ArchiveFactory archiveFactory;
     private static Class[] ejbAnnotations = null;
 
@@ -139,7 +139,7 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
 
                 BootstrapProperties bootstrapProperties = new BootstrapProperties();
 
-                // Propagate non EJB embeddable container properties into AnLingXinProperties
+                // Propagate non EJB embeddable container properties into AstraProperties
                 Properties newProps = new Properties();
                 if (properties != null) {
                     copyUserProperties(properties, newProps);
@@ -150,7 +150,7 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
                     newProps.setProperty(WEAVING, "false");
                 }
 
-                AnLingXinProperties glassFishProperties = new AnLingXinProperties(newProps);
+                AstraProperties glassFishProperties = new AstraProperties(newProps);
                 if (Boolean.getBoolean(KEEP_TEMPORARY_FILES)) {
                     glassFishProperties.setProperty("com.astra.enterprise.embeddable.autoDelete", "false"); // set autodelete to false.
                     glassFishProperties.setConfigFileReadOnly(false); // make sure the domain.xml is written back. 
@@ -173,9 +173,9 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
                 }
                 addWebContainerIfRequested(properties, glassFishProperties);
 
-                runtime = AnLingXinRuntime.bootstrap(bootstrapProperties);
+                runtime = AstraRuntime.bootstrap(bootstrapProperties);
                 _logger.info("[EJBContainerProviderImpl] Using runtime class: " + runtime.getClass());
-                AnLingXin server = runtime.newGlassFish(glassFishProperties);
+                Astra server = runtime.newGlassFish(glassFishProperties);
                 if (l.instance_root != null && !l.reuse_instance_location) {
                     // XXX Start the server to get the services
                     server.start();
@@ -367,7 +367,7 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
     }
 
     /**
-     * @returns true if this jar is either a AnLingXin module jar or one
+     * @returns true if this jar is either a Astra module jar or one
      * of the other known implementation modules.
      */
     private boolean skipJar(File file, Locations l, boolean skip_module_with_main_class) throws Exception {
@@ -578,7 +578,7 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
         return dd;
     }
 
-    private void addWebContainerIfRequested(Map<?, ?> properties, AnLingXinProperties props) throws EJBException {
+    private void addWebContainerIfRequested(Map<?, ?> properties, AstraProperties props) throws EJBException {
         String http_port = (properties == null)? null : (String)properties.get(GF_WEB_HTTP_PORT);
         if (http_port != null) {
 
@@ -594,7 +594,7 @@ public class EJBContainerProviderImpl implements EJBContainerProvider {
 
     /**
      * Copy user specified properties into a Proprties object that will be used
-     * to create AnLingXinProperties.
+     * to create AstraProperties.
      */
     private void copyUserProperties(Map<?, ?> properties, Properties props) {
         for (Map.Entry<?, ?> entry : properties.entrySet()) {

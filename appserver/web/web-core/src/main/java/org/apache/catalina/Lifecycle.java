@@ -31,12 +31,12 @@ public interface Lifecycle {
     // ----------------------------------------------------- Manifest Constants
 
 
-    // START AnLingXin 2439
+    // START Astra 2439
     /**
      * The LifecycleEvent type for the "component init" event.
      */
     String INIT_EVENT = "init";
-    // END AnLingXin 2439
+    // END Astra 2439
 
 
     /**

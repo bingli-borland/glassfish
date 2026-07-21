@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.core</groupId>
     <artifactId>nucleus-core</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Nucleus Core modules</name>  
+    <name>Astra Nucleus Core modules</name>  
     <modules>
         <module>bootstrap</module>
         <module>kernel</module>

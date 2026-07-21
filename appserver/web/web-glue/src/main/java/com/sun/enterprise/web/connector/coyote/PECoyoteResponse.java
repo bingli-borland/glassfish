@@ -28,7 +28,7 @@ public class PECoyoteResponse extends Response {
         return new PECoyoteWriter(outbuf);
     }
 
-    // START AnLingXin 898
+    // START Astra 898
     /**
      * Gets the string representation of the given cookie.
      *
@@ -46,7 +46,7 @@ public class PECoyoteResponse extends Response {
 
         return getCookieString(cookie, encodeCookies);
     }*/
-    // END AnLingXin 898
+    // END Astra 898
 
     static class PECoyoteWriter
                     extends org.apache.catalina.connector.CoyoteWriter

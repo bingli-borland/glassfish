@@ -1,13 +1,13 @@
 list-nodes(1)             asadmin Utility Subcommands            list-nodes(1)
 
 NAME
-       list-nodes - lists all AnLingXin Server nodes in a domain
+       list-nodes - lists all Astra Server nodes in a domain
 
 SYNOPSIS
            list-nodes [--help] [--long={false|true}]
 
 DESCRIPTION
-       The list-nodes subcommand lists all AnLingXin Server nodes in a domain.
+       The list-nodes subcommand lists all Astra Server nodes in a domain.
 
        By default, the subcommand displays the following information for each
        node that is listed:
@@ -29,9 +29,9 @@ DESCRIPTION
        information about each node is displayed:
 
        *   The path to the parent of the base installation directory of
-           AnLingXin Server on the host that the node represents
+           Astra Server on the host that the node represents
 
-       *   A comma-separated list of the names of the AnLingXin Server
+       *   A comma-separated list of the names of the Astra Server
            instances that reside on the node
 
        If the --terse option of the asadmin(1M) utility is true and the --long
@@ -56,8 +56,8 @@ OPTIONS
                The nodes are listed in short format (default).
 
 EXAMPLES
-       Example 1, Listing AnLingXin Server Nodes
-           This example displays the name, type, and host for all AnLingXin
+       Example 1, Listing Astra Server Nodes
+           This example displays the name, type, and host for all Astra
            Server nodes in the domain domain1.
 
                asadmin> list-nodes
@@ -67,9 +67,9 @@ EXAMPLES
                devnode  CONFIG  localhost
                Command list-nodes executed successfully.
 
-       Example 2, Listing Only the Names of AnLingXin Server Nodes
+       Example 2, Listing Only the Names of Astra Server Nodes
            This example uses the --terse option of the asadmin utility to list
-           only the names of the AnLingXin Server nodes in the domain domain1.
+           only the names of the Astra Server nodes in the domain domain1.
 
                asadmin> list-nodes --terse=true
                localhost-domain1
@@ -77,8 +77,8 @@ EXAMPLES
                sj01
                devnode
 
-       Example 3, Listing AnLingXin Server Nodes in Long Format
-           This example lists the AnLingXin Server nodes in the domain domain1
+       Example 3, Listing Astra Server Nodes in Long Format
+           This example lists the Astra Server nodes in the domain domain1
            in long format.
 
                asadmin> list-nodes --long=true

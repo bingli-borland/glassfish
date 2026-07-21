@@ -16,7 +16,7 @@ svn co https://svn.java.net/svn/glassfish~svn/trunk/v2/appserv-tests/devtests/jd
 
 set environment :
 export APS_HOME=<appserv-tests> directory
-export S1AS_HOME=<AnLingXin Installation> directory
+export S1AS_HOME=<Astra Installation> directory
 
 $S1AS_HOME/bin/asadmin start-domain domain1
 $S1AS_HOME/bin/asadmin start-database
@@ -52,7 +52,7 @@ svn co https://svn.java.net/svn/glassfish~svn/trunk/v2/appserv-tests/devtests/jd
 
 set environment :
 export APS_HOME=<appserv-tests> directory
-export S1AS_HOME=<AnLingXin Installation> directory
+export S1AS_HOME=<Astra Installation> directory
 
 $S1AS_HOME/bin/asadmin start-domain domain1
 $S1AS_HOME/bin/asadmin start-database

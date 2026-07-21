@@ -16,9 +16,9 @@ package com.astra.enterprise.tests.embedded.servlet_runs_admin_cmds;
 import junit.framework.Assert;
 import com.astra.enterprise.embeddable.CommandRunner;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinProperties;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraProperties;
+import com.astra.enterprise.embeddable.AstraRuntime;
 import org.junit.Test;
 
 import javax.naming.InitialContext;
@@ -37,9 +37,9 @@ public class RunAdminCommandsTest {
     @Test
     public void test() throws Exception {
 
-        AnLingXinProperties props = new AnLingXinProperties();
+        AstraProperties props = new AstraProperties();
         props.setPort("http-listener", 9090);
-        AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish(props);
+        Astra glassfish = AstraRuntime.bootstrap().newGlassFish(props);
         glassfish.start();
 
         // Bind the command runner in JNDI tree with your own mapped-name.

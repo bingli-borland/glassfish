@@ -13,7 +13,7 @@
 
 package com.astra.enterprise.embeddable.web;
 
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AstraException;
 
 /**
  * Interface for lifecycle events.
@@ -23,15 +23,15 @@ public interface Lifecycle {
     /**
      * Enables this component.
      * 
-     * @throws AnLingXinException if this component fails to be enabled
+     * @throws AstraException if this component fails to be enabled
      */
-    public void enable() throws AnLingXinException;
+    public void enable() throws AstraException;
 
     /**
      * Disables this component.
      * 
-     * @throws AnLingXinException if this component fails to be disabled
+     * @throws AstraException if this component fails to be disabled
      */
-    public void disable() throws AnLingXinException;
+    public void disable() throws AstraException;
 
 }

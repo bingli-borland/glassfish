@@ -20,7 +20,7 @@ import java.net.URL;
 
 /**
  *  <p> This class serves as a marker to indicate this OSGi bundle provides GUI
- *      content which is to be displayed in the AnLingXin admin console.  The
+ *      content which is to be displayed in the Astra admin console.  The
  *      {@link #getConfiguration()} method should either return
  *      <code>(null)</code>, or a <code>URL</code> to the
  *      <code>console-config.xml</code> file.</p>

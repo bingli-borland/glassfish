@@ -27,7 +27,7 @@
     <artifactId>rest-testing</artifactId>
     <packaging>jar</packaging>
 
-    <name>AnLingXin Admin REST Testing Framework</name>
+    <name>Astra Admin REST Testing Framework</name>
 
     <dependencies>
         <dependency>

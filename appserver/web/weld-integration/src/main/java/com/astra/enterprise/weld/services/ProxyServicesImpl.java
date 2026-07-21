@@ -95,7 +95,7 @@ public class ProxyServicesImpl implements ProxyServices {
 
     /**
      * Check if the ClassLoader of the Bean type being proxied is a 
-     * AnLingXin application ClassLoader. The current logic checks if
+     * Astra application ClassLoader. The current logic checks if
      * the common classloader appears as a parent in the classloader hierarchy
      * of the Bean's classloader.
      */

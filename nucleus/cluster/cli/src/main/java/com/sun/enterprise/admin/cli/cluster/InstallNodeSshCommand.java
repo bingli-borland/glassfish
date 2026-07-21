@@ -263,7 +263,7 @@ public class InstallNodeSshCommand extends InstallNodeBaseCommand {
     /**
      * Recursively list install dir and identify "bin" directory. Change permissions
      * of files under "bin" directory.
-     * @param installDir AnLingXin install root
+     * @param installDir Astra install root
      * @param sftpClient ftp client handle
      * @throws SftpException
      */
@@ -301,7 +301,7 @@ public class InstallNodeSshCommand extends InstallNodeBaseCommand {
     }
     
     /**
-     * Determines if AnLingXin is installed on remote host at specified location.
+     * Determines if Astra is installed on remote host at specified location.
      * Uses SSH launcher to execute 'asadmin version'
      * @param host remote host
      * @throws JSchException

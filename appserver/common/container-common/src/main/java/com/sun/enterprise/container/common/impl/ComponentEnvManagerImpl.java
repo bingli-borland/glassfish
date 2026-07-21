@@ -26,7 +26,7 @@ import com.astra.enterprise.api.invocation.ApplicationEnvironment;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
 import com.astra.enterprise.api.naming.ComponentNamingUtil;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import com.astra.enterprise.api.naming.JNDIBinding;
 import com.astra.enterprise.api.naming.NamingObjectProxy;
 import com.astra.enterprise.deployment.common.Descriptor;
@@ -76,7 +76,7 @@ public class ComponentEnvManagerImpl
     private Logger _logger;
 
     @Inject
-    AnLingXinNamingManager namingManager;
+    AstraNamingManager namingManager;
 
     @Inject
     ComponentNamingUtil componentNamingUtil;

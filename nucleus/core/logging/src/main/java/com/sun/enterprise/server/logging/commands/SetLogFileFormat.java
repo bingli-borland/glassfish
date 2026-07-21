@@ -106,7 +106,7 @@ public class SetLogFileFormat implements AdminCommand {
         }
 
         Map<String, String> loggingProperties = new HashMap<String, String>();
-        loggingProperties.put("com.sun.enterprise.server.logging.ALXFileHandler.formatter", formatterClassName);
+        loggingProperties.put("com.sun.enterprise.server.logging.AstraFileHandler.formatter", formatterClassName);
         
         final ActionReport report = context.getActionReport();
         boolean isCluster = false;

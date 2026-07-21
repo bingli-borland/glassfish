@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
 
-    Copyright (c) 2026 AnLingXin Corporation. All rights reserved.
+    Copyright (c) 2026 Astra Corporation. All rights reserved.
 
 -->
 
@@ -17,7 +17,7 @@
     </parent>
 
     <artifactId>package</artifactId>
-    <name>ALX Distribution Package</name>
+    <name>Astra Distribution Package</name>
     <packaging>jar</packaging>
 
     <dependencies>

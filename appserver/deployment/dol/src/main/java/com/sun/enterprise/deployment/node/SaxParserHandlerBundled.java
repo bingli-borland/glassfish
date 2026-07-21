@@ -30,7 +30,7 @@ import java.util.logging.Level;
  * The DTDs and schemas are assumed to be in the classpath so that
  * schemas are at /schemas/<schema-name> and DTDs at /dtds/<dtd-name>
  *
- * This ParserHandler is used by Embedded AnLingXin as well.
+ * This ParserHandler is used by Embedded Astra as well.
  * 
  * @author tjquinn
  */

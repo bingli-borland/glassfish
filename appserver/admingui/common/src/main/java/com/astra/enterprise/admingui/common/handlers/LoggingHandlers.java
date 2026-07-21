@@ -169,9 +169,9 @@ public class LoggingHandlers {
             for (Map.Entry<String, Object> e : attrs.entrySet()) {
                 String key=e.getKey();
                 if ((key.equals("com.sun.enterprise.server.logging.SyslogHandler.useSystemLogging")|| 
-                      key.equals("com.sun.enterprise.server.logging.ALXFileHandler.logtoConsole") ||
-                      key.equals("com.sun.enterprise.server.logging.ALXFileHandler.multiLineMode") ||
-                     key.equals("com.sun.enterprise.server.logging.ALXFileHandler.rotationOnDateChange" ))
+                      key.equals("com.sun.enterprise.server.logging.AstraFileHandler.logtoConsole") ||
+                      key.equals("com.sun.enterprise.server.logging.AstraFileHandler.multiLineMode") ||
+                     key.equals("com.sun.enterprise.server.logging.AstraFileHandler.rotationOnDateChange" ))
                         && (e.getValue() == null)) {
                     attrs.put(key, "false");
                 }

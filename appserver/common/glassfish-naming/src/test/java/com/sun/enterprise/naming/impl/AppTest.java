@@ -13,7 +13,7 @@
 
 package com.sun.enterprise.naming.impl;
 
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import com.astra.enterprise.api.naming.JNDIBinding;
 import com.sun.enterprise.naming.spi.NamingObjectFactory;
 import org.junit.*;
@@ -46,11 +46,11 @@ public class AppTest {
     }
 
     @Test public void testBind() {
-        AnLingXinNamingManager nm = null;
+        AstraNamingManager nm = null;
         try {
             InvocationManager im = new InvocationManagerImpl();
             InitialContext ic = newInitialContext();
-            nm = new AnLingXinNamingManagerImpl(ic);
+            nm = new AstraNamingManagerImpl(ic);
             nm.publishObject("foo", "Hello: foo", false);
             System.out.println("**lookup() ==> " + ic.lookup("foo"));
             assert (true);
@@ -75,11 +75,11 @@ public class AppTest {
 
 
     @Test public void testCachingNamingObjectFactory() {
-        AnLingXinNamingManagerImpl nm = null;
+        AstraNamingManagerImpl nm = null;
         try {
             InvocationManager im = new InvocationManagerImpl();
             InitialContext ic = newInitialContext();
-            nm = new AnLingXinNamingManagerImpl(ic);
+            nm = new AstraNamingManagerImpl(ic);
             nm.publishObject("foo", "Hello: foo", false);
             System.out.println("**lookup() ==> " + ic.lookup("foo"));
 
@@ -139,13 +139,13 @@ public class AppTest {
    } 
 
     @Test public void testEmptyJavaCompEnv() {
-        AnLingXinNamingManagerImpl nm = null;
+        AstraNamingManagerImpl nm = null;
         InvocationManager im = new InvocationManagerImpl();
         ComponentInvocation inv = null;
         try {
             InitialContext ic = newInitialContext();
             triggerLoadingNamedProxies(ic);
-            nm = new AnLingXinNamingManagerImpl(ic);
+            nm = new AstraNamingManagerImpl(ic);
             nm.setInvocationManager(im);
 
             inv = new ComponentInvocation("comp1",
@@ -164,13 +164,13 @@ public class AppTest {
     }
 
     @Test public void testNonCachingNamingObjectFactory() {
-        AnLingXinNamingManagerImpl nm = null;
+        AstraNamingManagerImpl nm = null;
         InvocationManager im = new InvocationManagerImpl();
         ComponentInvocation inv = null;
         try {
             InitialContext ic = newInitialContext();
             triggerLoadingNamedProxies(ic);
-            nm = new AnLingXinNamingManagerImpl(ic);
+            nm = new AstraNamingManagerImpl(ic);
             nm.setInvocationManager(im);
 
             List<Binding> bindings =

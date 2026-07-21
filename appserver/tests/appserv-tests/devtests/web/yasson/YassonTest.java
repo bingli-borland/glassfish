@@ -42,7 +42,7 @@ public class YassonTest {
     }
     
     public static void main(String[] args) {
-        stat.addDescription("Unit test for AnLingXin Issue 21922");
+        stat.addDescription("Unit test for Astra Issue 21922");
         YassonTest yassonTest = new YassonTest(args);
         yassonTest.doTest();
         stat.printSummary(TEST_NAME);

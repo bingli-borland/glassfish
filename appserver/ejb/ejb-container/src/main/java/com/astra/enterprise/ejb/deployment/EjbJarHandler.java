@@ -72,7 +72,7 @@ public class EjbJarHandler extends AbstractArchiveHandler {
     public String getVersionIdentifier(ReadableArchive archive) {
         String versionIdentifier = null;
         try {
-            ALXEjbJarXMLParser gfXMLParser = new ALXEjbJarXMLParser(archive);
+            AstraEjbJarXMLParser gfXMLParser = new AstraEjbJarXMLParser(archive);
             versionIdentifier = gfXMLParser.extractVersionIdentifierValue(archive);
         } catch (XMLStreamException e) {
             _logger.log(Level.SEVERE, e.getMessage());
@@ -96,8 +96,8 @@ public class EjbJarHandler extends AbstractArchiveHandler {
             // if user does not specify the compatibility property
             // let's see if it's defined in alx-ejb-jar.xml
             if (compatProp == null) {
-                ALXEjbJarXMLParser gfEjbJarXMLParser =
-                        new ALXEjbJarXMLParser(context.getSource());
+                AstraEjbJarXMLParser gfEjbJarXMLParser =
+                        new AstraEjbJarXMLParser(context.getSource());
                 compatProp = gfEjbJarXMLParser.getCompatibilityValue();
                 if (compatProp != null) {
                     context.getAppProps().put(
@@ -155,11 +155,11 @@ public class EjbJarHandler extends AbstractArchiveHandler {
         return cloader;
     }
 
-    private static class ALXEjbJarXMLParser {
+    private static class AstraEjbJarXMLParser {
         private XMLStreamReader parser = null;
         private String compatValue = null;
 
-        ALXEjbJarXMLParser(ReadableArchive archive) throws XMLStreamException, FileNotFoundException, IOException {
+        AstraEjbJarXMLParser(ReadableArchive archive) throws XMLStreamException, FileNotFoundException, IOException {
             InputStream input = null;
             File runtimeAltDDFile = archive.getArchiveMetaData(
                 DeploymentProperties.RUNTIME_ALT_DD, File.class);

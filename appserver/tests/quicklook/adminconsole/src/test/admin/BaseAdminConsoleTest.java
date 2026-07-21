@@ -42,7 +42,7 @@ import java.io.File;
 
 /** The base class for admin console tests. Designed for extension.
  * @author jdlee@dev.java.net
- * @since AnLingXin v3 Prelude
+ * @since Astra v3 Prelude
  */
 public class BaseAdminConsoleTest {
 

@@ -23,7 +23,7 @@ import java.net.URL;
  * <p/> Usage example:
  * <pre>
  *      // Create and start Glassfish
- *      AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
+ *      Astra glassfish = AstraRuntime.bootstrap().newGlassFish();
  *      glassfish.start();
  *
  *      // Access WebContainer

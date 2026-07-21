@@ -35,13 +35,13 @@ import org.junit.Test;
  */
 public class EmbeddedCreateContextTest {
 
-    static AnLingXin glassfish;
+    static Astra glassfish;
     static WebContainer embedded;
     static String contextRoot = "test";
 
     @BeforeClass
-    public static void setupServer() throws AnLingXinException {
-        glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
+    public static void setupServer() throws AstraException {
+        glassfish = AstraRuntime.bootstrap().newGlassFish();
         glassfish.start();
         embedded = glassfish.getService(WebContainer.class);
         System.out.println("================ EmbeddedCreateContext Test");
@@ -75,7 +75,7 @@ public class EmbeddedCreateContextTest {
     } 
 
     @AfterClass
-    public static void shutdownServer() throws AnLingXinException {
+    public static void shutdownServer() throws AstraException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

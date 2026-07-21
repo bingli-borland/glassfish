@@ -49,7 +49,7 @@ public interface Constants {
 
     public static final String REQ_ATTR_SUBJECT = "SUBJECT";
 
-    public static final String HEADER_LEGACY_FORMAT = "X-AnLingXin-3";
+    public static final String HEADER_LEGACY_FORMAT = "X-Astra-3";
 
     public static final String    MEDIA_TYPE = "application";
     public static final String    MEDIA_SUB_TYPE = "vnd.alx";

@@ -26,7 +26,7 @@ import java.util.logging.Logger;
 /**
  * Most part is copied from com.sun.appserv.connectors.internal.api.ConnectorsUtil
  * <p/>
- * For JMS to work, rar extraction should be done while creating the AnLingXin
+ * For JMS to work, rar extraction should be done while creating the Astra
  * instance. Along with jmsra, added extraction logic for others as well.
  *
  * @author bhavanishankar@dev.java.net

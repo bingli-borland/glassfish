@@ -36,7 +36,7 @@ import com.astra.enterprise.appclient.server.core.jws.servedcontent.StaticConten
 import org.glassfish.grizzly.http.Method;
 import org.glassfish.grizzly.http.server.Request;
 import org.glassfish.grizzly.http.server.Response;
-import com.astra.enterprise.iiop.api.AnLingXinORBFactory;
+import com.astra.enterprise.iiop.api.AstraORBFactory;
 import org.glassfish.grizzly.http.server.Session;
 
 /**
@@ -66,7 +66,7 @@ public class AppClientHTTPAdapter extends RestrictedContentAdapter {
     private final Properties tokens;
 
     private final IiopService iiopService;
-    private final AnLingXinORBFactory orbFactory;
+    private final AstraORBFactory orbFactory;
     private final ACCConfigContent accConfigContent;
     private final LoaderConfigContent loaderConfigContent;
 
@@ -93,7 +93,7 @@ public class AppClientHTTPAdapter extends RestrictedContentAdapter {
             final File domainDir,
             final File installDir,
             final IiopService iiopService,
-            final AnLingXinORBFactory orbFactory) throws IOException {
+            final AstraORBFactory orbFactory) throws IOException {
         this(contextRoot,
                 new HashMap<String,StaticContent>(),
                 new HashMap<String,DynamicContent>(),
@@ -112,7 +112,7 @@ public class AppClientHTTPAdapter extends RestrictedContentAdapter {
             final File domainDir,
             final File installDir,
             final IiopService iiopService,
-            final AnLingXinORBFactory orbFactory) throws IOException {
+            final AstraORBFactory orbFactory) throws IOException {
         super(contextRoot, staticContent);
         this.dynamicContent = dynamicContent;
         this.tokens = tokens;

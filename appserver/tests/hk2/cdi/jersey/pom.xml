@@ -30,7 +30,7 @@
     <artifactId>jersey</artifactId>
     <packaging>pom</packaging>
 
-    <name>AnLingXin HK2 Jersey CDI test</name>  
+    <name>Astra HK2 Jersey CDI test</name>  
     <modules>
         <module>war</module>
         <module>runner</module>

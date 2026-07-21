@@ -37,7 +37,7 @@ import com.astra.enterprise.api.admin.RuntimeType;
 import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.api.admin.config.ConfigExtension;
 import com.astra.enterprise.config.support.CommandTarget;
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import com.astra.enterprise.config.support.TargetType;
 import org.glassfish.hk2.api.PerLookup;
 import org.glassfish.hk2.api.ServiceLocator;
@@ -217,7 +217,7 @@ public final class DeleteModuleConfigCommand extends AbstractConfigModularityCom
                             List<ConfigExtension> configExtensions;
                             configExtensions = param.getExtensions();
                             for (ConfigExtension ext : configExtensions) {
-                                String configExtensionClass = AnLingXinConfigBean.unwrap(ext).getProxyType().getSimpleName();
+                                String configExtensionClass = AstraConfigBean.unwrap(ext).getProxyType().getSimpleName();
                                 if (configExtensionClass.equals(className)) {
                                     configExtensions.remove(ext);
                                     break;
@@ -251,7 +251,7 @@ public final class DeleteModuleConfigCommand extends AbstractConfigModularityCom
                             List<DomainExtension> domainExtensions;
                             domainExtensions = param.getExtensions();
                             for (DomainExtension ext : domainExtensions) {
-                                String configExtensionClass = AnLingXinConfigBean.unwrap(ext).getProxyType().getSimpleName();
+                                String configExtensionClass = AstraConfigBean.unwrap(ext).getProxyType().getSimpleName();
                                 if (configExtensionClass.equals(className)) {
                                     domainExtensions.remove(ext);
                                     break;

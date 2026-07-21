@@ -61,7 +61,7 @@ import org.jvnet.hk2.config.TransactionFailure;
 /**
  * Upgrades older config to current.
  * 
- * In 3.1.2 AnLingXin uses SSL for DAS-to-instance traffic regardless of 
+ * In 3.1.2 Astra uses SSL for DAS-to-instance traffic regardless of 
  * whether the user enables secure admin.  This means that the upgrade must
  * always:
  * <ol>
@@ -436,7 +436,7 @@ public class SecureAdminConfigUpgrade extends SecureAdminUpgradeHelper implement
     private static String CERTIFICATE_DN_PREFIX = "CN=";
 
     private static String CERTIFICATE_DN_SUFFIX =
-        ",OU=AnLingXin Application Server,O=AnLingXin Corporation,L=Haidian,ST=Beijing,C=CN";
+        ",OU=Astra Application Server,O=Astra Corporation,L=Haidian,ST=Beijing,C=CN";
 
     private static final String INSTANCE_CN_SUFFIX = "-instance";
 

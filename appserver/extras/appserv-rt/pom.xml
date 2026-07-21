@@ -28,7 +28,7 @@
     
     <artifactId>appserv-rt-pom</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin appserv-rt Manifest pom</name>  
+    <name>Astra appserv-rt Manifest pom</name>  
     <modules>
         <module>manifest-jar</module>
         <module>dist-frag</module>

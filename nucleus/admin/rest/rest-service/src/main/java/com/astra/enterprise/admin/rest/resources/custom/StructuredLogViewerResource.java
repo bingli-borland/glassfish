@@ -121,7 +121,7 @@ public class StructuredLogViewerResource {
         if (habitat.getService(LogManager.class) == null) {
             //the logger service is not install, so we cannot rely on it.
             //return an error
-            throw new IOException("The AnLingXin LogManager Service is not available. Not installed?");
+            throw new IOException("The Astra LogManager Service is not available. Not installed?");
         }
         
         List<String> modules = new ArrayList<String>();

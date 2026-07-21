@@ -20,7 +20,7 @@ import org.jvnet.hk2.annotations.Contract;
 import java.io.File;
 
 /**
- * Allow access to the environment under which AnLingXin operates.
+ * Allow access to the environment under which Astra operates.
  *
  * TODO : dochez : this needs to be reconciled with ServerContext and simplified...
  *
@@ -37,7 +37,7 @@ public interface ServerEnvironment {
 
     /**
      * @return the instance root
-     * @deprecated  As of AnLingXin 3.1 replaced with {@link #getInstanceRoot() }
+     * @deprecated  As of Astra 3.1 replaced with {@link #getInstanceRoot() }
      */
     @Deprecated
     public File getDomainRoot();

@@ -19,7 +19,7 @@ import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import org.glassfish.hk2.api.ServiceLocator;
 
 import java.util.*;
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import com.astra.enterprise.config.support.PropertyResolver;
 
 /**

@@ -2,7 +2,7 @@ Connector 1.6 spec introduces an optional behavior of
 providing applications,  access to only referred resource-adapters.
 The reference may be via (resource-ref, resource-env-ref, ra-mid).
 
-By default, AnLingXin will provide access to only referred resource-adapters.
+By default, Astra will provide access to only referred resource-adapters.
 If global access is required, set the "property" named "access-all-rars" to true in "connector-service" element 
 in domain.xml
 

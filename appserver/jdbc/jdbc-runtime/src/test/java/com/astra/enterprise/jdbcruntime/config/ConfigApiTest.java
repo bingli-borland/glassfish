@@ -13,7 +13,7 @@
 
 package com.astra.enterprise.jdbcruntime.config;
 
-import com.astra.enterprise.config.support.AnLingXinDocument;
+import com.astra.enterprise.config.support.AstraDocument;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.config.DomDocument;
 import org.junit.Ignore;
@@ -30,9 +30,9 @@ public abstract class ConfigApiTest extends com.astra.enterprise.tests.utils.Con
 
     @Override
     public DomDocument getDocument(ServiceLocator habitat) {
-        DomDocument doc = habitat.getService(AnLingXinDocument.class);
+        DomDocument doc = habitat.getService(AstraDocument.class);
         if (doc==null) {
-            return new AnLingXinDocument(habitat, Executors.newCachedThreadPool(new ThreadFactory() {
+            return new AstraDocument(habitat, Executors.newCachedThreadPool(new ThreadFactory() {
 
                         public Thread newThread(Runnable r) {
                             Thread t = Executors.defaultThreadFactory().newThread(r);

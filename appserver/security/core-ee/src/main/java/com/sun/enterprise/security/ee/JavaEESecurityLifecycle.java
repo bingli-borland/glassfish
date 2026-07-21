@@ -14,7 +14,7 @@
 package com.sun.enterprise.security.ee;
 
 import com.sun.enterprise.security.ContainerSecurityLifecycle;
-import com.sun.enterprise.security.jmac.config.ALXAuthConfigFactory;
+import com.sun.enterprise.security.jmac.config.AstraAuthConfigFactory;
 import com.sun.logging.LogDomains;
 import java.security.Security;
 import java.util.logging.Level;
@@ -63,7 +63,7 @@ public class JavaEESecurityLifecycle implements ContainerSecurityLifecycle, Post
 	if (defaultFactory == null) {
 	    Security.setProperty
 		(AuthConfigFactory.DEFAULT_FACTORY_SECURITY_PROPERTY,
-		 ALXAuthConfigFactory.class.getName());
+		 AstraAuthConfigFactory.class.getName());
  	}
     }
 

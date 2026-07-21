@@ -18,7 +18,7 @@
 -->
 
 <stringsubs-definition name="em" version="1.0.0.0" xmlns="http://xmlns.anlingxin.com/cie/alx/stringsubs">
-    <component id="AnLingXin Core">
+    <component id="Astra Core">
         <group-ref name="alx-core-sub"/>
     </component>
     <group id="alx-core-sub" mode="forward">

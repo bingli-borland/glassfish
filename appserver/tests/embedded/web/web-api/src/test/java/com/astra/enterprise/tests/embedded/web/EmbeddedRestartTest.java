@@ -26,20 +26,20 @@ import org.junit.BeforeClass;
 import org.junit.Test;
 
 /**
- * Tests AnLingXin restart
+ * Tests Astra restart
  *
  * @author Amy Roh
  */
 public class EmbeddedRestartTest {
 
-    static AnLingXin glassfish;
+    static Astra glassfish;
     static String contextRoot = "test";
 
     @BeforeClass
-    public static void setupServer() throws AnLingXinException {
-        AnLingXinProperties gp = new AnLingXinProperties();
+    public static void setupServer() throws AstraException {
+        AstraProperties gp = new AstraProperties();
         gp.setPort("http-listener", 8080);
-        glassfish = AnLingXinRuntime.bootstrap().newGlassFish(gp);
+        glassfish = AstraRuntime.bootstrap().newGlassFish(gp);
         glassfish.start();
         System.out.println("================ Embedded Restart Test");
     }
@@ -93,7 +93,7 @@ public class EmbeddedRestartTest {
      }
 
     @AfterClass
-    public static void shutdownServer() throws AnLingXinException {
+    public static void shutdownServer() throws AstraException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

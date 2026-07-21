@@ -30,7 +30,7 @@ import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.web.deployment.descriptor.WebBundleDescriptorImpl;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.web.LogFacade;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 
 import javax.naming.NamingException;
 import java.lang.String;
@@ -250,10 +250,10 @@ public class WebModuleContextConfig extends ContextConfig {
         if (context instanceof ContainerBase) {
             Pipeline pipeline = ((ContainerBase) context).getPipeline();
             if (pipeline != null) {
-                AnLingXinValve basic = pipeline.getBasic();
+                AstraValve basic = pipeline.getBasic();
                 if ((basic != null) && (basic instanceof Authenticator))
                     return;
-                AnLingXinValve valves[] = pipeline.getValves();
+                AstraValve valves[] = pipeline.getValves();
                 for (int i = 0; i < valves.length; i++) {
                     if (valves[i] instanceof Authenticator)
                         return;
@@ -293,9 +293,9 @@ public class WebModuleContextConfig extends ContextConfig {
          * method. If so, use it. Otherwise, check if there is a mapping in
          * org/apache/catalina/startup/Authenticators.properties.
          */
-        AnLingXinValve authenticator = null;
+        AstraValve authenticator = null;
         if (customAuthenticators != null) {
-            authenticator = (AnLingXinValve)
+            authenticator = (AstraValve)
                 customAuthenticators.get(loginConfig.getAuthMethod());
         }
 
@@ -326,7 +326,7 @@ public class WebModuleContextConfig extends ContextConfig {
             // Instantiate and install an Authenticator of the requested class
             try {
                 Class authenticatorClass = Class.forName(authenticatorName);
-                authenticator = (AnLingXinValve)
+                authenticator = (AstraValve)
                     authenticatorClass.newInstance();
             } catch (Exception e) {
                     String msg = rb.getString(LogFacade.AUTHENTICATOR_INSTANTIATE_ERROR);

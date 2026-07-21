@@ -107,7 +107,7 @@ public final class DTDRegistry {
     public static final String SUN_APPLICATION_500_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-application_5_0-0.dtd";        
     public static final String SUN_APPLICATION_600_DTD_PUBLIC_ID =
-        "-//Sun Microsystems, Inc.//DTD AnLingXin Application Server 3.0 Java EE Application 6.0//EN";
+        "-//Sun Microsystems, Inc.//DTD Astra Application Server 3.0 Java EE Application 6.0//EN";
     public static final String SUN_APPLICATION_600_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-application_6_0-0.dtd"; 
 
@@ -140,7 +140,7 @@ public final class DTDRegistry {
         "http://www.sun.com/software/appserver/dtds/sun-ejb-jar_3_0-0.dtd";
     
     public static final String SUN_EJBJAR_310_DTD_PUBLIC_ID =
-           "-//Sun Microsystems, Inc.//DTD AnLingXin Application Server 3.0 EJB 3.1//EN";
+           "-//Sun Microsystems, Inc.//DTD Astra Application Server 3.0 EJB 3.1//EN";
     public static final String SUN_EJBJAR_310_DTD_SYSTEM_ID =
            "http://www.sun.com/software/appserver/dtds/sun-ejb-jar_3_1-0.dtd";
 
@@ -169,7 +169,7 @@ public final class DTDRegistry {
     public static final String SUN_APPCLIENT_500_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-application-client_5_0-0.dtd";
     public static final String SUN_APPCLIENT_600_DTD_PUBLIC_ID =
-        "-//Sun Microsystems, Inc.//DTD AnLingXin Application Server 3.0 Application Client 6.0//EN";
+        "-//Sun Microsystems, Inc.//DTD Astra Application Server 3.0 Application Client 6.0//EN";
     public static final String SUN_APPCLIENT_600_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-application-client_6_0-0.dtd";
 
@@ -215,7 +215,7 @@ public final class DTDRegistry {
         "http://www.sun.com/software/appserver/dtds/sun-web-app_2_5-0.dtd";
 
     public static final String SUN_WEBAPP_300_DTD_PUBLIC_ID =
-        "-//Sun Microsystems, Inc.//DTD AnLingXin Application Server 3.0 Servlet 3.0//EN";
+        "-//Sun Microsystems, Inc.//DTD Astra Application Server 3.0 Servlet 3.0//EN";
     public static final String SUN_WEBAPP_300_DTD_SYSTEM_ID =
         "http://www.sun.com/software/appserver/dtds/sun-web-app_3_0-0.dtd";
     
@@ -247,22 +247,22 @@ public final class DTDRegistry {
         "http://www.sun.com/software/appserver/dtds/sun-cmp-mapping_1_2.dtd";
 
     public static final String GF_WEBAPP_301_DTD_PUBLIC_ID = 
-        "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Servlet 3.0//EN";
+        "-//anlingxin.com//DTD Astra Application Server 3.1 Servlet 3.0//EN";
     public static final String GF_WEBAPP_301_DTD_SYSTEM_ID = 
         "http://anlingxin.com/dtds/alx-web-app_3_0-1.dtd";
 
     public static final String GF_APPLICATION_601_DTD_PUBLIC_ID =
-        "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Java EE Application 6.0//EN";
+        "-//anlingxin.com//DTD Astra Application Server 3.1 Java EE Application 6.0//EN";
     public static final String GF_APPLICATION_601_DTD_SYSTEM_ID =
         "http://anlingxin.com/dtds/alx-application_6_0-1.dtd";
 
     public static final String GF_APPCLIENT_602_DTD_PUBLIC_ID =
-        "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Java EE Application Client 6.0//EN";
+        "-//anlingxin.com//DTD Astra Application Server 3.1 Java EE Application Client 6.0//EN";
     public static final String GF_APPCLIENT_602_DTD_SYSTEM_ID =
         "http://anlingxin.com/dtds/alx-application-client_6_0-2.dtd";
 
     public static final String GF_EJBJAR_311_DTD_PUBLIC_ID =
-        "-//anlingxin.com//DTD AnLingXin Application Server 3.1 EJB 3.1//EN";
+        "-//anlingxin.com//DTD Astra Application Server 3.1 EJB 3.1//EN";
     public static final String GF_EJBJAR_311_DTD_SYSTEM_ID =
         "http://anlingxin.com/dtds/alx-ejb-jar_3_1-1.dtd";
 }

@@ -27,8 +27,8 @@
 
 # dependent flashlight package resolved at runtime
 DynamicImport-Package: com.astra.enterprise.flashlight.provider, \
-                       org.objectweb.asm;password=AnLingXin, \
-                       org.objectweb.asm.commons;password=AnLingXin
+                       org.objectweb.asm;password=Astra, \
+                       org.objectweb.asm.commons;password=Astra
 
 # Only in non-OSGi embedded mode, kernel depends on logging package, so
 # optionally depend on that pkg. This way, when GF is embedded in

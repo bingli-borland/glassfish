@@ -40,7 +40,7 @@ public class HTMLActionReporter extends ActionReporter {
         PrintWriter writer = new PrintWriter(os);
         writer.print("<html><head/>");
         writer.println("<body>" +
-                "<h1>AnLingXin " + actionDescription + " command report</h1>" +
+                "<h1>Astra " + actionDescription + " command report</h1>" +
                 "<br><br>");
         writer.println("Exit Code : " + this.exitCode);
         writer.println("<hr>");

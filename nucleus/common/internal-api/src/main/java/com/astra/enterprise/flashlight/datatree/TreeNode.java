@@ -83,7 +83,7 @@ public interface TreeNode extends TreeElement {
      * 
      * Returns all nodes that match the given Regex pattern as specified by the
      * <a href="http://java.sun.com/j2se/1.4.2/docs/api/java/util/regex/Pattern.html"> Pattern</a>  class.
-     * Admin CLI in AnLingXin v2 did not use Pattern's specified in java.util.Pattern. It had
+     * Admin CLI in Astra v2 did not use Pattern's specified in java.util.Pattern. It had
      * a simpler mechanism where * was equivalent to .* from {@linkplain java.util.regex.Pattern}
      * If the V2Compatible flag is turned on, then the pattern is considered a v2 pattern.
      * @param pattern Find a node that matches the pattern. By default pattern should follow the conventions

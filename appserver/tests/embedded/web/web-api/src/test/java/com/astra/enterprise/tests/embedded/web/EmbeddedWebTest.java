@@ -36,7 +36,7 @@ import org.junit.Test;
  */
 public class EmbeddedWebTest {
 
-    static AnLingXin glassfish;
+    static Astra glassfish;
     static WebContainer embedded;
     static int newPort = 9090;
     static String contextRoot = "test";
@@ -46,7 +46,7 @@ public class EmbeddedWebTest {
     @BeforeClass
     public static void setupServer() throws Exception {
 
-        glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
+        glassfish = AstraRuntime.bootstrap().newGlassFish();
         glassfish.start();
         embedded = glassfish.getService(WebContainer.class);
         System.out.println("================ EmbeddedWeb Test");
@@ -128,7 +128,7 @@ public class EmbeddedWebTest {
     } 
 
     @AfterClass
-    public static void shutdownServer() throws AnLingXinException {
+    public static void shutdownServer() throws AstraException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

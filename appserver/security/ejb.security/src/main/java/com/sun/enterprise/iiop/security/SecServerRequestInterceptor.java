@@ -51,7 +51,7 @@ import com.sun.logging.LogDomains;
 import java.net.Socket;
 import java.util.Hashtable;
 import java.util.logging.*;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 
 /*
  * Security server request interceptor 
@@ -91,7 +91,7 @@ public class SecServerRequestInterceptor
     private Codec  codec;
     //private ORB orb;
     private SecurityContextUtil secContextUtil = null;
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
     private SecurityMechanismSelector smSelector = null;
     //Not required
     //  SecurityService secsvc = null;       // Security Service

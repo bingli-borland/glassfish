@@ -51,7 +51,7 @@ public class HttpServletHelper extends ConfigHelper {
         }
 
         // set realmName before init
-        init(ALXServerConfigProvider.HTTPSERVLET, appContext,
+        init(AstraServerConfigProvider.HTTPSERVLET, appContext,
                 map, cbh);
 
         if (webBundle != null) {
@@ -74,12 +74,12 @@ public class HttpServletHelper extends ConfigHelper {
                     (!hasExactMatchAuthProvider())) {
                 AuthConfigProvider configProvider =
                         ((nullConfigProvider)? null :
-                        new ALXServerConfigProvider(new HashMap(), null));
+                        new AstraServerConfigProvider(new HashMap(), null));
                 String jmacProviderRegisID = factory.registerConfigProvider(
                         configProvider,
-                        ALXServerConfigProvider.HTTPSERVLET, appContext,
-                        "AnLingXin provider: " +
-                        ALXServerConfigProvider.HTTPSERVLET +
+                        AstraServerConfigProvider.HTTPSERVLET, appContext,
+                        "Astra provider: " +
+                        AstraServerConfigProvider.HTTPSERVLET +
                         ":" + appContext);
                 this.setJmacProviderRegisID(jmacProviderRegisID);
                 

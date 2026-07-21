@@ -32,7 +32,7 @@ import java.util.logging.Level;
 import java.util.Set;
 import javax.inject.Inject;
 import javax.security.auth.Subject;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.astra.enterprise.iiop.api.ProtocolManager;
 
 import org.jvnet.hk2.annotations.Service;
@@ -61,7 +61,7 @@ public class SecurityContextUtil implements PostConstruct {
     private Policy policy;
     
     @Inject
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
 
     @Inject
     private SecurityMechanismSelector sms;

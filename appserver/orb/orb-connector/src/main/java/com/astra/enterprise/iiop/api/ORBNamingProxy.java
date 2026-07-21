@@ -37,7 +37,7 @@ public class ORBNamingProxy implements NamedNamingObjectProxy {
             = "java:comp/ORB";
 
     @Inject
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
 
     public Object handle(String name) throws NamingException {
 

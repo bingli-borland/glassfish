@@ -35,7 +35,7 @@ import com.astra.enterprise.appclient.client.acc.config.MessageSecurityConfig;
 import com.astra.enterprise.appclient.client.acc.config.Property;
 import com.astra.enterprise.appclient.client.acc.config.TargetServer;
 import com.astra.enterprise.appclient.client.acc.config.util.XML;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import org.xml.sax.SAXException;
 
 /**
@@ -75,7 +75,7 @@ public class AppClientContainerBuilder implements AppClientContainer.Builder {
 
     private boolean sendPassword = true;
 
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
 
     /** caller-provided message security configurations */
     private final List<MessageSecurityConfig> messageSecurityConfigs = new ArrayList<MessageSecurityConfig>();
@@ -177,7 +177,7 @@ public class AppClientContainerBuilder implements AppClientContainer.Builder {
 
     private void prepareHabitat() throws URISyntaxException {
         ACCModulesManager.initialize(Thread.currentThread().getContextClassLoader());
-        orbHelper = ACCModulesManager.getService(AnLingXinORBHelper.class);
+        orbHelper = ACCModulesManager.getService(AstraORBHelper.class);
     }
 
     /**
@@ -205,9 +205,9 @@ public class AppClientContainerBuilder implements AppClientContainer.Builder {
          * not override those settings.
          */
         if (targetServers.length == 1) {
-            defineIfNotDefined(AnLingXinORBHelper.OMG_ORB_INIT_HOST_PROPERTY,
+            defineIfNotDefined(AstraORBHelper.OMG_ORB_INIT_HOST_PROPERTY,
                     targetServers[0].getAddress());
-            defineIfNotDefined(AnLingXinORBHelper.OMG_ORB_INIT_PORT_PROPERTY,
+            defineIfNotDefined(AstraORBHelper.OMG_ORB_INIT_PORT_PROPERTY,
                     Integer.toString(targetServers[0].getPort()));
         } else {
             /*
@@ -217,7 +217,7 @@ public class AppClientContainerBuilder implements AppClientContainer.Builder {
         }
 
         if (isSSLRequired(targetServers, containerProperties)) {
-            orbHelper.setCSIv2Prop(AnLingXinORBHelper.ORB_SSL_CLIENT_REQUIRED, "true");
+            orbHelper.setCSIv2Prop(AstraORBHelper.ORB_SSL_CLIENT_REQUIRED, "true");
         }
         logger.log(Level.CONFIG, "Using endpoint address(es): {0}", sb.toString());
 

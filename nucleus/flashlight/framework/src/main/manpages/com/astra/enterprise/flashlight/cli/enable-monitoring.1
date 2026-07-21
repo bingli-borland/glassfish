@@ -15,7 +15,7 @@ SYNOPSIS
 
 DESCRIPTION
        The enable-monitoring subcommand is used to turn on monitoring for
-       AnLingXin Server or for particular modules during runtime. Changes are
+       Astra Server or for particular modules during runtime. Changes are
        dynamic, that is, server restart is not required.
 
        By default, the monitoring service is enabled, that is, the
@@ -76,11 +76,11 @@ OPTIONS
            the get subcommand.
 
        --pid
-           Specifies the AnLingXin Server JVM process identifier (PID). When
+           Specifies the Astra Server JVM process identifier (PID). When
            monitoring is enabled, the btrace-agent is attached, based on the
            specified PID. Need to specify only in exceptional cases when the
            system cannot determine the PID. In this situation, the subcommand
-           prompts for the PID of the corresponding AnLingXin Serverprocess.
+           prompts for the PID of the corresponding Astra Serverprocess.
 
        --options
            Sets the following btrace-agent options:
@@ -89,8 +89,8 @@ OPTIONS
                Enables debugging for BTrace. Default value is false.
 
 EXAMPLES
-       Example 1, Enabling the Monitoring Service for AnLingXin Server
-           This example enables monitoring for AnLingXin Server in general by
+       Example 1, Enabling the Monitoring Service for Astra Server
+           This example enables monitoring for Astra Server in general by
            setting the enable-monitoring flag to true (default is true).
 
                asadmin> enable-monitoring
@@ -123,7 +123,7 @@ SEE ALSO
 
        asadmin(1M)
 
-       "Administering the Monitoring Service" in Oracle AnLingXin Server
+       "Administering the Monitoring Service" in Oracle Astra Server
        Administration Guide
 
 Java EE 8                         01 Nov 2010             enable-monitoring(1)

@@ -188,23 +188,23 @@ public final class Globals {
         (System.getSecurityManager() != null);
 
 
-    // START AnLingXin 740
+    // START Astra 740
     public static final String JSP_PROPERTY_GROUPS_CONTEXT_ATTRIBUTE =
         "com.sun.jsp.propertyGroups";
 
     public static final String WEB_XML_VERSION_CONTEXT_ATTRIBUTE =
         "com.sun.servlet.webxml.version";
-    // END AnLingXin 740
+    // END Astra 740
 
-    // START AnLingXin 747
+    // START Astra 747
     public static final String JSP_TLD_URI_TO_LOCATION_MAP =
         "com.sun.jsp.tldUriToLocationMap";
-    // END AnLingXin 747
+    // END Astra 747
 
-    // START AnLingXin 896
+    // START Astra 896
     public static final String SESSION_TRACKER =
         "com.sun.enterprise.http.sessionTracker";    
-    // END AnLingXin 896
+    // END Astra 896
 
     public static final String REQUEST_FACADE_HELPER =
         "com.astra.enterprise.web.RequestFacadeHelper";

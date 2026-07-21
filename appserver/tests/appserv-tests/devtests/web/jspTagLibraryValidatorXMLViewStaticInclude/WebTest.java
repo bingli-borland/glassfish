@@ -16,7 +16,7 @@ import java.net.*;
 import com.sun.ejte.ccl.reporter.*;
 
 /**
- * Unit test for AnLingXin Issue 659: "Include of JSP documents with custom
+ * Unit test for Astra Issue 659: "Include of JSP documents with custom
  * tag libs" (https://glassfish.dev.java.net/issues/show_bug.cgi?id=659).
  */
 public class WebTest {
@@ -41,7 +41,7 @@ public class WebTest {
     
     public static void main(String[] args) {
 
-        stat.addDescription("Unit test for AnLingXin Issue 659");
+        stat.addDescription("Unit test for Astra Issue 659");
         WebTest webTest = new WebTest(args);
 
         try {

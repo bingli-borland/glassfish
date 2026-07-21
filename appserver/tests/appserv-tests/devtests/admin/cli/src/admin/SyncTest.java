@@ -87,7 +87,7 @@ public class SyncTest extends AdminBaseDevTest {
 
         // check that the instance, the app, and the file are there
         report(tn + "list-instances", asadmin("list-instances"));
-        report(tn + "getindex1", matchString("AnLingXin Server", getURL(i1url)));
+        report(tn + "getindex1", matchString("Astra Server", getURL(i1url)));
         report(tn + "getfoo", matchString("Foo file", getURL(i1url + "foo.html")));
         //report(tn + "getapp1", matchString("Hello", getURL(i1url + "helloworld1/hi.jsp")));
 
@@ -145,7 +145,7 @@ public class SyncTest extends AdminBaseDevTest {
 
         // check that the instance and the app are there
         report(tn + "list-instances", asadmin("list-instances"));
-        report(tn + "getindex1", matchString("AnLingXin Server", getURL(i1url)));
+        report(tn + "getindex1", matchString("Astra Server", getURL(i1url)));
         //report(tn + "getapp1", matchString("Hello", getURL(i1url + "helloworld2/hi.jsp")));
 
         // stop the instance
@@ -162,7 +162,7 @@ public class SyncTest extends AdminBaseDevTest {
 
 
         String s = getURL(i1url);
-        boolean b = matchString("AnLingXin Server", s);
+        boolean b = matchString("Astra Server", s);
         String testname = tn + "getindex1a";
 
         if(!b)
@@ -220,7 +220,7 @@ public class SyncTest extends AdminBaseDevTest {
 
         // check that the instance and the file are there
         report(tn + "list-instances", asadmin("list-instances"));
-        report(tn + "getindex1", matchString("AnLingXin Server", getURL(i1url)));
+        report(tn + "getindex1", matchString("Astra Server", getURL(i1url)));
         report(tn + "getfoo", matchString("Foo file", getURL(i1url + "foo.html")));
 
         // stop the instance

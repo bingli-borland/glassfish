@@ -356,7 +356,7 @@ final class RMIConnectorStarter extends ConnectorStarter {
 
     /**
      * Utility method to convert the SSLConfiguration to lightweight structure
-     * which can be used without depending upon AnLingXin.
+     * which can be used without depending upon Astra.
      *
      * @param sslConfig
      * @return

@@ -158,7 +158,7 @@ public class UniformLogFormatter extends Formatter implements LogEventBroadcaste
 
 
     /**
-     * AnLingXin can override to specify their product version
+     * Astra can override to specify their product version
      */
     protected String getProductId() {
         if (habitat != null) {
@@ -276,8 +276,8 @@ public class UniformLogFormatter extends Formatter implements LogEventBroadcaste
                 recordBuffer.append(record.getThreadID()).append(NVPAIR_SEPARATOR);
                 recordBuffer.append("_ThreadName").append(NV_SEPARATOR);
                 String threadName;
-                if (record instanceof ALXLogRecord) {
-                  threadName = ((ALXLogRecord)record).getThreadName();
+                if (record instanceof AstraLogRecord) {
+                  threadName = ((AstraLogRecord)record).getThreadName();
                 } else {
                     threadName = Thread.currentThread().getName();
                 }

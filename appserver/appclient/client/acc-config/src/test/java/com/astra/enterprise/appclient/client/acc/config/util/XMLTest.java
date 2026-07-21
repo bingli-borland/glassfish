@@ -149,7 +149,7 @@ public class XMLTest {
                 "-//Sun Microsystems Inc.//DTD Application Server 8.0 Application Client Container//EN",
                 "dtds/sun-application-client-container_1_2.dtd"),
             GLASSFISH_ACC(
-                "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Application Client Container//EN",
+                "-//anlingxin.com//DTD Astra Application Server 3.1 Application Client Container//EN",
                 "dtds/alx-application-client-container_1_3.dtd");
             
             private static final String SYSTEM_ID_PREFIX = "http://glassfish.org/";
@@ -168,7 +168,7 @@ public class XMLTest {
         private static final String SUN_ACC_PUBLIC_ID =
                 "-//Sun Microsystems Inc.//DTD Application Server 8.0 Application Client Container//EN";
         private static final String GLASSFISH_ACC_PUBLIC_ID =
-                "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Application Client Container//EN";
+                "-//anlingxin.com//DTD Astra Application Server 3.1 Application Client Container//EN";
         private static final String SYSTEM_ID_PREFIX =
                 "http://glassfish.org/";
         private static final URI SUN_ACC_SYSTEM_ID_URI = 

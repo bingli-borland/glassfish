@@ -28,7 +28,7 @@
     
     <artifactId>javaee-pom</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin JavaEE Manifest pom</name>  
+    <name>Astra JavaEE Manifest pom</name>  
     <modules>
         <module>manifest-jar</module>
         <module>dist-frag</module>

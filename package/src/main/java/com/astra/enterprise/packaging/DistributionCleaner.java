@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 AnLingXin Corporation. All rights reserved.
+ * Copyright (c) 2026 Astra Corporation. All rights reserved.
  */
 
 package com.astra.enterprise.packaging;
@@ -53,7 +53,7 @@ import org.objectweb.asm.commons.ClassRemapper;
 import org.objectweb.asm.commons.Remapper;
 
 /**
- * Removes unused distribution files and Maven metadata from an ALX distribution.
+ * Removes unused distribution files and Maven metadata from an Astra distribution.
  */
 public final class DistributionCleaner {
 
@@ -516,7 +516,7 @@ public final class DistributionCleaner {
     }
 
     private static void fixAdminGuiApplicationManifest(Attributes attributes) {
-        if (attributes.getValue("AnLingXin-require-services") == null
+        if (attributes.getValue("Astra-require-services") == null
                 || attributes.getValue("HK2-Import-Bundles") == null) {
             return;
         }
@@ -902,12 +902,12 @@ public final class DistributionCleaner {
         Map<String, String> protectedValues = new LinkedHashMap<>();
         int protectedIndex = 0;
         for (String excludedPackage : TEXT_RELOCATION_EXCLUDED_PACKAGES) {
-            String dottedPlaceholder = "__ALX_RELOCATION_EXCLUDED_" + protectedIndex++ + "__";
+            String dottedPlaceholder = "__Astra_RELOCATION_EXCLUDED_" + protectedIndex++ + "__";
             protectedValues.put(dottedPlaceholder, excludedPackage);
             relocated = relocated.replace(excludedPackage, dottedPlaceholder);
 
             String slashedPackage = excludedPackage.replace('.', '/');
-            String slashedPlaceholder = "__ALX_RELOCATION_EXCLUDED_" + protectedIndex++ + "__";
+            String slashedPlaceholder = "__Astra_RELOCATION_EXCLUDED_" + protectedIndex++ + "__";
             protectedValues.put(slashedPlaceholder, slashedPackage);
             relocated = relocated.replace(slashedPackage, slashedPlaceholder);
         }

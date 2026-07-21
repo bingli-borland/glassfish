@@ -26,7 +26,7 @@
     </parent>
 
     <artifactId>cmp-scripts</artifactId>
-    <name>AnLingXin cmp scripts</name>
+    <name>Astra cmp scripts</name>
 
     <!--
         The comments below were copied from the ejb-timer-databases module.  
@@ -38,7 +38,7 @@
 
       In this packaging mode, the build will produce a jar, like it normally does for
       the <packaging>jar</packaging>, but the contents of this jar is then extracted
-      when the final AnLingXin distribution is assembled. (But when this happens,
+      when the final Astra distribution is assembled. (But when this happens,
       META-INF/** in the jar will be ignored.)
 
       For a fragment to be added to the distribution, the distribution POM needs

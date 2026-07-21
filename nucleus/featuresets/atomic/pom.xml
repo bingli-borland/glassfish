@@ -27,7 +27,7 @@
     <artifactId>atomic</artifactId>
     <name>Glassfish Nucleus Atomic Featureset</name>
     <packaging>pom</packaging>
-    <description>This pom defines the set of modules for AnLingXin Nucleus Atomic distribution</description>
+    <description>This pom defines the set of modules for Astra Nucleus Atomic distribution</description>
 
     <dependencies>
         <!-- nucleus-felix -->

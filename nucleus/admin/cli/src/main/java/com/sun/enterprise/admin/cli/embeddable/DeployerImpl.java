@@ -20,7 +20,7 @@ import com.astra.enterprise.api.admin.CommandException;
 import com.astra.enterprise.api.admin.ParameterMap;
 import com.astra.enterprise.api.admin.Payload;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AstraException;
 import org.jvnet.hk2.annotations.ContractsProvided;
 
 import org.jvnet.hk2.annotations.Service;
@@ -72,18 +72,18 @@ public class DeployerImpl implements Deployer {
     private InternalSystemAdministrator kernelIdentity;
 
     @Override
-    public String deploy(URI archive, String... params) throws AnLingXinException {
+    public String deploy(URI archive, String... params) throws AstraException {
         File file;
         try {
             file = convertToFile(archive);
         } catch (IOException e) {
-            throw new AnLingXinException("Unable to make a file out of " + archive, e);
+            throw new AstraException("Unable to make a file out of " + archive, e);
         }
         return deploy(file, params);
     }
 
     @Override
-    public String deploy(File file, String... params) throws AnLingXinException {
+    public String deploy(File file, String... params) throws AstraException {
         String[] newParams = new String[params.length + 1];
         System.arraycopy(params, 0, newParams, 0, params.length);
         newParams[params.length] = file.getAbsolutePath();
@@ -111,21 +111,21 @@ public class DeployerImpl implements Deployer {
             
             return actionReport.getResultType(String.class);
         } catch (CommandException e) {
-            throw new AnLingXinException(e);
+            throw new AstraException(e);
         }
     }
 
     @Override
-    public String deploy(InputStream is, String... params) throws AnLingXinException {
+    public String deploy(InputStream is, String... params) throws AstraException {
         try {
             return deploy(createFile(is), params);
         } catch (IOException e) {
-            throw new AnLingXinException(e);
+            throw new AstraException(e);
         }
     }
 
     @Override
-    public void undeploy(String appName, String... params) throws AnLingXinException {
+    public void undeploy(String appName, String... params) throws AstraException {
         String[] newParams = new String[params.length + 1];
         System.arraycopy(params, 0, newParams, 0, params.length);
         newParams[params.length] = appName;
@@ -134,21 +134,21 @@ public class DeployerImpl implements Deployer {
             ActionReport actionReport = executer.executeCommand("undeploy", newParams);
             actionReport.writeReport(System.out);
         } catch (CommandException e) {
-            throw new AnLingXinException(e);
+            throw new AstraException(e);
         } catch (IOException e) {
-            throw new AnLingXinException(e);
+            throw new AstraException(e);
         }
     }
 
     @Override
-    public Collection<String> getDeployedApplications() throws AnLingXinException {
+    public Collection<String> getDeployedApplications() throws AstraException {
         try {
             CommandExecutorImpl executer = habitat.getService(CommandExecutorImpl.class);
             ActionReport report = executer.executeCommand("list-components");
             Properties props = report.getTopMessagePart().getProps();
             return new ArrayList<String>(props.stringPropertyNames());
         } catch (Exception e) {
-            throw new AnLingXinException(e);
+            throw new AstraException(e);
         }
     }
 

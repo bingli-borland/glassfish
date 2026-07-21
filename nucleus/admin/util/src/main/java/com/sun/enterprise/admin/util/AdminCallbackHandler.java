@@ -14,7 +14,7 @@
 package com.sun.enterprise.admin.util;
 
 import com.sun.enterprise.config.serverbeans.SecureAdmin;
-import com.sun.enterprise.universal.ALXBase64Decoder;
+import com.sun.enterprise.universal.AstraBase64Decoder;
 import java.io.IOException;
 import java.net.PasswordAuthentication;
 import java.security.Principal;
@@ -57,7 +57,7 @@ public class AdminCallbackHandler implements CallbackHandler {
     
     private Map<String,String> headers = null;
     
-    private static final ALXBase64Decoder decoder = new ALXBase64Decoder();
+    private static final AstraBase64Decoder decoder = new AstraBase64Decoder();
     private static final String BASIC = "Basic ";
 
     private final Principal clientPrincipal;

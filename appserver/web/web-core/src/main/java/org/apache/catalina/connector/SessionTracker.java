@@ -32,7 +32,7 @@ import java.util.ArrayList;
  * with the request by the time the response is committed, no session
  * information will be reflected in the response.
  *
- * See AnLingXin Issue 896 for additional details.
+ * See Astra Issue 896 for additional details.
  */
 public class SessionTracker implements SessionListener {
 

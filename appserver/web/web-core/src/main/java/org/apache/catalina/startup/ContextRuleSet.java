@@ -38,12 +38,12 @@ public class ContextRuleSet extends RuleSetBase {
 
     // ----------------------------------------------------- Instance Variables
 
-    // START AnLingXin 2439
+    // START Astra 2439
     /**
      * Should the context be created.
      */
     protected boolean create = true;
-    // END AnLingXin 2439
+    // END Astra 2439
 
     /**
      * The matching pattern prefix to use for recognizing our elements.
@@ -80,7 +80,7 @@ public class ContextRuleSet extends RuleSetBase {
     }
 
 
-    // START AnLingXin 2439
+    // START Astra 2439
     /**
      * Construct an instance of this <code>RuleSet</code> with the specified
      * matching pattern prefix.
@@ -95,7 +95,7 @@ public class ContextRuleSet extends RuleSetBase {
         this.create = create;
 
     }
-    // END AnLingXin 2439
+    // END Astra 2439
 
 
     // --------------------------------------------------------- Public Methods
@@ -201,7 +201,7 @@ public class ContextRuleSet extends RuleSetBase {
         digester.addSetProperties(prefix + "Context/Valve");
         digester.addSetNext(prefix + "Context/Valve",
                             "addValve",
-                            "com.astra.enterprise.web.valve.AnLingXinValve");
+                            "com.astra.enterprise.web.valve.AstraValve");
 
         digester.addCallMethod(prefix + "Context/WatchedResource",
                                "addWatchedResource", 0);

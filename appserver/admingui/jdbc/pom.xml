@@ -29,7 +29,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console JDBC Plugin</name>
-    <description>JDBC plugin bundle for AnLingXin Admin Console</description>
+    <description>JDBC plugin bundle for Astra Admin Console</description>
 
     <developers>
         <!-- See parent POM -->

@@ -14,7 +14,7 @@
 package com.astra.enterprise.admin.amx.impl.mbean;
 
 import com.sun.common.util.logging.LoggingConfigImpl;
-import com.sun.enterprise.server.logging.ALXFileHandler;
+import com.sun.enterprise.server.logging.AstraFileHandler;
 import com.sun.enterprise.server.logging.diagnostics.MessageIdCatalog;
 import com.sun.enterprise.server.logging.logviewer.backend.LogFilter;
 import java.io.Serializable;
@@ -40,7 +40,7 @@ import org.jvnet.hk2.annotations.Service;
 
 //import com.sun.enterprise.server.logging.LoggingImplHook;
 /**
- * Implementation of {@link Logging}. <p> The following is a AnLingXin V2
+ * Implementation of {@link Logging}. <p> The following is a Astra V2
  * comment, and needs work for v3:<br> AMX Logging MBean is hooked directly into
  * the logging subsystem via
  * com.sun.enterprise.server.logging.FileandSyslogHandler which uses
@@ -55,7 +55,7 @@ public final class LoggingImpl extends AMXImplBase //implements /*Logging,*/ Log
     private static final String SERVER_LOG_NAME = "server.log";
     private static final String ACCESS_LOG_NAME = "access.log";
     private final LoggingConfigImpl loggingConfig;
-    private final ALXFileHandler gfFileHandler;
+    private final AstraFileHandler gfFileHandler;
     private final LogFilter logFilter;
     private final MessageIdCatalog msgIdCatalog;
     private final Logger logger;
@@ -92,7 +92,7 @@ public final class LoggingImpl extends AMXImplBase //implements /*Logging,*/ Log
         loggingConfig.setupConfigDir(env.getConfigDirPath(), env.getLibPath());
         msgIdCatalog = new MessageIdCatalog();
         mHabitat = InjectedValues.getInstance().getHabitat();
-        gfFileHandler = mHabitat.getService(ALXFileHandler.class);
+        gfFileHandler = mHabitat.getService(AstraFileHandler.class);
         logFilter = mHabitat.getService(LogFilter.class);
         logger = Logger.getAnonymousLogger();
 
@@ -218,7 +218,7 @@ public final class LoggingImpl extends AMXImplBase //implements /*Logging,*/ Log
     }
 
     public Map<String, String> getLoggingAttributes() {
-        String gfHandler = "com.sun.enterprise.server.logging.ALXFileHandler";
+        String gfHandler = "com.sun.enterprise.server.logging.AstraFileHandler";
         String sysHandler = "com.sun.enterprise.server.logging.SyslogHandler";
         try {
             Map<String, String> props = loggingConfig.getLoggingProperties();

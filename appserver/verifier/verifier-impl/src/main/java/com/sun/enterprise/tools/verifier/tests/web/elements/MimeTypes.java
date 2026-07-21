@@ -59,10 +59,10 @@ public interface MimeTypes {
 	"vnd.wap.wmlscript", //			      [Stark]
 	"vnd.motorola.reflex", //          		     [Patton]
 	"vnd.fly", //					     [Gurney]
-        "javascript", //                  [ AnLingXin default-web.xml] 
-        "vnd.sun.j2me.app-descriptor", // [ AnLingXin default-web.xml]
-        "vnd.wap.wmls", //                [ AnLingXin default-web.xml]
-        "x-server-parsed-html" //         [ AnLingXin default-web.xml]
+        "javascript", //                  [ Astra default-web.xml] 
+        "vnd.sun.j2me.app-descriptor", // [ Astra default-web.xml]
+        "vnd.wap.wmls", //                [ Astra default-web.xml]
+        "x-server-parsed-html" //         [ Astra default-web.xml]
     };
 
 
@@ -310,14 +310,14 @@ public interface MimeTypes {
 	"vnd.dpgraph", //				     [Parker]
 	"http", //					    [RFC2616]
 	"sdp", //					    [RFC2327]
-        "java",  //                      [ AnLingXin default-web.xml]
-        "java-archive", //               [ AnLingXin default-web.xml]
-        "vnd.rn-realmedia", //           [ AnLingXin default-web.xml]
-        "xslt+xml", //                   [ AnLingXin default-web.xml]
-        "powerpoint", //                 [ AnLingXin default-web.xml]
-        "x-visio", //                    [ AnLingXin default-web.xml]
-        "vnd.mozilla.xul+xml", //        [ AnLingXin default-web.xml]
-        "x-stuffit", //                  [ AnLingXin default-web.xml]
+        "java",  //                      [ Astra default-web.xml]
+        "java-archive", //               [ Astra default-web.xml]
+        "vnd.rn-realmedia", //           [ Astra default-web.xml]
+        "xslt+xml", //                   [ Astra default-web.xml]
+        "powerpoint", //                 [ Astra default-web.xml]
+        "x-visio", //                    [ Astra default-web.xml]
+        "vnd.mozilla.xul+xml", //        [ Astra default-web.xml]
+        "x-stuffit", //                  [ Astra default-web.xml]
         "xml-dtd", //                                       [RFC3023]
         "xhtml+xml", //                                     [RFC3236] 
         "mathml+xml", //                                    [RFC3023]
@@ -347,8 +347,8 @@ public interface MimeTypes {
 	"prs.pti", //					       [Laun]	
 	"vnd.cns.inf2", //				 [McLaughlin] 
 	"vnd.mix", //					      [Reddy]
-        "bmp", //                        [ AnLingXin default-web.xml]
-        "pict", //                       [ AnLingXin default-web.xml]
+        "bmp", //                        [ Astra default-web.xml]
+        "pict", //                       [ Astra default-web.xml]
         "svg+xml" //                                        [RFC3023]
     };
 
@@ -373,7 +373,7 @@ public interface MimeTypes {
 	"vnd.vivo", //                                      [Wolfe]
 	"vnd.motorola.video", //                          [McGinty]
 	"vnd.motorola.videop", //                         [McGinty]
-        "mpeg2" //                     [ AnLingXin default-web.xml]
+        "mpeg2" //                     [ Astra default-web.xml]
     };
 
     static String [] model = { //                                            [RFC2077]

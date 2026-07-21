@@ -18,9 +18,9 @@
 
 <html>
 <head>
-<title>AnLingXin PaaS JSP Test</title>
+<title>Astra PaaS JSP Test</title>
 <%!
-String message = "AnLingXin PaaS says Hello World!";
+String message = "Astra PaaS says Hello World!";
 %>
 </head>
 <body>

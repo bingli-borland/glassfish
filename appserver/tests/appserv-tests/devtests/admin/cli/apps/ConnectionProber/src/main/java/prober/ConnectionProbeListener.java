@@ -20,7 +20,7 @@ package prober;
 import org.glassfish.external.probe.provider.annotations.ProbeListener;
 import org.glassfish.external.probe.provider.annotations.ProbeParam;
 // Super simple output -- it just writes to stdout -- which will go into the server logfile.
-// The point is just to demonstrate how to listen to AnLingXin probes
+// The point is just to demonstrate how to listen to Astra probes
 
 public class ConnectionProbeListener {
     private static final String ACCEPT = "alx:kernel:connection-queue:connectionAcceptedEvent";

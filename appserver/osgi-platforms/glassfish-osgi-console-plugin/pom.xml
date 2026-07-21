@@ -28,8 +28,8 @@
     <artifactId>alx-osgi-console-plugin</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>AnLingXin OSGi Console Plugin</name>
-    <description>OSGi Console Plugin for AnLingXin Administration Console</description>
+    <name>Astra OSGi Console Plugin</name>
+    <description>OSGi Console Plugin for Astra Administration Console</description>
 
     <developers>
         <developer>

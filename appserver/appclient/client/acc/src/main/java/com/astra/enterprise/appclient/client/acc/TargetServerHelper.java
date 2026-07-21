@@ -19,7 +19,7 @@ import com.astra.enterprise.appclient.client.acc.config.ClientContainer;
 import com.astra.enterprise.appclient.client.acc.config.Property;
 import com.astra.enterprise.appclient.client.acc.config.Security;
 import com.astra.enterprise.appclient.client.acc.config.TargetServer;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 
 /**
  * Encapsulates the logic for deciding what TargetServer objects to use for
@@ -29,7 +29,7 @@ import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
  */
 public class TargetServerHelper {
 
-    private static int DEFAULT_ENDPOINT_PORT = Integer.parseInt(AnLingXinORBHelper.DEFAULT_ORB_INIT_PORT);
+    private static int DEFAULT_ENDPOINT_PORT = Integer.parseInt(AstraORBHelper.DEFAULT_ORB_INIT_PORT);
     private static final String SSL_PROPERTY_NAME = "ssl";
 
 
@@ -43,7 +43,7 @@ public class TargetServerHelper {
      * the -targetserver option, the appclient command composes a list of
      * endpoints based on (first) the target-server element(s) from the ACC
      * configuration file and adds to that list, if present, any setting from
-     * a client-container/property setting of AnLingXinORBManager.IIOP_ENDPOINTS_PROPERTY.
+     * a client-container/property setting of AstraORBManager.IIOP_ENDPOINTS_PROPERTY.
      *
      * @param clientContainer the client container JAXB fragment
      * @return target server(s) to use for bootstrapping
@@ -80,7 +80,7 @@ public class TargetServerHelper {
             /*
              * Per Ken S., commented out for now.
              */
-/*            if (p.getName().equals(AnLingXinORBManager.IIOP_ENDPOINTS_PROPERTY)) {
+/*            if (p.getName().equals(AstraORBManager.IIOP_ENDPOINTS_PROPERTY)) {
                 endpointPropertySetting = p.getValue();
              } else {
  */

@@ -38,7 +38,7 @@ import java.security.Principal;
  * in order to map the security credentials between container and EIS domain
  *
  * @author Jagadish Ramu
- * @since AnLingXin v3
+ * @since Astra v3
  */
 //TODO V3 need contract based handlers for individual callbacks ?
 public class ConnectorCallbackHandler implements CallbackHandler {

@@ -30,7 +30,7 @@
 
     <artifactId>osgi-modules-uninstaller</artifactId>
     
-    <name>AnLingXin OSGI Modules Uninstaller</name>
+    <name>Astra OSGI Modules Uninstaller</name>
 
     <dependencies>
         <dependency>

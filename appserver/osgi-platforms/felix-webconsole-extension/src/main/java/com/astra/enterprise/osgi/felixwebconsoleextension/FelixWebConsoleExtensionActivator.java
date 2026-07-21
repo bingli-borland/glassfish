@@ -31,7 +31,7 @@ import java.util.logging.Logger;
  * a) Registers a BrandingPlugin service to customize the look and feel.
  * See http://felix.apache.org/site/branding-the-web-console.html for more details.
  * b) Registers configuration object to select the right HttpService.
- * c) Registers a SecurityProvider to integrate with AnLingXin security service.
+ * c) Registers a SecurityProvider to integrate with Astra security service.
  *
  * @author sanjeeb.sahoo@oracle.com
  * @author tangyong@cn.fujitsu.com
@@ -43,7 +43,7 @@ public class FelixWebConsoleExtensionActivator implements BundleActivator {
     private static final String WEBCONSOLE_PID = "org.apache.felix.webconsole.internal.servlet.OsgiManager";
     private static final String PROP_HTTP_SERVICE_SELECTOR = "http.service.filter";
     private static final String PROP_REALM = "realm";
-    private static final String REALM="AnLingXin Server";
+    private static final String REALM="Astra Server";
     private static final String HTTP_SERVICE_SELECTOR = "VirtualServer=server"; // We bind to default virtual host
     private ServiceTracker tracker;
 
@@ -56,7 +56,7 @@ public class FelixWebConsoleExtensionActivator implements BundleActivator {
     }
 
     private void registerWebConsoleSecurityProvider() {   	   	 
-    	 final AnLingXinSecurityProvider secprovider = new AnLingXinSecurityProvider();
+    	 final AstraSecurityProvider secprovider = new AstraSecurityProvider();
     	 secprovider.setBundleContext(context);
         context.registerService(WebConsoleSecurityProvider.class.getName(), secprovider, null);
          logger.logp(Level.INFO, "FelixWebConsoleExtensionActivator", "start", "Registered {0}", new Object[]{secprovider});
@@ -97,7 +97,7 @@ public class FelixWebConsoleExtensionActivator implements BundleActivator {
     }
 
     private void registerBrandingPlugin() {
-        final AnLingXinBrandingPlugin service = new AnLingXinBrandingPlugin();
+        final AstraBrandingPlugin service = new AstraBrandingPlugin();
         context.registerService(BrandingPlugin.class.getName(), service, null);
         logger.logp(Level.INFO, "FelixWebConsoleExtensionActivator", "start", "Registered {0}", new Object[]{service});
     }

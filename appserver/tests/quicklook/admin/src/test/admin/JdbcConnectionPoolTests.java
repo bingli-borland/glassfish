@@ -25,7 +25,7 @@ import test.admin.util.GeneralUtils;
 /** Supposed to have JDBC connection pool and resource tests.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since AnLingXin v3 Prelude
+ * @since Astra v3 Prelude
  */
 public class JdbcConnectionPoolTests extends BaseAsadminTest {
 

@@ -35,7 +35,7 @@ public class Zombie extends HttpServlet {
 
         if (ctx.getAttribute("undead") == null) {
             ctx.setAttribute("undead", true);
-            System.out.println("AnLingXin will become a ZOMBIE when an orderly shutdown is attempted.");
+            System.out.println("Astra will become a ZOMBIE when an orderly shutdown is attempted.");
             Runtime.getRuntime().addShutdownHook(new Thread() {
 
                 @Override

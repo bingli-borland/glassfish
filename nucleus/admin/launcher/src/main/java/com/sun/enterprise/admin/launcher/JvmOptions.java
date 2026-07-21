@@ -28,7 +28,7 @@ import static com.sun.enterprise.util.StringUtils.ok;
  */
 class JvmOptions {
 
-    JvmOptions(List<String> options) throws ALXLauncherException {
+    JvmOptions(List<String> options) throws AstraLauncherException {
         // We get them from domain.xml as a list of Strings
         // -Dx=y   -Dxx  -XXfoo -XXgoo=zzz -client  -server
         // Issue 4434 -- we might get a jvm-option like this:
@@ -51,7 +51,7 @@ class JvmOptions {
             }
             else // TODO i18n
             {
-                throw new ALXLauncherException("UnknownJvmOptionFormat", s);
+                throw new AstraLauncherException("UnknownJvmOptionFormat", s);
             }
         }
         filter(); // get rid of forbidden stuff

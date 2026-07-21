@@ -175,7 +175,7 @@ public class LoggingConfigImpl implements LoggingConfig, PostConstruct {
                 throw new IOException();
             }
             os = new BufferedOutputStream(new FileOutputStream(file));
-            props.store(os, "AnLingXin logging.properties list");
+            props.store(os, "Astra logging.properties list");
             os.flush();
             fileMonitoring.fileModified(file);
         } finally {
@@ -607,7 +607,7 @@ public class LoggingConfigImpl implements LoggingConfig, PostConstruct {
                     key = LoggingXMLNames.xmltoPropsMap.get(key);
                 }
 
-                if (key != null && key.equals("com.sun.enterprise.server.logging.ALXFileHandler.file")) {
+                if (key != null && key.equals("com.sun.enterprise.server.logging.AstraFileHandler.file")) {
                     return props.getProperty(key);
                 }
             }
@@ -633,7 +633,7 @@ public class LoggingConfigImpl implements LoggingConfig, PostConstruct {
                     key = LoggingXMLNames.xmltoPropsMap.get(key);
                 }
 
-                if (key != null && key.equals("com.sun.enterprise.server.logging.ALXFileHandler.file")) {
+                if (key != null && key.equals("com.sun.enterprise.server.logging.AstraFileHandler.file")) {
                     return props.getProperty(key);
                 }
 

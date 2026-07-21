@@ -61,7 +61,7 @@ public abstract class ResourcesGeneratorBase implements ResourcesGenerator {
         String resourcePath = null;
 
         if (beanName.equals("Domain")) {
-            baseClassName = "com.astra.enterprise.admin.rest.resources.AnLingXinDomainResource";
+            baseClassName = "com.astra.enterprise.admin.rest.resources.AstraDomainResource";
             resourcePath = "domain";
         }
 

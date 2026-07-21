@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.orb</groupId>
     <artifactId>orb</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin ORB related modules</name>  
+    <name>Astra ORB related modules</name>  
     <modules>
     	<module>orb-enabler</module>
         <module>orb-connector</module>

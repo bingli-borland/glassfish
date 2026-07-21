@@ -45,42 +45,42 @@ OPERANDS
            The value to apply to the specified attribute.
 
            The attribute values that can be specified include the following.
-           Refer to "Administering the Logging Service" in Oracle AnLingXin
+           Refer to "Administering the Logging Service" in Oracle Astra
            Server Administration Guide for complete explanations of each of
            these values.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.alarms
+           com.sun.enterprise.server.logging.AstraFileHandler.alarms
                Default is false.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.excludeFields
+           com.sun.enterprise.server.logging.AstraFileHandler.excludeFields
                Default is an empty string.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.file
+           com.sun.enterprise.server.logging.AstraFileHandler.file
                Default is ${com.sun.aas.instanceRoot}/logs/server.log.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.flushFrequency
+           com.sun.enterprise.server.logging.AstraFileHandler.flushFrequency
                Default is 1.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.formatter
+           com.sun.enterprise.server.logging.AstraFileHandler.formatter
                Default is
                com.sun.enterprise.server.logging.UniformLogFormatter.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.logtoConsole
+           com.sun.enterprise.server.logging.AstraFileHandler.logtoConsole
                Default is false.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.maxHistoryFiles
+           com.sun.enterprise.server.logging.AstraFileHandler.maxHistoryFiles
                Default is 0.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.multiLineMode
+           com.sun.enterprise.server.logging.AstraFileHandler.multiLineMode
                Default is true.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.retainErrorsStasticsForHours
+           com.sun.enterprise.server.logging.AstraFileHandler.retainErrorsStasticsForHours
                Default is 0.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.rotationLimitInBytes
+           com.sun.enterprise.server.logging.AstraFileHandler.rotationLimitInBytes
                Default is 2000000.
 
-           com.sun.enterprise.server.logging.ALXFileHandler.rotationTimelimitInMinutes
+           com.sun.enterprise.server.logging.AstraFileHandler.rotationTimelimitInMinutes
                Default is 0.
 
            com.sun.enterprise.server.logging.SyslogHandler.useSystemLogging
@@ -114,8 +114,8 @@ EXAMPLES
            the server as a whole.
 
                asadmin> set-log-attributes --target=server \
-               com.sun.enterprise.server.logging.ALXFileHandler.maxHistoryFiles=8
-               com.sun.enterprise.server.logging.ALXFileHandler.maxHistoryFiles logging
+               com.sun.enterprise.server.logging.AstraFileHandler.maxHistoryFiles=8
+               com.sun.enterprise.server.logging.AstraFileHandler.maxHistoryFiles logging
                attribute set with value 8.
                These logging attributes are set for server.
                Command set-log-attributes executed successfully.
@@ -133,7 +133,7 @@ SEE ALSO
 
        asadmin(1M)
 
-       "Administering the Logging Service" in Oracle AnLingXin Server
+       "Administering the Logging Service" in Oracle Astra Server
        Administration Guide
 
 Java EE 8                         12 Feb 2011            set-log-attributes(1)

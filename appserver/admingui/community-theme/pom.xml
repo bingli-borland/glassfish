@@ -29,7 +29,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console Community Edition Theme Plugin</name>
-    <description>Custom Theme Plugin for AnLingXin Admin Console</description>
+    <description>Custom Theme Plugin for Astra Admin Console</description>
 
     <developers>
         <!-- See parent POM -->

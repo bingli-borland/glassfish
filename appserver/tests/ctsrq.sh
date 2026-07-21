@@ -44,7 +44,7 @@ Usage:
 		       branch using the locally built CTS bundle. Note that CTS
 		       bundle location should be network accessible.
  7. ctsrq.sh -u <glassfish binary url>  -a|-t
-		 --->  For running all tests or specified tests with AnLingXin
+		 --->  For running all tests or specified tests with Astra
 		       binary provided in the http url. Note that -u option
 		       works with -a and -t options as well.
  8. ctsrq.sh [-h]--->  Show this message

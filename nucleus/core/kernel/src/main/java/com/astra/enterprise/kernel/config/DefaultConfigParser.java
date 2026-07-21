@@ -25,7 +25,7 @@ import javax.xml.stream.XMLStreamReader;
 import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.api.admin.config.ConfigParser;
 import com.astra.enterprise.api.admin.config.Container;
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.kernel.KernelLoggerInfo;
 import org.jvnet.hk2.annotations.Service;
@@ -50,12 +50,12 @@ public class DefaultConfigParser implements ConfigParser {
 
     @Override
     public <T extends Container> T parseContainerConfig(ServiceLocator habitat, final URL configuration, Class<T> configType) throws IOException {
-        // I don't use the AnLingXin document here as I don't need persistence
-        final DomDocument doc = new DomDocument<AnLingXinConfigBean>(habitat) {
+        // I don't use the Astra document here as I don't need persistence
+        final DomDocument doc = new DomDocument<AstraConfigBean>(habitat) {
         	@Override
-            public Dom make(final ServiceLocator habitat, XMLStreamReader xmlStreamReader, AnLingXinConfigBean dom, ConfigModel configModel) {
+            public Dom make(final ServiceLocator habitat, XMLStreamReader xmlStreamReader, AstraConfigBean dom, ConfigModel configModel) {
                 // by default, people get the translated view.
-                return new AnLingXinConfigBean(habitat,this, dom, configModel, xmlStreamReader);
+                return new AstraConfigBean(habitat,this, dom, configModel, xmlStreamReader);
             }
         };
 

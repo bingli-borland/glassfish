@@ -25,7 +25,7 @@ import org.omg.PortableInterceptor.IORInfo;
 import com.sun.logging.*;
 import com.sun.enterprise.deployment.EjbDescriptor;
 //import com.sun.enterprise.util.ORBManager;
-//import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+//import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.astra.enterprise.iiop.util.IIOPUtils;
 import com.astra.enterprise.gms.bootstrap.GMSAdapter;
 import com.astra.enterprise.gms.bootstrap.GMSAdapterService;
@@ -46,7 +46,7 @@ public class SecIORInterceptor extends org.omg.CORBA.LocalObject
     private GMSAdapterService gmsAdapterService;
     private GMSAdapter gmsAdapter;
 
-    //private AnLingXinORBHelper helper = null;
+    //private AstraORBHelper helper = null;
     private ORB orb;
     
     public SecIORInterceptor(Codec c, ORB orb) {

@@ -16,7 +16,7 @@ package com.astra.enterprise.weld;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.sun.enterprise.deployment.*;
 import com.sun.enterprise.container.common.spi.util.ComponentEnvManager;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -28,13 +28,13 @@ public class InjectionPointHelper {
 
     private final ServiceLocator services;
     private final ComponentEnvManager compEnvManager;
-    private final AnLingXinNamingManager namingManager;
+    private final AstraNamingManager namingManager;
 
     public InjectionPointHelper(ServiceLocator h) {
         services = h;
 
         compEnvManager = services.getService(ComponentEnvManager.class);
-        namingManager = services.getService(AnLingXinNamingManager.class);
+        namingManager = services.getService(AstraNamingManager.class);
 
     }
 

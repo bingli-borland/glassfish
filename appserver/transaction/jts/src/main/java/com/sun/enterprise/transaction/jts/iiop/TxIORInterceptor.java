@@ -32,7 +32,7 @@ import org.omg.PortableInterceptor.IORInfo;
 import org.omg.PortableInterceptor.IORInterceptor;
 
 import com.sun.logging.LogDomains;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import org.glassfish.hk2.api.ServiceLocator;
 
 public class TxIORInterceptor extends LocalObject implements IORInterceptor {
@@ -67,7 +67,7 @@ public class TxIORInterceptor extends LocalObject implements IORInterceptor {
             OTSPolicy otsPolicy = null;
             try {
                 otsPolicy = (OTSPolicy)iorInfo.get_effective_policy(
-			 habitat.getService(AnLingXinORBHelper.class).getOTSPolicyType());
+			 habitat.getService(AstraORBHelper.class).getOTSPolicyType());
             } catch ( INV_POLICY ex ) {
                 _logger.log(Level.FINE, 
                         "TxIORInterceptor.establish_components: OTSPolicy not present");

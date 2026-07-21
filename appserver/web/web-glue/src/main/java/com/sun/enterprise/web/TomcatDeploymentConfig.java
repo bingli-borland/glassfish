@@ -285,7 +285,7 @@ public class TomcatDeploymentConfig {
         for (ContextParameter ctxParam : wmd.getContextParametersSet()) {
             if ("com.sun.faces.injectionProvider".equals(
                             ctxParam.getName()) && 
-                    "com.sun.faces.vendor.AnLingXinInjectionProvider".equals(
+                    "com.sun.faces.vendor.AstraInjectionProvider".equals(
                             ctxParam.getValue())) {
                 // Ignore, see IT 9641
                 continue;

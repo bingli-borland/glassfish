@@ -14,10 +14,10 @@
 package com.sun.enterprise.admin.servermgmt.cli;
 
 import com.sun.enterprise.admin.cli.ProgramOptions;
-import com.sun.enterprise.admin.launcher.ALXLauncher;
-import com.sun.enterprise.admin.launcher.ALXLauncherException;
-import com.sun.enterprise.admin.launcher.ALXLauncherFactory;
-import com.sun.enterprise.admin.launcher.ALXLauncherInfo;
+import com.sun.enterprise.admin.launcher.AstraLauncher;
+import com.sun.enterprise.admin.launcher.AstraLauncherException;
+import com.sun.enterprise.admin.launcher.AstraLauncherFactory;
+import com.sun.enterprise.admin.launcher.AstraLauncherInfo;
 import com.sun.enterprise.admin.remote.RemoteRestAdminCommand;
 import java.io.Console;
 import org.jvnet.hk2.annotations.*;
@@ -183,10 +183,10 @@ public class ChangeAdminPasswordCommand extends LocalDomainCommand {
             throw new CommandException(strings.get("CannotExecuteLocally"));
         }  
         
-        ALXLauncher launcher = null;
+        AstraLauncher launcher = null;
         try {
-            launcher = ALXLauncherFactory.getInstance(RuntimeType.DAS);
-            ALXLauncherInfo info = launcher.getInfo();
+            launcher = AstraLauncherFactory.getInstance(RuntimeType.DAS);
+            AstraLauncherInfo info = launcher.getInfo();
             info.setDomainName(domainName);
             info.setDomainParentDir(domainDir);
             launcher.setup();
@@ -222,7 +222,7 @@ public class ChangeAdminPasswordCommand extends LocalDomainCommand {
 
         } catch (MiniXmlParserException ex) {
             throw new CommandException(ex);
-        } catch (ALXLauncherException ex) {
+        } catch (AstraLauncherException ex) {
             throw new CommandException(ex);
         } catch (IOException ex) {
             throw new CommandException(ex);

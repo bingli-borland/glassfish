@@ -24,7 +24,7 @@ public class ASMain {
      */
 
     public static void main(final String args[]) throws Exception {
-        AnLingXinMain.main(args);
+        AstraMain.main(args);
     }
 
 }

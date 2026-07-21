@@ -67,7 +67,7 @@ import java.util.Arrays;
 import com.astra.enterprise.api.admin.ProcessEnvironment;
 import com.astra.enterprise.api.admin.ProcessEnvironment.ProcessType;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.astra.enterprise.iiop.api.ProtocolManager;
 
 
@@ -118,7 +118,7 @@ public final class SecurityMechanismSelector implements PostConstruct {
     @Inject
     private SSLUtils sslUtils;
 
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
 
     //private CompoundSecMech mechanism = null;
     private ORB orb = null;
@@ -140,7 +140,7 @@ public final class SecurityMechanismSelector implements PostConstruct {
             orbHelper = Lookups.getGlassFishORBHelper();
 	    // Initialize client security config
 	    String s = 
-		(orbHelper.getCSIv2Props()).getProperty(AnLingXinORBHelper.ORB_SSL_CLIENT_REQUIRED);
+		(orbHelper.getCSIv2Props()).getProperty(AstraORBHelper.ORB_SSL_CLIENT_REQUIRED);
 	    if ( s != null && s.equals("true") ) {
 		sslRequired = true;
 	    }
@@ -152,7 +152,7 @@ public final class SecurityMechanismSelector implements PostConstruct {
 	    EjbIORConfigurationDescriptor iorDesc2 = 
 					    new EjbIORConfigurationDescriptor();
 	    String serverSslReqd =
-                    (orbHelper.getCSIv2Props()).getProperty(AnLingXinORBHelper.ORB_SSL_SERVER_REQUIRED);
+                    (orbHelper.getCSIv2Props()).getProperty(AstraORBHelper.ORB_SSL_SERVER_REQUIRED);
 	    if ( serverSslReqd != null && serverSslReqd.equals("true") ) {
 		iorDesc.setIntegrity(EjbIORConfigurationDescriptor.REQUIRED);
 		iorDesc.setConfidentiality(
@@ -162,7 +162,7 @@ public final class SecurityMechanismSelector implements PostConstruct {
 					EjbIORConfigurationDescriptor.REQUIRED);
 	    }
 	    String clientAuthReq = 
-		(orbHelper.getCSIv2Props()).getProperty(AnLingXinORBHelper.ORB_CLIENT_AUTH_REQUIRED);
+		(orbHelper.getCSIv2Props()).getProperty(AstraORBHelper.ORB_CLIENT_AUTH_REQUIRED);
 	    if ( clientAuthReq != null && clientAuthReq.equals("true") ) {
 		// Need auth either by SSL or username-password.
 		// This sets SSL clientauth to required.

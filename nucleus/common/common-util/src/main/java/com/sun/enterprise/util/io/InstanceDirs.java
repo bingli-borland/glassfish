@@ -157,7 +157,7 @@ public final class InstanceDirs {
      * nodeDirRoot is the parent directory of the node(s).
      *
      * @return String default nodeDirRoot - parent directory of node(s)
-     * @throws CommandException if the AnLingXin install root is not found
+     * @throws CommandException if the Astra install root is not found
      */
     private String getNodeDirRootDefault() throws IOException {
         String nodeDirDefault = System.getProperty(
@@ -171,10 +171,10 @@ public final class InstanceDirs {
     }
 
     /**
-     * Gets the AnLingXin installation root (using property com.sun.aas.installRoot),
+     * Gets the Astra installation root (using property com.sun.aas.installRoot),
      *
-     * @return path of AnLingXin install root
-     * @throws CommandException if the AnLingXin install root is not found
+     * @return path of Astra install root
+     * @throws CommandException if the Astra install root is not found
      */
     protected String getInstallRootPath() throws IOException {
         String installRootPath = System.getProperty(

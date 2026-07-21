@@ -54,7 +54,7 @@ public class LogFacade {
     }
     
     @LogMessageInfo(
-            message = "AnLingXin requires JDK {0}, you are using JDK version {1}.",
+            message = "Astra requires JDK {0}, you are using JDK version {1}.",
             level = "SEVERE",
             cause="Incorrect JDK version is used.",
             action="Please use correct JDK version.")

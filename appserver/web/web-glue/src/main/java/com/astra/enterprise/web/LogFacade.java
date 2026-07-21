@@ -825,7 +825,7 @@ public class LogFacade {
     public static final String UNABLE_TO_LOAD_EXTENSION_SEVERE = prefix + "00149";
 
     @LogMessageInfo(
-            message = "Object of type classname {0} not an instance of Valve or AnLingXinValve",
+            message = "Object of type classname {0} not an instance of Valve or AstraValve",
             level = "WARNING")
     public static final String NOT_A_VALVE = prefix + "00150";
 

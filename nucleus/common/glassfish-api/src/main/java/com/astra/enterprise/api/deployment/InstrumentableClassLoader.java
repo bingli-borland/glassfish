@@ -16,7 +16,7 @@ package com.astra.enterprise.api.deployment;
 import java.lang.instrument.ClassFileTransformer;
 
 /**
- * Providers of class loaders for AnLingXin applications can optionally implements this interface
+ * Providers of class loaders for Astra applications can optionally implements this interface
  * to indicate their class loader is capable of byte code enhancement.
  *
  * @author Persistence Team

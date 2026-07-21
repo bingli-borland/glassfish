@@ -162,13 +162,13 @@ public class Server {
     private final ServiceHandle<EmbeddedFileSystem> fileSystem;
     private final ServiceLocator habitat;
     private final List<Container> containers = new ArrayList<Container>();
-    private final AnLingXin glassfish;
-    private static AnLingXinRuntime glassfishRuntime;
+    private final Astra glassfish;
+    private static AstraRuntime glassfishRuntime;
 
     private static final Logger logger = Logger.getAnonymousLogger();
 
     private void setBootstrapProperties(BootstrapProperties props, EmbeddedFileSystem fs) {
-        props.setProperty("AnLingXin_Platform", "Static");
+        props.setProperty("Astra_Platform", "Static");
         if (fs != null) {
             String instanceRoot = fs.instanceRoot != null ? fs.instanceRoot.getAbsolutePath() : null;
             String installRoot = fs.installRoot != null ? fs.installRoot.getAbsolutePath() : instanceRoot;
@@ -178,7 +178,7 @@ public class Server {
         }
     }
 
-    private void setGlassFishProperties(AnLingXinProperties props, EmbeddedFileSystem fs) {
+    private void setGlassFishProperties(AstraProperties props, EmbeddedFileSystem fs) {
         props.setProperty("-type", "EMBEDDED");
         props.setProperty("com.astra.enterprise.persistence.embedded.weaving.enabled", "false");
         if (fs != null) {
@@ -206,9 +206,9 @@ public class Server {
             EmbeddedFileSystem fs = builder.fileSystem;
             BootstrapProperties bootstrapProps = new BootstrapProperties(properties);
             setBootstrapProperties(bootstrapProps, fs);
-            glassfishRuntime = AnLingXinRuntime.bootstrap(bootstrapProps, getClass().getClassLoader());
+            glassfishRuntime = AstraRuntime.bootstrap(bootstrapProps, getClass().getClassLoader());
 
-            AnLingXinProperties gfProps = new AnLingXinProperties(properties);
+            AstraProperties gfProps = new AstraProperties(properties);
             setGlassFishProperties(gfProps, fs);
             glassfish = glassfishRuntime.newGlassFish(gfProps);
             glassfish.start();
@@ -225,8 +225,8 @@ public class Server {
             fileSystem = habitat.getServiceHandle(
                     ServiceLocatorUtilities.<EmbeddedFileSystem>addOneConstant(habitat, fs, null, EmbeddedFileSystem.class));
             
-            logger.logp(Level.FINER, "Server", "<init>", "Created AnLingXin = {0}, " +
-                    "AnLingXin Status = {1}", new Object[]{glassfish, glassfish.getStatus()});
+            logger.logp(Level.FINER, "Server", "<init>", "Created Astra = {0}, " +
+                    "Astra Status = {1}", new Object[]{glassfish, glassfish.getStatus()});
         } catch (Throwable ex) {
             throw new RuntimeException(ex);
         }
@@ -467,13 +467,13 @@ public class Server {
     public synchronized void start() throws LifecycleException {
         if(glassfish != null) {
             try {
-                if (glassfish.getStatus() != AnLingXin.Status.STARTED) {
+                if (glassfish.getStatus() != Astra.Status.STARTED) {
                     glassfish.start();
                 }
-            } catch (AnLingXinException e) {
+            } catch (AstraException e) {
                 throw new LifecycleException(e); // TODO(Sahoo): Proper Exception Handling
             }
-            logger.finer("AnLingXin has been started");
+            logger.finer("Astra has been started");
         }
     }
 
@@ -489,7 +489,7 @@ public class Server {
         try {
             if (glassfish != null) {
                 glassfish.stop();
-                logger.finer("AnLingXin has been stopped");
+                logger.finer("Astra has been stopped");
             }
             if (glassfishRuntime != null) {
                 glassfishRuntime.shutdown();

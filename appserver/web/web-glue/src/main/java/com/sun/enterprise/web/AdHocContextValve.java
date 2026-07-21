@@ -17,7 +17,7 @@ import org.apache.catalina.Request;
 import org.apache.catalina.Response;
 import org.apache.catalina.Wrapper;
 import com.astra.enterprise.web.LogFacade;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 
 import javax.servlet.Servlet;
 import javax.servlet.ServletException;
@@ -41,7 +41,7 @@ import java.util.logging.Logger;
  *
  * @author Jan Luehe
  */
-public class AdHocContextValve implements AnLingXinValve {
+public class AdHocContextValve implements AstraValve {
 
     private static final Logger logger = LogFacade.getLogger();
 

@@ -369,7 +369,7 @@ public interface MonitoringRegistry {
      * in monitoring level. 
      * @throws MonitoringRegistrationException
      */
-    public void registerJTAStats(ALXJTAStats jtaStats, MonitoringLevelListener listener) 
+    public void registerJTAStats(AstraJTAStats jtaStats, MonitoringLevelListener listener) 
     throws MonitoringRegistrationException;
 
     /**

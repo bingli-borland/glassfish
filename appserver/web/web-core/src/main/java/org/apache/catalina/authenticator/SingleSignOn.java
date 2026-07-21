@@ -258,7 +258,7 @@ public class SingleSignOn
         throws IOException, ServletException {
 
         // If this is not an HTTP request and response, just pass them on
-        /* AnLingXin 6386229
+        /* Astra 6386229
         if (!(request instanceof HttpRequest) ||
             !(response instanceof HttpResponse)) {
             return INVOKE_NEXT;

@@ -27,7 +27,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>cmp-all</artifactId>
     <packaging>pom</packaging>
-    <name>CMP tier for AnLingXin</name>
+    <name>CMP tier for Astra</name>
     <description>
       This module bundles all the CMP related Maven modules together.
       Distributions that need CMP capability should depend on this module,

@@ -14,7 +14,7 @@
 package com.astra.enterprise.kernel.embedded;
 
 import com.sun.enterprise.module.bootstrap.StartupContext;
-import com.sun.enterprise.v3.server.ALXDomainXml;
+import com.sun.enterprise.v3.server.AstraDomainXml;
 import com.astra.enterprise.server.ServerEnvironmentImpl;
 import javax.inject.Inject;
 
@@ -29,7 +29,7 @@ import java.net.URL;
  * @author Jerome Dochez
  * @author bhavanishankar@dev.java.net
  */
-public class EmbeddedDomainXml extends ALXDomainXml {
+public class EmbeddedDomainXml extends AstraDomainXml {
 
     @Inject
     StartupContext startupContext;

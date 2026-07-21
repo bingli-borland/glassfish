@@ -3,7 +3,7 @@
 
 
 ## Environment Details
-* AnLingXin Version (and build number):
+* Astra Version (and build number):
 * JDK version:
 * OS:
 * Database:

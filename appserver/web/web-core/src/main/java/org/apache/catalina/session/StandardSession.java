@@ -2302,7 +2302,7 @@ public class StandardSession
      * java.io.Serializable or
      * com.sun.enterprise.spi.io.BaseIndirectlySerializable, or if special
      * serialization logic for it exists. For example, in the case of
-     * AnLingXin, instances of javax.naming.Context are replaced with
+     * Astra, instances of javax.naming.Context are replaced with
      * corresponding instances of SerializableJNDIContext during serialization
      * (this is done by the specialized object outputstream returned by
      * the JavaEEObjectStreamFactory mechanism).

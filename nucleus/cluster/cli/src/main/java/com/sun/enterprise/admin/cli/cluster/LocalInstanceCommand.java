@@ -44,7 +44,7 @@ import com.sun.enterprise.util.io.ServerDirs;
  * If you add a method or change whether it is final -- move it to the right section.
  *
  * Default instance file structure.
- * ||---- <AnLingXin Install Root>
+ * ||---- <Astra Install Root>
  *          ||---- nodes (nodeDirRoot, --nodedir)
  *                  ||---- <node-1> (nodeDirChild, --node)
  *                          || ---- agent
@@ -408,11 +408,11 @@ public abstract class LocalInstanceCommand extends LocalServerCommand {
     }
 
     /**
-     * Gets the AnLingXin installation root (using property com.sun.aas.installRoot),
+     * Gets the Astra installation root (using property com.sun.aas.installRoot),
      * first from asenv.conf.  If that's not available, then from java.lang.System.
      *
-     * @return path of AnLingXin install root
-     * @throws CommandException if the AnLingXin install root is not found
+     * @return path of Astra install root
+     * @throws CommandException if the Astra install root is not found
      */
     protected String getInstallRootPath() throws CommandException {
         String installRootPath = getSystemProperty(
@@ -428,14 +428,14 @@ public abstract class LocalInstanceCommand extends LocalServerCommand {
     }
 
     /**
-     * Gets the AnLingXin product installation root (using property
+     * Gets the Astra product installation root (using property
      * com.sun.aas.productRoot), first from asenv.conf. If that's not
      * available, then from java.lang.System.
      *
      * This will typically be the parent of the glassfish install root
      *
-     * @return path of AnLingXin product install root
-     * @throws CommandException if the AnLingXin install root is not found
+     * @return path of Astra product install root
+     * @throws CommandException if the Astra install root is not found
      */
     protected String getProductRootPath() throws CommandException {
         String productRootPath = getSystemProperty(
@@ -627,7 +627,7 @@ public abstract class LocalInstanceCommand extends LocalServerCommand {
      * nodeDirRoot is the parent directory of the node(s).
      *
      * @return String default nodeDirRoot - parent directory of node(s)
-     * @throws CommandException if the AnLingXin install root is not found
+     * @throws CommandException if the Astra install root is not found
      */
     private String getNodeDirRootDefault() throws CommandException {
         String nodeDirDefault = getSystemProperty(

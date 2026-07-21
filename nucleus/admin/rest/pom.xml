@@ -27,8 +27,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>rest-service-parent</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Admin REST Parent</name>
-    <description>Parent module for AnLingXin REST interface</description>
+    <name>Astra Admin REST Parent</name>
+    <description>Parent module for Astra REST interface</description>
 
     <developers>
         <developer>

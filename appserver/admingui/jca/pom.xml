@@ -29,7 +29,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console Connectors Plugin</name>
-    <description>Connectors plugin bundle for AnLingXin Admin Console</description>
+    <description>Connectors plugin bundle for Astra Admin Console</description>
 
     <developers>
         <!-- See parent POM -->

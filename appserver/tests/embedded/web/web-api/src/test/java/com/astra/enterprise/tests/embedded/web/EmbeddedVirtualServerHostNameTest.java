@@ -36,18 +36,18 @@ import org.junit.Test;
  */
 public class EmbeddedVirtualServerHostNameTest {
 
-    static AnLingXin glassfish;
+    static Astra glassfish;
     static WebContainer embedded;
     static String contextRoot = "host";
     static int newPort = 9090;
     
     @BeforeClass
-    public static void setupServer() throws AnLingXinException {
+    public static void setupServer() throws AstraException {
 
-        AnLingXinRuntime runtime = AnLingXinRuntime.bootstrap();
-        AnLingXinProperties props = new AnLingXinProperties();
+        AstraRuntime runtime = AstraRuntime.bootstrap();
+        AstraProperties props = new AstraProperties();
         props.setPort("http-listener", 8080);
-        AnLingXin glassfish = runtime.newGlassFish(props);
+        Astra glassfish = runtime.newGlassFish(props);
         glassfish.start();
         embedded = glassfish.getService(WebContainer.class);
 
@@ -87,7 +87,7 @@ public class EmbeddedVirtualServerHostNameTest {
     } 
 
     @AfterClass
-    public static void shutdownServer() throws AnLingXinException {
+    public static void shutdownServer() throws AstraException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

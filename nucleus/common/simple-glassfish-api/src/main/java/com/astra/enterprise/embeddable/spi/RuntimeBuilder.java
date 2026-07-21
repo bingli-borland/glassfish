@@ -14,12 +14,12 @@
 package com.astra.enterprise.embeddable.spi;
 
 import com.astra.enterprise.embeddable.BootstrapProperties;
-import com.astra.enterprise.embeddable.AnLingXinException;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.AstraException;
+import com.astra.enterprise.embeddable.AstraRuntime;
 
 
 /**
- * This is an SPI for plugging in a AnLingXinRuntime.
+ * This is an SPI for plugging in a AstraRuntime.
  * <p/>
  * By default different implementations exist to provide different runtime
  * enviornment such as Felix/Equinox based or non-OSGi based runtime.
@@ -27,16 +27,16 @@ import com.astra.enterprise.embeddable.AnLingXinRuntime;
 public interface RuntimeBuilder {
 
     /**
-     * Builds a custom AnLingXinRuntime with the supplied bootstrap options
+     * Builds a custom AstraRuntime with the supplied bootstrap options
      *
      * @param options
      * @return
-     * @throws AnLingXinException
+     * @throws AstraException
      */
-    AnLingXinRuntime build(BootstrapProperties options) throws AnLingXinException;
+    AstraRuntime build(BootstrapProperties options) throws AstraException;
 
     /**
-     * Returns true if this RuntimeBuilder is capable of creating a AnLingXinRuntime
+     * Returns true if this RuntimeBuilder is capable of creating a AstraRuntime
      * for the supplied BootstrapProperties
      *
      * @param options

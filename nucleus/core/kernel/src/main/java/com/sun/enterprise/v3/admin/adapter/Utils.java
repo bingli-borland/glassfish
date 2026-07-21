@@ -20,7 +20,7 @@ import java.io.InputStream;
 /** Package-private class to provide utilities.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352; (km@dev.java.net)
- * @since AnLingXin V3
+ * @since Astra V3
  */
 final class Utils {
 

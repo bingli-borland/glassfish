@@ -25,7 +25,7 @@ import com.sun.enterprise.deployment.xml.TagNames;
 import com.astra.enterprise.ejb.deployment.EjbTagNames;
 import com.astra.enterprise.ejb.deployment.descriptor.*;
 import com.astra.enterprise.ejb.deployment.node.runtime.EjbBundleRuntimeNode;
-import com.astra.enterprise.ejb.deployment.node.runtime.ALXEjbBundleRuntimeNode;
+import com.astra.enterprise.ejb.deployment.node.runtime.AstraEjbBundleRuntimeNode;
 import com.astra.enterprise.security.common.Role;
 import org.jvnet.hk2.annotations.Service;
 import org.w3c.dom.Node;
@@ -70,7 +70,7 @@ public class EjbBundleNode extends AbstractBundleNode<EjbBundleDescriptorImpl> {
     public Map<String,Class> registerRuntimeBundle(final Map<String,String> publicIDToDTD, Map<String, List<Class>> versionUpgrades) {
         final Map<String,Class> result = new HashMap<String,Class>();
         result.put(EjbBundleRuntimeNode.registerBundle(publicIDToDTD), EjbBundleRuntimeNode.class);
-        result.put(ALXEjbBundleRuntimeNode.registerBundle(publicIDToDTD), ALXEjbBundleRuntimeNode.class);
+        result.put(AstraEjbBundleRuntimeNode.registerBundle(publicIDToDTD), AstraEjbBundleRuntimeNode.class);
         return result;
     }
 

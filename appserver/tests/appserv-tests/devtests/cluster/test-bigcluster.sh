@@ -198,7 +198,7 @@ create_hosted_nodes() {
 }
 
 install_hosted_nodes() {
-  echo Installing AnLingXin on nodes from hosted_nodes file...
+  echo Installing Astra on nodes from hosted_nodes file...
   asadmin install-node --installdir $INSTALL_LOC/alx `grep -v '^#' hosted-nodes | cut -d" " -f2`
 }
 

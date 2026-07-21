@@ -114,28 +114,28 @@ public class LogManagerService implements PostConstruct, PreDestroy, com.astra.e
     String fileHandlerFormatterDetail = "";
     String logFormatDateFormatDetail = "";
 
-    private static final String SERVER_LOG_FILE_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.file";
+    private static final String SERVER_LOG_FILE_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.file";
     private static final String HANDLER_PROPERTY = "handlers";
     private static final String HANDLER_SERVICES_PROPERTY = "handlerServices";
     private static final String CONSOLEHANDLER_FORMATTER_PROPERTY = "java.util.logging.ConsoleHandler.formatter";
-    private static final String GFFILEHANDLER_FORMATTER_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.formatter";
-    private static final String ROTATIONTIMELIMITINMINUTES_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.rotationTimelimitInMinutes";
-    private static final String FLUSHFREQUENCY_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.flushFrequency";
+    private static final String GFFILEHANDLER_FORMATTER_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.formatter";
+    private static final String ROTATIONTIMELIMITINMINUTES_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.rotationTimelimitInMinutes";
+    private static final String FLUSHFREQUENCY_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.flushFrequency";
     private static final String FILEHANDLER_LIMIT_PROPERTY = "java.util.logging.FileHandler.limit";
-    private static final String LOGTOCONSOLE_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.logtoConsole";
-    private static final String ROTATIONLIMITINBYTES_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.rotationLimitInBytes";
+    private static final String LOGTOCONSOLE_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.logtoConsole";
+    private static final String ROTATIONLIMITINBYTES_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.rotationLimitInBytes";
     private static final String USESYSTEMLOGGING_PROPERTY = "com.sun.enterprise.server.logging.SyslogHandler.useSystemLogging";
     private static final String FILEHANDLER_COUNT_PROPERTY = "java.util.logging.FileHandler.count";
-    private static final String RETAINERRORSSTATICTICS_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.retainErrorsStasticsForHours";
+    private static final String RETAINERRORSSTATICTICS_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.retainErrorsStasticsForHours";
     private static final String LOG4J_VERSION_PROPERTY = "log4j.logger.org.hibernate.validator.util.Version";
-    private static final String MAXHISTORY_FILES_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.maxHistoryFiles";
-    private static final String ROTATIONONDATECHANGE_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.rotationOnDateChange";
+    private static final String MAXHISTORY_FILES_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.maxHistoryFiles";
+    private static final String ROTATIONONDATECHANGE_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.rotationOnDateChange";
     private static final String FILEHANDLER_PATTERN_PROPERTY = "java.util.logging.FileHandler.pattern";
     private static final String FILEHANDLER_FORMATTER_PROPERTY = "java.util.logging.FileHandler.formatter";
-    private static final String LOGFORMAT_DATEFORMAT_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.logFormatDateFormat";
+    private static final String LOGFORMAT_DATEFORMAT_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.logFormatDateFormat";
 
-    final static String EXCLUDE_FIELDS_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.excludeFields";
-    final static String MULTI_LINE_MODE_PROPERTY = "com.sun.enterprise.server.logging.ALXFileHandler.multiLineMode";
+    final static String EXCLUDE_FIELDS_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.excludeFields";
+    final static String MULTI_LINE_MODE_PROPERTY = "com.sun.enterprise.server.logging.AstraFileHandler.multiLineMode";
 
     private String RECORD_BEGIN_MARKER = "[#|";
     private String RECORD_END_MARKER = "|#]";
@@ -286,7 +286,7 @@ public class LogManagerService implements PostConstruct, PreDestroy, com.astra.e
             if (formatterClassName.equals(UniformLogFormatter.class.getName())) {
                 // used to support UFL formatter in GF.
                 UniformLogFormatter formatter = new UniformLogFormatter();
-                String cname = "com.sun.enterprise.server.logging.ALXFileHandler";
+                String cname = "com.sun.enterprise.server.logging.AstraFileHandler";
                 recordBeginMarker = props.get(cname + ".logFormatBeginMarker");
                 if (recordBeginMarker == null || ("").equals(recordBeginMarker)) {
                     LOGGER.log(Level.FINE, "Record begin marker is not a proper value so using default.");
@@ -604,7 +604,7 @@ public class LogManagerService implements PostConstruct, PreDestroy, com.astra.e
 
     private Collection<Handler> getHandlerServices() {
         Set<String> handlerServicesSet = new HashSet<String>();
-        handlerServicesSet.add(ALXFileHandler.class.getName());
+        handlerServicesSet.add(AstraFileHandler.class.getName());
         String[] handlerServicesArray = handlerServices.split(",");
         for (String handlerService : handlerServicesArray) {
             handlerServicesSet.add(handlerService);
@@ -612,14 +612,14 @@ public class LogManagerService implements PostConstruct, PreDestroy, com.astra.e
         List<Handler> handlers = habitat.getAllServices(Handler.class);
         List<Handler> result = new ArrayList<Handler>();
         List<Handler> customHandlers = new ArrayList<Handler>();
-        ALXFileHandler gfFileHandler = null;
+        AstraFileHandler gfFileHandler = null;
         for (Handler handler: handlers) {
             String handlerClassName = handler.getClass().getName();
             if (handlerServicesSet.contains(handlerClassName )) {
                 result.add(handler);
             }
-            if (handlerClassName.equals(ALXFileHandler.class.getName())) {
-                gfFileHandler = (ALXFileHandler) handler;
+            if (handlerClassName.equals(AstraFileHandler.class.getName())) {
+                gfFileHandler = (AstraFileHandler) handler;
             } else {
                 customHandlers.add(handler);
             }
@@ -643,7 +643,7 @@ public class LogManagerService implements PostConstruct, PreDestroy, com.astra.e
     }
 
     private Formatter getCustomFormatter(String formatterClassName, 
-            ALXFileHandler gfFileHandler) 
+            AstraFileHandler gfFileHandler) 
     {
         try {
             Class customFormatterClass = 

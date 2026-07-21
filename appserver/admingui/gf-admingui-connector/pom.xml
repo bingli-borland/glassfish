@@ -30,7 +30,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console Integration</name>
-    <description>AnLingXin Admin Console Integration</description>
+    <description>Astra Admin Console Integration</description>
 
     <developers>
         <!-- See parent POM -->

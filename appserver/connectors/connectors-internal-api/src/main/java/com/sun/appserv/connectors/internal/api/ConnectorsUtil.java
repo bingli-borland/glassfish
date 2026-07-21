@@ -734,7 +734,7 @@ public class ConnectorsUtil {
     }
 
     /**
-     * AnLingXin (Embedded) Uber jar will have .rar bundled in it.
+     * Astra (Embedded) Uber jar will have .rar bundled in it.
      * This method will extract the .rar from the uber jar into specified directory.
      * As of now, this method is only used in EMBEDDED mode
      * @param fileName rar-directory-name

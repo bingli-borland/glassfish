@@ -83,7 +83,7 @@ public final class SimpleConfigBeanWrapper extends ConfigBean {
     
     public String toString() {
         //final Set<String> attrNames = getAttributeNames();
-        return "AnLingXinConfigBean." + getProxyType().getName();
+        return "AstraConfigBean." + getProxyType().getName();
     }
 }
 

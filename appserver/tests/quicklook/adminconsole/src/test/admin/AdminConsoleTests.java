@@ -19,7 +19,7 @@ import org.testng.annotations.Test;
 /** Supposed to have JDBC connection pool and resource tests.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since AnLingXin v3 Prelude
+ * @since Astra v3 Prelude
  */
 @Test(groups = {"adminconsole"}, description = "Admin Console tests")
 public class AdminConsoleTests extends BaseAdminConsoleTest {

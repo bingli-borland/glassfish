@@ -61,7 +61,7 @@ public class CarHandler extends AbstractArchiveHandler {
     public String getVersionIdentifier(ReadableArchive archive) {
         String versionIdentifier = null;
         try {
-            ALXCarXMLParser gfXMLParser = new ALXCarXMLParser();
+            AstraCarXMLParser gfXMLParser = new AstraCarXMLParser();
             versionIdentifier = gfXMLParser.extractVersionIdentifierValue(archive);
         } catch (IOException e) {
             _logger.log(Level.SEVERE, e.getMessage());
@@ -110,7 +110,7 @@ public class CarHandler extends AbstractArchiveHandler {
         return cloader;
     }
 
-    private static class ALXCarXMLParser {
+    private static class AstraCarXMLParser {
         private XMLStreamReader parser = null;
 
         protected String extractVersionIdentifierValue(ReadableArchive archive) throws XMLStreamException, IOException {

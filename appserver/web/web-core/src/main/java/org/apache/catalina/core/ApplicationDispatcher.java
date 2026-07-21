@@ -539,7 +539,7 @@ public final class ApplicationDispatcher
         wrapResponse(state);
 
         // Handle a non-HTTP include
-        /* AnLingXin 6386229
+        /* Astra 6386229
         if (!(request instanceof HttpServletRequest) ||
             !(response instanceof HttpServletResponse)) {
 
@@ -560,10 +560,10 @@ public final class ApplicationDispatcher
         // Handle an HTTP named dispatcher include
         else if (name != null) {
         */
-        // START AnLingXin 6386229
+        // START Astra 6386229
         // Handle an HTTP named dispatcher include
         if (name != null) {
-        // END AnLingXin 6386229
+        // END Astra 6386229
             ApplicationHttpRequest wrequest = (ApplicationHttpRequest)wrapRequest(state);
             wrequest.setAttribute(Globals.NAMED_DISPATCHER_ATTR, name);
             if (servletPath != null)

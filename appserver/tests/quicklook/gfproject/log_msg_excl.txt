@@ -32,12 +32,12 @@ ShoalLogger
 # Grizzly start-up message
 Grizzly Framework 
 
-# AnLingXin start-up messages
+# Astra start-up messages
 # Common messages have [^\w] appended to reduce hits when used in other messages.
 Successfully launched
 JVM invocation command line
-Running AnLingXin Version
-AnLingXin Server Open Source Edition
+Running Astra Version
+Astra Server Open Source Edition
 
 
 # No need to log following log level messages

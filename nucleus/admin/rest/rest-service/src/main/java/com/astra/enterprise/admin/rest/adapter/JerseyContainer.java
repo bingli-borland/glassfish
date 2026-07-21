@@ -28,7 +28,7 @@ import org.glassfish.grizzly.http.server.Response;
  */
 public interface JerseyContainer {
     // TODO(Sahoo): Abstract out Request and Response instead of using Grizzly Request and Response.
-    // It requires more effort than just interface, because many other places in AnLingXin admin infrastructure,
+    // It requires more effort than just interface, because many other places in Astra admin infrastructure,
     // we reference Grizzly directly.
     void service(Request request, Response response) throws Exception;
 }

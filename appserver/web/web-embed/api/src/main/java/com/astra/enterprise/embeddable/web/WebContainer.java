@@ -18,7 +18,7 @@ import java.util.Collection;
 import java.util.logging.Level;
 
 import com.astra.enterprise.embeddable.web.config.WebContainerConfig;
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AstraException;
 
 /**
  * Class representing an embedded web container, which supports the
@@ -26,20 +26,20 @@ import com.astra.enterprise.embeddable.AnLingXinException;
  * and virtual servers, and the registration of static and dynamic
  * web resources into the URI namespace.
  * 
- * WebContainer service can be accessed using AnLingXin instance.
+ * WebContainer service can be accessed using Astra instance.
  *
  * <p/> Usage example:
  *
  * <pre>
- *      // Create and start AnLingXin
- *      AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
+ *      // Create and start Astra
+ *      Astra glassfish = AstraRuntime.bootstrap().newGlassFish();
  *      glassfish.start();
  *
  *      // Access WebContainer
  *      WebContainer container = glassfish.getService(WebContainer.class);
  *
  *      // Create and add {@link WebListener}
- *      // By default, when AnLingXin Embedded Server starts, no web listener is enabled
+ *      // By default, when Astra Embedded Server starts, no web listener is enabled
  *      WebListener listener = container.createWebListener("listener-1", HttpListener.class);
  *      listener.setPort(8080);
  *      container.addWebListener(listener);
@@ -50,7 +50,7 @@ import com.astra.enterprise.embeddable.AnLingXinException;
  *      container.addContext(context, "contextroot_to_register");
  *
  *      // Create and add {@link VirtualServer}
- *      // By default, when AnLingXin Embedded Server starts,
+ *      // By default, when Astra Embedded Server starts,
  *      // a virtual server named server starts automatically.
  *      VirtualServer virtualServer = (VirtualServer)
  *          container.createVirtualServer("embedded-server", new File(docroot_of_VirtualServer));
@@ -148,11 +148,11 @@ public interface WebContainer {
      *
      * @throws ConfigException if a <tt>Context</tt> already exists
      * at the given context root on <tt>VirtualServer</tt>
-     * @throws AnLingXinException if the given <tt>context</tt> fails
+     * @throws AstraException if the given <tt>context</tt> fails
      * to be started
      */
     public void addContext(Context context, String contextRoot)
-        throws ConfigException, AnLingXinException;
+        throws ConfigException, AstraException;
 
     /**
      * Stops the given <tt>Context</tt> and removes it from all
@@ -160,11 +160,11 @@ public interface WebContainer {
      *
      * @param context the <tt>Context</tt> to be stopped and removed
      *
-     * @throws AnLingXinException if an error occurs during the stopping
+     * @throws AstraException if an error occurs during the stopping
      * or removal of the given <tt>context</tt>
      */
     public void removeContext(Context context)
-        throws ConfigException, AnLingXinException;
+        throws ConfigException, AstraException;
 
     /**
      * Creates a <tt>WebListener</tt> from the given class type and
@@ -213,11 +213,11 @@ public interface WebContainer {
      * @throws ConfigException if a <tt>WebListener</tt> with the
      * same id has already been registered with this
      * <tt>WebContainer</tt>
-     * @throws AnLingXinException if the given <tt>webListener</tt> fails
+     * @throws AstraException if the given <tt>webListener</tt> fails
      * to be started
      */
     public void addWebListener(WebListener webListener)
-        throws ConfigException, AnLingXinException;
+        throws ConfigException, AstraException;
 
     /**
      * Finds the <tt>WebListener</tt> with the given id.
@@ -246,11 +246,11 @@ public interface WebContainer {
      * @param webListener the <tt>WebListener</tt> to be stopped
      * and removed
      *
-     * @throws AnLingXinException if an error occurs during the stopping
+     * @throws AstraException if an error occurs during the stopping
      * or removal of the given <tt>webListener</tt>
      */
     public void removeWebListener(WebListener webListener)
-        throws AnLingXinException;
+        throws AstraException;
 
     /**
      * Creates a <tt>VirtualServer</tt> with the given id and docroot, and
@@ -289,11 +289,11 @@ public interface WebContainer {
      * @throws ConfigException if a <tt>VirtualServer</tt> with the
      * same id has already been registered with this
      * <tt>WebContainer</tt>
-     * @throws AnLingXinException if the given <tt>virtualServer</tt> fails
+     * @throws AstraException if the given <tt>virtualServer</tt> fails
      * to be started
      */
     public void addVirtualServer(VirtualServer virtualServer)
-        throws ConfigException, AnLingXinException;
+        throws ConfigException, AstraException;
 
     /**
      * Finds the <tt>VirtualServer</tt> with the given id.
@@ -322,11 +322,11 @@ public interface WebContainer {
      * @param virtualServer the <tt>VirtualServer</tt> to be stopped
      * and removed
      *
-     * @throws AnLingXinException if an error occurs during the stopping
+     * @throws AstraException if an error occurs during the stopping
      * or removal of the given <tt>virtualServer</tt>
      */
     public void removeVirtualServer(VirtualServer virtualServer)
-        throws AnLingXinException;
+        throws AstraException;
     
     /**
      * Sets log level

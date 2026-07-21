@@ -293,7 +293,7 @@ public class SSHNodeTest extends SshBaseDevTest {
         report("ssh-node-setupssh", asadmin("setup-ssh",
                         "--sshuser", sshUser,
                         remoteHost));
-        System.out.printf("Installing AnLingXin onto %s:%s\n",
+        System.out.printf("Installing Astra onto %s:%s\n",
                 remoteHost, remoteInstallDir);
         report("ssh-node-installnode", asadmin("install-node",
                         "--installdir", remoteInstallDir,
@@ -303,14 +303,14 @@ public class SSHNodeTest extends SshBaseDevTest {
     }
 
     private void doUnInstall() {
-        System.out.printf("Uninstalling AnLingXin from %s:%s\n",
+        System.out.printf("Uninstalling Astra from %s:%s\n",
                 remoteHost, remoteInstallDir);
         report("ssh-node-uninstallnode", asadmin("uninstall-node",
                         "--installdir", remoteInstallDir,
                         "--sshuser", sshUser,
                         "--force",
                         remoteHost));
-        System.out.printf("You may need to manually remove traces of AnLingXin from %s:%s\n",
+        System.out.printf("You may need to manually remove traces of Astra from %s:%s\n",
                 remoteHost, remoteInstallDir);
         return;
     }

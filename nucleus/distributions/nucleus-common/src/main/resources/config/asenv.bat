@@ -22,17 +22,17 @@ REM  Although the lines in this file are formatted as environment
 REM  variable assignments, this file is NOT typically invoked as a script
 REM  from another script to define these variables.  Rather, this file is read
 REM  and processed by a server as it starts up.  That scanning code resolves
-REM  the relative paths against the AnLingXin installation directory.
+REM  the relative paths against the Astra installation directory.
 REM
 REM  Yet, this file is also where users of earlier versions have sometimes added
-REM  a definition of AS_JAVA to control which version of Java AnLingXin
+REM  a definition of AS_JAVA to control which version of Java Astra
 REM  should use.  As a result, in order to run a user-specified version of Java,
 REM  the asadmin and appclient scripts do indeed invoke this file as a
 REM  script - but ONLY to define AS_JAVA.  Any calling script should not
 REM  rely on the other settings because the relative paths will be resolved
 REM  against the current directory when the calling script is run, not the
-REM  installation directory of AnLingXin, and such resolution will not work
-REM  correctly unless the script happens to be run from the AnLingXin installation
+REM  installation directory of Astra, and such resolution will not work
+REM  correctly unless the script happens to be run from the Astra installation
 REM  directory.
 REM
 

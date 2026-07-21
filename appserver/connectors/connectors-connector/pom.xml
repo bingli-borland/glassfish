@@ -26,8 +26,8 @@
     <artifactId>alx-connectors-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>AnLingXin Connectors Connector</name>
-    <description>Connector (gluecode) for AnLingXin Java EE Connector Architecture Runtime</description>
+    <name>Astra Connectors Connector</name>
+    <description>Connector (gluecode) for Astra Java EE Connector Architecture Runtime</description>
 
     <developers>
         <developer>

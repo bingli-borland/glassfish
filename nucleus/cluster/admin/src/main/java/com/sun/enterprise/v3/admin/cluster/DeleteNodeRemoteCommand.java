@@ -117,7 +117,7 @@ public abstract class DeleteNodeRemoteCommand implements AdminCommand {
         ci.parameters(map);
         ci.execute();
 
-        //uninstall AnLingXin after deleting the node
+        //uninstall Astra after deleting the node
         if (uninstall) {
             boolean s = uninstallNode(context, info, node);
             if (!s && !force) {

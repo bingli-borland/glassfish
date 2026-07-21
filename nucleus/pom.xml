@@ -30,7 +30,7 @@
     <artifactId>alx-nucleus-parent</artifactId>
     <version>1.0</version>
     <packaging>pom</packaging>
-    <name>AnLingXin Nucleus Project</name>
+    <name>Astra Nucleus Project</name>
 
     <description>Glassfish Nucleus Project</description>
     <url>https://projects.eclipse.org/projects/ee4j.glassfish</url>

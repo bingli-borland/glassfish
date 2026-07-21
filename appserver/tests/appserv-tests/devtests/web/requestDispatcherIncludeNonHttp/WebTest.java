@@ -42,7 +42,7 @@ public class WebTest {
     }
     
     public static void main(String[] args) {
-        stat.addDescription("Unit test for AnLingXin IT 10641");
+        stat.addDescription("Unit test for Astra IT 10641");
         WebTest webTest = new WebTest(args);
         try {
             webTest.doTest();

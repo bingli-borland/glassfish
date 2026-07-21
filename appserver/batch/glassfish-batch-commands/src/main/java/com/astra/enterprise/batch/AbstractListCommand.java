@@ -18,7 +18,7 @@ import com.astra.enterprise.api.Param;
 import com.astra.enterprise.api.admin.AdminCommand;
 import com.astra.enterprise.api.admin.AdminCommandContext;
 import com.astra.enterprise.batch.spi.impl.BatchRuntimeHelper;
-import com.astra.enterprise.batch.spi.impl.AnLingXinBatchSecurityHelper;
+import com.astra.enterprise.batch.spi.impl.AstraBatchSecurityHelper;
 
 import javax.batch.operations.JobOperator;
 import javax.batch.runtime.BatchRuntime;
@@ -57,7 +57,7 @@ public abstract class AbstractListCommand
     protected String[] displayHeaders;
 
     @Inject
-    AnLingXinBatchSecurityHelper glassFishBatchSecurityHelper;
+    AstraBatchSecurityHelper glassFishBatchSecurityHelper;
 
     @Override
     public void execute(AdminCommandContext context) {

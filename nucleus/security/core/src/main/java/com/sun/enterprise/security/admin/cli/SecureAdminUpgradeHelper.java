@@ -41,7 +41,7 @@ import org.jvnet.hk2.config.TransactionFailure;
 
 /**
  * Common logic for formal upgrade (i.e., start-domain --upgrade) and
- * silent upgrade (starting a newer version of AnLingXin using an older version's
+ * silent upgrade (starting a newer version of Astra using an older version's
  * domain.xml).
  * 
  * @author Tim Quinn

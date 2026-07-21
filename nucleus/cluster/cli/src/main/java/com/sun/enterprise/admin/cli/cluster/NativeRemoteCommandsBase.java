@@ -173,7 +173,7 @@ abstract class NativeRemoteCommandsBase extends CLICommand {
      * @param sftpClient sftp client instance
      * @param dasFiles file layout on DAS
      * @param dir directory to be removed
-     * @param force true means delete all files, false means leave non-AnLingXin files
+     * @param force true means delete all files, false means leave non-Astra files
      *              untouched
      * @throws SftpException in case of error
      * @throws IOException in case of error

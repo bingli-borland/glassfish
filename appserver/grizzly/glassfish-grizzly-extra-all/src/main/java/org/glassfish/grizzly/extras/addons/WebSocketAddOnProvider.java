@@ -50,7 +50,7 @@ public class WebSocketAddOnProvider extends WebSocketAddOn implements ConfigAwar
 
     @Override
     protected WebSocketFilter createWebSocketFilter() {
-        return new AnLingXinWebSocketFilter(mapper, getTimeoutInSeconds());
+        return new AstraWebSocketFilter(mapper, getTimeoutInSeconds());
     }
 
     private static Mapper getMapper(final ServiceLocator habitat,
@@ -76,10 +76,10 @@ public class WebSocketAddOnProvider extends WebSocketAddOn implements ConfigAwar
         return null;
     }
     
-    private static class AnLingXinWebSocketFilter extends WebSocketFilter {
+    private static class AstraWebSocketFilter extends WebSocketFilter {
         private final Mapper mapper;
         
-        public AnLingXinWebSocketFilter(final Mapper mapper,
+        public AstraWebSocketFilter(final Mapper mapper,
                 long wsTimeoutInSeconds) {
             super(wsTimeoutInSeconds);
             this.mapper = mapper;

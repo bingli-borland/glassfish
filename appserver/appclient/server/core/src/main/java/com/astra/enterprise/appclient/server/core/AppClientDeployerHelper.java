@@ -209,7 +209,7 @@ public abstract class AppClientDeployerHelper {
     public abstract URI appClientUserURI(DeploymentContext dc);
 
     /**
-     * Returns the URI to be used for the AnLingXin-AppClient manifest entry
+     * Returns the URI to be used for the Astra-AppClient manifest entry
      * in the facade.
      * 
      * @param dc

@@ -68,7 +68,7 @@ public class RestTest {
 
     protected HttpURLConnection getConnection(String url) throws IOException {
         HttpURLConnection connection = (HttpURLConnection) new URL(url).openConnection();
-        connection.setRequestProperty("X-AnLingXin-3", "true");
+        connection.setRequestProperty("X-Astra-3", "true");
         connection.setRequestProperty("X-Requested-By", "dummy");
         return connection;
     }

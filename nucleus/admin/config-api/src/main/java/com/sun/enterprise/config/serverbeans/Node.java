@@ -103,7 +103,7 @@ public interface Node extends ConfigBeanProxy, Named, ReferenceContainer, RefCon
     void setNodeHost(String value) throws PropertyVetoException;
 
     /**
-     * points to a AnLingXin installation root
+     * points to a Astra installation root
      *
      * @return value of install-dir
      */
@@ -111,7 +111,7 @@ public interface Node extends ConfigBeanProxy, Named, ReferenceContainer, RefCon
     String getInstallDir();
 
     /**
-     * Sets the value of install-dir, the AnLingXin installation root.
+     * Sets the value of install-dir, the Astra installation root.
      *
      * @param value allowed object is
      *              {@link String }
@@ -258,7 +258,7 @@ public interface Node extends ConfigBeanProxy, Named, ReferenceContainer, RefCon
                 return nodeDir;
             }
             // node-dir is relative. Make it absolute. We root it under the
-            // AnLingXin root install directory.
+            // Astra root install directory.
             String installDir = node.getInstallDir();
             File installRootFile = new File(installDir, "alx");
             File absoluteNodeDirFile = new File(installRootFile, nodeDir);

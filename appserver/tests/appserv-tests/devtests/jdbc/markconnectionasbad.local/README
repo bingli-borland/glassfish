@@ -53,9 +53,9 @@ the expected behavior (whether getConnection() should succeed or fail) and based
 behavior and actual behavior test status (PASS/FAIL) is determined.
 
 Refer client/Client.java test5() :  3 variants
-a) request to get one local-tx unshareable connection  (allowed by AnLingXin)
-b) request to get multipe local-tx unshareable connections (must be rejected by AnLingXin)
-c) request to get multipe(5) local-tx unshareable connections (must be rejected by AnLingXin)
+a) request to get one local-tx unshareable connection  (allowed by Astra)
+b) request to get multipe local-tx unshareable connections (must be rejected by Astra)
+c) request to get multipe(5) local-tx unshareable connections (must be rejected by Astra)
 
 -------------------------------------------------------------------------------------
 

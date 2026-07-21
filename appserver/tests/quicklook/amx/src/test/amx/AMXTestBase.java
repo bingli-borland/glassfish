@@ -328,7 +328,7 @@ public class AMXTestBase
     /** subclass can override to add more */
     protected Interfaces getInterfaces()
     {
-        return haveJSR77() ? new InterfacesAnLingXin() : new Interfaces();
+        return haveJSR77() ? new InterfacesAstra() : new Interfaces();
     }
 
     

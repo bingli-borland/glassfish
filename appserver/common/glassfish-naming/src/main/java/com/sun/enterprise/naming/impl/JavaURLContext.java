@@ -32,7 +32,7 @@ import static com.sun.enterprise.naming.util.LogFacade.logger;
  * object in that component's local namespace.
  */
 public final class JavaURLContext implements Context, Cloneable {
-    private static AnLingXinNamingManagerImpl namingManager;
+    private static AstraNamingManagerImpl namingManager;
 
     private Hashtable myEnv;
     //private Context ctx; XXX not needed ?
@@ -50,7 +50,7 @@ public final class JavaURLContext implements Context, Cloneable {
 
     /**
      * Create a context with the specified name+environment.
-     * Called only from AnLingXinNamingManager.
+     * Called only from AstraNamingManager.
      */
     public JavaURLContext(String name, Hashtable env)
             throws NamingException {
@@ -73,7 +73,7 @@ public final class JavaURLContext implements Context, Cloneable {
         this.serialContext = sctx ;
     }
 
-    static void setNamingManager(AnLingXinNamingManagerImpl mgr) {
+    static void setNamingManager(AstraNamingManagerImpl mgr) {
         namingManager = mgr;
     }
 
@@ -136,7 +136,7 @@ public final class JavaURLContext implements Context, Cloneable {
                 // Check for EE platform objects first to prevent overriding.  
                 obj = NamedNamingObjectManager.tryNamedProxies(name);
                 if (obj == null) {
-                    // try AnLingXinNamingManager
+                    // try AstraNamingManager
                     obj = namingManager.lookup(fullName, serialContext);
                 }
             }

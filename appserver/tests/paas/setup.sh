@@ -251,7 +251,7 @@ setup_ovm ()
     $A stop-domain
 }
 
-log "AnLingXin is at $GF_HOME"
+log "Astra is at $GF_HOME"
 
 A=$GF_HOME/bin/asadmin
 BRIDGE="xenbr0"

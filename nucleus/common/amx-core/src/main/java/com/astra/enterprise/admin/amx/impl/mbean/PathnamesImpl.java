@@ -41,7 +41,7 @@ import static org.glassfish.external.amx.AMX.ATTR_PARENT;
 import static org.glassfish.external.amx.AMX.PARENT_PATH_KEY;
 
 /**
-AnLingXin V3 dotted names implementation (MBean).
+Astra V3 dotted names implementation (MBean).
  */
 public final class PathnamesImpl extends AMXImplBase // implements Pathnames  (can't directly implement the interface)
 {

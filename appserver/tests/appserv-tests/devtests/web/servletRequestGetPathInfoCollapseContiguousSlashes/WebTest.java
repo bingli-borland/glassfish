@@ -41,7 +41,7 @@ public class WebTest {
     
     public static void main(String[] args) {
 
-        stat.addDescription("Unit test for AnLingXin issue 3505");
+        stat.addDescription("Unit test for Astra issue 3505");
         WebTest webTest = new WebTest(args);
 
         try {

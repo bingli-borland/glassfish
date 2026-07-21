@@ -385,15 +385,15 @@ final class StandardWrapperValve extends ValveBase {
 
         ServletResponse sresponse = response.getResponse();
         
-        /* AnLingXin 6386229
+        /* Astra 6386229
         if (sresponse instanceof HttpServletResponse)
             ((HttpServletResponse) sresponse).setStatus
                 (HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
         */
-        // START AnLingXin 6386229
+        // START Astra 6386229
         ((HttpServletResponse) sresponse).setStatus
             (HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
-        // END AnLingXin 6386229
+        // END Astra 6386229
     }
 
     // Don't register in JMX

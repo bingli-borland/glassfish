@@ -32,7 +32,7 @@ import com.astra.enterprise.deployment.common.RootDeploymentDescriptor;
 import com.astra.enterprise.persistence.jpa.ProviderContainerContractInfoBase;
 
 /**
- * Implements the internal AnLingXin interface which all persistence provider
+ * Implements the internal Astra interface which all persistence provider
  * containers must.
  *
  * @author tjquinn

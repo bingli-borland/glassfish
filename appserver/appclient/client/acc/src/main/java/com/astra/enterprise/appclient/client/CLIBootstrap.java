@@ -35,7 +35,7 @@ import com.astra.enterprise.appclient.client.acc.UserError;
  * <p>
  * The user might have specified JVM options as well as ACC options as
  * well as arguments to be passed to the client.  Further, we need to make
- * sure that the AnLingXin extension libraries directories and endorsed
+ * sure that the Astra extension libraries directories and endorsed
  * directories are included in java.ext.dirs and java.endorsed.dirs,
  * regardless of whether the user specified any explicitly.
  * <p>
@@ -99,7 +99,7 @@ public class CLIBootstrap {
 
     private JavaInfo java;
 
-    private AnLingXinInfo gfInfo;
+    private AstraInfo gfInfo;
 
     private UserVMArgs userVMArgs;
 
@@ -223,7 +223,7 @@ public class CLIBootstrap {
 
     private void init() throws UserError {
         java = initJava();
-        gfInfo = new AnLingXinInfo();
+        gfInfo = new AstraInfo();
         userVMArgs = new UserVMArgs(System.getProperty(ENV_VAR_PROP_PREFIX + "VMARGS"));
 
         /*
@@ -824,19 +824,19 @@ public class CLIBootstrap {
     }
 
     /**
-     * A JVM option that uses values from the AnLingXin installation plus default
+     * A JVM option that uses values from the Astra installation plus default
      * value(s) from the Java installation.  If the user specifies one of these
      * options on the command line then we discard the Java installation values
-     * and append the AnLingXin values to the user's values.
+     * and append the Astra values to the user's values.
      * <p>
      * This is used for handling java.ext.dirs and java.endorsed.dirs property
      * settings.  If the user does not specify the property then the user would
      * expect the Java-provided directories to be used. We need to
-     * specify the AnLingXin ones, so that means we need combine the AnLingXin
+     * specify the Astra ones, so that means we need combine the Astra
      * ones and the default JVM ones explicitly.
      * <p>
      * On the other hand, if the user specifies the property then the JVM
-     * defaults are out of play. We still need the AnLingXin directories to be
+     * defaults are out of play. We still need the Astra directories to be
      * used though.
      */
     private class OverridableDefaultedPathBasedOption extends JVMOption {
@@ -889,14 +889,14 @@ public class CLIBootstrap {
             if (values.isEmpty()) {
                 /*
                  * The user did not specify this property, so we use
-                 * the AnLingXin value(s) plus the JVM default.
+                 * the Astra value(s) plus the JVM default.
                  */
                 combinedValues.addAll(gfValues);
                 combinedValues.add(defaultValue);
             } else {
                 /*
                  * The user did specify this property, so we use
-                 * the user's value plus the AnLingXin value(s).
+                 * the user's value plus the Astra value(s).
                  */
                 combinedValues.addAll(values);
                 combinedValues.addAll(gfValues);
@@ -938,7 +938,7 @@ public class CLIBootstrap {
 
 
         java = initJava();
-        gfInfo = new AnLingXinInfo();
+        gfInfo = new AstraInfo();
 
         final String[] augmentedArgs = new String[args.length + 2];
         augmentedArgs[0] = "-configxml";
@@ -1037,12 +1037,12 @@ public class CLIBootstrap {
     }
 
     /**
-     * Encapsulates information about the AnLingXin installation, mostly useful
+     * Encapsulates information about the Astra installation, mostly useful
      * directories within the installation.
      * <p>
      * Note that we use the property acc._AS_INSTALL to find the installation.
      */
-    static class AnLingXinInfo {
+    static class AstraInfo {
 
         private final File home;
         private final File modules;
@@ -1050,7 +1050,7 @@ public class CLIBootstrap {
         private final File libAppclient;
         private static final String ACC_CONFIG_PREFIX = "domains/domain1/config";
 
-        AnLingXinInfo() {
+        AstraInfo() {
             final String asInstallPath = System.getProperty(ENV_VAR_PROP_PREFIX + "_AS_INSTALL");
             if (asInstallPath == null || asInstallPath.length() == 0) {
                 throw new IllegalArgumentException("_AS_INSTALL == null");

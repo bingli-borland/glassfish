@@ -18,15 +18,15 @@
 -->
 
 <!--
-    This ant script runs TestNG to manage tests in a AnLingXin deployment devtest
+    This ant script runs TestNG to manage tests in a Astra deployment devtest
     directory.  Note that this script expects:
  
     -  Environment variables:
-        APS_HOME should point to the AnLingXin appserv-tests directory
+        APS_HOME should point to the Astra appserv-tests directory
         JAVA_HOME should point to the JDK to be used for testing
         
     - The TestNG jar file be placed at ${APS_HOME}/lib with the name testng.jar.  
-    In the near future the TestNG jar may become available from the AnLingXin 
+    In the near future the TestNG jar may become available from the Astra 
     site.  Until then testers who wish to use it should download it themselves
     from http://www.testng.org and copy the jar file from that download as 
     testng.jar into ${APS_HOME}/lib.
@@ -38,7 +38,7 @@
     reside in a package that ends with .testng so the testng task below can
     efficiently select which .class files to check for TestNG annotations.
 
-    Such classes may extend DeploymentTest (in the AnLingXin repository at 
+    Such classes may extend DeploymentTest (in the Astra repository at 
     ${APS_HOME}/devtests/deployment/DeploymentTest.java) if they wish but 
     they are not required to do so.
     

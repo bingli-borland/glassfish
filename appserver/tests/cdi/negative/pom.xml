@@ -32,7 +32,7 @@
     <packaging>pom</packaging>
     <version>1.0</version>
 
-    <name>AnLingXin CDI Negative Tests</name>  
+    <name>Astra CDI Negative Tests</name>  
     <modules>
         <module>normalScopeWithFinal</module>
         <module>runner</module>

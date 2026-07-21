@@ -32,7 +32,7 @@ import javax.sql.DataSource;
 //import com.sun.enterprise.connectors.ConnectorRuntime;
 import com.sun.appserv.connectors.internal.api.ConnectorRuntime;
 
-import com.sun.enterprise.universal.ALXBase64Encoder;
+import com.sun.enterprise.universal.AstraBase64Encoder;
 
 import javax.security.auth.login.LoginException;
 import com.sun.enterprise.security.auth.realm.IASRealm;
@@ -466,7 +466,7 @@ public final class JDBCRealm extends DigestRealmBase {
     }
 
     private String base64Encode(byte[] bytes) {
-        ALXBase64Encoder encoder = new ALXBase64Encoder();
+        AstraBase64Encoder encoder = new AstraBase64Encoder();
         return encoder.encode(bytes);
 
         

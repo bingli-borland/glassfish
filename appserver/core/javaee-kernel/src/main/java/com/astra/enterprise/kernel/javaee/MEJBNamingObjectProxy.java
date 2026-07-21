@@ -18,7 +18,7 @@ import com.sun.logging.LogDomains;
 import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.api.deployment.DeployCommandParameters;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import com.astra.enterprise.api.naming.NamingObjectProxy;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.internal.api.ServerContext;
@@ -80,7 +80,7 @@ public class MEJBNamingObjectProxy implements NamingObjectProxy {
     }
 
     private void unpublishJndiNames() throws NamingException {
-        AnLingXinNamingManager gfNamingManager = habitat.getService(AnLingXinNamingManager.class);
+        AstraNamingManager gfNamingManager = habitat.getService(AstraNamingManager.class);
         for (String next : getJndiNames()) {
             gfNamingManager.unpublishObject(next);
         }

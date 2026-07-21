@@ -27,7 +27,7 @@
     <artifactId>alx-restadmin-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>Connector for AnLingXin Admin REST Service</name>
+    <name>Connector for Astra Admin REST Service</name>
 
     <dependencies>
         <dependency>

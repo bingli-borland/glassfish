@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.transaction</groupId>
     <artifactId>transaction</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Transaction modules</name>  
+    <name>Astra Transaction modules</name>  
     <modules>
         <module>internal-api</module>
         <module>jta</module>

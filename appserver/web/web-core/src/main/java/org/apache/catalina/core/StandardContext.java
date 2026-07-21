@@ -37,7 +37,7 @@ import org.apache.naming.resources.WARDirContext;
 import org.glassfish.hk2.classmodel.reflect.Types;
 import com.astra.enterprise.web.loader.WebappClassLoader;
 import com.astra.enterprise.web.loader.ServletContainerInitializerUtil;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 
 import javax.management.*;
 import javax.naming.Binding;
@@ -1454,12 +1454,12 @@ public class StandardContext
     @Override
     public void setPath(String path) {
         // XXX  Use host in name
-        /* AnLingXin Issue 2339
+        /* Astra Issue 2339
         setName(RequestUtil.URLDecode(path));
          */
-        // START AnLingXin Issue 2339
+        // START Astra Issue 2339
         setName(RequestUtil.urlDecode(path, "UTF-8"));
-        // END AnLingXin Issue 2339
+        // END Astra Issue 2339
     }
 
     /**
@@ -2923,7 +2923,7 @@ public class StandardContext
                     (ServletContextListener) t);
             }
             // Always add the JSF listener as the first element,
-            // see AnLingXin Issue 2563 for details
+            // see Astra Issue 2563 for details
             boolean isFirst =
                 "com.sun.faces.config.ConfigureListener".equals(
                     t.getClass().getName());
@@ -4370,7 +4370,7 @@ public class StandardContext
     public Authenticator getAuthenticator() {
         Pipeline p = getPipeline();
         if (p != null) {
-            for (AnLingXinValve valve : p.getValves()) {
+            for (AstraValve valve : p.getValves()) {
                 if (valve instanceof Authenticator) {
                     return (Authenticator) valve;
                 }
@@ -6663,10 +6663,10 @@ public class StandardContext
 
         super.init();
 
-        // START AnLingXin 2439
+        // START Astra 2439
         // Notify our interested LifecycleListeners
         lifecycle.fireLifecycleEvent(INIT_EVENT, null);
-        // END AnLingXin 2439
+        // END Astra 2439
 
         // Send j2ee.state.starting notification
         if (this.getObjectName() != null) {

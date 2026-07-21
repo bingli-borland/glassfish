@@ -69,7 +69,7 @@ public class InstallNodeTest extends SshBaseDevTest {
 
     @Override
     protected String getTestDescription() {
-        return "Developer tests for AnLingXin provisioning";
+        return "Developer tests for Astra provisioning";
     }
 
     @Override
@@ -97,7 +97,7 @@ public class InstallNodeTest extends SshBaseDevTest {
         }
 
         System.out.printf("%s=%s\n", "Host", host);
-        System.out.printf("%s=%s\n", "AnLingXin Home", glassFishHome);
+        System.out.printf("%s=%s\n", "Astra Home", glassFishHome);
         System.out.printf("%s=%s\n", SSH_HOST_PROP, remoteHost);
         System.out.printf("%s=%s\n", SSH_USER_PROP,
                 (ok(sshUser) ? sshUser : "<default>" ));

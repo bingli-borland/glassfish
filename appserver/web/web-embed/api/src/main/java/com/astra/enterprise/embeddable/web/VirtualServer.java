@@ -16,7 +16,7 @@ package com.astra.enterprise.embeddable.web;
 import java.io.File;
 import java.util.Collection;
 import com.astra.enterprise.embeddable.web.config.VirtualServerConfig;
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AstraException;
 
 /**
  * Representation of a virtual server.
@@ -91,11 +91,11 @@ public interface VirtualServer {
      *
      * @throws ConfigException if a <tt>Context</tt> already exists
      * at the given context root on this <tt>VirtualServer</tt>
-     * @throws AnLingXinException if the given <tt>context</tt> fails
+     * @throws AstraException if the given <tt>context</tt> fails
      * to be started
      */
     public void addContext(Context context, String contextRoot)
-        throws ConfigException, AnLingXinException;
+        throws ConfigException, AstraException;
 
     /**
      * Stops the given <tt>context</tt> and removes it from this
@@ -103,11 +103,11 @@ public interface VirtualServer {
      *
      * @param context the <tt>Context</tt> to be stopped and removed
      *
-     * @throws AnLingXinException if an error occurs during the stopping
+     * @throws AstraException if an error occurs during the stopping
      * or removal of the given <tt>context</tt>
      */
     public void removeContext(Context context)
-            throws AnLingXinException;
+            throws AstraException;
 
     /**
      * Finds the <tt>Context</tt> registered at the given context root.

@@ -321,7 +321,7 @@ public class PwcCoyoteRequest extends Request {
     // END SJSAS 6346738
 
 
-    // START AnLingXin 898
+    // START Astra 898
     @Override
     protected Cookie makeCookie(org.glassfish.grizzly.http.Cookie scookie) {
 
@@ -333,6 +333,6 @@ public class PwcCoyoteRequest extends Request {
 
         return makeCookie(scookie, encodeCookies);
     }
-    // END AnLingXin 898
+    // END Astra 898
 
 }

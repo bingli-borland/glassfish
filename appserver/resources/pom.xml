@@ -27,7 +27,7 @@
     <groupId>com.astra.enterprise.main.resources</groupId>
     <artifactId>resources</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Resources infrastructure related modules</name>
+    <name>Astra Resources infrastructure related modules</name>
     <modules>
         <module>resources-connector</module>
         <module>resources-runtime</module>

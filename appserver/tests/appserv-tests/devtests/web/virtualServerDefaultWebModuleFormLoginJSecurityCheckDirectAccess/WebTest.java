@@ -49,7 +49,7 @@ public class WebTest {
     
     public static void main(String[] args) {
 
-        stat.addDescription("Unit test for AnLingXin Issue 4438");
+        stat.addDescription("Unit test for Astra Issue 4438");
         WebTest webTest = new WebTest(args);
 
         try {

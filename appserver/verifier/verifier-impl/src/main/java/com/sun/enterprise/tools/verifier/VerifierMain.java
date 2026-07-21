@@ -16,10 +16,10 @@ package com.sun.enterprise.tools.verifier;
 import com.sun.enterprise.module.bootstrap.StartupContext;
 import com.sun.enterprise.tools.verifier.gui.MainFrame;
 import com.sun.enterprise.util.LocalStringManagerImpl;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinException;
-import com.astra.enterprise.embeddable.AnLingXinProperties;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraException;
+import com.astra.enterprise.embeddable.AstraProperties;
+import com.astra.enterprise.embeddable.AstraRuntime;
 
 import java.io.IOException;
 import java.util.logging.Level;
@@ -30,20 +30,20 @@ import java.util.logging.LogRecord;
  */
 public class VerifierMain {
 
-    private static volatile AnLingXinRuntime gfr;
+    private static volatile AstraRuntime gfr;
 
-    public static void main(String[] args) throws AnLingXinException, IOException {
+    public static void main(String[] args) throws AstraException, IOException {
         VerifierFrameworkContext verifierFrameworkContext =
                 new Initializer(args).getVerificationContext();
 
         addShutdownHook(); // Since in gui mode, we don't get a chance to clean up, we need to install a shutdown hook
-        gfr = AnLingXinRuntime.bootstrap();
-        AnLingXinProperties gfp = new AnLingXinProperties();
+        gfr = AstraRuntime.bootstrap();
+        AstraProperties gfp = new AstraProperties();
         gfp.setProperty(StartupContext.TIME_ZERO_NAME, (new Long(System.currentTimeMillis())).toString());
         final String VERIFIER_MODULE = "com.astra.enterprise.verifier";
         gfp.setProperty(StartupContext.STARTUP_MODULE_NAME, VERIFIER_MODULE);
 //        gfp.setConfigFileURI("file:/tmp/domain.xml");
-        AnLingXin gf = gfr.newGlassFish(gfp);
+        Astra gf = gfr.newGlassFish(gfp);
         gf.start();
         int failedCount = -1;
         Verifier verifier = gf.getService(Verifier.class);

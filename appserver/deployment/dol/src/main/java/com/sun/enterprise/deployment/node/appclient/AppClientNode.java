@@ -22,7 +22,7 @@ import java.util.Map;
 import com.sun.enterprise.deployment.ApplicationClientDescriptor;
 import com.sun.enterprise.deployment.node.*;
 import com.sun.enterprise.deployment.node.runtime.AppClientRuntimeNode;
-import com.sun.enterprise.deployment.node.runtime.ALXAppClientRuntimeNode;
+import com.sun.enterprise.deployment.node.runtime.AstraAppClientRuntimeNode;
 import com.sun.enterprise.deployment.types.EjbReference;
 import com.sun.enterprise.deployment.util.DOLUtils;
 import com.sun.enterprise.deployment.xml.ApplicationClientTagNames;
@@ -116,7 +116,7 @@ public class AppClientNode extends AbstractBundleNode<ApplicationClientDescripto
     public Map<String,Class> registerRuntimeBundle(final Map<String,String> publicIDToDTD, final Map<String, List<Class>> versionUpgrades) {
         final Map<String,Class> result = new HashMap<String,Class>();
         result.put(AppClientRuntimeNode.registerBundle(publicIDToDTD), AppClientRuntimeNode.class);
-        result.put(ALXAppClientRuntimeNode.registerBundle(publicIDToDTD), ALXAppClientRuntimeNode.class);
+        result.put(AstraAppClientRuntimeNode.registerBundle(publicIDToDTD), AstraAppClientRuntimeNode.class);
         return result;
     }
 

@@ -15,10 +15,10 @@
 # SPDX-License-Identifier: EPL-2.0 OR GPL-2.0 WITH Classpath-exception-2.0
 #
 
-# Linux Platform Services for AnLingXin
+# Linux Platform Services for Astra
 # See this blog for more details:
 # http://blogs.sun.com/foo/entry/run_glassfish_v3_as_a
-# Remove the GF_USER setting to have the System account run AnLingXin
+# Remove the GF_USER setting to have the System account run Astra
 #
 #    Created on : %%%DATE_CREATED%%%
 #     Server Type:  %%%TYPE%%%
@@ -40,7 +40,7 @@ restart)
 esac
 
 #
-# Example commands that demonstrate how to run AnLingXin on the "special" ports < 1024
+# Example commands that demonstrate how to run Astra on the "special" ports < 1024
 #
 # iptables -t nat -A PREROUTING -p tcp -m tcp --dport 80 -j REDIRECT --to-ports 8080
 # iptables -t nat -A PREROUTING -p udp -m udp --dport 80 -j REDIRECT --to-ports 8080

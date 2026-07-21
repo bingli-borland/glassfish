@@ -119,7 +119,7 @@ import com.sun.enterprise.util.Utility;
 import java.util.Locale;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import com.astra.enterprise.deployment.common.DeploymentException;
 import com.astra.enterprise.deployment.common.Descriptor;
 import com.astra.enterprise.ejb.LogFacade;
@@ -132,7 +132,7 @@ import com.astra.enterprise.ejb.deployment.descriptor.EjbMessageBeanDescriptor;
 import com.astra.enterprise.ejb.deployment.descriptor.EjbSessionDescriptor;
 import com.astra.enterprise.ejb.deployment.descriptor.ScheduledTimerDescriptor;
 import com.astra.enterprise.ejb.spi.WSEjbEndpointRegistry;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.astra.enterprise.iiop.api.ProtocolManager;
 import com.astra.enterprise.iiop.api.RemoteReferenceFactory;
 import com.astra.enterprise.iiop.spi.EjbContainerFacade;
@@ -172,7 +172,7 @@ public abstract class BaseContainer
     private static final String PORTABLE_JNDI_NAMES = "AS-EJB-00054";
 
     @LogMessageInfo(
-        message = "ALX-specific (Non-portable) JNDI names for EJB {0}: {1}",
+        message = "Astra-specific (Non-portable) JNDI names for EJB {0}: {1}",
         level = "INFO")
     private static final String GLASSFISH_SPECIFIC_JNDI_NAMES = "AS-EJB-00055";
 
@@ -510,7 +510,7 @@ public abstract class BaseContainer
 
     protected InjectionManager injectionManager;
 
-    protected AnLingXinNamingManager namingManager;
+    protected AstraNamingManager namingManager;
 
     protected JavaEETransactionManager transactionManager;
 
@@ -867,7 +867,7 @@ public abstract class BaseContainer
 
         try {
 
-            AnLingXinORBHelper orbHelper = ejbContainerUtilImpl.getORBHelper();
+            AstraORBHelper orbHelper = ejbContainerUtilImpl.getORBHelper();
             protocolMgr = orbHelper.getProtocolManager();
 
         } catch(Throwable t) {
@@ -4953,7 +4953,7 @@ public abstract class BaseContainer
 
 
 
-        void publish(AnLingXinNamingManager nm) throws NamingException {
+        void publish(AstraNamingManager nm) throws NamingException {
 
             // If it's a portable name, use rebind since the name is guaranteed
             // to be unique.  Otherwise, use bind() so we detect any clashes.
@@ -4971,7 +4971,7 @@ public abstract class BaseContainer
 
         }
 
-        void unpublish(AnLingXinNamingManager nm) throws NamingException {
+        void unpublish(AstraNamingManager nm) throws NamingException {
 
             if( publishedSuccessfully ) {
                 if( cosNaming ) {

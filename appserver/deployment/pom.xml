@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.deployment</groupId>
     <artifactId>deployment</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Deployment Related Modules</name>  
+    <name>Astra Deployment Related Modules</name>  
     <modules>
         <module>dtds</module>
         <module>schemas</module>

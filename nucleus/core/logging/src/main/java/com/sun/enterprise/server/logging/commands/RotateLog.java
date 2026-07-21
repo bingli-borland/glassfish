@@ -14,7 +14,7 @@
 package com.sun.enterprise.server.logging.commands;
 
 import com.sun.enterprise.config.serverbeans.Domain;
-import com.sun.enterprise.server.logging.ALXFileHandler;
+import com.sun.enterprise.server.logging.AstraFileHandler;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.sun.enterprise.util.SystemPropertyConstants;
 import com.astra.enterprise.api.ActionReport;
@@ -45,7 +45,7 @@ import org.glassfish.hk2.api.PerLookup;
 public class RotateLog implements AdminCommand {
 
     @Inject
-    ALXFileHandler gf;
+    AstraFileHandler gf;
 
     @Inject
     Domain domain;

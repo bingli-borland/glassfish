@@ -27,8 +27,8 @@
     <artifactId>rest-client</artifactId>
     <packaging>glassfish-jar</packaging>
 
-    <name>AnLingXin Admin REST Client</name>
-    <description>Rest Interface for AnLingXin Management and Monitoring</description>
+    <name>Astra Admin REST Client</name>
+    <description>Rest Interface for Astra Management and Monitoring</description>
 
     <dependencies>
         <dependency>

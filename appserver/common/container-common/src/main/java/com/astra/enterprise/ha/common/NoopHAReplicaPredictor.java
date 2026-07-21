@@ -21,7 +21,7 @@ import org.jvnet.hk2.annotations.Service;
  */
 @Service(name="noop")
 public class NoopHAReplicaPredictor
-    implements AnLingXinHAReplicaPredictor {
+    implements AstraHAReplicaPredictor {
 
     @Override
     public HACookieInfo makeCookie(String groupName, Object key, String version) {

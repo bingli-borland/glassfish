@@ -413,12 +413,12 @@ public class WebRuleSet extends RuleSetBase {
         digester.addCallParam(prefix + "web-app/locale-encoding-mapping-list/locale-encoding-mapping/locale", 0);
         digester.addCallParam(prefix + "web-app/locale-encoding-mapping-list/locale-encoding-mapping/encoding", 1);
 
-        // START AnLingXin 747
+        // START Astra 747
         digester.addCallMethod(prefix + "web-app/jsp-config/taglib",
                                "addTaglib", 2);
         digester.addCallParam(prefix + "web-app/jsp-config/taglib/taglib-uri", 0);
         digester.addCallParam(prefix + "web-app/jsp-config/taglib/taglib-location", 1);
-        // END AnLingXin 747
+        // END Astra 747
     }
 
     /**

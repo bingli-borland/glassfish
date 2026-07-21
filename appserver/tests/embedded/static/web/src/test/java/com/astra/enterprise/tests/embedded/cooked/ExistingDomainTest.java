@@ -45,7 +45,7 @@ public class ExistingDomainTest {
         if (f.exists()) {
             System.out.println("Using gf at " + f.getAbsolutePath());
         } else {
-            System.out.println("AnLingXin not found at " + f.getAbsolutePath());
+            System.out.println("Astra not found at " + f.getAbsolutePath());
             Assert.assertTrue(f.exists());
         }
         try {

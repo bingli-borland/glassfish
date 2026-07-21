@@ -448,7 +448,7 @@ public class DOLUtils {
      * @param archive the archive
      * @param descriptor the initialized deployment descriptor
      * @param main the main archivist
-     * @param warnIfMultipleDDs whether to log warnings if both the AnLingXin and the legacy Sun descriptors are present
+     * @param warnIfMultipleDDs whether to log warnings if both the Astra and the legacy Sun descriptors are present
      */
     public static void readRuntimeDeploymentDescriptor(List<ConfigurationDeploymentDescriptorFile> confDDFiles, ReadableArchive archive, RootDeploymentDescriptor descriptor, Archivist main, final boolean warnIfMultipleDDs) throws IOException, SAXException {
         if (confDDFiles == null || confDDFiles.isEmpty()) {

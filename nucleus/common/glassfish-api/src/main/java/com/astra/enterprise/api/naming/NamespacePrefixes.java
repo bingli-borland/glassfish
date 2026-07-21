@@ -35,6 +35,6 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
 @Retention(RUNTIME)
 @Target(ElementType.TYPE)
 public @interface NamespacePrefixes {
-    @Metadata(AnLingXinNamingManager.NAMESPACE_METADATA_KEY)
+    @Metadata(AstraNamingManager.NAMESPACE_METADATA_KEY)
     String[] value();
 }

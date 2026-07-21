@@ -67,8 +67,8 @@ public class ClusterSetupTest extends AdminBaseDevTest {
 	Thread.currentThread().sleep(5000);
         // check that the instances are there
         report(tn + "list-instances", asadmin("list-instances"));
-        report(tn + "getindex1", matchString("AnLingXin Server", getURL(i1url)));
-        retStatus = report(tn + "getindex2", matchString("AnLingXin Server", getURL(i2url)));
+        report(tn + "getindex1", matchString("Astra Server", getURL(i1url)));
+        retStatus = report(tn + "getindex2", matchString("Astra Server", getURL(i2url)));
         Assert.assertEquals(retStatus, true, "Start instance failed ...");
     }
  }

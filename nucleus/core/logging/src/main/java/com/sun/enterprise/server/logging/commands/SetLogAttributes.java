@@ -42,7 +42,7 @@ import com.sun.enterprise.config.serverbeans.Config;
 import com.sun.enterprise.config.serverbeans.Domain;
 import com.sun.enterprise.config.serverbeans.Server;
 import com.sun.enterprise.config.serverbeans.Servers;
-import com.sun.enterprise.server.logging.ALXFileHandler;
+import com.sun.enterprise.server.logging.AstraFileHandler;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.sun.enterprise.util.SystemPropertyConstants;
 
@@ -78,9 +78,9 @@ public class SetLogAttributes implements AdminCommand {
 
     private static final String LINE_SEP = System.getProperty("line.separator");
 
-    private static final String ROTATION_LIMIT_IN_BYTES = "com.sun.enterprise.server.logging.ALXFileHandler.rotationLimitInBytes";
+    private static final String ROTATION_LIMIT_IN_BYTES = "com.sun.enterprise.server.logging.AstraFileHandler.rotationLimitInBytes";
 
-    private static final String ROTATION_TIMELIMIT_IN_MINUTES = "com.sun.enterprise.server.logging.ALXFileHandler.rotationTimelimitInMinutes";
+    private static final String ROTATION_TIMELIMIT_IN_MINUTES = "com.sun.enterprise.server.logging.AstraFileHandler.rotationTimelimitInMinutes";
 
     @Param(name = "name_value", primary = true, separator = ':')
     Properties properties;
@@ -103,25 +103,25 @@ public class SetLogAttributes implements AdminCommand {
 
     String[] validAttributes = {"handlers", "handlerServices",
             "java.util.logging.ConsoleHandler.formatter",
-            "com.sun.enterprise.server.logging.ALXFileHandler.file",
+            "com.sun.enterprise.server.logging.AstraFileHandler.file",
             ROTATION_TIMELIMIT_IN_MINUTES,
-            "com.sun.enterprise.server.logging.ALXFileHandler.flushFrequency",
+            "com.sun.enterprise.server.logging.AstraFileHandler.flushFrequency",
             "java.util.logging.FileHandler.formatter",
-            "com.sun.enterprise.server.logging.ALXFileHandler.formatter",
+            "com.sun.enterprise.server.logging.AstraFileHandler.formatter",
             "java.util.logging.FileHandler.limit",
-            "com.sun.enterprise.server.logging.ALXFileHandler.logtoConsole",
+            "com.sun.enterprise.server.logging.AstraFileHandler.logtoConsole",
             ROTATION_LIMIT_IN_BYTES,
             "com.sun.enterprise.server.logging.SyslogHandler.useSystemLogging",
-            "com.sun.enterprise.server.logging.ALXFileHandler.alarms",
+            "com.sun.enterprise.server.logging.AstraFileHandler.alarms",
             "java.util.logging.FileHandler.count",
-            "com.sun.enterprise.server.logging.ALXFileHandler.retainErrorsStasticsForHours",
+            "com.sun.enterprise.server.logging.AstraFileHandler.retainErrorsStasticsForHours",
             "log4j.logger.org.hibernate.validator.util.Version",
-            "com.sun.enterprise.server.logging.ALXFileHandler.maxHistoryFiles",
+            "com.sun.enterprise.server.logging.AstraFileHandler.maxHistoryFiles",
             "java.util.logging.FileHandler.pattern",
-            "com.sun.enterprise.server.logging.ALXFileHandler.rotationOnDateChange",
-            "com.sun.enterprise.server.logging.ALXFileHandler.logFormatDateFormat",
-            "com.sun.enterprise.server.logging.ALXFileHandler.excludeFields",
-            "com.sun.enterprise.server.logging.ALXFileHandler.multiLineMode"};
+            "com.sun.enterprise.server.logging.AstraFileHandler.rotationOnDateChange",
+            "com.sun.enterprise.server.logging.AstraFileHandler.logFormatDateFormat",
+            "com.sun.enterprise.server.logging.AstraFileHandler.excludeFields",
+            "com.sun.enterprise.server.logging.AstraFileHandler.multiLineMode"};
 
     final private static LocalStringManagerImpl localStrings = new LocalStringManagerImpl(SetLogLevel.class);
 
@@ -205,7 +205,7 @@ public class SetLogAttributes implements AdminCommand {
     private void validateAttributeValue(String attr_name, String attr_value) {
         if (attr_name.equals(ROTATION_LIMIT_IN_BYTES)) {
             int rotationSizeLimit = Integer.parseInt(attr_value);
-            if (rotationSizeLimit < ALXFileHandler.MINIMUM_ROTATION_LIMIT_VALUE) {
+            if (rotationSizeLimit < AstraFileHandler.MINIMUM_ROTATION_LIMIT_VALUE) {
                 throw new IllegalArgumentException();
             }
         } else if (attr_name.equals(ROTATION_TIMELIMIT_IN_MINUTES)) {

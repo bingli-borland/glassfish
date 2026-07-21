@@ -166,7 +166,7 @@
           </provider-config>
         </message-security-config>
         <message-security-config auth-layer="HttpServlet">
-          <provider-config provider-type="server" provider-id="ALXConsoleAuthModule" class-name="com.astra.enterprise.admingui.common.security.AdminConsoleAuthModule">
+          <provider-config provider-type="server" provider-id="AstraConsoleAuthModule" class-name="com.astra.enterprise.admingui.common.security.AdminConsoleAuthModule">
             <request-policy auth-source="sender"></request-policy>
             <response-policy></response-policy>
             <property name="loginPage" value="/login.jsf"></property>
@@ -216,7 +216,7 @@
             <http default-virtual-server="server" max-connections="250">
               <file-cache></file-cache>
             </http>
-            <ssl classname="com.sun.enterprise.security.ssl.AnLingXinSSLImpl" ssl3-enabled="false" cert-nickname="s1as"></ssl>
+            <ssl classname="com.sun.enterprise.security.ssl.AstraSSLImpl" ssl3-enabled="false" cert-nickname="s1as"></ssl>
           </protocol>
           <protocol name="admin-listener">
             <http default-virtual-server="__asadmin" max-connections="250" encoded-slash-enabled="true">
@@ -372,7 +372,7 @@
             <http default-virtual-server="server">
               <file-cache></file-cache>
             </http>
-            <ssl classname="com.sun.enterprise.security.ssl.AnLingXinSSLImpl" ssl3-enabled="false" cert-nickname="s1as"></ssl>
+            <ssl classname="com.sun.enterprise.security.ssl.AstraSSLImpl" ssl3-enabled="false" cert-nickname="s1as"></ssl>
           </protocol>
           <protocol name="admin-listener">
             <http default-virtual-server="__asadmin" max-connections="250">
@@ -542,7 +542,7 @@
             <http default-virtual-server="server">
               <file-cache></file-cache>
             </http>
-            <ssl ssl3-enabled="false" classname="com.sun.enterprise.security.ssl.AnLingXinSSLImpl" cert-nickname="s1as"></ssl>
+            <ssl ssl3-enabled="false" classname="com.sun.enterprise.security.ssl.AstraSSLImpl" cert-nickname="s1as"></ssl>
           </protocol>
           <protocol name="admin-listener">
             <http max-connections="250" default-virtual-server="__asadmin">
@@ -709,7 +709,7 @@
             <http default-virtual-server="server">
               <file-cache></file-cache>
             </http>
-            <ssl ssl3-enabled="false" classname="com.sun.enterprise.security.ssl.AnLingXinSSLImpl" cert-nickname="s1as"></ssl>
+            <ssl ssl3-enabled="false" classname="com.sun.enterprise.security.ssl.AstraSSLImpl" cert-nickname="s1as"></ssl>
           </protocol>
           <protocol name="admin-listener">
             <http max-connections="250" default-virtual-server="__asadmin">
@@ -876,7 +876,7 @@
             <http default-virtual-server="server">
               <file-cache></file-cache>
             </http>
-            <ssl ssl3-enabled="false" classname="com.sun.enterprise.security.ssl.AnLingXinSSLImpl" cert-nickname="s1as"></ssl>
+            <ssl ssl3-enabled="false" classname="com.sun.enterprise.security.ssl.AstraSSLImpl" cert-nickname="s1as"></ssl>
           </protocol>
           <protocol name="admin-listener">
             <http max-connections="250" default-virtual-server="__asadmin">
@@ -1043,7 +1043,7 @@
             <http default-virtual-server="server">
               <file-cache></file-cache>
             </http>
-            <ssl ssl3-enabled="false" classname="com.sun.enterprise.security.ssl.AnLingXinSSLImpl" cert-nickname="s1as"></ssl>
+            <ssl ssl3-enabled="false" classname="com.sun.enterprise.security.ssl.AstraSSLImpl" cert-nickname="s1as"></ssl>
           </protocol>
           <protocol name="admin-listener">
             <http max-connections="250" default-virtual-server="__asadmin">

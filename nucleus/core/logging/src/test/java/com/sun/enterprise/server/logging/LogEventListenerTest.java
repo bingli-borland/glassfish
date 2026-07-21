@@ -39,7 +39,7 @@ public class LogEventListenerTest {
 
     private static final String TEST_EVENTS_LOG =  BASE_PATH + FILE_SEP + "test-events.log";
 
-    private static ALXFileHandler gfFileHandler;
+    private static AstraFileHandler gfFileHandler;
 
     private static final String LOGGER_NAME = "javax.enterprise.test.logging.events";
 
@@ -52,7 +52,7 @@ public class LogEventListenerTest {
         File testLog = new File(TEST_EVENTS_LOG);
         
         // Add a file handler with UniformLogFormatter
-        gfFileHandler = new ALXFileHandler();
+        gfFileHandler = new AstraFileHandler();
         gfFileHandler.changeFileName(testLog);
         UniformLogFormatter formatter = new UniformLogFormatter();
         formatter.setLogEventBroadcaster(gfFileHandler);

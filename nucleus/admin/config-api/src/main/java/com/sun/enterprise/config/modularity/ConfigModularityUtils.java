@@ -38,7 +38,7 @@ import com.astra.enterprise.api.admin.RuntimeType;
 import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.api.admin.config.Named;
 import com.astra.enterprise.api.logging.LogHelper;
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import com.astra.enterprise.config.support.Singleton;
 import org.glassfish.hk2.api.ActiveDescriptor;
 import org.glassfish.hk2.api.ServiceLocator;
@@ -540,13 +540,13 @@ public final class ConfigModularityUtils {
         Method m = findSuitableCollectionGetter(parentClass, configBeanClass);
         if (m != null) {
             ConfigParser configParser = new ConfigParser(serviceLocator);
-            // I don't use the AnLingXin document here as I don't need persistence
-            final DomDocument doc = new DomDocument<AnLingXinConfigBean>(serviceLocator) {
+            // I don't use the Astra document here as I don't need persistence
+            final DomDocument doc = new DomDocument<AstraConfigBean>(serviceLocator) {
                 @Override
-                public Dom make(final ServiceLocator serviceLocator, XMLStreamReader xmlStreamReader, AnLingXinConfigBean dom,
+                public Dom make(final ServiceLocator serviceLocator, XMLStreamReader xmlStreamReader, AstraConfigBean dom,
                                 ConfigModel configModel) {
                     // by default, people get the translated view.
-                    return new AnLingXinConfigBean(serviceLocator, this, dom, configModel, xmlStreamReader);
+                    return new AstraConfigBean(serviceLocator, this, dom, configModel, xmlStreamReader);
                 }
             };
 

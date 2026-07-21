@@ -1886,7 +1886,7 @@ AS_ADMIN_MASTERPASSWORD=${master.password}
 
     <target name="start-server-unix" if="isUnix">
         <exec executable="${env.S1AS_HOME}/bin/asadmin">
-            <env key="AnLingXin_Platform" value="Felix"/>
+            <env key="Astra_Platform" value="Felix"/>
             <arg value="start-domain"/>
         </exec>
         <sleep seconds="10"/>
@@ -1894,7 +1894,7 @@ AS_ADMIN_MASTERPASSWORD=${master.password}
 
     <target name="start-server-windows" if="isWindows">
         <exec executable="cmd" spawn="true">
-            <env key="AnLingXin_Platform" value="Felix"/>
+            <env key="Astra_Platform" value="Felix"/>
             <arg value="/c"/>
             <arg value="${env.S1AS_HOME}\bin\asadmin.bat"/>
             <arg value="start-domain"/>

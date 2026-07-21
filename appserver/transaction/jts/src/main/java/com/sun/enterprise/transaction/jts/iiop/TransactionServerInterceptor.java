@@ -18,7 +18,7 @@ import org.omg.PortableInterceptor.ServerRequestInterceptor;
 import org.omg.PortableInterceptor.ServerRequestInfo;
 import com.sun.corba.ee.spi.legacy.interceptor.RequestInfoExt;
 
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import org.glassfish.hk2.api.ServiceLocator;
 
 import com.sun.enterprise.transaction.api.JavaEETransactionManager;
@@ -30,7 +30,7 @@ public class TransactionServerInterceptor extends LocalObject
     private int order;
 
     private JavaEETransactionManager tm;
-    private AnLingXinORBHelper gfORBHelper = null;
+    private AstraORBHelper gfORBHelper = null;
 
     /**
      * Construct the interceptor.
@@ -39,7 +39,7 @@ public class TransactionServerInterceptor extends LocalObject
     public TransactionServerInterceptor(int order, ServiceLocator habitat) {
 	this.order = order;
 
-        gfORBHelper = habitat.getService(AnLingXinORBHelper.class);
+        gfORBHelper = habitat.getService(AstraORBHelper.class);
         tm = habitat.getService(JavaEETransactionManager.class);
     }
 

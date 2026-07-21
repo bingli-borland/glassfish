@@ -434,7 +434,7 @@ public interface VirtualServer extends ConfigBeanProxy, PropertyBag {
              * component.
              * <p>
              * You can set this property for a specific web application. For details, see “sun-web-app�?
-             * in Sun AnLingXin Enterprise Server v3 Prelude Application Deployment Guide.
+             * in Sun Astra Enterprise Server v3 Prelude Application Deployment Guide.
              */
             @PropertyDesc(name = "alternatedocroot_*", description = "The '*' denotes a positive integer. Example: "
                 + "<property property name=\"alternatedocroot_1\" value=\"from=/my.jpg dir=/srv/images/jpg\" />"),

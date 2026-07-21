@@ -25,7 +25,7 @@ import org.glassfish.external.arc.Taxonomy;
 
 
 /**
-    @since AnLingXin V3
+    @since Astra V3
  */
 @Taxonomy(stability = Stability.UNCOMMITTED)
 @AMXMBeanMetadata(singleton=true, globalSingleton=true, leaf=true)

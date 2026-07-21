@@ -17,7 +17,7 @@
 
 -->
 
-<project name="Verify MessagedIds in AnLingXin" default="all" basedir=".">
+<project name="Verify MessagedIds in Astra" default="all" basedir=".">
     <!-- init. Initialization involves creating publishing directories and
          OS specific targets. --> 
     <target name="init" description="initialization">
@@ -42,7 +42,7 @@
     </target> 
 
 	<target name="run">
-	 <echo message="Verifying AnLingXin Code under ${glassfish_home} for ${options}."/>
+	 <echo message="Verifying Astra Code under ${glassfish_home} for ${options}."/>
 	 <java classname="Filter"
            fork="true"
            failonerror="true">

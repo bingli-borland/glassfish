@@ -64,7 +64,7 @@
         <antcall target="asadmin-common-ignore-fail">
             <param name="admin.command" value="set" />
             <param name="operand.props"
-                   value="${appserver.instance.name}.http-service.virtual-server.server.property.valve_2=&quot;valves.AnLingXinValveImpl&quot;"/>
+                   value="${appserver.instance.name}.http-service.virtual-server.server.property.valve_2=&quot;valves.AstraValveImpl&quot;"/>
         </antcall> 
         <antcall target="asadmin-common-ignore-fail">
             <param name="admin.command" value="set" />

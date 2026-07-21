@@ -20,7 +20,7 @@ import java.net.URL;
 
 /**
  *  <p>	This interface exists to provide a marker for locating modules which
- *	provide GUI features to be displayed in the AnLingXin admin console.
+ *	provide GUI features to be displayed in the Astra admin console.
  *	The {@link #getConfiguration()} method should either return (null), or
  *	a <code>URL</code> to the console-config.xml file.</p>
  *

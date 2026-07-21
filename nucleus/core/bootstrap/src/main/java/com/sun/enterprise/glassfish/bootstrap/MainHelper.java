@@ -28,8 +28,8 @@ import java.util.regex.Pattern;
 
 /**
  * Utility class used by bootstrap module.
- * Most of the code is moved from {@link ASMain} or {@link AnLingXinMain}to this class to keep them
- * as small as possible and to improve reusability when AnLingXin is launched in other modes (e.g., karaf).
+ * Most of the code is moved from {@link ASMain} or {@link AstraMain}to this class to keep them
+ * as small as possible and to improve reusability when Astra is launched in other modes (e.g., karaf).
  *
  * @author Sanjeeb.Sahoo@Sun.COM
  */
@@ -408,7 +408,7 @@ public class MainHelper {
             ctx.setProperty(StartupContext.TIME_ZERO_NAME, Long.toString(System.currentTimeMillis()));
         } else {
             // Optimisation
-            // Skip the rest of the code. We assume that we are called from AnLingXinMain
+            // Skip the rest of the code. We assume that we are called from AstraMain
             // which already passes a properly populated properties object.
             return;
         }
@@ -480,7 +480,7 @@ public class MainHelper {
 
     /**
      * This method is responsible setting up launcher class loader which is then used while calling
-     * {@link com.astra.enterprise.embeddable.AnLingXinRuntime#bootstrap(com.astra.enterprise.embeddable.BootstrapProperties, ClassLoader)}.
+     * {@link com.astra.enterprise.embeddable.AstraRuntime#bootstrap(com.astra.enterprise.embeddable.BootstrapProperties, ClassLoader)}.
      *
      * This launcher class loader's delegation hierarchy looks like this:
      * launcher class loader
@@ -489,9 +489,9 @@ public class MainHelper {
      *                   -> null (bootstrap loader)
      * We first create what we call "OSGi framework launcher class loader," that has
      * classes that we want to be visible via system bundle.
-     * Then we create launcher class loader which has {@link OSGiAnLingXinRuntimeBuilder} and its dependencies in
+     * Then we create launcher class loader which has {@link OSGiAstraRuntimeBuilder} and its dependencies in
      * its search path. We set the former one as the parent of this, there by sharing the same copy of
-     * AnLingXin API classes and also making OSGi classes visible to OSGiAnLingXinRuntimeBuilder.
+     * Astra API classes and also making OSGi classes visible to OSGiAstraRuntimeBuilder.
      *
      * We could have merged all the jars into one class loader and called it the launcher class loader, but
      * then such a loader, when set as the bundle parent loader for all OSGi classloading delegations, would make
@@ -516,17 +516,17 @@ public class MainHelper {
      * This method is responsible for setting up the what we call "OSGi framework launcher class loader." It has
      * the following classes/jars in its search path:
      *  - OSGi framework classes,
-     *  - AnLingXin bootstrap apis (simple-alx-api.jar)
+     *  - Astra bootstrap apis (simple-alx-api.jar)
      *  - jdk tools.jar classpath.
      * OSGi framework classes are there because we want to launch the framework.
      * simple-alx-api.jar is needed, because we need those classes higher up in the class loader chain otherwise
-     * {@link com.sun.enterprise.glassfish.bootstrap.AnLingXinMain.Launcher} won't be able to see the same copy that's
+     * {@link com.sun.enterprise.glassfish.bootstrap.AstraMain.Launcher} won't be able to see the same copy that's
      * used by rest of the system.
      * tools.jar is needed because its packages, which are exported via system bundle, are consumed by EJBC.
      * This class loader is configured to be the delegate for all bundle class loaders by setting
      * org.osgi.framework.bundle.parent=framework in OSGi configuration. Since this is the delegate for all bundle
      * class loaders, one should be very careful about adding stuff here, as it not only affects performance, it also
-     * affects functionality as explained in AnLingXin issue 13287.
+     * affects functionality as explained in Astra issue 13287.
      *
      * @param delegate: Parent class loader for this class loader.
      */
@@ -561,7 +561,7 @@ public class MainHelper {
         }
         platformConf.putAll(ctx);
         Util.substVars(platformConf);
-        // Starting with AnLingXin 3.1.2, we allow user to overrride values specified in OSGi config file by
+        // Starting with Astra 3.1.2, we allow user to overrride values specified in OSGi config file by
         // corresponding values as set via System propereties. There are two properties that we must always read
         // from OSGi config file. They are felix.fileinstall.dir and felix.fileinstall.log.level, as their values have
         // changed incompatibly from 3.1 to 3.1.1, but we are not able to change domain.xml in 3.1.1 for
@@ -744,8 +744,8 @@ public class MainHelper {
       
         @Override
         protected Properties readPlatformConfiguration() throws IOException {
-            // AnLingXin filesystem layout does not recommend use of upper case char in file names.
-            // So, we can't use ${AnLingXin_Platform} to generically set the cache dir.
+            // Astra filesystem layout does not recommend use of upper case char in file names.
+            // So, we can't use ${Astra_Platform} to generically set the cache dir.
             // Hence, we set it here.
             Properties platformConfig = super.readPlatformConfiguration();
             platformConfig.setProperty(org.osgi.framework.Constants.FRAMEWORK_STORAGE, 
@@ -787,8 +787,8 @@ public class MainHelper {
 
         @Override
         protected Properties readPlatformConfiguration() throws IOException {
-            // AnLingXin filesystem layout does not recommend use of upper case char in file names.
-            // So, we can't use ${AnLingXin_Platform} to generically set the cache dir.
+            // Astra filesystem layout does not recommend use of upper case char in file names.
+            // So, we can't use ${Astra_Platform} to generically set the cache dir.
             // Hence, we set it here.
             Properties platformConfig = super.readPlatformConfiguration();
             platformConfig.setProperty(org.osgi.framework.Constants.FRAMEWORK_STORAGE, 
@@ -824,8 +824,8 @@ public class MainHelper {
 
         @Override
         protected Properties readPlatformConfiguration() throws IOException {
-            // AnLingXin filesystem layout does not recommend use of upper case char in file names.
-            // So, we can't use ${AnLingXin_Platform} to generically set the cache dir.
+            // Astra filesystem layout does not recommend use of upper case char in file names.
+            // So, we can't use ${Astra_Platform} to generically set the cache dir.
             // Hence, we set it here.
             Properties platformConfig = super.readPlatformConfiguration();
             platformConfig.setProperty(org.osgi.framework.Constants.FRAMEWORK_STORAGE, 

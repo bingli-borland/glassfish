@@ -36,7 +36,7 @@ import java.util.Map;
  * .s4 { color: rgb(255,0,255); }
  * </style>
  * <pre>
- * <a name="l56">        AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
+ * <a name="l56">        Astra glassfish = AstraRuntime.bootstrap().newGlassFish();
  * <a name="l57">        glassfish.start();
  * <a name="l58">
  * <a name="l59">        </span><span class="s0">// Create a scattered web application.</span><span class="s1">

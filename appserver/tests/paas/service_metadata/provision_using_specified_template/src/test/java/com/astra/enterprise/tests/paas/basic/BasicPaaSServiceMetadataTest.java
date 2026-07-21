@@ -17,9 +17,9 @@ import junit.framework.Assert;
 import com.astra.enterprise.embeddable.CommandResult;
 import com.astra.enterprise.embeddable.CommandRunner;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinProperties;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraProperties;
+import com.astra.enterprise.embeddable.AstraRuntime;
 import org.junit.Test;
 
 import java.io.BufferedReader;
@@ -40,8 +40,8 @@ public class BasicPaaSServiceMetadataTest {
 	@Test
 	public void test() throws Exception {
 
-		// Bootstrap AnLingXin DAS in embedded mode.
-		AnLingXin glassfish = bootstrap();
+		// Bootstrap Astra DAS in embedded mode.
+		Astra glassfish = bootstrap();
 
 		// Deploy the PaaS app and verify it.
 		runTests(glassfish);
@@ -53,7 +53,7 @@ public class BasicPaaSServiceMetadataTest {
 			runTests(glassfish);
 		}
 
-		// 5. Stop the AnLingXin DAS
+		// 5. Stop the Astra DAS
 		glassfish.dispose();
 	}
 
@@ -76,7 +76,7 @@ public class BasicPaaSServiceMetadataTest {
 				+ "] in the response.*****\n");
 	}
 
-	private void runTests(AnLingXin glassfish) throws Exception {
+	private void runTests(Astra glassfish) throws Exception {
 		// 2. Deploy the PaaS application.
 		File archive = new File(System.getProperty("basedir")
 				+ "/target/basic_paas_sample2.war"); // TODO :: use mvn apis to
@@ -120,12 +120,12 @@ public class BasicPaaSServiceMetadataTest {
 		}
 	}
 
-	private AnLingXin bootstrap() throws Exception {
-		AnLingXinProperties glassFishProperties = new AnLingXinProperties();
+	private Astra bootstrap() throws Exception {
+		AstraProperties glassFishProperties = new AstraProperties();
 		glassFishProperties.setInstanceRoot(System.getenv("S1AS_HOME")
 				+ "/domains/domain1");
 		glassFishProperties.setConfigFileReadOnly(false);
-		AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish(
+		Astra glassfish = AstraRuntime.bootstrap().newGlassFish(
 				glassFishProperties);
 		PrintStream sysout = System.out;
 		glassfish.start();
@@ -133,7 +133,7 @@ public class BasicPaaSServiceMetadataTest {
 		return glassfish;
 	}
 
-	private String getLBIPAddress(AnLingXin glassfish) {
+	private String getLBIPAddress(Astra glassfish) {
 		String lbIP = null;
 		String IPAddressPattern = "IP-ADDRESS\\s*\n*(.*)\\s*\n(([01]?\\d*|2[0-4]\\d|25[0-5])\\."
 				+ "([01]?\\d\\d?|2[0-4]\\d|25[0-5])\\."

@@ -13,10 +13,10 @@
 
 package com.astra.enterprise.tests.embedded.basic.lifecycle;
 
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinException;
-import com.astra.enterprise.embeddable.AnLingXinProperties;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraException;
+import com.astra.enterprise.embeddable.AstraProperties;
+import com.astra.enterprise.embeddable.AstraRuntime;
 import org.junit.Test;
 
 import java.io.File;
@@ -30,13 +30,13 @@ public class LifeCycleTest {
 
     Logger logger = Logger.getAnonymousLogger();
 
-    AnLingXinRuntime runtime;
+    AstraRuntime runtime;
 
     @Test
-    public void test() throws AnLingXinException {
-        runtime = AnLingXinRuntime.bootstrap();
+    public void test() throws AstraException {
+        runtime = AstraRuntime.bootstrap();
 
-        AnLingXin instance1 = runtime.newGlassFish();
+        Astra instance1 = runtime.newGlassFish();
         logger.info("Instance1 created" + instance1);
         instance1.start();
         logger.info("Instance1 started #1");
@@ -53,9 +53,9 @@ public class LifeCycleTest {
         checkDisposed();
 
 
-        AnLingXinProperties props = new AnLingXinProperties();
+        AstraProperties props = new AstraProperties();
         props.setProperty("glassfish.embedded.tmpdir", System.getProperty("user.dir"));
-        AnLingXin instance2 = runtime.newGlassFish(props);
+        Astra instance2 = runtime.newGlassFish(props);
         logger.info("instance2 created" + instance2);
         instance2.start();
         logger.info("Instance2 started #1");

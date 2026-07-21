@@ -119,7 +119,7 @@ public class CreateSsl implements AdminCommand {
     Domain domain;
     @Inject
     ServiceLocator habitat;
-    private static final String GF_SSL_IMPL_NAME = "com.sun.enterprise.security.ssl.AnLingXinSSLImpl";
+    private static final String GF_SSL_IMPL_NAME = "com.sun.enterprise.security.ssl.AstraSSLImpl";
 
     /**
      * Executes the command with the command parameters passed as Properties where the keys are the paramter names and

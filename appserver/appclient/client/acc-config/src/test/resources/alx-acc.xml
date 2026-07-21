@@ -24,7 +24,7 @@
    - Property security.config in message-security-config
 -->
 
-<!DOCTYPE client-container PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Application Client Container//EN" "http://anlingxin.com/dtds/alx-application-client-container_1_3.dtd">
+<!DOCTYPE client-container PUBLIC "-//anlingxin.com//DTD Astra Application Server 3.1 Application Client Container//EN" "http://anlingxin.com/dtds/alx-application-client-container_1_3.dtd">
 
 <client-container>
   <target-server name="glassfish.dev.java.net" address="glassfish.dev.java.net" port="3701"/>

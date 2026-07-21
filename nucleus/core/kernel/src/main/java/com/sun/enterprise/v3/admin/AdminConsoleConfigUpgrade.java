@@ -43,7 +43,7 @@ public class AdminConsoleConfigUpgrade implements ConfigurationUpgrade, PostCons
 
     private static final String AUTH_LAYER = "HttpServlet";
     private static final String PROVIDER_TYPE = "server";
-    private static final String PROVIDER_ID = "ALXConsoleAuthModule";
+    private static final String PROVIDER_ID = "AstraConsoleAuthModule";
     private static final String CLASS_NAME =
         "com.astra.enterprise.admingui.common.security.AdminConsoleAuthModule";
     private static final String AUTH_SOURCE = "sender";

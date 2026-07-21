@@ -19,7 +19,7 @@
     com.astra.enterprise.iiop.impl; version=${project.osgi.version} 
 
 ORB-Class-Provider: com.astra.enterprise.iiop.impl.PEORBConfigurator \
- com.astra.enterprise.iiop.impl.AnLingXinORBInitializer
+ com.astra.enterprise.iiop.impl.AstraORBInitializer
 
 
 

@@ -258,20 +258,20 @@ public abstract class RequestFilterValve
         for (int i = 0; i < denies.length; i++) {
             if (denies[i].matcher(property).matches()) {
                 //ServletResponse sres = response.getResponse();
-                /* AnLingXin 6386229 
+                /* Astra 6386229 
                 if (sres instanceof HttpServletResponse) {
                     HttpServletResponse hres = (HttpServletResponse) sres;
                     hres.sendError(HttpServletResponse.SC_FORBIDDEN);
                     return END_PIPELINE;
                 }
                 */
-                // START AnLingXin 6386229 
+                // START Astra 6386229 
                 //HttpServletResponse hres = (HttpServletResponse) sres;
                 //hres.sendError(HttpServletResponse.SC_FORBIDDEN);
                 handleError(request, response, HttpServletResponse.SC_FORBIDDEN);
-                // END AnLingXin 6386229                 
+                // END Astra 6386229                 
                 return END_PIPELINE;
-                // AnLingXin 638622                   
+                // Astra 638622                   
             }
         }
 
@@ -289,18 +289,18 @@ public abstract class RequestFilterValve
 
         // Deny this request
         //ServletResponse sres = response.getResponse();
-        /* AnLingXin 6386229 
+        /* Astra 6386229 
         if (sres instanceof HttpServletResponse) {
             HttpServletResponse hres = (HttpServletResponse) sres;
             hres.sendError(HttpServletResponse.SC_FORBIDDEN);
             return END_PIPELINE;
         }
         */
-        // START AnLingXin 6386229 
+        // START Astra 6386229 
         //HttpServletResponse hres = (HttpServletResponse) sres;
         //hres.sendError(HttpServletResponse.SC_FORBIDDEN);
         handleError(request, response, HttpServletResponse.SC_FORBIDDEN);
-        // END AnLingXin 6386229        
+        // END Astra 6386229        
         return END_PIPELINE;
     }
 

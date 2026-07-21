@@ -40,7 +40,7 @@
         http://en.wikipedia.org/wiki/Double-checked_locking
     -->
     <Match>
-        <Class name="com.astra.enterprise.iiop.api.AnLingXinORBHelper"/>
+        <Class name="com.astra.enterprise.iiop.api.AstraORBHelper"/>
         <Method name="getORB"/>
         <Bug pattern="UG_SYNC_SET_UNSYNC_GET"/>
     </Match>

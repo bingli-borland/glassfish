@@ -22,8 +22,8 @@ import com.astra.enterprise.web.deployment.annotation.handlers.ServletSecurityHa
 import com.sun.enterprise.deployment.runtime.web.SunWebApp;
 import com.sun.enterprise.deployment.web.*;
 import com.sun.enterprise.security.integration.RealmInitializer;
-import com.sun.enterprise.universal.ALXBase64Decoder;
-import com.sun.enterprise.universal.ALXBase64Encoder;
+import com.sun.enterprise.universal.AstraBase64Decoder;
+import com.sun.enterprise.universal.AstraBase64Encoder;
 import com.sun.enterprise.util.StringUtils;
 import com.sun.enterprise.web.deploy.LoginConfigDecorator;
 import com.sun.enterprise.web.pwc.PwcWebModule;
@@ -55,7 +55,7 @@ import com.astra.enterprise.web.deployment.descriptor.*;
 import com.astra.enterprise.web.deployment.runtime.SessionConfig;
 import com.astra.enterprise.web.deployment.runtime.*;
 import com.astra.enterprise.web.loader.ServletContainerInitializerUtil;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.config.types.Property;
 
@@ -94,8 +94,8 @@ public class WebModule extends PwcWebModule implements Context {
     private static final String ALTERNATE_FROM = "from=";
     private static final String ALTERNATE_DOCBASE = "dir=";
 
-    private static final ALXBase64Encoder gfEncoder = new ALXBase64Encoder();
-    private static final ALXBase64Decoder gfDecoder = new ALXBase64Decoder();
+    private static final AstraBase64Encoder gfEncoder = new AstraBase64Encoder();
+    private static final AstraBase64Decoder gfDecoder = new AstraBase64Decoder();
 
     private static final String WS_SERVLET_CONTEXT_LISTENER =
         "com.sun.xml.ws.transport.http.servlet.WSServletContextListener";
@@ -867,7 +867,7 @@ public class WebModule extends PwcWebModule implements Context {
      *
      * @param valve The valve to add
      */
-    public void addAdHocValve(AnLingXinValve valve) {
+    public void addAdHocValve(AstraValve valve) {
         adHocPipeline.addValve(valve);
     }
 
@@ -876,7 +876,7 @@ public class WebModule extends PwcWebModule implements Context {
      *
      * @param valve The valve to remove
      */
-    public void removeAdHocValve(AnLingXinValve valve) {
+    public void removeAdHocValve(AstraValve valve) {
         adHocPipeline.removeValve(valve);
     }
 
@@ -1033,8 +1033,8 @@ public class WebModule extends PwcWebModule implements Context {
         Object valve = loadInstance(className);
         if (valve instanceof Valve) {
             super.addValve((Valve) valve);
-        } else if (valve instanceof AnLingXinValve) {
-            super.addValve((AnLingXinValve) valve);
+        } else if (valve instanceof AstraValve) {
+            super.addValve((AstraValve) valve);
         } else {
             logger.log(Level.WARNING, LogFacade.VALVE_CLASS_NAME_NO_VALVE,
                        className);
@@ -1066,7 +1066,7 @@ public class WebModule extends PwcWebModule implements Context {
         if (valve == null) {
             return;
         }
-        if (!(valve instanceof AnLingXinValve) &&
+        if (!(valve instanceof AstraValve) &&
                 !(valve instanceof Valve)) {
             logger.log(Level.WARNING, LogFacade.VALVE_CLASS_NAME_NO_VALVE,
                        className);
@@ -1105,8 +1105,8 @@ public class WebModule extends PwcWebModule implements Context {
         }
         if (valve instanceof Valve) {
             super.addValve((Valve) valve);
-        } else if (valve instanceof AnLingXinValve) {
-            super.addValve((AnLingXinValve) valve);
+        } else if (valve instanceof AstraValve) {
+            super.addValve((AstraValve) valve);
         }
     }
 
@@ -1695,13 +1695,13 @@ public class WebModule extends PwcWebModule implements Context {
                     } catch (MalformedURLException mue1) {
                         // Not a URL, interpret as file
                         File file = new File(path);
-                        // START AnLingXin 904
+                        // START Astra 904
                         if (!file.isAbsolute()) {
                             // Resolve relative extra class path to the
                             // context's docroot
                             file = new File(getDocBase(), path);
                         }
-                        // END AnLingXin 904
+                        // END Astra 904
 
                         try {
                             URL url = file.toURI().toURL();
@@ -2222,11 +2222,11 @@ public class WebModule extends PwcWebModule implements Context {
         }
 
         if (pipeline != null) {
-            AnLingXinValve basic = pipeline.getBasic();
+            AstraValve basic = pipeline.getBasic();
             if ((basic != null) && (basic instanceof java.net.Authenticator)) {
                 removeValve(basic);
             }
-            AnLingXinValve valves[] = pipeline.getValves();
+            AstraValve valves[] = pipeline.getValves();
             for (int i = 0; i < valves.length; i++) {
                 if (valves[i] instanceof java.net.Authenticator) {
                     removeValve(valves[i]);

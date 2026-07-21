@@ -20,8 +20,8 @@ import org.apache.catalina.Response;
 import org.apache.catalina.connector.*;
 import org.apache.catalina.util.LifecycleSupport;
 import org.apache.catalina.valves.ValveBase;
-import com.astra.enterprise.web.valve.AnLingXinValve;
-import com.astra.enterprise.web.valve.AnLingXinValveAdapter;
+import com.astra.enterprise.web.valve.AstraValve;
+import com.astra.enterprise.web.valve.AstraValveAdapter;
 import com.astra.enterprise.web.valve.TomcatValveAdapter;
 
 import javax.management.ObjectName;
@@ -93,7 +93,7 @@ public class StandardPipeline
     /**
      * The basic Valve (if any) associated with this Pipeline.
      */
-    protected AnLingXinValve basic = null;
+    protected AstraValve basic = null;
 
 
     /**
@@ -134,7 +134,7 @@ public class StandardPipeline
      * The set of Valves (not including the Basic one, if any) associated with
      * this Pipeline.
      */
-    protected AnLingXinValve valves[] = new AnLingXinValve[0];
+    protected AstraValve valves[] = new AstraValve[0];
 
 
     // The first Tomcat-style valve in the pipeline, if any
@@ -309,7 +309,7 @@ public class StandardPipeline
      * <p>Return the Valve instance that has been distinguished as the basic
      * Valve for this Pipeline (if any).
      */
-    public AnLingXinValve getBasic() {
+    public AstraValve getBasic() {
 
         return (this.basic);
 
@@ -328,10 +328,10 @@ public class StandardPipeline
      *
      * @param valve Valve to be distinguished as the basic Valve
      */
-    public void setBasic(AnLingXinValve valve) {
+    public void setBasic(AstraValve valve) {
 
         // Change components if necessary
-        AnLingXinValve oldBasic = null;
+        AstraValve oldBasic = null;
         synchronized (this) {
             oldBasic = this.basic;
         }
@@ -407,10 +407,10 @@ public class StandardPipeline
      * @exception IllegalStateException if the specified Valve is already
      *  associated with a different Container
      */
-    public void addValve(AnLingXinValve valve) {
+    public void addValve(AstraValve valve) {
     
         if (firstTcValve != null) {
-            // Wrap AnLingXin-style valve inside Tomcat-style valve
+            // Wrap Astra-style valve inside Tomcat-style valve
             addValve(new TomcatValveAdapter(valve));
             return;
         }
@@ -435,7 +435,7 @@ public class StandardPipeline
         }
 
         // Add this Valve to the set associated with this Pipeline
-        AnLingXinValve results[] = new AnLingXinValve[valves.length +1];
+        AstraValve results[] = new AstraValve[valves.length +1];
         System.arraycopy(valves, 0, results, 0, valves.length);
         results[valves.length] = valve;
         valves = results;
@@ -448,14 +448,14 @@ public class StandardPipeline
     public synchronized void addValve(Valve valve) {
 
         /*
-         * Check if this is a AnLingXin-style valve that was compiled
+         * Check if this is a Astra-style valve that was compiled
          * against the old org.apache.catalina.Valve interface (from
-         * AnLingXin releases prior to V3), which has since been renamed
-         * to com.astra.enterprise.web.valve.AnLingXinValve (in V3)
+         * Astra releases prior to V3), which has since been renamed
+         * to com.astra.enterprise.web.valve.AstraValve (in V3)
          */
         if (isGlassFishValve(valve)) {
             try {
-                addValve(new AnLingXinValveAdapter(valve));
+                addValve(new AstraValveAdapter(valve));
             } catch (Exception e) {
                 String msg = MessageFormat.format(rb.getString(LogFacade.ADD_TOMCAT_STYLE_VALVE_EXCEPTION), valve);
                 log.log(Level.SEVERE, msg, e);
@@ -496,11 +496,11 @@ public class StandardPipeline
      * Container, including the basic Valve (if any).  If there are no
      * such Valves, a zero-length array is returned.
      */
-    public AnLingXinValve[] getValves() {
+    public AstraValve[] getValves() {
         if (basic == null) {
             return (valves);
         }
-        AnLingXinValve results[] = new AnLingXinValve[valves.length + 1];
+        AstraValve results[] = new AstraValve[valves.length + 1];
         System.arraycopy(valves, 0, results, 0, valves.length);
         results[valves.length] = basic;
         return (results);
@@ -558,7 +558,7 @@ public class StandardPipeline
             // Set the status so that if there are no valves (other than the
             // basic one), the basic valve's request processing logic will
             // be invoked
-            int status = AnLingXinValve.INVOKE_NEXT;
+            int status = AstraValve.INVOKE_NEXT;
 
             // Iterate over all the valves in the pipeline and invoke
             // each valve's processing logic and then move onto to the
@@ -573,7 +573,7 @@ public class StandardPipeline
                     resp = getResponse(request, response);
                 }
                 status = valves[i].invoke(req, resp);
-                if (status != AnLingXinValve.INVOKE_NEXT)
+                if (status != AstraValve.INVOKE_NEXT)
                     break;
             }
 
@@ -583,7 +583,7 @@ public class StandardPipeline
             // in case access logging is enabled or disabled by some kind of
             // admin servlet), in which case the indices used for postInvoke
             // invocations below would be off
-            AnLingXinValve[] savedValves = valves;
+            AstraValve[] savedValves = valves;
 
             // Invoke the basic valve's request processing and post-request
             // logic only if the pipeline was not aborted (i.e. no valve
@@ -592,7 +592,7 @@ public class StandardPipeline
             // pipeline only if no Tomcat-style valves have been added.
             // Otherwise, it will be invoked by the last Tomcat-style valve
             // directly.
-            if (status == AnLingXinValve.INVOKE_NEXT) {
+            if (status == AstraValve.INVOKE_NEXT) {
                 if (firstTcValve != null) {
                     firstTcValve.invoke(
                         (org.apache.catalina.connector.Request) request,
@@ -687,7 +687,7 @@ public class StandardPipeline
      *
      * @param valve Valve to be removed
      */
-    public void removeValve(AnLingXinValve valve) {
+    public void removeValve(AstraValve valve) {
 
         // Locate this Valve in our list
         int j = -1;
@@ -701,7 +701,7 @@ public class StandardPipeline
             return;
 
         // Remove this valve from our list
-        AnLingXinValve results[] = new AnLingXinValve[valves.length - 1];
+        AstraValve results[] = new AstraValve[valves.length - 1];
         int n = 0;
         for (int i = 0; i < valves.length; i++) {
             if (i == j)
@@ -806,10 +806,10 @@ public class StandardPipeline
 
 
     /*
-     * Checks if the give valve is a AnLingXin-style valve that was compiled
+     * Checks if the give valve is a Astra-style valve that was compiled
      * against the old org.apache.catalina.Valve interface (from
-     * AnLingXin releases prior to V3), which has since been renamed
-     * to com.astra.enterprise.web.valve.AnLingXinValve (in V3).
+     * Astra releases prior to V3), which has since been renamed
+     * to com.astra.enterprise.web.valve.AstraValve (in V3).
      *
      * The check is done by checking that it is not an abstract method with
      * return type int. Note that invoke method in the original Tomcat-based
@@ -817,7 +817,7 @@ public class StandardPipeline
      *
      * @param valve the valve to check
      *
-     * @return true if the given valve is a AnLingXin-style valve, false
+     * @return true if the given valve is a Astra-style valve, false
      * otherwise
      */
     private boolean isGlassFishValve(Valve valve) {

@@ -44,7 +44,7 @@ public interface JdbcRAConstants {
     /**
      * Represents module provider name.
      */
-    public static final String ALX = "alx";
+    public static final String Astra = "alx";
 
     /**
      * Represents the module name
@@ -66,16 +66,16 @@ public interface JdbcRAConstants {
     /**
      * Dotted name used in monitoring for Statement caching.
      */
-    public static final String STATEMENT_CACHE_DOTTED_NAME = ALX + ":" +
+    public static final String STATEMENT_CACHE_DOTTED_NAME = Astra + ":" +
             JDBCRA + ":" + STATEMENT_CACHE_PROBE + ":";
 
     /**
      * Dotted name used in monitoring for Sql Tracing.
      */
-    public static final String SQL_TRACING_DOTTED_NAME = ALX + ":" +
+    public static final String SQL_TRACING_DOTTED_NAME = Astra + ":" +
             JDBCRA + ":" + SQL_TRACING_PROBE + ":";
 
-    public static final String STATEMENT_LEAK_DOTTED_NAME = ALX + ":" +
+    public static final String STATEMENT_LEAK_DOTTED_NAME = Astra + ":" +
             JDBCRA + ":" + STATEMENT_LEAK_PROBE + ":";
     
     /**

@@ -24,7 +24,7 @@ import java.util.List;
  *  <p>	This class is configured via XML (i.e. a console-config.xml file).
  *  	This is done via the HK2 <code>ConfigParser</code>.</p>
  *
- *  <p>	Each module that wishes to provide an integration with the AnLingXin
+ *  <p>	Each module that wishes to provide an integration with the Astra
  *	admin console should provide a <code>console-config.xml</code> file
  *	which provides all the {@link IntegrationPoint} information for the
  *	module.  Here is an example of what that file might look like:</p>

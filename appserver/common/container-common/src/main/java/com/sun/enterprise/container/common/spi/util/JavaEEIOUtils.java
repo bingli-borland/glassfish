@@ -15,7 +15,7 @@ package com.sun.enterprise.container.common.spi.util;
 
 import org.jvnet.hk2.annotations.Contract;
 
-import com.sun.enterprise.container.common.spi.util.AnLingXinOutputStreamHandler;
+import com.sun.enterprise.container.common.spi.util.AstraOutputStreamHandler;
 
 import java.io.*;
 
@@ -47,12 +47,12 @@ public interface JavaEEIOUtils {
     public Object deserializeObject(byte[] data, boolean resolveObject, ClassLoader appClassLoader)
             throws Exception;
     
-    public void addGlassFishOutputStreamHandler(AnLingXinOutputStreamHandler handler);
+    public void addGlassFishOutputStreamHandler(AstraOutputStreamHandler handler);
     
-    public void removeGlassFishOutputStreamHandler(AnLingXinOutputStreamHandler handler);
+    public void removeGlassFishOutputStreamHandler(AstraOutputStreamHandler handler);
     
-    public void addGlassFishInputStreamHandler(AnLingXinInputStreamHandler handler);
+    public void addGlassFishInputStreamHandler(AstraInputStreamHandler handler);
     
-    public void removeGlassFishInputStreamHandler(AnLingXinInputStreamHandler handler);
+    public void removeGlassFishInputStreamHandler(AstraInputStreamHandler handler);
 
 }

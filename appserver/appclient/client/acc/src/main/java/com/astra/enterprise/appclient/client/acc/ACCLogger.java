@@ -48,7 +48,7 @@ import com.astra.enterprise.appclient.client.acc.config.LogService;
  */
 public class ACCLogger extends Logger {
 
-    private static final String ACC_LOGGER_NAME = "AnLingXin.ACC";
+    private static final String ACC_LOGGER_NAME = "Astra.ACC";
     
     private static final Level DEFAULT_ACC_LOG_LEVEL = Level.INFO;
 

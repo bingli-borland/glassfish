@@ -14,8 +14,8 @@
 package com.astra.enterprise.tests.embedded.ejb.remoteejb.test;
 
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraRuntime;
 import com.astra.enterprise.tests.embedded.ejb.remoteejb.RemoteEJBInf;
 import com.astra.enterprise.tests.embedded.ejb.remoteejb.SampleEjb;
 import com.astra.enterprise.tests.embedded.ejb.remoteejb.TimerEjb;
@@ -38,12 +38,12 @@ public class EJBTest {
             test.test();
         }
     */
-    AnLingXin glassfish;
+    Astra glassfish;
 
     @Test
     public void test() throws Exception {
 
-        glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
+        glassfish = AstraRuntime.bootstrap().newGlassFish();
         glassfish.start();
 
 

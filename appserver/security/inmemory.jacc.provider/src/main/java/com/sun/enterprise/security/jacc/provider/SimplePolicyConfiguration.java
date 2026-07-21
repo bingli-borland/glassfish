@@ -78,7 +78,7 @@ public class SimplePolicyConfiguration implements PolicyConfiguration {
                     !PolicyContext.getHandlerKeys().contains(JACCRoleMapper.HANDLER_KEY)) {
                 if (className == null) {
                     String packageName = SimplePolicyConfiguration.class.getPackage().getName();
-                    className = packageName +"."+ "AnLingXinRoleMapper";
+                    className = packageName +"."+ "AstraRoleMapper";
                 }
 
                 ClassLoader loader = Thread.currentThread().getContextClassLoader();

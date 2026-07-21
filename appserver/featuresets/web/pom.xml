@@ -27,7 +27,7 @@
     <artifactId>web</artifactId>
     <name>Glassfish Web Featureset</name>
     <packaging>pom</packaging>
-    <description>This pom defines the set of packages for AnLingXin Web distribution</description>
+    <description>This pom defines the set of packages for Astra Web distribution</description>
 
     <dependencies>
         <!-- pull nucleus featureset -->

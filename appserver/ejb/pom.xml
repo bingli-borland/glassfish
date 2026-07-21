@@ -27,7 +27,7 @@
     <groupId>com.astra.enterprise.main.ejb</groupId>
     <artifactId>ejb</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin EJB container related modules</name>  
+    <name>Astra EJB container related modules</name>  
     <modules>
         <module>ejb-all</module>
         <module>ejb-connector</module>

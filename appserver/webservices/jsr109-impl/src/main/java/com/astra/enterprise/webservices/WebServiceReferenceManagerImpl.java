@@ -52,7 +52,7 @@ import java.net.URL;
  * This class acts as a service to resolve the
  * </code>javax.xml.ws.WebServiceRef</code> references
  * and also <code>javax.xml.ws.WebServiceContext</code>
- * Whenever a lookup is done from AnLingXinNamingManagerImpl
+ * Whenever a lookup is done from AstraNamingManagerImpl
  * these methods are invoked to resolve the references
  *
  * @author Bhakti Mehta

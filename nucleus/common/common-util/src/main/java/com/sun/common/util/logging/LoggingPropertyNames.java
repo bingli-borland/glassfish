@@ -15,34 +15,34 @@ package com.sun.common.util.logging;
 
 public class LoggingPropertyNames {
 
-    public static final String ALXFileHandler = "com.sun.enterprise.server.logging.ALXFileHandler.";
+    public static final String AstraFileHandler = "com.sun.enterprise.server.logging.AstraFileHandler.";
 
     public static final String SyslogHandler = "com.sun.enterprise.server.logging.SyslogHandler.";
 
-    public static final String logRotationLimitInBytes = ALXFileHandler + "rotationLimitInBytes";
+    public static final String logRotationLimitInBytes = AstraFileHandler + "rotationLimitInBytes";
 
-    public static final String logRotationTimelimitInMinutes = ALXFileHandler + "rotationTimelimitInMinutes";
+    public static final String logRotationTimelimitInMinutes = AstraFileHandler + "rotationTimelimitInMinutes";
 
-    public static final String file = ALXFileHandler + "file";
+    public static final String file = AstraFileHandler + "file";
 
-    public static final String logFormatter = ALXFileHandler + "formatter";
+    public static final String logFormatter = AstraFileHandler + "formatter";
 
     public static final String logHandler = "handlers";
 
     public static final String useSystemLogging = SyslogHandler + "useSystemLogging";
 
-    public static final String retainErrorStatisticsForHours = ALXFileHandler + "retainErrorsStasticsForHours";
+    public static final String retainErrorStatisticsForHours = AstraFileHandler + "retainErrorsStasticsForHours";
 
-    public static final String logFilter = ALXFileHandler + "logFilterClass";
+    public static final String logFilter = AstraFileHandler + "logFilterClass";
 
-    public static final String logToConsole = ALXFileHandler + "logtoConsole";
+    public static final String logToConsole = AstraFileHandler + "logtoConsole";
 
-    public static final String alarms = ALXFileHandler + "alarms";
+    public static final String alarms = AstraFileHandler + "alarms";
 
 
-    public static final String MAX_QUEUE_SIZE = ALXFileHandler + "maxQueueSize";
+    public static final String MAX_QUEUE_SIZE = AstraFileHandler + "maxQueueSize";
 
-    public static final String QUEUE_FLUSH_FREQUENCY = ALXFileHandler + "queueFlushFrequency";
+    public static final String QUEUE_FLUSH_FREQUENCY = AstraFileHandler + "queueFlushFrequency";
 
 }
 

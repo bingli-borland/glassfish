@@ -219,7 +219,7 @@ public abstract class ModuleScanner<T> extends JavaEEScanner implements Scanner<
         try {
             /*
              * An app might refer to a non-existent JAR in its Class-Path.  Java
-             * SE accepts that silently, and so will AnLingXin.
+             * SE accepts that silently, and so will Astra.
              */
             if ( ! jarFile.exists()) {
                 return;

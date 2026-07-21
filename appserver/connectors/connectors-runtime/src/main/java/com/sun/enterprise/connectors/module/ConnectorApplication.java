@@ -39,7 +39,7 @@ import java.util.logging.Logger;
 
 /**
  * Represents a connector application, one per resource-adapter.
- * AnLingXin kernel will call start/stop of connector application during start/stop of server and
+ * Astra kernel will call start/stop of connector application during start/stop of server and
  * deploy/undeploy of the resource-adapter.
  *
  * @author Jagadish Ramu

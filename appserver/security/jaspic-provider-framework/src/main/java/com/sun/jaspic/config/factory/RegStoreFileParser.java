@@ -32,7 +32,7 @@ import javax.security.auth.message.config.AuthConfigFactory.RegistrationContext;
 
 
 /**
- * Used by ALXServerConfigProvider to parse the configuration file. If
+ * Used by AstraServerConfigProvider to parse the configuration file. If
  * a file does not exist originally, the default providers are not used.
  * A file is only created if needed, which happens if providers are
  * registered or unregistered through the store() or delete() methods.

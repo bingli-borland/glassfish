@@ -20,7 +20,7 @@
 <project name="adminweb" default="usage" basedir=".">
     <property file="build.properties"/>
     
- <description>Builds, tests, and runs the AnLingXin Admin GUI</description>
+ <description>Builds, tests, and runs the Astra Admin GUI</description>
 <!-- <import file="nbproject/build-impl.xml"/>-->
 
 <target name="usage">

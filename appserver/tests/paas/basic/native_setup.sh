@@ -15,7 +15,7 @@
 #
 
 GF_HOME=${GF_HOME:-$S1AS_HOME}
-echo "Your AnLingXin is at $GF_HOME"
+echo "Your Astra is at $GF_HOME"
 $GF_HOME/bin/asadmin start-domain --debug
 $GF_HOME/bin/asadmin create-ims-config-native
 #$GF_HOME/bin/asadmin create-server-pool --virtualization Native --subnet 192.168.1.102/250 --portName "br0" Native

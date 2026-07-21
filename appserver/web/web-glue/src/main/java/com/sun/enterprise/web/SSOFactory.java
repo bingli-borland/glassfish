@@ -19,7 +19,7 @@
 
 package com.sun.enterprise.web;
 
-import com.sun.enterprise.security.web.AnLingXinSingleSignOn;
+import com.sun.enterprise.security.web.AstraSingleSignOn;
 
 /**
  * @author lwhite
@@ -30,6 +30,6 @@ public interface SSOFactory {
      * Creates a SingleSignOn valve
      * @param virtualServerName name of virtual server
      */
-    public AnLingXinSingleSignOn createSingleSignOnValve(
+    public AstraSingleSignOn createSingleSignOnValve(
         String virtualServerName);
 }

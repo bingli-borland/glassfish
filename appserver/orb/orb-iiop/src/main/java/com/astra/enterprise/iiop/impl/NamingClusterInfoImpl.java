@@ -44,7 +44,7 @@ import javax.inject.Singleton;
 @Singleton
 public class NamingClusterInfoImpl implements NamingClusterInfo {
     //move up to some class in top orb module
-    @LoggerInfo(subsystem = "orb", description = "logger for AnLingXin appserver orb modules", publish = true)
+    @LoggerInfo(subsystem = "orb", description = "logger for Astra appserver orb modules", publish = true)
     public static final String ORB_LOGGER_NAME = "com.astra.enterprise.orb";
 
     @LogMessagesResourceBundle

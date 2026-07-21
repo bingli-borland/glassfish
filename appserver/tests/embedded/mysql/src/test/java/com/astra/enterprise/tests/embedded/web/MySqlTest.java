@@ -14,9 +14,9 @@
 package com.astra.enterprise.tests.embedded.web;
 
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinProperties;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraProperties;
+import com.astra.enterprise.embeddable.AstraRuntime;
 import org.junit.*;
 
 import java.io.BufferedReader;
@@ -33,10 +33,10 @@ public class MySqlTest {
 
     @Test
     public void test() throws Exception {
-        AnLingXinProperties glassFishProperties = new AnLingXinProperties();
+        AstraProperties glassFishProperties = new AstraProperties();
         glassFishProperties.setPort("http-listener", 8080);
 
-        AnLingXin glassFish = AnLingXinRuntime.bootstrap().
+        Astra glassFish = AstraRuntime.bootstrap().
                 newGlassFish(glassFishProperties);
 
         glassFish.start();

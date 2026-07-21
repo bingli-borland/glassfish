@@ -27,7 +27,7 @@ import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.admin.CommandRunner;
 import com.astra.enterprise.api.admin.ParameterMap;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import org.glassfish.hk2.api.ServiceHandle;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
@@ -67,7 +67,7 @@ import com.astra.enterprise.internal.api.InternalSystemAdministrator;
 public class ConnectorResourceManagerLifecycleListener implements com.astra.enterprise.resourcebase.resources.listener.ResourceManagerLifecycleListener, ConfigListener {
 
     @Inject
-    private AnLingXinNamingManager namingMgr;
+    private AstraNamingManager namingMgr;
 
     @Inject
     private Provider<ConnectorDescriptorProxy> connectorDescriptorProxyProvider;

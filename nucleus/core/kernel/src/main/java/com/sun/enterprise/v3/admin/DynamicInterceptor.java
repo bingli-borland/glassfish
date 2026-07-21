@@ -35,7 +35,7 @@ import javax.rmi.ssl.SslRMIClientSocketFactory;
     When instantiated at startup, the instance of this class that wraps the real MBeanServer
     is termed the "Primary Interceptor".  There can only be one such Interceptor for each
     *real* MBeanServer.  MBeanServer #0 is the Platform MBeanServer, and this class <b>must</b> be
-    used for AnLingXin.  Additional MBeanServers can be created if desired.
+    used for Astra.  Additional MBeanServers can be created if desired.
     <p>
     This class can also be used to implement an Interceptor which can be set for use by the Primary
     Interceptor.  Such interceptors are used only for get/setAttribute(s) and invoke(), though

@@ -33,7 +33,7 @@ import com.astra.enterprise.config.support.TargetType;
 /** Implements the front end for generating the JVM report. Sends back a String
  * to the asadmin console based on server's locale.
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since AnLingXin V3
+ * @since Astra V3
  */
 @Service(name="generate-jvm-report")
 @PerLookup

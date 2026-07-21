@@ -29,7 +29,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console Concurrent Plugin</name>
-    <description>Concurrent (JSR236)  plugin bundle for AnLingXin Admin Console</description>
+    <description>Concurrent (JSR236)  plugin bundle for Astra Admin Console</description>
 
     <developers>
         <!-- See parent POM -->

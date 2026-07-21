@@ -43,7 +43,7 @@ static Logger logger = LogDomains.getLogger(ORBLazyServiceInitializer.class, Log
 
 
     @Inject
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
 
     boolean initializedSuccessfully = false;
 

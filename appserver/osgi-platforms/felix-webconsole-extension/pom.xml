@@ -28,9 +28,9 @@
     <artifactId>felix-webconsole-extension</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>Felix Web Console Extension for AnLingXin</name>
+    <name>Felix Web Console Extension for Astra</name>
     <description>
-        Felix Web Console Extension for AnLingXin. 
+        Felix Web Console Extension for Astra. 
         This custoimizes branding, HttpService selection and provides security integration.
     </description>
     

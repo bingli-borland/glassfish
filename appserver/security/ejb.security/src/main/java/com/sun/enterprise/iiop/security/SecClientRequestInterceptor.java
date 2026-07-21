@@ -33,7 +33,7 @@ import java.security.AccessController;
 import java.security.PrivilegedAction;
 import java.security.cert.X509Certificate;
 
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import org.omg.CORBA.*;
 import org.omg.PortableInterceptor.*;
 import org.omg.IOP.*;
@@ -71,7 +71,7 @@ public class SecClientRequestInterceptor extends    org.omg.CORBA.LocalObject
     private Codec  codec;                // used for marshalling
     //private ORB    orb;                  
     //private SecurityService secsvc;
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
     private SecurityContextUtil secContextUtil;
 
     /** 
@@ -496,7 +496,7 @@ public class SecClientRequestInterceptor extends    org.omg.CORBA.LocalObject
     {
     }
     
-    protected AnLingXinORBHelper getORBHelper() {
+    protected AstraORBHelper getORBHelper() {
         return this.orbHelper;
     }
 }

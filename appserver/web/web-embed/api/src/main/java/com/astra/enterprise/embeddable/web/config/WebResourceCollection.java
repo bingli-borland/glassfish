@@ -14,7 +14,7 @@
 package com.astra.enterprise.embeddable.web.config;
 
 import java.util.Set;
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AstraException;
 
 /**
  * This class represents a list of URL patterns and HTTP
@@ -87,12 +87,12 @@ public class WebResourceCollection {
      *
      * @param httpMethods the HTTP methods
      *
-     * @throws AnLingXinException if HttpMethodOmissions is already defined
+     * @throws AstraException if HttpMethodOmissions is already defined
      */
     public void setHttpMethods(Set<String> httpMethods)
-            throws AnLingXinException {
+            throws AstraException {
         if (httpMethodOmissions != null) {
-            throw new AnLingXinException(
+            throw new AstraException(
                     "Invalid content was found starting with element 'http-method'. " +
                             "One of 'http-method' or 'http-method-omission' is expected.");
         }
@@ -114,12 +114,12 @@ public class WebResourceCollection {
      * @param httpMethodOmissions the HTTP methods to be 
      * omitted from protection
      *
-     * @throws AnLingXinException if HttpMethods is already defined
+     * @throws AstraException if HttpMethods is already defined
      */
     public void setHttpMethodOmissions(Set<String> httpMethodOmissions)
-            throws AnLingXinException {
+            throws AstraException {
         if (httpMethods != null) {
-            throw new AnLingXinException(
+            throw new AstraException(
                     "Invalid content was found starting with element 'http-method-omission'. " +
                             "One of 'http-method' or 'http-method-omission' is expected.");
         }

@@ -27,7 +27,7 @@
     </parent>
     <artifactId>web-embed</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Web container embedded related modules</name>  
+    <name>Astra Web container embedded related modules</name>  
     <modules>
         <module>api</module>
     </modules>

@@ -14,7 +14,7 @@ SYNOPSIS
 DESCRIPTION
        The create-connector-work-security-map subcommand maps the caller
        identity of the work submitted by the resource adapter EIS principal or
-       EIS user group to a suitable principal or user group in the AnLingXin
+       EIS user group to a suitable principal or user group in the Astra
        Server security domain. One or more work security maps may be
        associated with a resource adapter. The connector work security map
        configuration supports the use of the wild card asterisk (*) to
@@ -35,13 +35,13 @@ OPTIONS
            security map.
 
        --groupsmap
-           Specifies a map of the backend EIS user group to the AnLingXin
+           Specifies a map of the backend EIS user group to the Astra
            Server user group. Use a comma-separated list to specify more than
            one mapping. Use either the --principalsmap option or the
            --groupsmap option, but not both.
 
        --principalsmap
-           Specifies a map of the backend EIS principal to the AnLingXin
+           Specifies a map of the backend EIS principal to the Astra
            Server principal. Use a comma-separated list to specify more than
            one mapping. Use either the --principalsmap option or the
            --groupsmap option, but not both.
@@ -57,7 +57,7 @@ OPERANDS
 EXAMPLES
        Example 1, Creating a Connector Work Security Map (Principal)
            This example creates connector work security map workSecurityMap1
-           that maps the backend EIS principal to the AnLingXin Server
+           that maps the backend EIS principal to the Astra Server
            principal.
 
                asadmin create-connector-work-security-map --raname my-resource-adapter
@@ -68,7 +68,7 @@ EXAMPLES
 
        Example 2, Creating a Connector Work Security Map (Group)
            This example creates connector work security map workSecurityMap2
-           that maps the backend EIS user group to the AnLingXin Server user
+           that maps the backend EIS user group to the Astra Server user
            group.
 
                asadmin create-connector-work-security-map --raname my-resource-adapter

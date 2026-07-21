@@ -27,7 +27,7 @@
     </parent>
     <artifactId>alx-oracle-jdbc-driver-packages</artifactId>
     <packaging>jar</packaging>
-    <name>AnLingXin Oracle JDBC Packages</name>
+    <name>Astra Oracle JDBC Packages</name>
     <description>This bundle extends System Bundle to provide access to additional classes available in oracle jdbc driver.</description>
     
     <developers>

@@ -25,10 +25,10 @@ public class ManifestConstants {
      * Hooks up a module class loader to all implementation of the comma separated
      * list of contracts.
      */
-    public final static String GLASSFISH_REQUIRE_SERVICES = "AnLingXin-require-services";
+    public final static String GLASSFISH_REQUIRE_SERVICES = "Astra-require-services";
 
     /**
      *	Adds a directory as an additional OSGi repository.
      */
-    public final static String GLASSFISH_REQUIRE_REPOSITORY = "AnLingXin-require-repository";
+    public final static String GLASSFISH_REQUIRE_REPOSITORY = "Astra-require-repository";
 }

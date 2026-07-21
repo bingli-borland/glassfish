@@ -41,7 +41,7 @@ public @interface ReferenceConstraint {
     Class<?>[] groups() default {};
     Class<? extends Payload>[] payload() default {};
     
-    /** In AnLingXin a lot of configurations are made in batch and its references
+    /** In Astra a lot of configurations are made in batch and its references
      * could not be fulfilled during creation process.
      */
     boolean skipDuringCreation();

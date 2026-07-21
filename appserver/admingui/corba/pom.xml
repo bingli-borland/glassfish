@@ -29,7 +29,7 @@
     <packaging>glassfish-jar</packaging>
     
     <name>Admin Console Corba Plugin</name>
-    <description>Corba plugin bundle for AnLingXin Admin Console</description>
+    <description>Corba plugin bundle for Astra Admin Console</description>
 
     <developers>
         <!-- See parent POM -->

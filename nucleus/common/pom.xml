@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.common</groupId>
     <artifactId>nucleus-common</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Nucleus Common modules</name>  
+    <name>Astra Nucleus Common modules</name>  
     <modules>
         <module>simple-glassfish-api</module>
     	<module>internal-api</module>

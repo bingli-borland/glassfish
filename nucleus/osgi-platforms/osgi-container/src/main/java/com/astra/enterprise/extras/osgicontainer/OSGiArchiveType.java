@@ -18,7 +18,7 @@ import com.astra.enterprise.api.deployment.archive.ArchiveType;
 import org.jvnet.hk2.annotations.Service;
 
 /**
- * {@link ArchiveType} corresponding to OSGi archives deployed to AnLingXin.
+ * {@link ArchiveType} corresponding to OSGi archives deployed to Astra.
  *
  * @author sanjeeb.sahoo@oracle.com
  */

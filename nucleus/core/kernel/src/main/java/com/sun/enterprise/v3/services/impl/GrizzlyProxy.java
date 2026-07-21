@@ -108,7 +108,7 @@ public class GrizzlyProxy implements NetworkProxy {
 
     protected GrizzlyListener createGlassfishListener(
             final NetworkListener networkListener) {
-        return new AnLingXinNetworkListener(grizzlyService,
+        return new AstraNetworkListener(grizzlyService,
                 networkListener, logger);
     }
 

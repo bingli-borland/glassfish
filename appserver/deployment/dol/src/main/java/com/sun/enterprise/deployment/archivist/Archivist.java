@@ -690,7 +690,7 @@ public abstract class Archivist<T extends BundleDescriptor> {
      *
      * @param archive the archive
      * @param descriptor the initialized deployment descriptor
-     * @param warnIfMultipleDDs whether to log warnings if both the AnLingXin and the legacy Sun descriptors are present
+     * @param warnIfMultipleDDs whether to log warnings if both the Astra and the legacy Sun descriptors are present
      * @link getRuntimeDeploymentDescriptorPath
      */
     public void readRuntimeDeploymentDescriptor(ReadableArchive archive, T descriptor,

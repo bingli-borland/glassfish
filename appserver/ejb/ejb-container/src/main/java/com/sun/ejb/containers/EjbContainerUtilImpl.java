@@ -33,8 +33,8 @@ import com.astra.enterprise.api.admin.ProcessEnvironment;
 import com.astra.enterprise.api.admin.config.ReferenceContainer;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.api.naming.AstraNamingManager;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.astra.enterprise.internal.api.ServerContext;
 import com.astra.enterprise.internal.api.Globals;
 import com.astra.enterprise.internal.deployment.Deployment;
@@ -108,7 +108,7 @@ public class EjbContainerUtilImpl
     private  InjectionManager _injectionManager;
 
     @Inject
-    private  AnLingXinNamingManager _gfNamingManager;
+    private  AstraNamingManager _gfNamingManager;
 
     @Inject
     private  ComponentEnvManager _compEnvManager;
@@ -122,7 +122,7 @@ public class EjbContainerUtilImpl
     private EjbContainer ejbContainer;
 
     @Inject
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
 
     @Inject
     private ServerEnvironmentImpl env;
@@ -194,7 +194,7 @@ public class EjbContainerUtilImpl
         EJBTimerService.unsetEJBTimerService();
     }
 
-    public AnLingXinORBHelper getORBHelper() {
+    public AstraORBHelper getORBHelper() {
         return orbHelper;
     }
 
@@ -267,7 +267,7 @@ public class EjbContainerUtilImpl
         return _injectionManager;
     }
 
-    public  AnLingXinNamingManager getGlassfishNamingManager() {
+    public  AstraNamingManager getGlassfishNamingManager() {
         return _gfNamingManager;
     }
 

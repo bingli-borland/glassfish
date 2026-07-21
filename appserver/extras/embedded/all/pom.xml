@@ -27,7 +27,7 @@
     </parent>
     <artifactId>alx-embedded-all</artifactId>
     <version>1.0</version>
-    <name>Embedded AnLingXin All-In-One</name>
+    <name>Embedded Astra All-In-One</name>
 
     <packaging>jar</packaging>
 

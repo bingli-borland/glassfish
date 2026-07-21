@@ -56,7 +56,7 @@ matches = 0
 no_id = 0
 prev_line = ""
 
-puts "AnLingXin Home Is: "+ARGV[0] 
+puts "Astra Home Is: "+ARGV[0] 
 
 # traverse all files under the following root dir
 Find.find(ARGV[0] ) do |f|

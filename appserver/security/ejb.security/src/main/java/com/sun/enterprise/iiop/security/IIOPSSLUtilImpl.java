@@ -26,7 +26,7 @@ import javax.inject.Inject;
 import javax.net.ssl.KeyManager;
 import javax.net.ssl.TrustManager;
 import javax.net.ssl.X509KeyManager;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.astra.enterprise.iiop.api.IIOPSSLUtil;
 import com.astra.enterprise.internal.api.SharedSecureRandom;
 
@@ -44,7 +44,7 @@ public class IIOPSSLUtilImpl implements IIOPSSLUtil {
     @Inject
     private SSLUtils sslUtils;
 
-    private AnLingXinORBHelper orbHelper;
+    private AstraORBHelper orbHelper;
     
     private static final Logger _logger ;
     static{

@@ -137,8 +137,8 @@ public class ConfigDomainParser implements ConfigParser {
             layersWithDefault.add(intercept);
         }
 
-        ALXServerConfigProvider.InterceptEntry intEntry =
-            (ALXServerConfigProvider.InterceptEntry)newConfig.get(intercept);
+        AstraServerConfigProvider.InterceptEntry intEntry =
+            (AstraServerConfigProvider.InterceptEntry)newConfig.get(intercept);
 
         if (intEntry != null) {
             throw new IOException("found multiple MessageSecurityConfig " +
@@ -146,7 +146,7 @@ public class ConfigDomainParser implements ConfigParser {
         }
 
         // create new intercept entry
-        intEntry = new ALXServerConfigProvider.InterceptEntry(defaultClientID,
+        intEntry = new AstraServerConfigProvider.InterceptEntry(defaultClientID,
                 defaultServerID, null);
         newConfig.put(intercept, intEntry);
         return intercept;
@@ -206,12 +206,12 @@ public class ConfigDomainParser implements ConfigParser {
         }
 
         // create ID entry
-        ALXServerConfigProvider.IDEntry idEntry =
-                new ALXServerConfigProvider.IDEntry(type, moduleClass,
+        AstraServerConfigProvider.IDEntry idEntry =
+                new AstraServerConfigProvider.IDEntry(type, moduleClass,
                 requestPolicy, responsePolicy, options);
 
-        ALXServerConfigProvider.InterceptEntry intEntry =
-                (ALXServerConfigProvider.InterceptEntry)newConfig.get(intercept);
+        AstraServerConfigProvider.InterceptEntry intEntry =
+                (AstraServerConfigProvider.InterceptEntry)newConfig.get(intercept);
         if (intEntry == null) {
             throw new IOException
                 ("intercept entry for " + intercept +

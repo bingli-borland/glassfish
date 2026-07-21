@@ -30,7 +30,7 @@ import javax.inject.Inject;
 @Configured
 /**
  * Records information about a username/password-alias pair to be
- * used for authentication internally among AnLingXin processes (DAS to instance, for
+ * used for authentication internally among Astra processes (DAS to instance, for
  * example).
  * 
  * @author Tim Quinn

@@ -18,12 +18,12 @@ DESCRIPTION
        The create-node-ssh subcommand creates a node that is enabled for
        communication over secure shell (SSH).
 
-       A node represents a host on which the AnLingXin Server software is
-       installed. A node must exist for every host on which AnLingXin Server
+       A node represents a host on which the Astra Server software is
+       installed. A node must exist for every host on which Astra Server
        instances reside.
 
        The domain administration server (DAS) contacts an SSH node's host
-       through the SSH connector to manage AnLingXin Server instances that
+       through the SSH connector to manage Astra Server instances that
        reside on the node. However, the DAS does not use the SSH connector to
        contact the host where the DAS is running because the DAS can run all
        asadmin subcommands locally.
@@ -45,17 +45,17 @@ OPTIONS
 
        --installdir
            The full path to the parent of the base installation directory of
-           the AnLingXin Server software on the host, for example,
+           the Astra Server software on the host, for example,
            /export/glassfish3/. The default is the parent of the default base
-           installation directory of the AnLingXin Server software for the
-           DAS. This default is useful only if AnLingXin Server is installed
+           installation directory of the Astra Server software for the
+           DAS. This default is useful only if Astra Server is installed
            in the same location on all hosts.
 
        --nodedir
-           The path to the directory that is to contain AnLingXin Server
+           The path to the directory that is to contain Astra Server
            instances that are created on the node. The default is
            as-install/nodes, where as-install is the base installation
-           directory of the AnLingXin Server software on the host. If a
+           directory of the Astra Server software on the host. If a
            relative path is specified, the path is relative to the as-install
            directory.
 
@@ -79,7 +79,7 @@ OPTIONS
 
                Note
                +----------------------------------------+
-               |AnLingXin Server also supports password |
+               |Astra Server also supports password |
                |authentication through the              |
                |AS_ADMIN_SSHPASSWORD entry in the       |
                |password file. The password file is     |
@@ -117,24 +117,24 @@ OPTIONS
                fails.
 
        --install
-           Specifies whether the subcommand shall install the AnLingXin Server
+           Specifies whether the subcommand shall install the Astra Server
            software on the host that the node represents.
 
            Possible values are as follows:
 
            false
-               The subcommand shall not install the AnLingXin Server software
+               The subcommand shall not install the Astra Server software
                on the host (default).
 
            true
-               The subcommand shall install the AnLingXin Server software on
+               The subcommand shall install the Astra Server software on
                the host.
 
        --archive
-           The absolute path to the archive file of the AnLingXin Server
+           The absolute path to the archive file of the Astra Server
            software that is to be installed. If this option is omitted and the
            --install is true, the subcommand creates a ZIP archive of the
-           AnLingXin Server software from the installation where this
+           Astra Server software from the installation where this
            subcommand is run. The archive does not contain the domains
            directory or the nodes directory.
 
@@ -164,16 +164,16 @@ OPERANDS
 
            *   The name must be unique in the domain and must not be the name
                of another node, a cluster, a named configuration, or a
-               AnLingXin Server instance.
+               Astra Server instance.
 
            *   The name must not be domain, server, or any other keyword that
-               is reserved by AnLingXin Server.
+               is reserved by Astra Server.
 
 EXAMPLES
        Example 1, Creating a Node
            This example creates the node adc for the host adc.example.com. By
            default, the parent of the base installation directory of the
-           AnLingXin Server software is /export/glassfish3.
+           Astra Server software is /export/glassfish3.
 
                asadmin> create-node-ssh
                --nodehost adc.example.com

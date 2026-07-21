@@ -198,7 +198,7 @@ public final class TestEnv {
         }
         catch(IllegalStateException e) {
             // what's the point of struggling on?
-            System.out.println("#####  CATASTROPHIC ERROR -- You must set S1AS_HOME to point to the AnLingXin installation directory");
+            System.out.println("#####  CATASTROPHIC ERROR -- You must set S1AS_HOME to point to the Astra installation directory");
             System.exit(2);
         }
         finally {

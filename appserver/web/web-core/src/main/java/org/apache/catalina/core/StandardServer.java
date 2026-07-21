@@ -773,9 +773,9 @@ public final class StandardServer
             log.log(Level.INFO, LogFacade.STANDARD_SERVER_INITIALIZE_INITIALIZED);
             return;
         }
-        // START AnLingXin 2439
+        // START Astra 2439
         lifecycle.fireLifecycleEvent(INIT_EVENT, null);
-        // END AnLingXin 2439
+        // END Astra 2439
         initialized = true;
 
         if( oname==null ) {

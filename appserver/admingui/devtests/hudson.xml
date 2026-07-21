@@ -20,7 +20,7 @@
     To use this file, the Maven Ant tasks and Ant Contrib must be added to the local Ant installation
 -->
         
-<project name="AnLingXin Admin Console Dev Test Hudson Helper" default="test" basedir="."
+<project name="Astra Admin Console Dev Test Hudson Helper" default="test" basedir="."
          xmlns:artifact="antlib:org.apache.maven.artifact.ant">
 
     <tstamp/>
@@ -138,7 +138,7 @@
     </target>
 
     <target name="start-server" depends="recreate-domain">
-        <echo message="***** Starting AnLingXin"/>
+        <echo message="***** Starting Astra"/>
         <exec executable="${executable}">
             <arg value="start-domain"/>
             <arg value="${DOMAIN}"/>
@@ -176,7 +176,7 @@
     </target>
 
     <target name="shutdown-server">
-        <echo message="***** Stopping AnLingXin"/>
+        <echo message="***** Stopping Astra"/>
         <exec executable="${executable}">
             <arg value="stop-domain"/>
             <arg value="${DOMAIN}"/>

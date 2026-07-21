@@ -19,7 +19,7 @@ import java.lang.management.ManagementFactory;
 import java.util.*;
 
 /**
- * Lifted verbatim from AnLingXin common-util
+ * Lifted verbatim from Astra common-util
  * @author Byron Nevins
  */
 public final class ProcessUtils {

@@ -14,7 +14,7 @@
 package com.sun.enterprise.iiop.security;
 
 import java.lang.ref.WeakReference;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.astra.enterprise.gms.bootstrap.GMSAdapterService;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.internal.api.Globals;
@@ -32,7 +32,7 @@ public class Lookups {
     private Provider<SecurityMechanismSelector> securityMechanismSelectorProvider;
     
     @Inject
-    private Provider<AnLingXinORBHelper> glassFishORBHelperProvider;
+    private Provider<AstraORBHelper> glassFishORBHelperProvider;
 
     @Inject
     private Provider<SecurityContextUtil> securityContextUtilProvider;
@@ -52,7 +52,7 @@ public class Lookups {
     private static Lookups singleton;
 
     private static WeakReference<SecurityMechanismSelector> sms = new WeakReference<SecurityMechanismSelector>(null);
-    private static WeakReference<AnLingXinORBHelper> orb = new WeakReference<AnLingXinORBHelper>(null);
+    private static WeakReference<AstraORBHelper> orb = new WeakReference<AstraORBHelper>(null);
     private static WeakReference<SecurityContextUtil> sc = new WeakReference<SecurityContextUtil>(null);
 
 
@@ -95,20 +95,20 @@ public class Lookups {
     }
 
     /**
-     * Get the {@link AnLingXinORBHelper}.
+     * Get the {@link AstraORBHelper}.
      *
-     * @return the {@link AnLingXinORBHelper}; null if not available
+     * @return the {@link AstraORBHelper}; null if not available
      */
-    static AnLingXinORBHelper getGlassFishORBHelper() {
+    static AstraORBHelper getGlassFishORBHelper() {
         if (orb.get() != null) {
             return orb.get();
         }
         return _getGlassFishORBHelper();
     }
 
-    private static synchronized AnLingXinORBHelper _getGlassFishORBHelper() {
+    private static synchronized AstraORBHelper _getGlassFishORBHelper() {
         if (orb.get() == null && checkSingleton()) {
-            orb = new WeakReference<AnLingXinORBHelper>(singleton.glassFishORBHelperProvider.get());
+            orb = new WeakReference<AstraORBHelper>(singleton.glassFishORBHelperProvider.get());
         }
         return orb.get();
     }

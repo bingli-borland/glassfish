@@ -69,7 +69,7 @@
 
 <target name="restart-server-windows" if="isWindows">
     <exec executable="cmd" outputproperty="message1">
-	<env key="AnLingXin_Platform" value="Felix"/>
+	<env key="Astra_Platform" value="Felix"/>
         <arg value="/c"/>
         <arg value="${glassfish.home}\bin\asadmin.bat"/>
         <arg value="restart-domain"/>
@@ -114,14 +114,14 @@
 
 <target name="start-server-unix" if="isUnix">
     <exec executable="${glassfish.home}/bin/asadmin">
-    <env key="AnLingXin_Platform" value="Felix"/>
+    <env key="Astra_Platform" value="Felix"/>
         <arg value="start-domain"/>
     </exec>
 </target>
 
 <target name="start-server-windows" if="isWindows">
     <exec executable="cmd" spawn="true">
-	<env key="AnLingXin_Platform" value="Felix"/>
+	<env key="Astra_Platform" value="Felix"/>
         <arg value="/c"/>
         <arg value="${glassfish.home}\bin\asadmin.bat"/>
         <arg value="start-domain"/>

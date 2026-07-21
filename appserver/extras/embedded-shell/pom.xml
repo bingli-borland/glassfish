@@ -28,7 +28,7 @@
 
     <artifactId>alx-embedded-shell</artifactId>
     <version>1.0</version>
-    <name>Embedded AnLingXin Shell</name>
+    <name>Embedded Astra Shell</name>
     <build>
         <plugins>
            <!-- <plugin>

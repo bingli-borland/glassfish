@@ -25,7 +25,7 @@ import javax.ws.rs.core.UriInfo;
 import com.astra.enterprise.common.util.admin.RestSessionManager;
 
 /**
- * Represents a session with AnLingXin Rest service
+ * Represents a session with Astra Rest service
  * @author Mitesh Meswani
  */
 public class SessionResource {

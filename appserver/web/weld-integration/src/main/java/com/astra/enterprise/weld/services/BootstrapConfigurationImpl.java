@@ -21,7 +21,7 @@ import org.jboss.weld.bootstrap.spi.BootstrapConfiguration;
 public class BootstrapConfigurationImpl implements BootstrapConfiguration {
     @Override
     public boolean isConcurrentDeploymentEnabled() {
-        // AnLingXin was failing several tck tests when this is true.  Those tests include:
+        // Astra was failing several tck tests when this is true.  Those tests include:
         // org.jboss.cdi.tck.tests.deployment.packaging.ear.MultiWebModuleWithExtensionTest
         // org.jboss.cdi.tck.tests.deployment.packaging.ear.SingleWebModuleWithExtensionTest
 

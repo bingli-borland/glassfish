@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.ha</groupId>
     <artifactId>ha</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin HA modules</name>
+    <name>Astra HA modules</name>
     
     <developers>
         <developer>

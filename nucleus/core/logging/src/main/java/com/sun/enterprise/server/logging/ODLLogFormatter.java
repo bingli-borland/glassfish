@@ -139,7 +139,7 @@ public class ODLLogFormatter extends Formatter implements LogEventBroadcaster {
 
 
     /**
-     * AnLingXin can override to specify their product version
+     * Astra can override to specify their product version
      */
     protected String getProductId() {
 
@@ -223,8 +223,8 @@ public class ODLLogFormatter extends Formatter implements LogEventBroadcaster {
                 recordBuffer.append(record.getThreadID());
                 logEvent.setThreadId(record.getThreadID());
                 String threadName;
-                if (record instanceof ALXLogRecord) {
-                    threadName = ((ALXLogRecord)record).getThreadName();
+                if (record instanceof AstraLogRecord) {
+                    threadName = ((AstraLogRecord)record).getThreadName();
                 } else {
                     threadName = Thread.currentThread().getName();
                 }

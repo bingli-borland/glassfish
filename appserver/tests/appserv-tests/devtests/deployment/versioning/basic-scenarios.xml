@@ -42,7 +42,7 @@
     <antcall target="clean.scenario"/>
     <!--
         deploys an untagged version containing a version-identifier elements
-        in its AnLingXin Deployment Descriptor XML file.
+        in its Astra Deployment Descriptor XML file.
     -->
     <antcall target="deploy.version">
         <param name="force" value="true"/>
@@ -61,7 +61,7 @@
 
     <!--
         deploys explicitly the version ${identifier.2} that contains a version-identifier
-        elements with another value in its AnLingXin Deployment Descriptor XML file
+        elements with another value in its Astra Deployment Descriptor XML file
         by providing the versioning syntax to the deploy command name option.
     -->
     <antcall target="deploy.version">

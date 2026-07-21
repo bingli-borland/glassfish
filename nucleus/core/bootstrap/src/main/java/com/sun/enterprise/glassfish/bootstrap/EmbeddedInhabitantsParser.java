@@ -45,7 +45,7 @@ public class EmbeddedInhabitantsParser implements PopulatorPostProcessor {
 //            parser.drop(LogManagerService.class);
 //            parser.drop(PrivateAdminAdapter.class);
 //        }
-//        parser.replace(ALXDomainXml.class, EmbeddedDomainXml.class);
+//        parser.replace(AstraDomainXml.class, EmbeddedDomainXml.class);
 //        
 //        parser.replace(DomainXmlPersistence.class, EmbeddedDomainPersistence.class);
 //
@@ -76,7 +76,7 @@ public class EmbeddedInhabitantsParser implements PopulatorPostProcessor {
 			}
 		}
 
-		if ("com.sun.enterprise.v3.server.ALXDomainXml".equals(
+		if ("com.sun.enterprise.v3.server.AstraDomainXml".equals(
 				descriptorImpl.getImplementation())) {
 			descriptorImpl.setImplementation("com.astra.enterprise.kernel.embedded.EmbeddedDomainXml");
 			descriptorImpl.setScope(PerLookup.class.getCanonicalName());

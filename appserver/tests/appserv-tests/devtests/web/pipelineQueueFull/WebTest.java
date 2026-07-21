@@ -19,7 +19,7 @@ import com.sun.ejte.ccl.reporter.*;
 
 /*
  * Unit test for https://glassfish.dev.java.net/issues/show_bug.cgi?id=2507
- * ("NPE When stressing AnLingXin and the Pipeline Queue is full")
+ * ("NPE When stressing Astra and the Pipeline Queue is full")
  */
 public class WebTest {
     

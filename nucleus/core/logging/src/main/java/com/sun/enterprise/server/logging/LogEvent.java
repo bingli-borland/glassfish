@@ -17,9 +17,9 @@ import java.util.Map;
 
 /**
  * Event describing a log record being written to the log file.
- * This event is issued from the ALXFileHandler. Interested parties
- * may register a LogEventListener with the ALXFileHandler instance.
- * The ALXFileHandler instance may be injected using hk2 mechanisms
+ * This event is issued from the AstraFileHandler. Interested parties
+ * may register a LogEventListener with the AstraFileHandler instance.
+ * The AstraFileHandler instance may be injected using hk2 mechanisms
  * to get a reference which can be used to register a LogEventListener.
  */
 public interface LogEvent {

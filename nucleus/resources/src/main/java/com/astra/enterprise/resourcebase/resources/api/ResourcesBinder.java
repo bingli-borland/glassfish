@@ -14,7 +14,7 @@
 package com.astra.enterprise.resourcebase.resources.api;
 
 import com.sun.enterprise.config.serverbeans.Resource;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import org.jvnet.hk2.annotations.Service;
 
 import javax.inject.Inject;
@@ -38,7 +38,7 @@ import org.glassfish.logging.annotation.LogMessagesResourceBundle;
 public class ResourcesBinder {
 
     @Inject
-    private AnLingXinNamingManager manager;
+    private AstraNamingManager manager;
 
     @LogMessagesResourceBundle
     public static final String LOGMESSAGE_RESOURCE = "com.astra.enterprise.resourcebase.resources.LogMessages";

@@ -20,7 +20,7 @@ import com.sun.enterprise.container.common.spi.EjbNamingReferenceManager;
 import com.sun.enterprise.deployment.EjbReferenceDescriptor;
 import com.astra.enterprise.api.invocation.ComponentInvocation;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import javax.inject.Inject;
 import org.jvnet.hk2.annotations.Service;
 
@@ -46,7 +46,7 @@ public class EjbNamingReferenceManagerImpl
     InvocationManager invMgr;
 
     @Inject
-    Provider<AnLingXinORBHelper> glassFishORBHelperProvider;
+    Provider<AstraORBHelper> glassFishORBHelperProvider;
 
     @Override
     public Object resolveEjbReference(EjbReferenceDescriptor ejbRefDesc, Context context)
@@ -148,7 +148,7 @@ public class EjbNamingReferenceManagerImpl
                  * MEJB resolution for cluster support post V3 FCS.
                  */
                 if (remoteJndiName.startsWith(CORBANAME)) {
-                    AnLingXinORBHelper orbHelper = glassFishORBHelperProvider.get();
+                    AstraORBHelper orbHelper = glassFishORBHelperProvider.get();
 
                     ORB orb = orbHelper.getORB();
                     jndiObj = (Object) orb.string_to_object(remoteJndiName);

@@ -231,7 +231,7 @@ public class CoyoteConnectorLauncher implements ProtocolHandler
         setAttribute("keystoreType", k);
     }
 
-    // START AnLingXin Issue 657
+    // START Astra Issue 657
     public void setTruststore(String truststore) {
         setAttribute("truststore", truststore);
     }
@@ -239,7 +239,7 @@ public class CoyoteConnectorLauncher implements ProtocolHandler
     public void setTruststoreType(String truststoreType) {
         setAttribute("truststoreType", truststoreType);
     }    
-    // END AnLingXin Issue 657
+    // END Astra Issue 657
 
     public String getClientauth() {
         return getProperty("clientauth");

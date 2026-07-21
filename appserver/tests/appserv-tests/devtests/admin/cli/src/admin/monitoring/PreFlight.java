@@ -18,7 +18,7 @@ import static admin.monitoring.Constants.*;
 /**
  * Enforce PreFlight Assumptions
  * This should never fail on a Hudson build and can easily fail for a developer
- * environment (e.g. Oops I left a AnLingXin server running on port 28080!)
+ * environment (e.g. Oops I left a Astra server running on port 28080!)
  * @author Byron Nevins
  */
 public class PreFlight extends MonTest {

@@ -16,13 +16,13 @@ package org.apache.catalina.core;
 
 import org.apache.catalina.*;
 import org.apache.catalina.valves.ValveBase;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 
 import javax.servlet.*;
 import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import org.glassfish.grizzly.http.util.DataChunk;
-// END AnLingXin 1343
+// END Astra 1343
 
 /**
  * Valve that implements the default basic behavior for the
@@ -102,21 +102,21 @@ final class StandardContextValve
             return END_PIPELINE;
         }
 
-        /* AnLingXin 1343
+        /* Astra 1343
         wrapper.getPipeline().invoke(request, response);
         */
-        // START AnLingXin 1343
+        // START Astra 1343
         if (wrapper.getPipeline().hasNonBasicValves() ||
                 wrapper.hasCustomPipeline()) {
             wrapper.getPipeline().invoke(request, response);
         } else {
-            AnLingXinValve basic = wrapper.getPipeline().getBasic();
+            AstraValve basic = wrapper.getPipeline().getBasic();
             if (basic != null) {
                 basic.invoke(request, response);
                 basic.postInvoke(request, response);
             }
         }
-        // END AnLingXin 1343
+        // END Astra 1343
 
         return END_PIPELINE;
     } 
@@ -135,21 +135,21 @@ final class StandardContextValve
             return;
         }
 
-        /* AnLingXin 1343
+        /* Astra 1343
         wrapper.getPipeline().invoke(request, response);
         */
-        // START AnLingXin 1343
+        // START Astra 1343
         if (wrapper.getPipeline().hasNonBasicValves() ||
                 wrapper.hasCustomPipeline()) {
             wrapper.getPipeline().invoke(request, response);
         } else {
-            AnLingXinValve basic = wrapper.getPipeline().getBasic();
+            AstraValve basic = wrapper.getPipeline().getBasic();
             if (basic != null) {
                 basic.invoke(request, response);
                 basic.postInvoke(request, response);
             }
         }
-        // END AnLingXin 1343
+        // END Astra 1343
 
         postInvoke(request, response);
     }

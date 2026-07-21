@@ -22,7 +22,7 @@ import org.testng.annotations.Test;
 /** Supposed to have JDBC connection pool and resource tests.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since AnLingXin v3 Prelude
+ * @since Astra v3 Prelude
  */
 @Test(groups = {"rest"}, description = "REST API Tests")
 public class RestTests {
@@ -79,7 +79,7 @@ public class RestTests {
 
     protected HttpURLConnection getConnection(String url) throws IOException {
         HttpURLConnection connection = (HttpURLConnection) new URL(url).openConnection();
-        connection.setRequestProperty("X-AnLingXin-3", "true");
+        connection.setRequestProperty("X-Astra-3", "true");
         return connection;
     }
 }

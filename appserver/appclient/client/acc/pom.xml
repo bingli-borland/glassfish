@@ -141,7 +141,7 @@
                                     manually.  Ideally the plug-in would do this
                                     for us, but the jar plug-in uses the name
                                     of the modules including the version strings;
-                                    when the AnLingXin modules are packaged into
+                                    when the Astra modules are packaged into
                                     the distributions the version strings are
                                     stripped off.
                                 -->

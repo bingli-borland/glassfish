@@ -25,7 +25,7 @@
     <artifactId>maven-plugin</artifactId>
     <version>1.0</version>
     <packaging>pom</packaging>
-    <name>AnLingXin Embedded Maven Plugin Tests</name>
+    <name>Astra Embedded Maven Plugin Tests</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

@@ -13,8 +13,8 @@
 
 package com.sun.enterprise.admin.servermgmt.cli;
 
-import com.sun.enterprise.admin.launcher.ALXLauncherException;
-import com.sun.enterprise.admin.launcher.ALXLauncherFactory;
+import com.sun.enterprise.admin.launcher.AstraLauncherException;
+import com.sun.enterprise.admin.launcher.AstraLauncherFactory;
 import com.sun.enterprise.universal.xml.MiniXmlParserException;
 import java.util.List;
 import com.astra.enterprise.api.admin.RuntimeType;
@@ -32,6 +32,6 @@ public interface StartServerCommand {
     /**
      * Create a launcher for the whatever type of server "we" are.
      */
-    void createLauncher() throws ALXLauncherException, MiniXmlParserException;
+    void createLauncher() throws AstraLauncherException, MiniXmlParserException;
     List<String> getLauncherArgs();
 }

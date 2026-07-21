@@ -14,15 +14,15 @@
 package com.astra.enterprise.uberjar;
 
 import com.astra.enterprise.embeddable.BootstrapProperties;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraRuntime;
 
 import java.security.AccessController;
 import java.security.PrivilegedAction;
 import java.util.Properties;
 import java.util.logging.Logger;
 
-import com.astra.enterprise.embeddable.AnLingXinProperties;
+import com.astra.enterprise.embeddable.AstraProperties;
 
 /**
  *
@@ -48,14 +48,14 @@ public class UberJarMain {
 
         long startTime = System.currentTimeMillis();
 
-        AnLingXinRuntime gfr = AnLingXinRuntime.bootstrap(
+        AstraRuntime gfr = AstraRuntime.bootstrap(
                 props, getClass().getClassLoader());  // don't use thread context classloader, otherwise the META-INF/services will not be found.
         long timeTaken = System.currentTimeMillis() - startTime;
 
         logger.info("created gfr = " + gfr + ", timeTaken = " + timeTaken);
 
         startTime = System.currentTimeMillis();
-        AnLingXin gf = gfr.newGlassFish(props);
+        Astra gf = gfr.newGlassFish(props);
         timeTaken = System.currentTimeMillis() - startTime;
         System.out.println("created gf = " + gf + ", timeTaken = " + timeTaken);
 
@@ -78,14 +78,14 @@ public class UberJarMain {
 
                     long startTime = System.currentTimeMillis();
 
-                    AnLingXinRuntime gfr = AnLingXinRuntime.bootstrap(
+                    AstraRuntime gfr = AstraRuntime.bootstrap(
                             new BootstrapProperties(props), getClass().getClassLoader());  // don't use thread context classloader, otherwise the META-INF/services will not be found.
                     long timeTaken = System.currentTimeMillis() - startTime;
 
                     logger.info("created gfr = " + gfr + ", timeTaken = " + timeTaken);
 
                     startTime = System.currentTimeMillis();
-                    AnLingXin gf = gfr.newGlassFish(new AnLingXinProperties(props));
+                    Astra gf = gfr.newGlassFish(new AstraProperties(props));
                     timeTaken = System.currentTimeMillis() - startTime;
                     System.out.println("created gf = " + gf + ", timeTaken = " + timeTaken);
 

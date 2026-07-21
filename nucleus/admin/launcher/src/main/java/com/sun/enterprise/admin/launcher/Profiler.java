@@ -13,7 +13,7 @@
 
 package com.sun.enterprise.admin.launcher;
 
-import com.sun.enterprise.universal.glassfish.ALXLauncherUtils;
+import com.sun.enterprise.universal.glassfish.AstraLauncherUtils;
 import java.io.*;
 import java.util.*;
 
@@ -56,8 +56,8 @@ public class Profiler {
 
         String cp = config.get("classpath");
 
-        if (ALXLauncherUtils.ok(cp)) {
-            return ALXLauncherUtils.stringToFiles(cp);
+        if (AstraLauncherUtils.ok(cp)) {
+            return AstraLauncherUtils.stringToFiles(cp);
         }
         else {
             return Collections.emptyList();
@@ -71,8 +71,8 @@ public class Profiler {
 
         String cp = config.get("native-library-path");
 
-        if (ALXLauncherUtils.ok(cp)) {
-            return ALXLauncherUtils.stringToFiles(cp);
+        if (AstraLauncherUtils.ok(cp)) {
+            return AstraLauncherUtils.stringToFiles(cp);
         }
         else {
             return Collections.emptyList();

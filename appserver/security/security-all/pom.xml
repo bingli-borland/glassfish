@@ -27,7 +27,7 @@
     </parent>    
     <artifactId>security-all</artifactId>
     <packaging>pom</packaging>
-    <name>Security Related Implementation for AnLingXin</name>
+    <name>Security Related Implementation for Astra</name>
     <developers>
         <developer>
             <id>kumarjayanti</id>

@@ -19,8 +19,8 @@ import com.sun.enterprise.module.bootstrap.Main;
 /**
  * Main for embedded.
  *
- * Moved from ASEmbedded.EmbeddedMain to be able to launch AnLingXin in Static mode using
- * the new APIs (com.astra.enterprise.embeddable.*) to launch AnLingXin.
+ * Moved from ASEmbedded.EmbeddedMain to be able to launch Astra in Static mode using
+ * the new APIs (com.astra.enterprise.embeddable.*) to launch Astra.
  *
  * @author dochez
  * @author bhavanishankar@dev.java.net

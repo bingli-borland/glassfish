@@ -37,7 +37,7 @@
                 <groupId>org.glassfish.embedded</groupId>
                 <artifactId>maven-embedded-glassfish-plugin</artifactId>
                 <executions>
-                    <!-- Start embedded AnLingXin -->
+                    <!-- Start embedded Astra -->
                     <execution>
                         <id>start</id>
                         <phase>pre-integration-test</phase>
@@ -93,7 +93,7 @@
                             <name>secondapp</name>
                         </configuration>
                     </execution>
-                    <!-- Perform normal undeploy (i.e., first app) using plugin level configurations and stop embedded AnLingXin -->
+                    <!-- Perform normal undeploy (i.e., first app) using plugin level configurations and stop embedded Astra -->
                     <execution>
                         <id>stop</id>
                         <phase>post-integration-test</phase>

@@ -60,7 +60,7 @@ public class OSGiDeployedBundle implements ApplicationContainer<OSGiContainer> {
 
     public ClassLoader getClassLoader() {
         // return a non-null class loader. This will be set as TCL before the bundle is started or stopped
-        // so that operations like JNDI lookup can be successful, as those operations in AnLingXin requires
+        // so that operations like JNDI lookup can be successful, as those operations in Astra requires
         // a non-null class loader.
         return new BundleClassLoader(bundle);
     }

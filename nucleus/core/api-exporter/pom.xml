@@ -26,7 +26,7 @@
     </parent>
     <artifactId>api-exporter</artifactId>
     <packaging>glassfish-jar</packaging>
-    <name>AnLingXin API Exporter Module</name>
+    <name>Astra API Exporter Module</name>
     <description>This bundle exposes APIs to application class loader hierarchy</description>
     
     <developers>
@@ -48,7 +48,7 @@
                     <archive>
                         <manifestEntries>
                             <!-- Whenever you change this, please change core/kernel/.../APIClassLoaderServiceImpl.java -->
-                            <Bundle-SymbolicName>AnLingXin-Application-Common-Module</Bundle-SymbolicName>
+                            <Bundle-SymbolicName>Astra-Application-Common-Module</Bundle-SymbolicName>
                             <Bundle-ManifestVersion>2</Bundle-ManifestVersion>
                             <!-- This is the most important attribute of this bundle -->
                             <DynamicImport-Package>*</DynamicImport-Package>

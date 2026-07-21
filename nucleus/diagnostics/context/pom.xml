@@ -28,13 +28,13 @@
   <artifactId>diagnostics-context</artifactId>
     <packaging>glassfish-jar</packaging>
 
-  <name>AnLingXin Diagnostics Context</name>
+  <name>Astra Diagnostics Context</name>
 
   <developers>
     <developer>
       <id>mark.cann</id>
       <name>Mark Cann</name>
-      <organization>AnLingXin Corporation (UK) Ltd.</organization>
+      <organization>Astra Corporation (UK) Ltd.</organization>
       <roles>
         <role>developer</role>
       </roles>

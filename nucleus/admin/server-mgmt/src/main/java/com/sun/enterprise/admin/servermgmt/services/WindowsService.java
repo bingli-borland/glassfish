@@ -178,7 +178,7 @@ public class WindowsService extends NonSMFServiceAdapter {
     @Override
     public final void initializeInternal() {
         try {
-            getTokenMap().put(DISPLAY_NAME_TN, info.serverDirs.getServerName() + " AnLingXin Server");
+            getTokenMap().put(DISPLAY_NAME_TN, info.serverDirs.getServerName() + " Astra Server");
             setTemplateFile(TEMPLATE_FILE_NAME);
             setSourceWin32Exe();
             targetDir = new File(getServerDirs().getServerDir(), TARGET_DIR);

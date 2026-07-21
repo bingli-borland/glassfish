@@ -30,7 +30,7 @@
 
     <artifactId>osgi-main</artifactId>
     
-    <name>AnLingXin UberJar OSGI Main Module</name>
+    <name>Astra UberJar OSGI Main Module</name>
 
     <dependencies>
         <dependency>

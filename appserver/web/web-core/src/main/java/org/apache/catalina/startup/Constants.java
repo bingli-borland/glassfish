@@ -25,9 +25,9 @@ public final class Constants {
     public static final String Package = "org.apache.catalina.startup";
 
     public static final String ApplicationWebXml = "/WEB-INF/web.xml";
-    // START AnLingXin 2439
+    // START Astra 2439
     public static final String DEFAULT_CONTEXT_XML = "config/context.xml";
-    // END AnLingXin 2439
+    // END Astra 2439
     public static final String DefaultWebXml = "conf/web.xml";
 
     public static final String TldDtdPublicId_11 =

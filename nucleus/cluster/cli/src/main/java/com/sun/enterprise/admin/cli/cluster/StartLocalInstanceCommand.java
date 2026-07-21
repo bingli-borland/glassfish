@@ -17,10 +17,10 @@ import java.io.*;
 import java.util.*;
 import java.util.logging.*;
 
-import com.sun.enterprise.admin.launcher.ALXLauncher;
-import com.sun.enterprise.admin.launcher.ALXLauncherException;
-import com.sun.enterprise.admin.launcher.ALXLauncherFactory;
-import com.sun.enterprise.admin.launcher.ALXLauncherInfo;
+import com.sun.enterprise.admin.launcher.AstraLauncher;
+import com.sun.enterprise.admin.launcher.AstraLauncherException;
+import com.sun.enterprise.admin.launcher.AstraLauncherFactory;
+import com.sun.enterprise.admin.launcher.AstraLauncherInfo;
 import com.sun.enterprise.universal.xml.MiniXmlParserException;
 
 
@@ -176,7 +176,7 @@ public class StartLocalInstanceCommand extends SynchronizeInstanceCommand
                 helper.report();
                 return SUCCESS;
             }
-        } catch (ALXLauncherException gfle) {
+        } catch (AstraLauncherException gfle) {
             throw new CommandException(gfle.getMessage());
         } catch (MiniXmlParserException me) {
             throw new CommandException(me);
@@ -190,8 +190,8 @@ public class StartLocalInstanceCommand extends SynchronizeInstanceCommand
      */
     @Override
     public void createLauncher()
-                        throws ALXLauncherException, MiniXmlParserException {
-            setLauncher(ALXLauncherFactory.getInstance(getType()));
+                        throws AstraLauncherException, MiniXmlParserException {
+            setLauncher(AstraLauncherFactory.getInstance(getType()));
             setInfo(getLauncher().getInfo());
             getInfo().setInstanceName(instanceName);
             getInfo().setInstanceRootDir(instanceDir);
@@ -242,24 +242,24 @@ public class StartLocalInstanceCommand extends SynchronizeInstanceCommand
         return a;
     }
 
-    private ALXLauncher getLauncher() {
+    private AstraLauncher getLauncher() {
         if(launcher == null)
-            throw new RuntimeException(Strings.get("internal.error", "ALXLauncher was not initialized"));
+            throw new RuntimeException(Strings.get("internal.error", "AstraLauncher was not initialized"));
 
         return launcher;
     }
-    private void setLauncher(ALXLauncher gfl) {
+    private void setLauncher(AstraLauncher gfl) {
         launcher = gfl;
     }
 
-    private ALXLauncherInfo getInfo() {
+    private AstraLauncherInfo getInfo() {
         if(info == null)
-            throw new RuntimeException(Strings.get("internal.error", "ALXLauncherInfo was not initialized"));
+            throw new RuntimeException(Strings.get("internal.error", "AstraLauncherInfo was not initialized"));
 
             return info;
     }
 
-    private void setInfo(ALXLauncherInfo inf) {
+    private void setInfo(AstraLauncherInfo inf) {
             info = inf;
     }
 
@@ -267,7 +267,7 @@ public class StartLocalInstanceCommand extends SynchronizeInstanceCommand
         return ObjectAnalyzer.toStringWithSuper(this);
     }
 
-    private ALXLauncherInfo info;
-    private ALXLauncher launcher;
+    private AstraLauncherInfo info;
+    private AstraLauncher launcher;
 
 }

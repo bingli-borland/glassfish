@@ -33,7 +33,7 @@ import javax.security.auth.callback.CallbackHandler;
 import com.astra.enterprise.appclient.client.acc.config.ClientCredential;
 import com.astra.enterprise.appclient.client.acc.config.MessageSecurityConfig;
 import com.astra.enterprise.appclient.client.acc.config.TargetServer;
-//import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+//import com.astra.enterprise.iiop.api.AstraORBHelper;
 
 import org.jvnet.hk2.annotations.Service;
 import org.glassfish.hk2.api.PerLookup;

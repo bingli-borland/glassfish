@@ -19,7 +19,7 @@ import java.util.List;
 
 import com.sun.enterprise.config.serverbeans.HttpService;
 import com.sun.enterprise.config.serverbeans.VirtualServer;
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.tests.utils.Utils;
 import org.junit.After;
@@ -108,7 +108,7 @@ public class TranslatedViewCreationTest extends ConfigApiTest {
                     docRoot = newVS.getDocroot();
                     assertTrue("/foo/bar/docroot".equals(docRoot));
 
-                    VirtualServer rawView = AnLingXinConfigBean.getRawView(newVS);
+                    VirtualServer rawView = AstraConfigBean.getRawView(newVS);
                     assertTrue(rawView!=null);
                     assertTrue(rawView.getDocroot().equalsIgnoreCase("${" + propName + "}"));
                     return;

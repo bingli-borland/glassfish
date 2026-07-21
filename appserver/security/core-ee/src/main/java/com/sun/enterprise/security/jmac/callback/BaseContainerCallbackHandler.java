@@ -67,7 +67,7 @@ import com.sun.enterprise.security.auth.login.DistinguishedPrincipalCredential;
 import com.sun.enterprise.security.auth.login.common.LoginException;
 import com.sun.enterprise.security.auth.realm.certificate.CertificateRealm;
 import com.sun.enterprise.security.jmac.config.CallbackHandlerConfig;
-import com.sun.enterprise.security.jmac.config.ALXServerConfigProvider;
+import com.sun.enterprise.security.jmac.config.AstraServerConfigProvider;
 import com.sun.enterprise.security.jmac.config.HandlerContext;
 import com.astra.enterprise.security.common.MasterPassword;
 import com.sun.enterprise.security.store.PasswordAdapter;
@@ -474,7 +474,7 @@ abstract class BaseContainerCallbackHandler
             }
             Subject s = LoginContextDriver.jmacLogin(pwdCallback.getSubject(),
                     username, passwd, realmName);
-            ALXServerConfigProvider.setValidateRequestSubject(s);
+            AstraServerConfigProvider.setValidateRequestSubject(s);
             if(_logger.isLoggable(Level.FINE)){
                 _logger.log(Level.FINE, 
                     "JMAC: authentication succeeded for user = ", 

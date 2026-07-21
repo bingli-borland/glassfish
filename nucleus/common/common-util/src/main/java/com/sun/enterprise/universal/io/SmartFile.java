@@ -19,7 +19,7 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 import com.sun.enterprise.util.StringUtils;
-import com.sun.enterprise.universal.glassfish.ALXLauncherUtils;
+import com.sun.enterprise.universal.glassfish.AstraLauncherUtils;
 
 /**
  * A class for sanitizing Files.
@@ -133,7 +133,7 @@ public class SmartFile {
     }
 
     private void convert(String oldPath) {
-        if (ALXLauncherUtils.isWindows())
+        if (AstraLauncherUtils.isWindows())
             convertWindows(oldPath);
         else
             convertNix(oldPath);

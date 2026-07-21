@@ -17,9 +17,9 @@ import java.io.IOException;
 import javax.servlet.ServletException;
 import org.apache.catalina.Request;
 import org.apache.catalina.Response;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 
-public class ErrorReportValve implements AnLingXinValve {
+public class ErrorReportValve implements AstraValve {
 
     public String getInfo() {
         return getClass().getName();

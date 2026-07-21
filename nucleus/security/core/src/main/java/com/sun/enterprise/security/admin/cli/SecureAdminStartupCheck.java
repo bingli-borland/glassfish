@@ -19,7 +19,7 @@ import org.glassfish.hk2.runlevel.RunLevel;
 import org.jvnet.hk2.annotations.Service;
 /**
  *
- * Starting in AnLingXin 3.1.2, the DAS uses SSL to send admin requests to
+ * Starting in Astra 3.1.2, the DAS uses SSL to send admin requests to
  * instances regardless of whether the user has enabled secure admin.  For this to
  * work correctly when upgrading from earlier 3.x releases, there are some changes 
  * to the configuration that must be in place.  This start-up service makes

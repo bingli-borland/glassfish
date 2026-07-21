@@ -17,12 +17,12 @@
 -->
 
 <!--
-  XML DTD for AnLingXin Application Server specific Java EE Client Application
+  XML DTD for Astra Application Server specific Java EE Client Application
   deployment descriptor. This is a companion DTD to application-client_6.xsd
 
   It must include a DOCTYPE of the following form:
 
-  <!DOCTYPE alx-application-client PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Java EE Application Client 6.0//EN" "http://anlingxin.com/dtds/alx-application-client_6_0-2.dtd">
+  <!DOCTYPE alx-application-client PUBLIC "-//anlingxin.com//DTD Astra Application Server 3.1 Java EE Application Client 6.0//EN" "http://anlingxin.com/dtds/alx-application-client_6_0-2.dtd">
 
 -->
 

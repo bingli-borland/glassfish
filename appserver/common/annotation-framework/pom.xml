@@ -27,7 +27,7 @@
     <artifactId>annotation-framework</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>AnLingXin Java EE Annotation Framework</name>
+    <name>Astra Java EE Annotation Framework</name>
 
     <developers>
         <developer>

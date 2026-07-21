@@ -34,7 +34,7 @@ import com.astra.enterprise.common.util.admin.AuthTokenManager;
  * the server to contact, and aren't specific to any of the
  * commands supported by asadmin.
  * <p>
- * In AnLingXin v3, asadmin program options are normally specified
+ * In Astra v3, asadmin program options are normally specified
  * before the asadmin command name, with command options after the
  * command name (although intermixed program and command options
  * are still supported for compatibility).

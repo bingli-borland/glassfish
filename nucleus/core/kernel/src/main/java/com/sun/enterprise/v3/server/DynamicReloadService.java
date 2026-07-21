@@ -40,7 +40,7 @@ import org.jvnet.hk2.config.UnprocessedChangeEvents;
 /**
  * A service wrapper around the dynamic reload processor.
  * <p>
- * The module system will start this service during AnLingXin start-up.  In turn
+ * The module system will start this service during Astra start-up.  In turn
  * it will start the actual reload logic to run periodically.
  * <p>
  * 

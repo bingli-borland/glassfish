@@ -22,7 +22,7 @@ import org.apache.catalina.deploy.SecurityConstraint;
 import org.apache.catalina.session.StandardManager;
 import org.apache.tomcat.util.digester.Digester;
 import org.apache.tomcat.util.digester.RuleSet;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 import org.xml.sax.ErrorHandler;
 import org.xml.sax.InputSource;
 import org.xml.sax.SAXParseException;
@@ -93,12 +93,12 @@ public class ContextConfig
     private int debug = 0;
 
 
-    // START AnLingXin 2439
+    // START Astra 2439
     /**
      * The default web application's context file location.
      */
     protected String defaultContextXml = null;
-    // END AnLingXin 2439
+    // END Astra 2439
     
 
     /**
@@ -117,22 +117,22 @@ public class ContextConfig
     // END OF SJSAS 8.1 6172288 
 
 
-    // START AnLingXin 2439
+    // START Astra 2439
     /**
      * Any parse error which occurred while parsing XML descriptors.
      */
     protected SAXParseException parseException = null;
-    // END AnLingXin 2439 
+    // END Astra 2439 
 
 
-    // START AnLingXin 2439
+    // START Astra 2439
     /**
      * The <code>Digester</code> we will use to process web application
      * context files.
      */
     protected static final Digester contextDigester =
         createContextDigester();
-    // END AnLingXin 2439
+    // END Astra 2439
 
 
     /**
@@ -211,7 +211,7 @@ public class ContextConfig
     }
     
     
-    // START AnLingXin 2439
+    // START Astra 2439
     /**
      * Return the location of the default deployment descriptor
      */
@@ -229,7 +229,7 @@ public class ContextConfig
     public void setDefaultWebXml(String path) {
         this.defaultWebXml = path;
     }
-    // END AnLingXin 2439
+    // END Astra 2439
 
 
     /**
@@ -291,10 +291,10 @@ public class ContextConfig
             start();
         } else if (event.getType().equals(Lifecycle.STOP_EVENT)) {
             stop();
-        // START AnLingXin 2439
+        // START Astra 2439
         } else if (event.getType().equals(Lifecycle.INIT_EVENT)) {
             init();
-        // END AnLingXin 2439
+        // END Astra 2439
         }
     }
 
@@ -439,10 +439,10 @@ public class ContextConfig
         if (context instanceof ContainerBase) {
             Pipeline pipeline = ((ContainerBase) context).getPipeline();
             if (pipeline != null) {
-                AnLingXinValve basic = pipeline.getBasic();
+                AstraValve basic = pipeline.getBasic();
                 if ((basic != null) && (basic instanceof Authenticator))
                     return;
-                AnLingXinValve valves[] = pipeline.getValves();
+                AstraValve valves[] = pipeline.getValves();
                 for (int i = 0; i < valves.length; i++) {
                     if (valves[i] instanceof Authenticator)
                         return;
@@ -477,7 +477,7 @@ public class ContextConfig
          * method. If so, use it. Otherwise, check if there is a mapping in
          * org/apache/catalina/startup/Authenticators.properties.
          */
-        AnLingXinValve authenticator = null;
+        AstraValve authenticator = null;
         if (customAuthenticators != null) {
             /* PWC 6392537
             authenticator = (Valve)
@@ -524,7 +524,7 @@ public class ContextConfig
             // Instantiate and install an Authenticator of the requested class
             try {
                 Class authenticatorClass = Class.forName(authenticatorName);
-                authenticator = (AnLingXinValve) authenticatorClass.newInstance();
+                authenticator = (AstraValve) authenticatorClass.newInstance();
             } catch (Throwable t) {
                 String msg = MessageFormat.format(rb.getString(LogFacade.CANNOT_INSTANTIATE_AUTHENTICATOR_EXCEPTION),
                                                   authenticatorName);
@@ -544,8 +544,8 @@ public class ContextConfig
     }
 
     @SuppressWarnings("unchecked")
-    private AnLingXinValve getGlassFishValveAuthenticator(String loginMethod) {
-        return (AnLingXinValve) customAuthenticators.get(loginMethod);
+    private AstraValve getGlassFishValveAuthenticator(String loginMethod) {
+        return (AstraValve) customAuthenticators.get(loginMethod);
     }
 
     /**
@@ -575,7 +575,7 @@ public class ContextConfig
     }
 
 
-    // START AnLingXin 2439 
+    // START Astra 2439 
     /**
      * Create and return a Digester configured to process the
      * context configuration descriptor for an application.
@@ -590,7 +590,7 @@ public class ContextConfig
         digester.getParser();
         return digester;
     }
-    // END AnLingXin 2439
+    // END Astra 2439
 
 
     protected String getBaseDir() {
@@ -701,7 +701,7 @@ public class ContextConfig
     }
 
 
-    // START AnLingXin 2439
+    // START Astra 2439
     /**
      * Process the default configuration file, if it exists.
      */
@@ -811,7 +811,7 @@ public class ContextConfig
         }
 
     }
-    // END AnLingXin 2439
+    // END Astra 2439
 
         
     /**
@@ -965,7 +965,7 @@ public class ContextConfig
 
 
     
-    // START AnLingXin 2439
+    // START Astra 2439
     /**
      * Process a "init" event for this Context.
      */
@@ -987,7 +987,7 @@ public class ContextConfig
 
 
     }
-    // END AnLingXin 2439
+    // END Astra 2439
 
 
     /**
@@ -1037,7 +1037,7 @@ public class ContextConfig
                 (context instanceof ContainerBase)) {
             log.log(Level.FINEST, "Pipline Configuration:");
             Pipeline pipeline = ((ContainerBase) context).getPipeline();
-            AnLingXinValve valves[] = null;
+            AstraValve valves[] = null;
             if (pipeline != null)
                 valves = pipeline.getValves();
             if (valves != null) {
@@ -1231,7 +1231,7 @@ public class ContextConfig
     }
 
 
-    // START AnLingXin 2439
+    // START Astra 2439
     protected class ContextErrorHandler
         implements ErrorHandler {
 
@@ -1248,7 +1248,7 @@ public class ContextConfig
         }
 
     }
-    // END AnLingXin 2439
+    // END Astra 2439
 
 
 } //end of public class

@@ -17,9 +17,9 @@ import java.io.IOException;
 import javax.servlet.ServletException;
 import org.apache.catalina.Request;
 import org.apache.catalina.Response;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 
-public class TestValve1 implements AnLingXinValve {
+public class TestValve1 implements AstraValve {
 
     private String testProperty = null;
 
@@ -37,7 +37,7 @@ public class TestValve1 implements AnLingXinValve {
         else {
             req.getRequest().setAttribute("valve1", testProperty);
         }
-        return AnLingXinValve.INVOKE_NEXT;
+        return AstraValve.INVOKE_NEXT;
     }
 
     public void postInvoke(Request req, Response resp) throws IOException, ServletException {

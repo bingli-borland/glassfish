@@ -20,7 +20,7 @@
 <!--
     Document   : %%%ENTITY_NAME%%%Service.xml
     Created on : %%%DATE_CREATED%%%
-    Author     : User and AnLingXin Administration Team
+    Author     : User and Astra Administration Team
     Description: The Windows Service Wrapper configuration file for server %%%ENTITY_NAME%%%.
     Server Type:  %%%TYPE%%%
 
@@ -29,7 +29,7 @@
 <service>
   <id>%%%NAME%%%</id>
   <name>%%%DISPLAY_NAME%%%</name>
-  <description>AnLingXin Server</description>
+  <description>Astra Server</description>
   <executable>%%%AS_ADMIN_PATH%%%</executable>
   <logpath>%%%LOCATION%%%/%%%ENTITY_NAME%%%/bin</logpath>
   <logmode>reset</logmode>

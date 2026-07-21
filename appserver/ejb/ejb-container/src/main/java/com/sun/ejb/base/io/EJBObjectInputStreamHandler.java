@@ -14,7 +14,7 @@
 package com.sun.ejb.base.io;
 
 import com.sun.enterprise.container.common.spi.util.SerializableObjectFactory;
-import com.sun.enterprise.container.common.spi.util.AnLingXinInputStreamHandler;
+import com.sun.enterprise.container.common.spi.util.AstraInputStreamHandler;
 
 import com.sun.logging.LogDomains;
 
@@ -23,7 +23,7 @@ import java.rmi.Remote;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.astra.enterprise.iiop.api.ProtocolManager;
 import com.astra.enterprise.internal.api.Globals;
 
@@ -33,7 +33,7 @@ import com.astra.enterprise.internal.api.Globals;
  * @author Mahesh Kannan
  */
 public class EJBObjectInputStreamHandler
-	implements AnLingXinInputStreamHandler
+	implements AstraInputStreamHandler
 {
     private static final Logger _ejbLogger =
        LogDomains.getLogger(EJBObjectInputStreamHandler.class, LogDomains.EJB_LOGGER);
@@ -73,7 +73,7 @@ public class EJBObjectInputStreamHandler
      * this runtime.
      */
     private ProtocolManager getProtocolManager() {
-	AnLingXinORBHelper orbHelper = Globals.getDefaultHabitat().getService(AnLingXinORBHelper.class);
+	AstraORBHelper orbHelper = Globals.getDefaultHabitat().getService(AstraORBHelper.class);
 	return orbHelper.isORBInitialized() ? orbHelper.getProtocolManager() : null;
     }
 

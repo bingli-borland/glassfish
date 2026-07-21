@@ -1115,7 +1115,7 @@ public class CommandRunnerImpl implements CommandRunner {
             doReplication = true;
         } else {
             logger.fine(adminStrings.getLocalString("dynamicreconfiguration.diagnostics.devmode",
-                    "The AnLingXin environment does not have any clusters or instances present; Replication is turned off"));
+                    "The Astra environment does not have any clusters or instances present; Replication is turned off"));
         }
         try {
             //Get list of suplemental commands
@@ -1539,7 +1539,7 @@ public class CommandRunnerImpl implements CommandRunner {
                     if (model.getClusteringAttributes() != null && model.getClusteringAttributes().executor() != null) {
                         executor = habitat.getService(model.getClusteringAttributes().executor());
                     } else {
-                        executor = habitat.getService(ClusterExecutor.class, "AnLingXinClusterExecutor");
+                        executor = habitat.getService(ClusterExecutor.class, "AstraClusterExecutor");
                     }
                 } catch (UnsatisfiedDependencyException usdepex) {
                     logger.log(Level.WARNING, KernelLoggerInfo.cantGetClusterExecutor, usdepex);

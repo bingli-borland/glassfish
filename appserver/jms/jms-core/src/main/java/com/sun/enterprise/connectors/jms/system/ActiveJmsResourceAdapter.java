@@ -82,7 +82,7 @@ import com.sun.enterprise.v3.services.impl.DummyNetworkListener;
 import com.sun.enterprise.v3.services.impl.GrizzlyService;
 import com.astra.enterprise.admin.mbeanserver.JMXStartupService;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import com.astra.enterprise.connectors.config.AdminObjectResource;
 import com.astra.enterprise.connectors.config.ConnectorConnectionPool;
 import com.astra.enterprise.connectors.config.ConnectorResource;
@@ -275,7 +275,7 @@ public class ActiveJmsResourceAdapter extends ActiveInboundResourceAdapterImpl i
     private ConnectorRuntime connectorRuntime;
 
     @Inject
-    private AnLingXinNamingManager nm;
+    private AstraNamingManager nm;
 
     @Inject
     private Provider<JMSConfigListener> jmsConfigListenerProvider;
@@ -1815,7 +1815,7 @@ public class ActiveJmsResourceAdapter extends ActiveInboundResourceAdapterImpl i
     private void rebindDescriptor() throws ConnectorRuntimeException {
         try {
             String descriptorJNDIName = ConnectorAdminServiceUtils.getReservePrefixedJNDINameForDescriptor(super.getModuleName());
-            //AnLingXinNamingManager nm = connectorRuntime.getNamingManager();
+            //AstraNamingManager nm = connectorRuntime.getNamingManager();
             nm.publishObject(descriptorJNDIName, super.getDescriptor(), true);
         //com.sun.enterprise.Switch.getSwitch().getNamingManager().        publishObject( descriptorJNDIName, super.getDescriptor(), true);
     } catch (javax.naming.NamingException ne) {

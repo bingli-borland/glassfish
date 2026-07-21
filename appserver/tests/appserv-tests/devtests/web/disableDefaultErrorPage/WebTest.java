@@ -19,7 +19,7 @@ import com.sun.ejte.ccl.reporter.*;
  * Unit test for:
  *
  *  https://glassfish.dev.java.net/issues/show_bug.cgi?id=11423
- *  ("AnLingXin interferes with JAX-RS response messages that contain
+ *  ("Astra interferes with JAX-RS response messages that contain
  *  an error status")
  */
 public class WebTest {
@@ -41,7 +41,7 @@ public class WebTest {
     }
     
     public static void main(String[] args) {
-        stat.addDescription("Unit test for AnLingXin IT 11423");
+        stat.addDescription("Unit test for Astra IT 11423");
 
         WebTest webTest = new WebTest(args);
         try {

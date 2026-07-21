@@ -16,7 +16,7 @@ package com.sun.jaspic.config.factory;
 import javax.security.auth.message.config.AuthConfigFactory.RegistrationContext;
 
 /*
- * Class used by ALXAuthConfigFactory and EntryInfo.
+ * Class used by AstraAuthConfigFactory and EntryInfo.
  *
  * This class will not be used outside of its package.
  */

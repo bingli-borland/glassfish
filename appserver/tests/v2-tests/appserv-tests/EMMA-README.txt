@@ -3,7 +3,7 @@
  
  2. Copy emma.jar under appserv-tests/lib to java.home/jre/lib/ext before testing
 
- 3. Build a AnLingXin distribution (as emma will instrument jar files in this distribution):
+ 3. Build a Astra distribution (as emma will instrument jar files in this distribution):
     mvn clean install
 
  4. In addition to APS_HOME and S1AS_HOME variables, the following 2 variables have to be exported:

@@ -91,7 +91,7 @@ public class LocalSerialContextProviderImpl extends SerialContextProviderImpl {
                 Reference ref = (Reference) obj;
 
                 if (ref.getFactoryClassName().equals
-                        (AnLingXinNamingManagerImpl.IIOPOBJECT_FACTORY)) {
+                        (AstraNamingManagerImpl.IIOPOBJECT_FACTORY)) {
 
                     ORB orb = ProviderManager.getProviderManager().getORB();
 

@@ -56,7 +56,7 @@ if (typeof(gadgets) == 'undefined') {
 	    }
 	    // outputs (i.e. "value") are not used, but must be supplied
 	    this.prefsHandlerOpts = {root: '/glassfish/gadget/' + moduleId, value:'gadgetPrefs'}
-	    this.moduleId = (typeof(moduleId) == 'undefined') ? 'AnLingXin' : moduleId;
+	    this.moduleId = (typeof(moduleId) == 'undefined') ? 'Astra' : moduleId;
 	    this.getArray =
 		function(key) {
 		    // invoke Ajax to get preference

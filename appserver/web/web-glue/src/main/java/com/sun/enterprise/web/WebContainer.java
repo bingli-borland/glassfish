@@ -95,7 +95,7 @@ import com.astra.enterprise.web.config.serverbeans.SessionProperties;
 import com.astra.enterprise.web.deployment.archivist.WebArchivist;
 import com.astra.enterprise.web.deployment.runtime.SunWebAppImpl;
 import com.astra.enterprise.web.deployment.util.WebValidatorWithoutCL;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 import org.jvnet.hk2.annotations.Optional;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.ConfigSupport;
@@ -1204,7 +1204,7 @@ public class WebContainer implements com.astra.enterprise.api.container.Containe
                 globalAccessLogBufferSize, globalAccessLogWriteInterval);
         if (startAccessLog
                 && vs.isAccessLoggingEnabled(globalAccessLoggingEnabled)) {
-            vs.addValve((AnLingXinValve) accessLogValve);
+            vs.addValve((AstraValve) accessLogValve);
         }
 
         if (logger.isLoggable(Level.FINEST)) {
@@ -2211,7 +2211,7 @@ public class WebContainer implements com.astra.enterprise.api.container.Containe
                         wm.addAdHocPaths(context.getAdHocPaths());
                         wm.addAdHocSubtrees(context.getAdHocSubtrees());
                     }
-                    // START AnLingXin 141
+                    // START Astra 141
                     if (!dummy && !isShutdown) {
                         WebModuleConfig wmInfo =
                                 host.createSystemDefaultWebModuleIfNecessary(
@@ -2221,7 +2221,7 @@ public class WebContainer implements com.astra.enterprise.api.container.Containe
                             loadStandaloneWebModule(host, wmInfo);
                         }
                     }
-                    // END AnLingXin 141
+                    // END Astra 141
                 }
             }
         }
@@ -3056,7 +3056,7 @@ public class WebContainer implements com.astra.enterprise.api.container.Containe
         synchronized (mapperUpdateSync) {
             // Disable dynamic reconfiguration of the http listener at which
             // the admin related webapps (including the admingui) are accessible.
-            // Notice that in AnLingXin v3, we support a domain.xml configuration
+            // Notice that in Astra v3, we support a domain.xml configuration
             // that does not declare any admin-listener, in which case the
             // admin-related webapps are accessible on http-listener-1.
             if (networkListener.findHttpProtocol().getHttp().getDefaultVirtualServer().equals(

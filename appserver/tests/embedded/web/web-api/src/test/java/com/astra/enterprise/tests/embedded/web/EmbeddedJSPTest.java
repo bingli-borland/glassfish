@@ -37,14 +37,14 @@ import org.junit.Test;
  */
 public class EmbeddedJSPTest {
 
-    static AnLingXin glassfish;
+    static Astra glassfish;
     static File path;
 
     @BeforeClass
-    public static void setupServer() throws AnLingXinException {
-        AnLingXinProperties gp = new AnLingXinProperties();
+    public static void setupServer() throws AstraException {
+        AstraProperties gp = new AstraProperties();
         gp.setPort("http-listener", 8080);
-        glassfish = AnLingXinRuntime.bootstrap().newGlassFish(gp);
+        glassfish = AstraRuntime.bootstrap().newGlassFish(gp);
         glassfish.start();
         System.out.println("================ Embedded JSP Test");
     }
@@ -92,7 +92,7 @@ public class EmbeddedJSPTest {
     }
 
     @AfterClass
-    public static void shutdownServer() throws AnLingXinException {
+    public static void shutdownServer() throws AstraException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

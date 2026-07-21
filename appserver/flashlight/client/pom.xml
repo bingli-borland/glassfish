@@ -29,7 +29,7 @@
     <artifactId>flashlight-client</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>AnLingXin Flashlight Client</name>
+    <name>Astra Flashlight Client</name>
 
     <dependencies>
         <dependency>

@@ -164,14 +164,14 @@ public class ErrorReportValve
             }
             // END IT 13858
 
-            /* AnLingXin 6386229
+            /* Astra 6386229
             if (sresponse instanceof HttpServletResponse)
                 ((HttpServletResponse) sresponse).sendError
                     (HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
             */
-            // START AnLingXin 6386229
+            // START Astra 6386229
             sresponse.sendError(HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
-            // END AnLingXin 6386229
+            // END Astra 6386229
         }
 
         response.setSuspended(false);
@@ -214,13 +214,13 @@ public class ErrorReportValve
                           Throwable throwable)
         throws IOException {
 
-        /* AnLingXin 6386229
+        /* Astra 6386229
         // Do nothing on non-HTTP responses
         if (!(response instanceof HttpResponse))
             return;
         */
         HttpResponse hresponse = (HttpResponse) response;
-        /* AnLingXin 6386229
+        /* Astra 6386229
         if (!(response instanceof HttpServletResponse))
             return;
         */
@@ -423,7 +423,7 @@ public class ErrorReportValve
         // exception class name or stacktrace can reveal the underlying product
         // name, so do not include it if product name property has been cleared.
         if (throwable != null && serverInfo != null && !serverInfo.isEmpty()) {
-            /* AnLingXin 823
+            /* Astra 823
             String stackTrace = JdkCompat.getJdkCompat()
                 .getPartialServletStackTrace(throwable);
             */
@@ -436,18 +436,18 @@ public class ErrorReportValve
             /* SJSAS 6387790
             sb.append(stackTrace);
             */
-            /* AnLingXin 823
+            /* Astra 823
             // START SJSAS 6387790
             sb.append(RequestUtil.filter(stackTrace));
             // END SJSAS 6387790
             */
-            // START AnLingXin 823
+            // START Astra 823
             sb.append(HtmlEntityEncoder.encodeXSS(String.valueOf(throwable)));
-            // END AnLingXin 823
+            // END Astra 823
             sb.append("</pre></p>");
 
             while (rootCause != null) {
-                /* AnLingXin 823
+                /* Astra 823
                 stackTrace = JdkCompat.getJdkCompat()
                     .getPartialServletStackTrace(rootCause);
                 */
@@ -460,17 +460,17 @@ public class ErrorReportValve
                 /* SJSAS 6387790
                 sb.append(stackTrace);
                 */
-                /* AnLingXin 823
+                /* Astra 823
                 // START SJSAS 6387790
                 sb.append(RequestUtil.filter(stackTrace));
                 // END SJSAS 6387790
                 */
-                // START AnLingXin 823
+                // START Astra 823
                 sb.append(HtmlEntityEncoder.encodeXSS(String.valueOf(rootCause)));
-                // END AnLingXin 823
+                // END Astra 823
                 sb.append("</pre></p>");
 
-                /* AnLingXin 823
+                /* Astra 823
                 // In case root cause is somehow heavily nested
                 try {
                     rootCause = (Throwable)PropertyUtils.getProperty
@@ -485,9 +485,9 @@ public class ErrorReportValve
                     rootCause = null;
                 }
                 */
-                // START AnLingXin 823
+                // START Astra 823
                 rootCause = rootCause.getCause();
-                // END AnLingXin 823
+                // END Astra 823
             }
 
             sb.append("<p><b>");

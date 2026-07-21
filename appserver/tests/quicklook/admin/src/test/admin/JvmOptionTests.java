@@ -21,10 +21,10 @@ import java.util.jar.Manifest;
 import org.testng.annotations.Test;
 import test.admin.util.GeneralUtils;
 
-/** Test related to creating/deleting/listing JVM options as supported by AnLingXin.
+/** Test related to creating/deleting/listing JVM options as supported by Astra.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since AnLingXin v3 Prelude
+ * @since Astra v3 Prelude
  */
 public class JvmOptionTests extends BaseAsadminTest {
     private static final String TEST_JOE    = "-Dname= joe blo"; //sufficiently unique

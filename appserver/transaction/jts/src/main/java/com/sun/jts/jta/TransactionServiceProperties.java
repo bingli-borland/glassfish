@@ -26,7 +26,7 @@ import com.sun.jts.utils.RecoveryHooks.FailureInducer;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.internal.api.ServerContext;
 import com.astra.enterprise.api.admin.ProcessEnvironment;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.sun.enterprise.transaction.api.ResourceRecoveryManager;
 import com.sun.enterprise.config.serverbeans.Cluster;
 import com.sun.enterprise.config.serverbeans.Domain;
@@ -155,7 +155,7 @@ public class TransactionServiceProperties {
                     int jtsServerId = DEFAULT_SERVER_ID; // default value
 
                     if (isORBAvailable) {
-                        jtsServerId = serviceLocator.<AnLingXinORBHelper>getService(AnLingXinORBHelper.class).getORBInitialPort();
+                        jtsServerId = serviceLocator.<AstraORBHelper>getService(AstraORBHelper.class).getORBInitialPort();
                         if (jtsServerId == 0) {
                             // XXX Can this ever happen?
                             jtsServerId = DEFAULT_SERVER_ID; // default value

@@ -14,7 +14,7 @@
 package com.astra.enterprise.embeddable.web;
 
 import com.astra.enterprise.embeddable.web.config.WebListenerConfig;
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AstraException;
 
 /**
  * Base implementation of the <b>WebListener</b> interface
@@ -61,7 +61,7 @@ public class WebListenerBase implements WebListener  {
      * configuration.
      */
     public void setConfig(WebListenerConfig config)
-            throws ConfigException, AnLingXinException {
+            throws ConfigException, AstraException {
         this.config = config;
         setId(config.getId());
         setPort(config.getPort());

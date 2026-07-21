@@ -14,7 +14,7 @@
 package com.sun.enterprise.security.jauth;
 
 import com.sun.enterprise.security.jmac.config.ConfigParser;
-import com.sun.enterprise.security.jmac.config.ALXServerConfigProvider;
+import com.sun.enterprise.security.jmac.config.AstraServerConfigProvider;
 import java.io.*;
 import java.util.*;
 
@@ -176,7 +176,7 @@ class ConfigFile extends AuthConfig {
 	
 	// get the module config info for this intercept
 
-	ALXServerConfigProvider.InterceptEntry intEntry = (ALXServerConfigProvider.InterceptEntry)configMap.get(intercept);
+	AstraServerConfigProvider.InterceptEntry intEntry = (AstraServerConfigProvider.InterceptEntry)configMap.get(intercept);
 	if (intEntry == null || intEntry.getIdMap() == null) {
 	    if (logger != null && logger.isLoggable(Level.FINE)) {
  		logger.fine("module config has no IDs configured for [" +
@@ -188,8 +188,8 @@ class ConfigFile extends AuthConfig {
 
 	// look up the DD's provider ID in the module config
 
-	ALXServerConfigProvider.IDEntry idEntry = null;
-	if (id == null || (idEntry = (ALXServerConfigProvider.IDEntry)intEntry.getIdMap().get(id)) == null) {
+	AstraServerConfigProvider.IDEntry idEntry = null;
+	if (id == null || (idEntry = (AstraServerConfigProvider.IDEntry)intEntry.getIdMap().get(id)) == null) {
 
 	    // either the DD did not specify a provider ID,
 	    // or the DD-specified provider ID was not found
@@ -212,7 +212,7 @@ class ConfigFile extends AuthConfig {
 		defaultID = intEntry.getDefaultServerID();
 	    }
 
-	    idEntry = (ALXServerConfigProvider.IDEntry)intEntry.getIdMap().get(defaultID);
+	    idEntry = (AstraServerConfigProvider.IDEntry)intEntry.getIdMap().get(defaultID);
 	    if (idEntry == null) {
 
 		// did not find a default provider ID

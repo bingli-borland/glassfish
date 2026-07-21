@@ -40,7 +40,7 @@ public class ReplicatedBackingStoreFactory
     public <K extends Serializable, V extends Serializable> BackingStore<K, V> createBackingStore(BackingStoreConfiguration<K, V> conf)
             throws BackingStoreException {
 
-        KeyMapper keyMapper = new AnLingXinKeyMapper(conf.getInstanceName(), conf.getClusterName());
+        KeyMapper keyMapper = new AstraKeyMapper(conf.getInstanceName(), conf.getClusterName());
         conf.getVendorSpecificSettings().put("key.mapper", keyMapper);
         
         Class<V> vClazz = conf.getValueClazz();

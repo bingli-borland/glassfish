@@ -14,7 +14,7 @@
 package com.sun.enterprise.server.logging.commands;
 
 import com.sun.enterprise.config.serverbeans.Domain;
-import com.sun.enterprise.server.logging.ALXFileHandler;
+import com.sun.enterprise.server.logging.AstraFileHandler;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.astra.enterprise.api.ActionReport;
 import com.astra.enterprise.api.I18n;
@@ -55,7 +55,7 @@ public class InstanceGetLogFileCommand implements AdminCommand {
     private ServerEnvironment env;
 
     @Inject
-    ALXFileHandler gf;
+    AstraFileHandler gf;
 
 
     @Override

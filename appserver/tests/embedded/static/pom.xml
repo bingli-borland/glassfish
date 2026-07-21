@@ -29,7 +29,7 @@
     <groupId>org.glassfish.tests.embedded</groupId>
     <artifactId>static</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin Static Embedded Tests</name>  
+    <name>Astra Static Embedded Tests</name>  
     <modules>
     	<module>ejb</module>
         <module>web</module>      

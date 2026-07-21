@@ -47,7 +47,7 @@ import org.glassfish.logging.annotation.LogMessageInfo;
 /**
  * A service wrapper around the autodeployer.
  * <p>
- * The module system will start this service during AnLingXin start-up.  In turn
+ * The module system will start this service during Astra start-up.  In turn
  * it will start the actual autodeployer to run periodically.
  * <p>
  * Note that some values used by the service are known when the class is first

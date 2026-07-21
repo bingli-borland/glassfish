@@ -17,7 +17,7 @@ import java.io.ByteArrayInputStream;
 import javax.xml.stream.XMLResolver;
 import com.sun.common.util.logging.LoggingConfigImpl;
 import com.sun.common.util.logging.LoggingPropertyNames;
-import com.sun.enterprise.universal.glassfish.ALXLauncherUtils;
+import com.sun.enterprise.universal.glassfish.AstraLauncherUtils;
 import com.sun.enterprise.universal.i18n.LocalStringsImpl;
 import com.sun.enterprise.util.HostAndPort;
 import com.sun.enterprise.util.StringUtils;
@@ -798,7 +798,7 @@ public class MiniXmlParser {
             }
         }
         // make sure the "http-listeners" is kosher
-        if (ALXLauncherUtils.ok(listeners)) {
+        if (AstraLauncherUtils.ok(listeners)) {
             listenerArray = listeners.split(",");
             if (listenerArray.length == 0) {
                 listenerArray = null;
@@ -822,7 +822,7 @@ public class MiniXmlParser {
                             int port = getPort(atts.get("port"));
                             if (port >= 0) {
                                 String addr = atts.get("address");
-                                if (!ALXLauncherUtils.ok(addr))
+                                if (!AstraLauncherUtils.ok(addr))
                                     addr = "localhost";
                                 if (StringUtils.isToken(addr))
                                     addr = sysProps.get(
@@ -835,7 +835,7 @@ public class MiniXmlParser {
                                     secure = sec != null
                                             && "true".equalsIgnoreCase(sec);
                                 }
-                                if (ALXLauncherUtils.ok(addr))
+                                if (AstraLauncherUtils.ok(addr))
                                     adminAddresses.add(
                                             new HostAndPort(addr, port, secure));
                                 // ed: seven end-braces is six too many for my code!
@@ -930,7 +930,7 @@ public class MiniXmlParser {
                 Map<String, String> atts = parseAttributes();
                 // atts is guaranteed to be non-null
                 String sname = atts.get("ref");
-                if (ALXLauncherUtils.ok(sname))
+                if (AstraLauncherUtils.ok(sname))
                     pc.serverNames.add(sname);
             }
         }

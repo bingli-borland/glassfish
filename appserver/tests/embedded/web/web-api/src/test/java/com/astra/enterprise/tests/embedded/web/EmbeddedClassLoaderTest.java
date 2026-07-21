@@ -30,15 +30,15 @@ import org.junit.Test;
 
 public class EmbeddedClassLoaderTest {
 
-    static AnLingXin glassfish;
+    static Astra glassfish;
     static String contextRoot = "test";
     static WebContainer wc;
     static File root;
 
     @BeforeClass
-    public static void setupServer() throws AnLingXinException {
+    public static void setupServer() throws AstraException {
 
-        glassfish = AnLingXinRuntime.bootstrap().newGlassFish();
+        glassfish = AstraRuntime.bootstrap().newGlassFish();
         glassfish.start();
         root = new File("target/classes");
 
@@ -102,7 +102,7 @@ public class EmbeddedClassLoaderTest {
     } 
 
     @AfterClass
-    public static void shutdownServer() throws AnLingXinException {
+    public static void shutdownServer() throws AstraException {
         System.out.println("Stopping server " + glassfish);
         if (glassfish != null) {
             glassfish.stop();

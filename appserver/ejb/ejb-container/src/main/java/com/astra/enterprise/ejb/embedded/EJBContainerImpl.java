@@ -31,14 +31,14 @@ import com.sun.appserv.connectors.internal.api.ConnectorRuntime;
 import com.sun.enterprise.util.io.FileUtils;
 
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraException;
 import com.astra.enterprise.embeddable.archive.ScatteredArchive;
 import org.glassfish.hk2.api.ServiceHandle;
 import org.glassfish.hk2.api.ServiceLocator;
 
 /**
- * AnLingXin implementation of the EJBContainer.
+ * Astra implementation of the EJBContainer.
  *
  * @author Marina Vatkina
  */
@@ -48,7 +48,7 @@ public class EJBContainerImpl extends EJBContainer {
     private static final Logger _logger =
             LogDomains.getLogger(EjbContainerUtilImpl.class, LogDomains.EJB_LOGGER);
 
-    private final AnLingXin server;
+    private final Astra server;
     
     private final Deployer deployer;
 
@@ -68,7 +68,7 @@ public class EJBContainerImpl extends EJBContainer {
     /**
      * Construct new EJBContainerImpl instance 
      */                                               
-    EJBContainerImpl(AnLingXin server) throws AnLingXinException {
+    EJBContainerImpl(Astra server) throws AstraException {
         this.server = server;
         this.server.start();
 
@@ -105,7 +105,7 @@ public class EJBContainerImpl extends EJBContainer {
                 params = new String[] {};
             }
 
-            _logger.info("[EJBContainerImpl] AnLingXin status: " + server.getStatus());
+            _logger.info("[EJBContainerImpl] Astra status: " + server.getStatus());
             if (app instanceof ScatteredArchive) {
                 _logger.info("[EJBContainerImpl] Deploying as a ScatteredArchive");
                 deployedAppName = deployer.deploy(((ScatteredArchive)app).toURI(), params);
@@ -245,12 +245,12 @@ public class EJBContainerImpl extends EJBContainer {
         }
         try {
             server.stop();
-        } catch (AnLingXinException e) {
+        } catch (AstraException e) {
             _logger.log(Level.WARNING, "Cannot stop embedded server", e);
         } finally {
             try {
                 server.dispose();
-            } catch (AnLingXinException e) {
+            } catch (AstraException e) {
                 _logger.log(Level.WARNING, "Cannot dispose embedded server", e);
             }
             state = CLOSED;

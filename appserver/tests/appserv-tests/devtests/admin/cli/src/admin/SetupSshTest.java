@@ -109,7 +109,7 @@ public class SetupSshTest extends SshBaseDevTest {
         }
 
         System.out.printf("%s=%s\n", "Host", host);
-        System.out.printf("%s=%s\n", "AnLingXin Home", glassFishHome);
+        System.out.printf("%s=%s\n", "Astra Home", glassFishHome);
         System.out.printf("%s=%s\n", SSH_HOST_PROP, remoteHost);
         System.out.printf("%s=%s\n", SSH_USER_PROP,
                 (ok(sshUser) ? sshUser : "<default>" ));

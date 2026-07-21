@@ -27,7 +27,7 @@
     <groupId>com.astra.enterprise.main.tests</groupId>
     <artifactId>tests</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin devtests ejb</name>  
+    <name>Astra devtests ejb</name>  
     <modules>
         <!-- module>quicklook</module -->
     </modules>

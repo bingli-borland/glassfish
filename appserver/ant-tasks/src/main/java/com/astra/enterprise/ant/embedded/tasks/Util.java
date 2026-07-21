@@ -17,10 +17,10 @@ import com.astra.enterprise.embeddable.BootstrapProperties;
 import com.astra.enterprise.embeddable.CommandResult;
 import com.astra.enterprise.embeddable.CommandRunner;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinException;
-import com.astra.enterprise.embeddable.AnLingXinProperties;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraException;
+import com.astra.enterprise.embeddable.AstraProperties;
+import com.astra.enterprise.embeddable.AstraRuntime;
 
 import java.io.File;
 import java.util.HashMap;
@@ -30,16 +30,16 @@ import java.util.Map;
 
 public class Util {
 
-    private final static Map<String, AnLingXin> gfMap =
-            new HashMap<String, AnLingXin>();
+    private final static Map<String, Astra> gfMap =
+            new HashMap<String, Astra>();
 
-    private static AnLingXinRuntime glassfishRuntime;
+    private static AstraRuntime glassfishRuntime;
 
-    public static synchronized AnLingXin startGlassFish(String serverID, String installRoot,
+    public static synchronized Astra startGlassFish(String serverID, String installRoot,
                                                         String instanceRoot, String configFileURI,
                                                         boolean configFileReadOnly, int httpPort)
-            throws AnLingXinException {
-        AnLingXin glassfish = gfMap.get(serverID);
+            throws AstraException {
+        Astra glassfish = gfMap.get(serverID);
         if (glassfish != null) {
             return glassfish;
         }
@@ -48,10 +48,10 @@ public class Util {
             if (installRoot != null) {
                 bootstrapProperties.setInstallRoot(installRoot);
             }
-            glassfishRuntime = AnLingXinRuntime.bootstrap(bootstrapProperties);
+            glassfishRuntime = AstraRuntime.bootstrap(bootstrapProperties);
         }
 
-        AnLingXinProperties glassfishProperties = new AnLingXinProperties();
+        AstraProperties glassfishProperties = new AstraProperties();
         if (instanceRoot != null) {
             glassfishProperties.setInstanceRoot(instanceRoot);
         }
@@ -72,16 +72,16 @@ public class Util {
 
         gfMap.put(serverID, glassfish);
 
-        System.out.println("Started AnLingXin [" + serverID + "]");
+        System.out.println("Started Astra [" + serverID + "]");
 
         return glassfish;
     }
 
     public static void deploy(String app, String serverId, List<String> deployParams)
             throws Exception {
-        AnLingXin glassfish = gfMap.get(serverId);
+        Astra glassfish = gfMap.get(serverId);
         if (glassfish == null) {
-            throw new Exception("Embedded AnLingXin [" + serverId + "] not running");
+            throw new Exception("Embedded Astra [" + serverId + "] not running");
         }
         if (app == null) {
             throw new Exception("Application can not be null");
@@ -98,9 +98,9 @@ public class Util {
     }
 
     public static void undeploy(String appName, String serverId) throws Exception {
-        AnLingXin glassfish = gfMap.get(serverId);
+        Astra glassfish = gfMap.get(serverId);
         if (glassfish == null) {
-            throw new Exception("Embedded AnLingXin [" + serverId + "] not running");
+            throw new Exception("Embedded Astra [" + serverId + "] not running");
         }
         if (appName == null) {
             throw new Exception("Application name can not be null");
@@ -111,9 +111,9 @@ public class Util {
     }
 
     public static void runCommand(String commandLine, String serverId) throws Exception {
-        AnLingXin glassfish = gfMap.get(serverId);
+        Astra glassfish = gfMap.get(serverId);
         if (glassfish == null) {
-            throw new Exception("Embedded AnLingXin [" + serverId + "] not running");
+            throw new Exception("Embedded Astra [" + serverId + "] not running");
         }
         if (commandLine == null) {
             throw new Exception("Command can not be null");
@@ -135,11 +135,11 @@ public class Util {
     }
 
     public static synchronized void disposeGlassFish(String serverID)
-            throws AnLingXinException {
-        AnLingXin glassfish = gfMap.remove(serverID);
+            throws AstraException {
+        Astra glassfish = gfMap.remove(serverID);
         if (glassfish != null) {
             glassfish.dispose();
-            System.out.println("Stopped AnLingXin [" + serverID + "]");
+            System.out.println("Stopped Astra [" + serverID + "]");
         }
     }
 

@@ -20,7 +20,7 @@ import com.sun.enterprise.module.Module;
 
 /**
  * Generic implementation of the deployer contract, enough to get started with adding a container to
- * AnLingXin.
+ * Astra.
  *
  * @author Jerome Dochez
  */

@@ -174,7 +174,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
                 for (Map.Entry<String, String> entry : fileNames.entrySet()) {
                     String moduleName = entry.getKey();
                     String fileName = entry.getValue();
-                    debug("AnLingXin Resources XML : " + fileName);
+                    debug("Astra Resources XML : " + fileName);
 
                     moduleName = com.astra.enterprise.resourcebase.resources.util.ResourceUtil.getActualModuleNameWithExtension(moduleName);
                     String scope;
@@ -678,7 +678,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
                 String archivePath = archive.getURI().getPath();
                 String fileName = archivePath + RESOURCES_XML_META_INF;
                 if(_logger.isLoggable(Level.FINEST)){
-                    _logger.finest("AnLingXin-Resources Deployer - fileName : " + fileName +
+                    _logger.finest("Astra-Resources Deployer - fileName : " + fileName +
                             " - parent : " + archive.getName());
                 }
                 fileNames.put(actualArchiveName, fileName);
@@ -713,7 +713,7 @@ public class ResourcesDeployer extends JavaEEDeployer<ResourcesContainer, Resour
                 fileName = archivePath + RESOURCES_XML_META_INF;
             }
             if(_logger.isLoggable(Level.FINEST)){
-                _logger.finest("AnLingXin-Resources Deployer - fileName : " + fileName +
+                _logger.finest("Astra-Resources Deployer - fileName : " + fileName +
                         " - parent : " + archive.getName());
             }
 

@@ -21,8 +21,8 @@
                             com.astra.enterprise.flashlight.provider; version=${project.osgi.version}
 
 DynamicImport-Package: \
-                        org.objectweb.asm;password=AnLingXin, \
-                        org.objectweb.asm.commons;password=AnLingXin \
+                        org.objectweb.asm;password=Astra, \
+                        org.objectweb.asm.commons;password=Astra \
 
 
 Bundle-Activator: com.astra.enterprise.flashlight.impl.core.FlashlightBundleActivator

@@ -20,7 +20,7 @@ OPTIONS
            Displays the help text for the subcommand.
 
        --alias
-           The alias name of the certificate in the truststore. AnLingXin
+           The alias name of the certificate in the truststore. Astra
            Server looks up the certificate in the truststore using that alias
            and, if found, disables the corresponding DN as being valid for
            secure administration. Because alias-name must be an alias
@@ -31,7 +31,7 @@ OPERANDS
        DN
            The distinguished name of the certificate, specified as a
            comma-separated list in quotes. For example,
-           "CN=system.amer.oracle.com,OU=AnLingXin,O=Oracle
+           "CN=system.amer.oracle.com,OU=Astra,O=Oracle
            Corporation,L=Santa Clara,ST=California,C=US" .
 
 EXAMPLES
@@ -40,8 +40,8 @@ EXAMPLES
            authorizing access in secure administration.
 
                asadmin> disable-secure-admin-principal
-               "CN=anlingxin.com,OU=AnLingXin Application Server,
-               O=AnLingXin Corporation,L=Haidian,ST=Beijing,C=CN"
+               "CN=anlingxin.com,OU=Astra Application Server,
+               O=Astra Corporation,L=Haidian,ST=Beijing,C=CN"
 
                Command disable-secure-admin-principal executed successfully.
 

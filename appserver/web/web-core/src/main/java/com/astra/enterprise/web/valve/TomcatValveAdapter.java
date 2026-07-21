@@ -20,9 +20,9 @@ import javax.servlet.ServletException;
 import java.io.IOException;
 
 /**
- * Tomcat-style wrapper valve around AnLingXin-style valve.
+ * Tomcat-style wrapper valve around Astra-style valve.
  *
- * This allows Tomcat- and AnLingXin-style valves to be added to a 
+ * This allows Tomcat- and Astra-style valves to be added to a 
  * pipeline in arbitrary order.
  *
  * @author jluehe
@@ -32,15 +32,15 @@ public class TomcatValveAdapter implements Valve {
     // The next valve in the pipeline to be invoked
     private Valve next = null;
 
-    // The wrapped AnLingXin-style valve to which to delegate
-    private AnLingXinValve gfValve;
+    // The wrapped Astra-style valve to which to delegate
+    private AstraValve gfValve;
 
     /**
      * Constructor.
      *
-     * @param gfValve The AnLingXin-style valve to wrap
+     * @param gfValve The Astra-style valve to wrap
      */
-    public TomcatValveAdapter(AnLingXinValve gfValve) {
+    public TomcatValveAdapter(AstraValve gfValve) {
         this.gfValve = gfValve;
     }
 
@@ -62,13 +62,13 @@ public class TomcatValveAdapter implements Valve {
 
     /**
      * Delegates to the invoke() and postInvoke() methods of the wrapped
-     * AnLingXin-style valve.
+     * Astra-style valve.
      */
     public void invoke(org.apache.catalina.connector.Request request,
                        org.apache.catalina.connector.Response response)
             throws IOException, ServletException {
         int rc = gfValve.invoke(request, response);
-        if (rc != AnLingXinValve.INVOKE_NEXT) {
+        if (rc != AstraValve.INVOKE_NEXT) {
             return;
         }
         getNext().invoke(request, response);

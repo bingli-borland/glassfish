@@ -14,7 +14,7 @@
 package com.astra.enterprise.web.ha.authenticator;
 
 import com.sun.enterprise.container.common.spi.util.JavaEEIOUtils;
-import com.sun.enterprise.security.web.AnLingXinSingleSignOn;
+import com.sun.enterprise.security.web.AstraSingleSignOn;
 
 import org.apache.catalina.Session;
 import org.apache.catalina.authenticator.SingleSignOnEntry;
@@ -30,7 +30,7 @@ import java.security.Principal;
 /**
  * @author Shing Wai Chan
  */
-public class HASingleSignOn extends AnLingXinSingleSignOn {
+public class HASingleSignOn extends AstraSingleSignOn {
     private static final Logger logger = LogFacade.getLogger();
 
     private BackingStore<String, HASingleSignOnEntryMetadata> ssoEntryMetadataBackingStore = null;

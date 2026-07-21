@@ -52,7 +52,7 @@ import com.sun.enterprise.security.jmac.AuthMessagePolicy;
 import com.sun.enterprise.security.webservices.PipeConstants;
 //TODO: replace the one below with the one above later
 import com.sun.enterprise.security.jmac.config.ConfigHelper;
-import com.sun.enterprise.security.jmac.config.ALXServerConfigProvider;
+import com.sun.enterprise.security.jmac.config.AstraServerConfigProvider;
 import com.sun.enterprise.security.jmac.config.HandlerContext;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 import com.sun.enterprise.util.io.FileUtils;
@@ -398,7 +398,7 @@ public class PipeHelper extends ConfigHelper {
 	if (binding != null) {
 	    if (!hasExactMatchAuthProvider()) {
 		String jmacProviderRegisID = factory.registerConfigProvider(
-                    new ALXServerConfigProvider(null, null),
+                    new AstraServerConfigProvider(null, null),
                     layer, appCtxt,
                     "GF AuthConfigProvider bound by Sun Specific Descriptor");
                 this.setJmacProviderRegisID(jmacProviderRegisID);

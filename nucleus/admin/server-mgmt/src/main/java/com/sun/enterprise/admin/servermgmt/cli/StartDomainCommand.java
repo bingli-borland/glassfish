@@ -26,10 +26,10 @@ import com.astra.enterprise.api.admin.*;
 import org.glassfish.hk2.api.PerLookup;
 
 import com.sun.enterprise.admin.cli.Environment;
-import com.sun.enterprise.admin.launcher.ALXLauncher;
-import com.sun.enterprise.admin.launcher.ALXLauncherException;
-import com.sun.enterprise.admin.launcher.ALXLauncherFactory;
-import com.sun.enterprise.admin.launcher.ALXLauncherInfo;
+import com.sun.enterprise.admin.launcher.AstraLauncher;
+import com.sun.enterprise.admin.launcher.AstraLauncherException;
+import com.sun.enterprise.admin.launcher.AstraLauncherFactory;
+import com.sun.enterprise.admin.launcher.AstraLauncherInfo;
 import com.sun.enterprise.admin.util.CommandModelData.ParamModelData;
 import com.sun.enterprise.universal.i18n.LocalStringsImpl;
 import com.sun.enterprise.universal.process.ProcessStreamDrainer;
@@ -46,8 +46,8 @@ import com.astra.enterprise.security.common.FileRealmHelper;
 @PerLookup
 public class StartDomainCommand extends LocalDomainCommand implements StartServerCommand {
 
-    private ALXLauncherInfo info;
-    private ALXLauncher launcher;
+    private AstraLauncherInfo info;
+    private AstraLauncher launcher;
     @Param(optional = true, shortName = "v", defaultValue = "false")
     private boolean verbose;
     @Param(optional = true, defaultValue = "false")
@@ -166,7 +166,7 @@ public class StartDomainCommand extends LocalDomainCommand implements StartServe
                 return SUCCESS;
             }
         }
-        catch (ALXLauncherException gfle) {
+        catch (AstraLauncherException gfle) {
             throw new CommandException(gfle.getMessage());
         }
         catch (MiniXmlParserException me) {
@@ -182,8 +182,8 @@ public class StartDomainCommand extends LocalDomainCommand implements StartServe
      */
     @Override
     public void createLauncher()
-            throws ALXLauncherException, MiniXmlParserException {
-        launcher = ALXLauncherFactory.getInstance(getType());
+            throws AstraLauncherException, MiniXmlParserException {
+        launcher = AstraLauncherFactory.getInstance(getType());
         info = launcher.getInfo();
 
         info.setDomainName(getDomainName());
@@ -251,7 +251,7 @@ public class StartDomainCommand extends LocalDomainCommand implements StartServe
      * specified, first start the domain to do the upgrade and
      * then start the domain again for real.
      */
-    private void doAutoUpgrade(String mpv) throws ALXLauncherException, MiniXmlParserException, CommandException {
+    private void doAutoUpgrade(String mpv) throws AstraLauncherException, MiniXmlParserException, CommandException {
         if (upgrade || !launcher.needsAutoUpgrade())
             return;
 

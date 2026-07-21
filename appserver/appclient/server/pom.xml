@@ -28,7 +28,7 @@
     <groupId>com.astra.enterprise.main.appclient</groupId>
     <artifactId>server</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin App Client Server-side Modules</name>
+    <name>Astra App Client Server-side Modules</name>
     <modules>
        <module>connector</module>
        <module>core</module>

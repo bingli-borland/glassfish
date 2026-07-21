@@ -13,8 +13,8 @@
 
 package com.sun.enterprise.admin.launcher;
 
-import com.sun.enterprise.universal.glassfish.ALXLauncherUtils;
-import static com.sun.enterprise.admin.launcher.ALXLauncherConstants.*;
+import com.sun.enterprise.universal.glassfish.AstraLauncherUtils;
+import static com.sun.enterprise.admin.launcher.AstraLauncherConstants.*;
 import java.io.*;
 import java.util.*;
 
@@ -40,7 +40,7 @@ class JavaConfig {
         if(useEnvClasspath()) {
             String s = System.getenv("CLASSPATH");
             s = stripQuotes(s);
-            return ALXLauncherUtils.stringToFiles(s);
+            return AstraLauncherUtils.stringToFiles(s);
         }
         else {
             return new ArrayList<File>();
@@ -50,8 +50,8 @@ class JavaConfig {
     List<File> getPrefixClasspath() {
         String cp = map.get("classpath-prefix");
 
-        if(ALXLauncherUtils.ok(cp)) {
-            return ALXLauncherUtils.stringToFiles(cp);
+        if(AstraLauncherUtils.ok(cp)) {
+            return AstraLauncherUtils.stringToFiles(cp);
         }
         else {
             return new ArrayList<File>();
@@ -61,7 +61,7 @@ class JavaConfig {
     String getNativeLibraryPrefix() {
         String s = map.get(NATIVE_LIB_PREFIX);
 
-        if(!ALXLauncherUtils.ok(s))
+        if(!AstraLauncherUtils.ok(s))
             s = "";
 
         return s;
@@ -71,8 +71,8 @@ class JavaConfig {
     List<File> getSuffixClasspath() {
         String cp = map.get("classpath-suffix");
 
-        if(ALXLauncherUtils.ok(cp)) {
-            return ALXLauncherUtils.stringToFiles(cp);
+        if(AstraLauncherUtils.ok(cp)) {
+            return AstraLauncherUtils.stringToFiles(cp);
         }
         else {
             return new ArrayList<File>();
@@ -82,7 +82,7 @@ class JavaConfig {
     String getNativeLibrarySuffix() {
         String s = map.get(NATIVE_LIB_SUFFIX);
 
-        if(!ALXLauncherUtils.ok(s))
+        if(!AstraLauncherUtils.ok(s))
             s = "";
 
         return s;
@@ -91,8 +91,8 @@ class JavaConfig {
     List<File> getSystemClasspath() {
         String cp = map.get("system-classpath");
 
-        if(ALXLauncherUtils.ok(cp)) {
-            return ALXLauncherUtils.stringToFiles(cp);
+        if(AstraLauncherUtils.ok(cp)) {
+            return AstraLauncherUtils.stringToFiles(cp);
         }
         else {
             return new ArrayList<File>();
@@ -107,7 +107,7 @@ class JavaConfig {
         List<String> empty = Collections.emptyList();
         String s = map.get("debug-options");
 
-        if(!ALXLauncherUtils.ok(s)) {
+        if(!AstraLauncherUtils.ok(s)) {
             return empty;
         }
         String[] ss = s.split(" ");
@@ -152,7 +152,7 @@ class JavaConfig {
 
         String s2 = stripChar(s, "'");
         s2 = stripChar(s2, "\"");
-        ALXLauncherLogger.severe(ALXLauncherLogger.NO_QUOTES_ALLOWED, s, s2);
+        AstraLauncherLogger.severe(AstraLauncherLogger.NO_QUOTES_ALLOWED, s, s2);
 
         return s2;
     }

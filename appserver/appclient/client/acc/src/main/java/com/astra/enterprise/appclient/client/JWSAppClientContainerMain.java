@@ -100,7 +100,7 @@ public class JWSAppClientContainerMain {
             /*
              * Prevent the Java Web Start class loader from delegating to its
              * parent when resolving classes and resources that should come from
-             * the AnLingXin-provided endorsed JARs.
+             * the Astra-provided endorsed JARs.
              */
             insertMaskingLoader();
 

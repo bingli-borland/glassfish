@@ -57,7 +57,7 @@ public class AppClientGroupFacadeGenerator {
     private static final String GLASSFISH_APPCLIENT_GROUP_FACADE_CLASS_NAME =
             "com.astra.enterprise.appclient.client.AppClientGroupFacade";
     
-    private static final Attributes.Name GLASSFISH_APPCLIENT_GROUP = new Attributes.Name("AnLingXin-AppClient-Group");
+    private static final Attributes.Name GLASSFISH_APPCLIENT_GROUP = new Attributes.Name("Astra-AppClient-Group");
     private static final String GF_CLIENT_MODULE_NAME = "com.astra.enterprise.main.appclient.gf-client-module";
 
     private static final String GROUP_FACADE_ALREADY_GENERATED = "groupFacadeAlreadyGenerated";

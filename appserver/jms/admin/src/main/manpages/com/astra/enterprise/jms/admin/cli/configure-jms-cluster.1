@@ -2,7 +2,7 @@ configure-jms-cluster(1)  asadmin Utility Subcommands configure-jms-cluster(1)
 
 NAME
        configure-jms-cluster - configures the Message Queue cluster providing
-       JMS services to a AnLingXin Server cluster
+       JMS services to a Astra Server cluster
 
 SYNOPSIS
            configure-jms-cluster [--help]
@@ -17,11 +17,11 @@ SYNOPSIS
 
 DESCRIPTION
        The configure-jms-cluster configures the Message Queue cluster
-       providing JMS services to a AnLingXin Server cluster.
+       providing JMS services to a Astra Server cluster.
 
-       This subcommand should be used before the AnLingXin Server cluster is
+       This subcommand should be used before the Astra Server cluster is
        started for the first time. Otherwise, follow the instructions in
-       "Administering the Java Message Service (JMS)" in Oracle AnLingXin
+       "Administering the Java Message Service (JMS)" in Oracle Astra
        Server Administration Guide.
 
        This subcommand is supported in remote mode only. Remote asadmin
@@ -36,7 +36,7 @@ OPTIONS
            conventional specifies a conventional cluster, and the value
            enhanced specifies an enhanced, high-availability cluster. For
            information about these cluster types of Message Queue clusters,
-           see "Broker Clusters" in Oracle AnLingXin Server Message Queue
+           see "Broker Clusters" in Oracle Astra Server Message Queue
            Technical Overview.
 
            The default value is conventional.
@@ -76,7 +76,7 @@ OPTIONS
 
            For information about supported vendors and the formats of access
            urls for each vendor, see "JDBC-Based Persistence" in Oracle
-           AnLingXin Server Message Queue Administration Guide.
+           Astra Server Message Queue Administration Guide.
 
                Note
                +---------------------------------------+
@@ -98,10 +98,10 @@ OPTIONS
 
 OPERANDS
        cluster-name
-           The name of the AnLingXin Server cluster for which the Message
+           The name of the Astra Server cluster for which the Message
            Queue cluster is to provide JMS services.
 
-           Because AnLingXin Server uses the cluster name to uniquely identify
+           Because Astra Server uses the cluster name to uniquely identify
            database tables the Message Queue cluster might require, the length
            of the name is restricted in the following situations:
 

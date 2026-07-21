@@ -44,7 +44,7 @@ import java.io.Serializable;
  * Handles work contexts submitted as part of the work instance
  *
  * @author Jagadish Ramu
- * @since AnLingXin v3
+ * @since Astra v3
  */
 @Service
 @PerLookup
@@ -326,7 +326,7 @@ public class WorkContextHandlerImpl implements WorkContextHandler {
                 }
                 setupCustomWorkContext(ic, listener, claz);
 
-                //Handle custom work contexts, if any, supported by AnLingXin
+                //Handle custom work contexts, if any, supported by Astra
             }
         }
 

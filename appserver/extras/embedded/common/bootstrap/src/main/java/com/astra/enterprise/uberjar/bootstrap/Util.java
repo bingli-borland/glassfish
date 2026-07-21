@@ -13,7 +13,7 @@
 
 package com.astra.enterprise.uberjar.bootstrap;
 
-import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.Astra;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -43,11 +43,11 @@ public class Util {
         return logger;
     }
 
-    // serverId:AnLingXin map
-    private final static Map<String, AnLingXin> gfMap =
-            new HashMap<String, AnLingXin>();
+    // serverId:Astra map
+    private final static Map<String, Astra> gfMap =
+            new HashMap<String, Astra>();
 
-    public static synchronized void addServer(String serverId, AnLingXin glassfish) {
+    public static synchronized void addServer(String serverId, Astra glassfish) {
         gfMap.put(serverId, glassfish);
     }
 
@@ -56,7 +56,7 @@ public class Util {
         gfMap.remove(serverId);
     }
 
-    public static AnLingXin getServer(String serverId) {
+    public static Astra getServer(String serverId) {
         return gfMap.get(serverId);
     }
 

@@ -15,9 +15,9 @@ package com.sun.enterprise.glassfish.bootstrap;
 
 import com.astra.enterprise.embeddable.CommandResult;
 import com.astra.enterprise.embeddable.CommandRunner;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinProperties;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraProperties;
+import com.astra.enterprise.embeddable.AstraRuntime;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
@@ -33,7 +33,7 @@ import java.io.InputStreamReader;
  */
 public class UberMain {
 
-    AnLingXin gf;
+    Astra gf;
 
     public static void main(String... args) throws Exception {
         new UberMain().run();
@@ -42,11 +42,11 @@ public class UberMain {
     public void run() throws Exception {
         addShutdownHook(); // handle Ctrt-C.
 
-        AnLingXinProperties gfProps =new AnLingXinProperties();
+        AstraProperties gfProps =new AstraProperties();
         gfProps.setProperty("com.astra.enterprise.embeddable.autoDelete",
                 System.getProperty("com.astra.enterprise.embeddable.autoDelete", "true"));
 
-        gf = AnLingXinRuntime.bootstrap().newGlassFish(gfProps);
+        gf = AstraRuntime.bootstrap().newGlassFish(gfProps);
         
         gf.start();
 
@@ -92,7 +92,7 @@ public class UberMain {
 
     private void addShutdownHook() {
         Runtime.getRuntime().addShutdownHook(new Thread(
-                "AnLingXin Shutdown Hook") {
+                "Astra Shutdown Hook") {
             public void run() {
                 try {
                     if (gf != null) {

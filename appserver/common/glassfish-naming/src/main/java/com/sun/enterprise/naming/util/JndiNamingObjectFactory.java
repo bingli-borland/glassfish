@@ -14,7 +14,7 @@
 package com.sun.enterprise.naming.util;
 
 import com.sun.enterprise.naming.spi.NamingObjectFactory;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import org.jvnet.hk2.annotations.Service;
 
 import javax.naming.Context;
@@ -48,7 +48,7 @@ public class JndiNamingObjectFactory
             throws NamingException {
         Object result = null;
         try {
-            ic.addToEnvironment(AnLingXinNamingManager.LOGICAL_NAME, name);
+            ic.addToEnvironment(AstraNamingManager.LOGICAL_NAME, name);
             if (cacheResult) {
                 result = value.get();
                 if (result == null) {
@@ -63,7 +63,7 @@ public class JndiNamingObjectFactory
                 result = ic.lookup(jndiName);
             }
         } finally {
-            ic.removeFromEnvironment(AnLingXinNamingManager.LOGICAL_NAME);
+            ic.removeFromEnvironment(AstraNamingManager.LOGICAL_NAME);
         }
 
         return result;

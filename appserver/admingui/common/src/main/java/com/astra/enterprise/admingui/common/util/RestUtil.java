@@ -950,7 +950,7 @@ public class RestUtil {
     private static class RequiredHeadersFilter implements ClientRequestFilter {
         @Override
         public void filter(ClientRequestContext requestContext) throws IOException {
-            requestContext.getHeaders().add("X-AnLingXin-3", "true");
+            requestContext.getHeaders().add("X-Astra-3", "true");
         }
 
     }

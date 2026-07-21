@@ -28,18 +28,18 @@ public class RollbackTest {
             + "/target/rollback-test-sample.war"); // TODO :: use mvn apis
     // to get the archive
     // location.
-    private AnLingXin glassfish = null;
+    private Astra glassfish = null;
     String appName = "rollback-test";
     boolean initialized = false;
 
     public void initialize() throws Exception {
         if (!initialized) {
-            // 1. Bootstrap AnLingXin DAS in embedded mode.
-            AnLingXinProperties glassFishProperties = new AnLingXinProperties();
+            // 1. Bootstrap Astra DAS in embedded mode.
+            AstraProperties glassFishProperties = new AstraProperties();
             glassFishProperties.setInstanceRoot(System.getenv("S1AS_HOME")
                     + "/domains/domain1");
             glassFishProperties.setConfigFileReadOnly(false);
-            glassfish = AnLingXinRuntime.bootstrap().newGlassFish(
+            glassfish = AstraRuntime.bootstrap().newGlassFish(
                     glassFishProperties);
             Assert.assertNotNull(glassfish);
             PrintStream sysout = System.out;
@@ -189,7 +189,7 @@ public class RollbackTest {
     }
 
 
-    private void testRollback(AnLingXin glassfish, File archive, String appName, Class state) throws AnLingXinException {
+    private void testRollback(Astra glassfish, File archive, String appName, Class state) throws AstraException {
 
         CommandRunner commandRunner = glassfish.getCommandRunner();
         try {

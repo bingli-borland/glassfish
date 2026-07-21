@@ -17,7 +17,7 @@ import java.io.IOException;
 import java.net.URL;
 import java.net.MalformedURLException;
 import java.net.URLConnection;
-import com.sun.enterprise.universal.ALXBase64Encoder;
+import com.sun.enterprise.universal.AstraBase64Encoder;
 import javax.net.ssl.SSLSocketFactory;
 import javax.net.ssl.HttpsURLConnection;
 import javax.net.ssl.SSLContext;
@@ -278,7 +278,7 @@ public final class HttpConnectorAddress {
     }
   
     private String getBase64Encoded(String clearString) {
-        return new ALXBase64Encoder().encode(clearString.getBytes());
+        return new AstraBase64Encoder().encode(clearString.getBytes());
     }
 
     public static class BasicHostnameVerifier implements HostnameVerifier {

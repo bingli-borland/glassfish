@@ -27,7 +27,7 @@
     <artifactId>web-embed-api</artifactId>   
     <packaging>glassfish-jar</packaging> 
     
-    <name>AnLingXin Web container Embedded APIs</name>
+    <name>Astra Web container Embedded APIs</name>
 
     <developers>
         <developer>

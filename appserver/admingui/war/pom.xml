@@ -46,7 +46,7 @@
                         <configuration>
                             <archive>
                                 <manifestEntries>
-                                    <AnLingXin-require-services>com.astra.enterprise.api.admingui.ConsoleProvider</AnLingXin-require-services>
+                                    <Astra-require-services>com.astra.enterprise.api.admingui.ConsoleProvider</Astra-require-services>
                                     <HK2-Import-Bundles>com.astra.enterprise.main.admingui.console-common,org.glassfish.hk2.hk2,com.astra.enterprise.main.admingui.console-plugin-service, com.astra.enterprise.main.deployment.deployment-client, jakarta.servlet-api, jakarta.servlet.jsp-api, com.sun.el.javax.el, com.sun.jsftemplating, com.astra.enterprise.main.admingui.dataprovider</HK2-Import-Bundles>
                                 </manifestEntries>
                             </archive>
@@ -77,7 +77,7 @@
                                 </delete>
                                <jar jarfile="target/admingui.war" basedir="target/temp">
                                     <manifest>
-                                      <attribute name="AnLingXin-require-services" value="com.astra.enterprise.api.admingui.ConsoleProvider" />
+                                      <attribute name="Astra-require-services" value="com.astra.enterprise.api.admingui.ConsoleProvider" />
                                       <attribute name="HK2-Import-Bundles" value="com.astra.enterprise.main.admingui.console-common,org.glassfish.hk2.hk2,com.astra.enterprise.main.admingui.console-plugin-service, com.astra.enterprise.main.deployment.deployment-client, jakarta.servlet-api, jakarta.servlet.jsp-api, com.sun.el.javax.el, com.sun.jsftemplating, com.astra.enterprise.main.admingui.dataprovider" />
                                     </manifest>
                                 </jar>

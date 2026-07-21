@@ -16,7 +16,7 @@ package org.apache.catalina.valves;
 import org.apache.catalina.*;
 import org.apache.catalina.core.ContainerBase;
 import org.apache.catalina.util.LifecycleSupport;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 
 import javax.management.MalformedObjectNameException;
 import javax.management.ObjectName;
@@ -43,7 +43,7 @@ public abstract class ValveBase
     implements Contained, Valve {
 */
 // START CR 6411114
-    implements Contained, Lifecycle, Valve, AnLingXinValve {
+    implements Contained, Lifecycle, Valve, AstraValve {
 // END CR 6411114
     protected static final Logger log = LogFacade.getLogger();
     protected static final ResourceBundle rb = log.getResourceBundle();
@@ -364,7 +364,7 @@ public abstract class ValveBase
             return null;
         ContainerBase containerBase=(ContainerBase)container;
         Pipeline pipe=containerBase.getPipeline();
-        AnLingXinValve valves[]=pipe.getValves();
+        AstraValve valves[]=pipe.getValves();
 
         /* Compute the "parent name" part */
         String parentName="";

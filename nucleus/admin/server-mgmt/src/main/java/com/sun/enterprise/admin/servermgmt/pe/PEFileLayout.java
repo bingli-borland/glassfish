@@ -720,8 +720,8 @@ public class PEFileLayout
         Entry type: keyEntry
         Certificate chain length: 1
         Certificate[1]:
-        Owner: CN=localhost, OU=AnLingXin, O=Sun Microsystems, L=Santa Clara, ST=California, C=US
-        Issuer: CN=localhost, OU=AnLingXin, O=Sun Microsystems, L=Santa Clara, ST=California, C=US
+        Owner: CN=localhost, OU=Astra, O=Sun Microsystems, L=Santa Clara, ST=California, C=US
+        Issuer: CN=localhost, OU=Astra, O=Sun Microsystems, L=Santa Clara, ST=California, C=US
         Serial number: 48c9e075
         Valid from: Thu Sep 11 20:22:29 PDT 2008 until: Sun Sep 09 20:22:29 PDT 2018
         Certificate fingerprints:

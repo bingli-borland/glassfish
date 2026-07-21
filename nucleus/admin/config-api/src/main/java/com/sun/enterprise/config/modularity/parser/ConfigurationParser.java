@@ -20,7 +20,7 @@ import com.sun.enterprise.config.util.ConfigApiLoggerInfo;
 import com.sun.enterprise.util.LocalStringManager;
 import com.sun.enterprise.util.LocalStringManagerImpl;
 
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.annotations.Service;
 import org.jvnet.hk2.config.ConfigBeanProxy;
@@ -66,11 +66,11 @@ public class ConfigurationParser<C extends ConfigLoader> {
     public <T extends ConfigBeanProxy> void parseAndSetConfigBean(List<ConfigBeanDefaultValue> values) {
 
         ConfigParser configParser = new ConfigParser(serviceLocator);
-        // I don't use the AnLingXin document here as I don't need persistence
-        final DomDocument doc = new DomDocument<AnLingXinConfigBean>(serviceLocator) {
+        // I don't use the Astra document here as I don't need persistence
+        final DomDocument doc = new DomDocument<AstraConfigBean>(serviceLocator) {
             @Override
-            public Dom make(final ServiceLocator serviceLocator, XMLStreamReader xmlStreamReader, AnLingXinConfigBean dom, ConfigModel configModel) {
-                return new AnLingXinConfigBean(serviceLocator, this, dom, configModel, xmlStreamReader);
+            public Dom make(final ServiceLocator serviceLocator, XMLStreamReader xmlStreamReader, AstraConfigBean dom, ConfigModel configModel) {
+                return new AstraConfigBean(serviceLocator, this, dom, configModel, xmlStreamReader);
             }
         };
 

@@ -1,4 +1,4 @@
-[#|2012-10-19T15:26:37.531-0400|INFO|44.0|javax.enterprise.logging|_ThreadID=1;_ThreadName=main;_TimeMillis=1350674797531;_LevelValue=800;_MessageID=NCLS-LOGGING-00009;|Running AnLingXin Version: AnLingXin Server Open Source Edition  4.0  (build sanshriv-private)|#]
+[#|2012-10-19T15:26:37.531-0400|INFO|44.0|javax.enterprise.logging|_ThreadID=1;_ThreadName=main;_TimeMillis=1350674797531;_LevelValue=800;_MessageID=NCLS-LOGGING-00009;|Running Astra Version: Astra Server Open Source Edition  4.0  (build sanshriv-private)|#]
 
 [#|2012-10-19T15:26:37.534-0400|INFO|44.0|javax.enterprise.logging|_ThreadID=1;_ThreadName=main;_TimeMillis=1350674797534;_LevelValue=800;_MessageID=NCLS-LOGGING-00010;|Server log file is using Formatter class: com.sun.enterprise.server.logging.UniformLogFormatter|#]
 
@@ -22,13 +22,13 @@
 
 [#|2012-10-19T15:26:39.044-0400|INFO|44.0|org.glassfish.ha.store.spi.BackingStoreFactoryRegistry|_ThreadID=1;_ThreadName=main;_TimeMillis=1350674799044;_LevelValue=800;|Registered com.astra.enterprise.ha.store.adapter.cache.ShoalBackingStoreProxy for persistence-type = replicated in BackingStoreFactoryRegistry|#]
 
-[#|2012-10-19T15:26:39.045-0400|INFO|44.0|javax.enterprise.system.core.com.sun.enterprise.v3.server|_ThreadID=1;_ThreadName=main;_TimeMillis=1350674799045;_LevelValue=800;|AnLingXin Server Open Source Edition  4.0  (sanshriv-private) startup time : Felix (4,168ms), startup services(1,574ms), total(5,742ms)|#]
+[#|2012-10-19T15:26:39.045-0400|INFO|44.0|javax.enterprise.system.core.com.sun.enterprise.v3.server|_ThreadID=1;_ThreadName=main;_TimeMillis=1350674799045;_LevelValue=800;|Astra Server Open Source Edition  4.0  (sanshriv-private) startup time : Felix (4,168ms), startup services(1,574ms), total(5,742ms)|#]
 
 [#|2012-10-19T15:26:39.777-0400|INFO|44.0|javax.enterprise.system.core.com.sun.enterprise.v3.services.impl|_ThreadID=1;_ThreadName=main;_TimeMillis=1350674799777;_LevelValue=800;|Grizzly Framework 2.3 started in: 7ms - bound to [/0.0.0.0:7,676]|#]
 
 [#|2012-10-19T15:26:39.891-0400|INFO|44.0|javax.enterprise.system.jmx|_ThreadID=31;_ThreadName=Thread-6;_TimeMillis=1350674799891;_LevelValue=800;_MessageID=AS-JMX-00005;|JMXStartupService has started JMXConnector on JMXService URL service:jmx:rmi://adc6260176.us.oracle.com:8686/jndi/rmi://adc6260176.us.oracle.com:8686/jmxrmi|#]
 
-[#|2012-10-19T15:26:39.924-0400|INFO|44.0|com.sun.enterprise.glassfish.bootstrap.osgi|_ThreadID=1;_ThreadName=main;_TimeMillis=1350674799924;_LevelValue=800;|Registered com.sun.enterprise.glassfish.bootstrap.osgi.EmbeddedOSGiAnLingXinImpl@a894f60 as OSGi service registration: org.apache.felix.framework.ServiceRegistrationImpl@5371444d|#]
+[#|2012-10-19T15:26:39.924-0400|INFO|44.0|com.sun.enterprise.glassfish.bootstrap.osgi|_ThreadID=1;_ThreadName=main;_TimeMillis=1350674799924;_LevelValue=800;|Registered com.sun.enterprise.glassfish.bootstrap.osgi.EmbeddedOSGiAstraImpl@a894f60 as OSGi service registration: org.apache.felix.framework.ServiceRegistrationImpl@5371444d|#]
 
 [#|2012-10-19T15:27:23.593-0400|INFO|44.0|org.hibernate.validator.internal.util.Version|_ThreadID=56;_ThreadName=admin-listener(1);_TimeMillis=1350674843593;_LevelValue=800;|HV000001: Hibernate Validator 4.3.0.Final|#]
 
@@ -284,7 +284,7 @@ java.lang.Exception
 
 [#|2012-10-19T15:30:00.844-0400|INFO|44.0|javax.enterprise.system.tools.admin.com.sun.enterprise.v3.admin|_ThreadID=117;_ThreadName=Thread-23;_TimeMillis=1350675000844;_LevelValue=800;|Server shutdown initiated|#]
 
-[#|2012-10-19T15:30:00.846-0400|INFO|44.0|com.sun.enterprise.glassfish.bootstrap.osgi|_ThreadID=117;_ThreadName=Thread-23;_TimeMillis=1350675000846;_LevelValue=800;|Unregistered com.sun.enterprise.glassfish.bootstrap.osgi.EmbeddedOSGiAnLingXinImpl@a894f60 from service registry|#]
+[#|2012-10-19T15:30:00.846-0400|INFO|44.0|com.sun.enterprise.glassfish.bootstrap.osgi|_ThreadID=117;_ThreadName=Thread-23;_TimeMillis=1350675000846;_LevelValue=800;|Unregistered com.sun.enterprise.glassfish.bootstrap.osgi.EmbeddedOSGiAstraImpl@a894f60 from service registry|#]
 
 [#|2012-10-19T15:30:00.847-0400|INFO|44.0|javax.enterprise.logging.stdout|_ThreadID=117;_ThreadName=Thread-23;_TimeMillis=1350675000847;_LevelValue=800;|FileMonitoring shutdown|#]
 
@@ -306,5 +306,5 @@ java.lang.Exception
 
 [#|2012-10-19T15:30:00.922-0400|SEVERE|44.0|javax.enterprise.system.container.web.com.astra.enterprise.web.loader|_ThreadID=117;_ThreadName=Thread-23;_TimeMillis=1350675000922;_LevelValue=1000;|WEB9048: The web application [] created a ThreadLocal with key of type [java.lang.ThreadLocal] (value [java.lang.ThreadLocal@4cf1cc9e]) and a value of type [com.astra.enterprise.admingui.theme.AdminguiThemeContext] (value [com.astra.enterprise.admingui.theme.AdminguiThemeContext@16b0c089]) but failed to remove it when the web application was stopped. Threads are going to be renewed over time to try and avoid a probable memory leak.|#]
 
-[#|2012-10-19T15:30:00.976-0400|INFO|44.0|javax.enterprise.logging.stdout|_ThreadID=117;_ThreadName=Thread-23;_TimeMillis=1350675000976;_LevelValue=800;|JdbcRuntimeExtension,  getAllSystemRAResourcesAndPools = [AnLingXinConfigBean.com.astra.enterprise.jdbc.config.JdbcResource, AnLingXinConfigBean.com.astra.enterprise.jdbc.config.JdbcResource, AnLingXinConfigBean.com.astra.enterprise.jdbc.config.JdbcConnectionPool, AnLingXinConfigBean.com.astra.enterprise.jdbc.config.JdbcConnectionPool]|#]
+[#|2012-10-19T15:30:00.976-0400|INFO|44.0|javax.enterprise.logging.stdout|_ThreadID=117;_ThreadName=Thread-23;_TimeMillis=1350675000976;_LevelValue=800;|JdbcRuntimeExtension,  getAllSystemRAResourcesAndPools = [AstraConfigBean.com.astra.enterprise.jdbc.config.JdbcResource, AstraConfigBean.com.astra.enterprise.jdbc.config.JdbcResource, AstraConfigBean.com.astra.enterprise.jdbc.config.JdbcConnectionPool, AstraConfigBean.com.astra.enterprise.jdbc.config.JdbcConnectionPool]|#]
 

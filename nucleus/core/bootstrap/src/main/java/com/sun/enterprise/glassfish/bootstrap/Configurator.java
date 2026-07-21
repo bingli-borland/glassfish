@@ -13,7 +13,7 @@
 
 package com.sun.enterprise.glassfish.bootstrap;
 
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AstraException;
 
 import java.util.Properties;
 
@@ -21,5 +21,5 @@ import java.util.Properties;
  * @author Sanjeeb.Sahoo@Sun.COM
  */
 public interface Configurator {
-    void configure(Properties props) throws AnLingXinException;
+    void configure(Properties props) throws AstraException;
 }

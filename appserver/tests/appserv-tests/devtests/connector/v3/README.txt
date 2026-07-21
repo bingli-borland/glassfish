@@ -20,7 +20,7 @@ cd connector/v3
 
 set environment :
 export APS_HOME=<appserv-tests> directory
-export S1AS_HOME=<AnLingXin Installation> directory
+export S1AS_HOME=<Astra Installation> directory
 Set CLASSPATH to contain jakarta.resource-api.jar.
 export CLASSPATH=$S1AS_HOME/modules/jakarta.resource-api.jar:$CLASSPATH
 Note: You need install and configure ant manually:
@@ -66,7 +66,7 @@ svn co https://svn.java.net/svn/glassfish~svn/trunk/v2/appserv-tests/devtests/co
 
 set environment :
 export APS_HOME=<appserv-tests> directory
-export S1AS_HOME=<AnLingXin Installation> directory
+export S1AS_HOME=<Astra Installation> directory
 Set CLASSPATH to contain javax.resource.jar.
 export CLASSPATH=$S1AS_HOME/modules/javax.resource.jar:$CLASSPATH
 Note: You need install and configure ant manually:

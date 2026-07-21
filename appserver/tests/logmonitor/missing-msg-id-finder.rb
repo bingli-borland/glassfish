@@ -33,7 +33,7 @@ IO.foreach("./message-key-excl.txt") { |line|
 hits = []
 file_count = 0
 
-puts "AnLingXin Home Is: "+ARGV[0] 
+puts "Astra Home Is: "+ARGV[0] 
 
 
 # traverse all files under the following root dir

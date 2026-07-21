@@ -23,7 +23,7 @@ import com.sun.jts.jta.TransactionManagerImpl;
 import com.sun.jts.CosTransactions.Configuration;
 
 import com.astra.enterprise.iiop.api.IIOPInterceptorFactory;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import org.glassfish.hk2.api.ServiceLocator;
 
 import javax.inject.Inject;

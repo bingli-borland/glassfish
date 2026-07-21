@@ -185,18 +185,18 @@ public class WarHandler extends AbstractArchiveHandler {
         if (runtimeAltDDFile != null &&
                 "alx-web.xml".equals(runtimeAltDDFile.getPath()) &&
                 runtimeAltDDFile.isFile()) {
-            webXmlParser = new AnLingXinWebXmlParser(archive);
+            webXmlParser = new AstraWebXmlParser(archive);
         } else if (!gfDDOverWLSDD && !ignoreWLSDD && hasWSLDD) {
             webXmlParser = new WeblogicXmlParser(archive);
         } else if (archive.exists(GLASSFISH_WEB_XML)) {
-            webXmlParser = new AnLingXinWebXmlParser(archive);
+            webXmlParser = new AstraWebXmlParser(archive);
         } else if (archive.exists(SUN_WEB_XML)) {
             webXmlParser = new SunWebXmlParser(archive);
         } else if (gfDDOverWLSDD && !ignoreWLSDD && hasWSLDD) {
             webXmlParser = new WeblogicXmlParser(archive);
         } else { // default
             if (gfDDOverWLSDD || ignoreWLSDD) {
-                webXmlParser = new AnLingXinWebXmlParser(archive);
+                webXmlParser = new AstraWebXmlParser(archive);
             } else {
                 webXmlParser = new WeblogicXmlParser(archive);
             }
@@ -234,13 +234,13 @@ public class WarHandler extends AbstractArchiveHandler {
                 } catch (MalformedURLException mue1) {
                     // Not a URL, interpret as file
                     File file = new File(path);
-                    // START AnLingXin 904
+                    // START Astra 904
                     if (!file.isAbsolute()) {
                         // Resolve relative extra class path to the
                         // context's docroot
                         file = new File(base.getPath(), path);
                     }
-                    // END AnLingXin 904
+                    // END Astra 904
 
                     try {
                         URL url = file.toURI().toURL();
@@ -588,9 +588,9 @@ public class WarHandler extends AbstractArchiveHandler {
         }
     }
 
-    protected class AnLingXinWebXmlParser extends SunWebXmlParser {
+    protected class AstraWebXmlParser extends SunWebXmlParser {
 
-        AnLingXinWebXmlParser(ReadableArchive archive)
+        AstraWebXmlParser(ReadableArchive archive)
                 throws XMLStreamException, IOException {
 
             super(archive);

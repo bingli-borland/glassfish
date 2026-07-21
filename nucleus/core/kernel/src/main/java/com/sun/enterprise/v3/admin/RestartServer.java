@@ -21,7 +21,7 @@ import com.sun.enterprise.universal.process.ProcessUtils;
 import com.sun.enterprise.util.StringUtils;
 import com.astra.enterprise.api.admin.AdminCommandContext;
 import com.astra.enterprise.internal.api.Globals;
-import com.astra.enterprise.embeddable.AnLingXin;
+import com.astra.enterprise.embeddable.Astra;
 
 import java.io.*;
 import java.util.*;
@@ -42,7 +42,7 @@ import javax.inject.Provider;
  */
 public class RestartServer {
     @Inject
-    private Provider<AnLingXin> glassfishProvider;
+    private Provider<Astra> glassfishProvider;
     
     protected final void setDebug(Boolean b) {
         debug = b;
@@ -72,10 +72,10 @@ public class RestartServer {
 
             init(context);
             
-            // get the AnLingXin object - we have to wait in case startup is still in progress
+            // get the Astra object - we have to wait in case startup is still in progress
             // This is a temporary work-around until HK2 supports waiting for the service to 
             // show up in the ServiceLocator. 
-            AnLingXin gfKernel = glassfishProvider.get();
+            Astra gfKernel = glassfishProvider.get();
             while (gfKernel == null) {
                 Thread.sleep(1000);
                 gfKernel = glassfishProvider.get();

@@ -13,7 +13,7 @@
 
 package com.astra.enterprise.resources.javamail.admin.cli;
 
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import org.glassfish.hk2.api.ServiceLocator;
 import org.jvnet.hk2.config.ConfigModel;
 import org.jvnet.hk2.config.Dom;
@@ -30,15 +30,15 @@ import javax.xml.stream.XMLStreamReader;
  * User: Jerome Dochez
  */
 @Ignore
-public class TestDocument extends DomDocument<AnLingXinConfigBean> {
+public class TestDocument extends DomDocument<AstraConfigBean> {
 
     public TestDocument(ServiceLocator habitat) {
         super(habitat);
     }
 
     @Override
-    public Dom make(final ServiceLocator habitat, XMLStreamReader xmlStreamReader, AnLingXinConfigBean dom, ConfigModel configModel) {
+    public Dom make(final ServiceLocator habitat, XMLStreamReader xmlStreamReader, AstraConfigBean dom, ConfigModel configModel) {
         // by default, people get the translated view.
-        return new AnLingXinConfigBean(habitat, this, dom, configModel, xmlStreamReader);
+        return new AstraConfigBean(habitat, this, dom, configModel, xmlStreamReader);
     }
 }

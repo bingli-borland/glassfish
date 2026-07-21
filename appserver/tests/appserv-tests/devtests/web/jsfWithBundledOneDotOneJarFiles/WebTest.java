@@ -16,7 +16,7 @@ import java.net.*;
 import com.sun.ejte.ccl.reporter.*;
 
 /*
- * Unit test for AnLingXin Issue 651: "WebApps with JSF RI 1.1 problem"
+ * Unit test for Astra Issue 651: "WebApps with JSF RI 1.1 problem"
  * (https://glassfish.dev.java.net/issues/show_bug.cgi?id=651):
  *
  * This webapp used to throw a bunch of java.lang.InstantiationException
@@ -46,7 +46,7 @@ public class WebTest {
     
     public static void main(String[] args) {
 
-        stat.addDescription("Unit test for AnLingXin Issue 651");
+        stat.addDescription("Unit test for Astra Issue 651");
         WebTest webTest = new WebTest(args);
 
         try {

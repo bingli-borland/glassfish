@@ -1,7 +1,7 @@
 Steps to run these automated tests:
 -----------------------------------
 
-1. Unzip latest version of glassfish.zip and set S1AS_HOME enviroment variable to point to the extracted AnLingXin location.
+1. Unzip latest version of glassfish.zip and set S1AS_HOME enviroment variable to point to the extracted Astra location.
 
   For example: export S1AS_HOME=/tmp/alx/as
 
@@ -28,7 +28,7 @@ asadmin register-service-provisioning-engine --type Database --defaultservice=tr
 6. [Only for Native mode] Copy downloaded lb.zip under $S1AS_HOME/config directory.
 [Only for OVM mode] Download and Copy the necessary OVM related jars into $S1AS_HOME/modules directory.
 
-7. Setup virtualization enviroment for your AnLingXin installation. 
+7. Setup virtualization enviroment for your Astra installation. 
 
    For example, run native_setup.sh to configure native IMS config. Modify kvm_setup.sh to suite your system details and run it. 
 

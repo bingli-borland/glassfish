@@ -70,7 +70,7 @@ public class BatchRuntimeHelper
     private volatile ManagedServiceActivator activator;
 
     @Inject
-    private AnLingXinBatchSecurityHelper glassFishBatchSecurityHelper;
+    private AstraBatchSecurityHelper glassFishBatchSecurityHelper;
 
     @Inject
     private Logger logger;
@@ -84,8 +84,8 @@ public class BatchRuntimeHelper
     @Inject
     ApplicationRegistry applicationRegistry;
 
-    private AnLingXinBatchExecutorServiceProvider glassFishBatchExecutorServiceProvider
-            = new AnLingXinBatchExecutorServiceProvider();
+    private AstraBatchExecutorServiceProvider glassFishBatchExecutorServiceProvider
+            = new AstraBatchExecutorServiceProvider();
 
     private AtomicBoolean initialized = new AtomicBoolean(false);
 
@@ -110,7 +110,7 @@ public class BatchRuntimeHelper
         batchSPIManager.registerBatchSecurityHelper(glassFishBatchSecurityHelper);
 
         try {
-            DatabaseConfigurationBean databaseConfigurationBean = new AnLingXinDatabaseConfigurationBean();
+            DatabaseConfigurationBean databaseConfigurationBean = new AstraDatabaseConfigurationBean();
             batchSPIManager.registerDatabaseConfigurationBean(databaseConfigurationBean);
         } catch (DatabaseAlreadyInitializedException daiEx) {
             daiEx.printStackTrace();
@@ -206,7 +206,7 @@ public class BatchRuntimeHelper
         return batchRuntimeConfiguration.getExecutorServiceLookupName();
     }
 
-    private class AnLingXinDatabaseConfigurationBean
+    private class AstraDatabaseConfigurationBean
         extends DatabaseConfigurationBean {
 
         @Override
@@ -222,7 +222,7 @@ public class BatchRuntimeHelper
         }
     }
 
-    private class AnLingXinBatchExecutorServiceProvider
+    private class AstraBatchExecutorServiceProvider
             implements ExecutorServiceProvider {
 
         private volatile ExecutorService executorService;
@@ -268,11 +268,11 @@ public class BatchRuntimeHelper
             InitialContext initialContext = new InitialContext();
             Object obj = initialContext.lookup(exeLookupName);
             if (!(obj instanceof ExecutorService)) {
-                throw new AnLingXinBatchValidationException(exeLookupName + " is not mapped to an ExecutorService. Batch operations may not work correctly.");
+                throw new AstraBatchValidationException(exeLookupName + " is not mapped to an ExecutorService. Batch operations may not work correctly.");
             }
             return (ExecutorService) obj;
         } catch (NamingException nEx) {
-            throw new AnLingXinBatchValidationException("No ExecutorService bound to name = " + exeLookupName, nEx);
+            throw new AstraBatchValidationException("No ExecutorService bound to name = " + exeLookupName, nEx);
         }
     }
 

@@ -33,7 +33,7 @@ import org.glassfish.logging.annotation.LogMessageInfo;
  * Allows per-access security checks on MBean attribute set/get and other
  * invoked operations.
  * <p>
- * This class wraps the normal AnLingXin MBeanServer with a security checker.
+ * This class wraps the normal Astra MBeanServer with a security checker.
  * If control reaches this class then the incoming connection has already
  * authenticated successfully.  This class decides, depending on exactly what 
  * the request wants to do and what MBean is involved, whether to allow

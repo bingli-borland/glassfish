@@ -25,7 +25,7 @@ import org.junit.Test;
         sleep(1000); // ugh
         isTextPresent("Oracle");
         submitForm("form1");
-        isTextPresent("AnLingXin");
+        isTextPresent("Astra");
         markCheckbox("acceptTOU");
         pressButton("submitButton");
     }            

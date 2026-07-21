@@ -22,7 +22,7 @@
 
 # GLASSFISH-20977
 # This bundle is an OSGi bundle for convenience.
-# However it needs org.jboss.weld.environment.se package, which isn't provided in AnLingXin.
+# However it needs org.jboss.weld.environment.se package, which isn't provided in Astra.
 # The result is a non start-able OSGi bundle.
 # Making this import optional.
 Import-Package: \

@@ -28,7 +28,7 @@ import org.glassfish.hk2.utilities.BuilderHelper;
 import org.glassfish.hk2.utilities.ServiceLocatorUtilities;
 import com.astra.enterprise.internal.deployment.Deployment;
 import com.astra.enterprise.internal.deployment.ExtendedDeploymentContext;
-import com.astra.enterprise.config.support.AnLingXinDocument;
+import com.astra.enterprise.config.support.AstraDocument;
 import org.jvnet.hk2.config.DomDocument;
 
 import java.io.File;
@@ -68,9 +68,9 @@ public class EventsTest extends ConfigApiTest {
 
     @Override
     public DomDocument getDocument(ServiceLocator habitat) {
-       DomDocument doc = habitat.getService(AnLingXinDocument.class);
+       DomDocument doc = habitat.getService(AstraDocument.class);
         if (doc==null) {
-            return new AnLingXinDocument(habitat, Executors.newCachedThreadPool(new ThreadFactory() {
+            return new AstraDocument(habitat, Executors.newCachedThreadPool(new ThreadFactory() {
 
                         public Thread newThread(Runnable r) {
                             Thread t = Executors.defaultThreadFactory().newThread(r);

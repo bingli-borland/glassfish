@@ -29,7 +29,7 @@
     <artifactId>ejb-client</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>AnLingXin Core EJB Client</name>
+    <name>Astra Core EJB Client</name>
 
     <developers>
         <developer>

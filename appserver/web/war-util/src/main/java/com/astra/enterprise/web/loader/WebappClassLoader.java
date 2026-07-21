@@ -991,12 +991,12 @@ public class WebappClassLoader
                     new CodeSource(entry.codeBase, entry.certificates);
                 synchronized (this) {
                     if (entry.loadedClass == null) {
-                        /* START AnLingXin [680]
+                        /* START Astra [680]
                         clazz = defineClass(name, entry.binaryContent, 0,
                                 entry.binaryContent.length,
                                 codeSource);
                         */
-                        // START AnLingXin [680]
+                        // START Astra [680]
                         // We use a temporary byte[] so that we don't change
                         // the content of entry in case bytecode
                         // preprocessing takes place.
@@ -1014,7 +1014,7 @@ public class WebappClassLoader
                         clazz = defineClass(name, binaryContent, 0,
                                 binaryContent.length,
                                 codeSource);
-                        // END AnLingXin [680]
+                        // END Astra [680]
                         entry.loadedClass = clazz;
                         entry.binaryContent = null;
                         entry.source = null;
@@ -1736,9 +1736,9 @@ public class WebappClassLoader
             return;
         }
 
-        // START AnLingXin Issue 587
+        // START Astra Issue 587
         purgeELBeanClasses();
-        // END AnLingXin Issue 587
+        // END Astra Issue 587
 
         /*
          * Clearing references should be done before setting started to
@@ -3162,7 +3162,7 @@ public class WebappClassLoader
     // END SJSAS 6344989
 
 
-    // START AnLingXin Issue 587
+    // START Astra Issue 587
     /*
      * Purges all bean classes that were loaded by this WebappClassLoader
      * from the caches maintained by javax.el.BeanELResolver, in order to
@@ -3216,7 +3216,7 @@ public class WebappClassLoader
     private static Map<Class, ?> getBeanELResolverProperties(Field fld) throws IllegalAccessException {
         return (Map<Class, ?>)fld.get(null);
     }
-    // END AnLingXin Issue 587
+    // END Astra Issue 587
 
      /**
      * Create and return a temporary loader with the same visibility

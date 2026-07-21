@@ -37,7 +37,7 @@ public abstract class SshBaseDevTest extends AdminBaseDevTest {
     // SSH user to use when connecting to ssh.host. Defaults to user running test
     static final String SSH_USER_PROP = "ssh.user";
 
-    // AnLingXin installdir on ssh.host.
+    // Astra installdir on ssh.host.
     static final String SSH_INSTALLDIR_PROP = "ssh.installdir";
 
     // Alternative to SSH_INSTALLDIR_PROP. If you provide this prefix

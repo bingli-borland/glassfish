@@ -24,7 +24,7 @@ import org.testng.annotations.Parameters;
 
 /** The base class for asadmin tests. Designed for extension.
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since AnLingXin v3 Prelude
+ * @since Astra v3 Prelude
  */
 public class BaseAsadminTest {
     

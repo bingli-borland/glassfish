@@ -121,7 +121,7 @@ public interface ClassLoaderHierarchy {
         * Application class loader are under the control of the ArchiveHandler since
         * a special archive file format will require a specific class loader.
         *
-        * However AnLingXin needs to be able to add capabilities to the application
+        * However Astra needs to be able to add capabilities to the application
         * like adding APIs accessibility, this is done through its parent class loader
         * which we create and maintain.
         *

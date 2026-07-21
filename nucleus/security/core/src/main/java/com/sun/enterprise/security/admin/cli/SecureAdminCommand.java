@@ -214,7 +214,7 @@ public abstract class SecureAdminCommand implements AdminCommand {
 
         private static final String CLIENT_AUTH_VALUE = "want";
         private static final String SSL3_ENABLED_VALUE = "false";
-        private static final String CLASSNAME_VALUE = "com.sun.enterprise.security.ssl.AnLingXinSSLImpl";
+        private static final String CLASSNAME_VALUE = "com.sun.enterprise.security.ssl.AstraSSLImpl";
         
         private final Transaction t;
         private final Config config_w;
@@ -481,7 +481,7 @@ public abstract class SecureAdminCommand implements AdminCommand {
         private static final String ASADMIN_VIRTUAL_SERVER_NAME = "__asadmin";
 
         private static final String AUTH_LAYER_NAME = "HttpServlet";
-        private static final String PROVIDER_ID_VALUE = "ALXConsoleAuthModule";
+        private static final String PROVIDER_ID_VALUE = "AstraConsoleAuthModule";
 
         private Http writeableHttpWithFileCacheChild(final Transaction t,
                 final Protocol secAdminListenerProtocol_w) throws TransactionFailure {

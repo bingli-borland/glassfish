@@ -28,7 +28,7 @@ import com.astra.enterprise.api.admin.CommandModel.ParamModel;
 
 import com.sun.enterprise.universal.i18n.LocalStringsImpl;
 import com.sun.enterprise.universal.io.SmartFile;
-import com.sun.enterprise.universal.ALXBase64Encoder;
+import com.sun.enterprise.universal.AstraBase64Encoder;
 import com.sun.enterprise.admin.util.CommandModelData.ParamModelData;
 import com.sun.enterprise.admin.util.AuthenticationInfo;
 import com.sun.enterprise.admin.util.CachedCommandModel;
@@ -1045,7 +1045,7 @@ public class RemoteAdminCommand {
         } else {
             passwordOptions.append(QUERY_STRING_SEPARATOR);
         }
-        ALXBase64Encoder encoder = new ALXBase64Encoder();
+        AstraBase64Encoder encoder = new AstraBase64Encoder();
         passwordOptions.append(name).append('=').append(
                 URLEncoder.encode(encoder.encode(option.getBytes()), "UTF-8"));
         return uriString;

@@ -20,7 +20,7 @@ import com.sun.enterprise.deployment.io.AppClientDeploymentDescriptorFile;
 import com.sun.enterprise.deployment.io.DeploymentDescriptorFile;
 import com.sun.enterprise.deployment.io.ConfigurationDeploymentDescriptorFile;
 import com.sun.enterprise.deployment.io.runtime.AppClientRuntimeDDFile;
-import com.sun.enterprise.deployment.io.runtime.ALXAppClientRuntimeDDFile;
+import com.sun.enterprise.deployment.io.runtime.AstraAppClientRuntimeDDFile;
 import com.sun.enterprise.deployment.util.AppClientValidator;
 import com.sun.enterprise.deployment.util.DOLUtils;
 import com.astra.enterprise.api.deployment.archive.ArchiveType;
@@ -52,16 +52,16 @@ import java.util.logging.Level;
 public class AppClientArchivist extends Archivist<ApplicationClientDescriptor> {
 
     public static final Attributes.Name GLASSFISH_APPCLIENT =
-            new Attributes.Name("AnLingXin-AppClient");
+            new Attributes.Name("Astra-AppClient");
 
     public static final Attributes.Name GLASSFISH_CLIENT_PU_SCAN_TARGETS_NAME =
-            new Attributes.Name("AnLingXin-Client-PersistenceUnit-Scan-Targets");
+            new Attributes.Name("Astra-Client-PersistenceUnit-Scan-Targets");
 
     public static final Attributes.Name GLASSFISH_GROUP_FACADE =
-            new Attributes.Name("AnLingXin-Group-Facade");
+            new Attributes.Name("Astra-Group-Facade");
 
     public static final Attributes.Name GLASSFISH_ANCHOR_DIR =
-            new Attributes.Name("AnLingXin-Anchor");
+            new Attributes.Name("Astra-Anchor");
     
     private String mainClassNameToRun = null;
 
@@ -123,7 +123,7 @@ public class AppClientArchivist extends Archivist<ApplicationClientDescriptor> {
     public List<ConfigurationDeploymentDescriptorFile> getConfigurationDDFiles() {
         if (confDDFiles == null) {
             confDDFiles = new ArrayList<ConfigurationDeploymentDescriptorFile>();
-            confDDFiles.add(new ALXAppClientRuntimeDDFile());
+            confDDFiles.add(new AstraAppClientRuntimeDDFile());
             confDDFiles.add(new AppClientRuntimeDDFile());
         }
         return confDDFiles;

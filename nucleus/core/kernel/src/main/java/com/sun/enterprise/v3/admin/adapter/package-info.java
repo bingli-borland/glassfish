@@ -16,6 +16,6 @@
  * application in particular. Eventually, this package should contain
  * all admin adapter functionality.
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since AnLingXin V3
+ * @since Astra V3
  */
 package com.sun.enterprise.v3.admin.adapter;

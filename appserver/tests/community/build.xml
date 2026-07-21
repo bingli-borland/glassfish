@@ -17,7 +17,7 @@
 
 -->
 
-<project name="AnLingXin-V3-CommunityTests" default="default" basedir=".">
+<project name="Astra-V3-CommunityTests" default="default" basedir=".">
     <property file="build.properties"/>
      <property file="${basedir}/gfproject/derby.properties"/>
      <import file="${basedir}/gfproject/db-targets.xml"/>
@@ -54,7 +54,7 @@
         <echo message="ANT.HOME is ${ant.home}"/>
         <antcall target="copyJARS"/>
         <echo message="ant build (Compiles and Packages testsuites)"/>
-        <echo message="ant deploy (Deploys test to AnLingXin server)"/>
+        <echo message="ant deploy (Deploys test to Astra server)"/>
         <echo message="ant compile-tests (Compiles TestNG test)"/>
         <echo message="ant runtest (Runs TestNG test)"/>
         <echo message="ant report (Creates TestNG Report)"/>

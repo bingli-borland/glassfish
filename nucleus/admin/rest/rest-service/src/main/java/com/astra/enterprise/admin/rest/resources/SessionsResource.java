@@ -42,7 +42,7 @@ import com.astra.enterprise.internal.api.RemoteAdminAccessException;
 import org.glassfish.jersey.internal.util.collection.Ref;
 
 /**
- * Represents sessions with AnLingXin Rest service
+ * Represents sessions with Astra Rest service
  * @author Mitesh Meswani
  */
 @Path("/sessions")
@@ -54,9 +54,9 @@ public class SessionsResource extends AbstractResource {
     private Ref<Request> request;
 
     /**
-     * Get a new session with AnLingXin Rest service
+     * Get a new session with Astra Rest service
      * If a request lands here when authentication has been turned on => it has been authenticated.
-     * @return a new session with AnLingXin Rest service
+     * @return a new session with Astra Rest service
      */
     @POST
     @Consumes({MediaType.APPLICATION_JSON, MediaType.APPLICATION_XML, MediaType.APPLICATION_FORM_URLENCODED})

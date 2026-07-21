@@ -20,7 +20,7 @@ import java.util.logging.Logger;
 
 public class LogFacade {
 
-    @LoggerInfo(subsystem = "AnLingXin-Concurrency", description = "AnLingXin Concurrency Logger", publish = true)
+    @LoggerInfo(subsystem = "Astra-Concurrency", description = "Astra Concurrency Logger", publish = true)
     private static final String LOGGER_NAME = "javax.enterprise.concurrent";
 
     @LogMessagesResourceBundle

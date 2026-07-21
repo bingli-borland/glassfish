@@ -27,7 +27,7 @@ import com.astra.enterprise.grizzly.config.dom.NetworkConfig;
 import com.astra.enterprise.grizzly.config.dom.NetworkListener;
 import java.util.List;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import com.astra.enterprise.config.support.PropertyResolver;
 import org.jvnet.hk2.config.Dom;
 
@@ -170,7 +170,7 @@ public class ServerHelper {
             Dom serverDom = Dom.unwrap(server);
             Domain domain = serverDom.getHabitat().getService(Domain.class);
 
-            adminListenerRaw = AnLingXinConfigBean.getRawView(adminListener);
+            adminListenerRaw = AstraConfigBean.getRawView(adminListener);
             portString = adminListenerRaw.getPort();
             addressString = adminListenerRaw.getAddress();
             PropertyResolver resolver = new PropertyResolver(domain, server.getName());

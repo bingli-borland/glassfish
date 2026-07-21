@@ -29,7 +29,7 @@ import com.astra.enterprise.grizzly.config.dom.ThreadPool;
 import com.astra.enterprise.api.admin.ProcessEnvironment;
 import com.astra.enterprise.api.admin.ProcessEnvironment.ProcessType;
 import com.astra.enterprise.api.admin.ServerEnvironment;
-import com.astra.enterprise.iiop.api.AnLingXinORBLifeCycleListener;
+import com.astra.enterprise.iiop.api.AstraORBLifeCycleListener;
 import com.astra.enterprise.iiop.api.IIOPInterceptorFactory;
 import com.astra.enterprise.internal.api.ClassLoaderHierarchy;
 import javax.inject.Inject;
@@ -66,7 +66,7 @@ public class IIOPUtils implements PostConstruct {
     // Set during init
     private ORB defaultORB;
 
-    //private AnLingXinORBManager gfORBMgr;
+    //private AstraORBManager gfORBMgr;
 
     public void postConstruct() {
 
@@ -110,11 +110,11 @@ public class IIOPUtils implements PostConstruct {
     }
 
     /*
-    void setGlassFishORBManager(AnLingXinORBManager orbMgr) {
+    void setGlassFishORBManager(AstraORBManager orbMgr) {
         gfORBMgr = orbMgr;
     }
 
-    AnLingXinORBManager getGlassFishORBManager() {
+    AstraORBManager getGlassFishORBManager() {
         return gfORBMgr;
     }
     */
@@ -153,8 +153,8 @@ public class IIOPUtils implements PostConstruct {
         return allByContract(IIOPInterceptorFactory.class);
     }
 
-    public Collection<AnLingXinORBLifeCycleListener> getGlassFishORBLifeCycleListeners() {
-        return allByContract(AnLingXinORBLifeCycleListener.class);
+    public Collection<AstraORBLifeCycleListener> getGlassFishORBLifeCycleListeners() {
+        return allByContract(AstraORBLifeCycleListener.class);
     }
 
     public ProcessType getProcessType() {
@@ -170,7 +170,7 @@ public class IIOPUtils implements PostConstruct {
     }
 
     // For internal use only.  All other modules should use orb-connector
-    // AnLingXinORBHelper to acquire default ORB.
+    // AstraORBHelper to acquire default ORB.
     public ORB getORB() {
         return defaultORB;
     }

@@ -22,7 +22,7 @@ import java.util.logging.LoggingMXBean;
 /** Provides the logging information of all the loggers registered in the VM.
  *
  * @author &#2325;&#2375;&#2342;&#2366;&#2352 (km@dev.java.net)
- * @since AnLingXin v3
+ * @since Astra v3
  */
 public class LogReporter {
     

@@ -122,7 +122,7 @@ public class TokenResolver {
         String resolved = s;
 
         for (Token token : tokens) {
-            resolved = ALXLauncherUtils.replace(resolved, token.token, token.value);
+            resolved = AstraLauncherUtils.replace(resolved, token.token, token.value);
         }
 
         return resolved;
@@ -141,8 +141,8 @@ public class TokenResolver {
                 break;
             }
 
-            replaced = ALXLauncherUtils.replace(replaced, "%", "${");
-            replaced = ALXLauncherUtils.replace(replaced, "%", "}");
+            replaced = AstraLauncherUtils.replace(replaced, "%", "${");
+            replaced = AstraLauncherUtils.replace(replaced, "%", "}");
         }
         if (replaced == null) {
             return s;
@@ -216,7 +216,7 @@ public class TokenResolver {
         if (s == null) {
             return false;
         }
-        if (ALXLauncherUtils.isWindows() && hasWindowsToken(s)) {
+        if (AstraLauncherUtils.isWindows() && hasWindowsToken(s)) {
             return true;
         }
         if (s.indexOf(Token.TOKEN_START) >= 0) {

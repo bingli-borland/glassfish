@@ -17,7 +17,7 @@
 
 -->
 
-<!DOCTYPE resources PUBLIC "-//anlingxin.com//DTD AnLingXin Application Server 3.1 Resource Definitions//EN" "http://anlingxin.com/dtds/alx-resources_1_5.dtd">
+<!DOCTYPE resources PUBLIC "-//anlingxin.com//DTD Astra Application Server 3.1 Resource Definitions//EN" "http://anlingxin.com/dtds/alx-resources_1_5.dtd">
 
 <resources>
 	<jdbc-connection-pool res-type="javax.sql.DataSource" name="java:app/jdbc/teardown_sql_test_pool">

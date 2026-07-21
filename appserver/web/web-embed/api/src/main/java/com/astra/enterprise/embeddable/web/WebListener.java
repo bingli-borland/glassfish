@@ -13,7 +13,7 @@
 
 package com.astra.enterprise.embeddable.web;
 
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AstraException;
 import com.astra.enterprise.embeddable.web.config.WebListenerConfig;
 
 /**
@@ -80,11 +80,11 @@ public interface WebListener  {
      *
      * @throws ConfigException if the configuration requires a restart,
      * and this <tt>WebListener</tt> fails to be restarted
-     * @throws AnLingXinException if an error occurs,
+     * @throws AstraException if an error occurs,
      * and this <tt>WebListener</tt> fails to be restarted
      */
     public void setConfig(WebListenerConfig config)
-            throws ConfigException, AnLingXinException;
+            throws ConfigException, AstraException;
 
     /**
      * Gets the current configuration of this <tt>WebListener</tt>.

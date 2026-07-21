@@ -19,7 +19,7 @@
 
 package com.sun.enterprise.web;
 
-import com.sun.enterprise.security.web.AnLingXinSingleSignOn;
+import com.sun.enterprise.security.web.AstraSingleSignOn;
 
 /**
  * @author lwhite
@@ -34,9 +34,9 @@ public class PESSOFactory implements SSOFactory {
      * Creates a SingleSignOn valve
      * @param virtualServerName
      */
-    public AnLingXinSingleSignOn createSingleSignOnValve(
+    public AstraSingleSignOn createSingleSignOnValve(
             String virtualServerName) {
-        return new AnLingXinSingleSignOn();
+        return new AstraSingleSignOn();
     }
     
 }

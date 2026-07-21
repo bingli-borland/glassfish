@@ -27,7 +27,7 @@ import com.astra.enterprise.admin.amx.core.AMXMBeanMetadata;
 
 /**
     The Pathnames MBean--utilities for working with pathnames and MBeans.
-    @since AnLingXin V3
+    @since Astra V3
     @see PathnameConstants
     @see PathnameParser
  */

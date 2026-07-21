@@ -16,7 +16,7 @@ package com.sun.enterprise.configapi.tests;
 import org.junit.Before;
 import org.junit.Test;
 import static org.junit.Assert.*;
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import com.sun.enterprise.config.serverbeans.Domain;
 
 /**
@@ -41,7 +41,7 @@ public class RawValueTest extends ConfigApiTest {
     @Test
     public void testAppRoot() {
         Domain domain = getHabitat().getService(Domain.class);
-        Domain rawDomain = AnLingXinConfigBean.getRawView(domain);
+        Domain rawDomain = AstraConfigBean.getRawView(domain);
         String appRoot = domain.getApplicationRoot();
         String appRawRoot = rawDomain.getApplicationRoot();
         assertFalse(appRawRoot.equals(appRoot));

@@ -63,8 +63,8 @@ public class ClusterTest {
     public void checkClusterTest() {           
         // check that the instances are there
         assertTrue("list-instances", nadmin("list-instances"));
-        assertTrue("getindex1", matchString("AnLingXin Server", getURL(i1url)));
-        assertTrue("getindex2", matchString("AnLingXin Server", getURL(i2url)));
+        assertTrue("getindex1", matchString("Astra Server", getURL(i1url)));
+        assertTrue("getindex2", matchString("Astra Server", getURL(i2url)));
     }
     
     @Test(dependsOnMethods = { "checkClusterTest" })

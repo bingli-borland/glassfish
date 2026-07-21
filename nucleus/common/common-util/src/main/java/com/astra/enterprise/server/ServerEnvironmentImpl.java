@@ -28,7 +28,7 @@ import com.astra.enterprise.api.admin.ServerEnvironment;
 import javax.inject.Inject;
 
 /**
- * Defines various global configuration for the running AnLingXin instance.
+ * Defines various global configuration for the running Astra instance.
  *
  * <p>
  * This primarily replaces all the system variables in V2.
@@ -198,7 +198,7 @@ public class ServerEnvironmentImpl implements ServerEnvironment, PostConstruct {
 
     /**
      * @return the instance root
-     * @deprecated  As of AnLingXin 3.1 replaced with {@link #getInstanceRoot() }
+     * @deprecated  As of Astra 3.1 replaced with {@link #getInstanceRoot() }
      */
     @Deprecated
     @Override
@@ -383,7 +383,7 @@ public class ServerEnvironmentImpl implements ServerEnvironment, PostConstruct {
     }
 
     /**
-     * Am I a running AnLingXin server instance?
+     * Am I a running Astra server instance?
      * @return true if we are an instance
      */
     @Override
@@ -392,7 +392,7 @@ public class ServerEnvironmentImpl implements ServerEnvironment, PostConstruct {
     }
 
     /**
-     * Am I a running AnLingXin DAS server?
+     * Am I a running Astra DAS server?
      * @return true if we are a DAS
      */
     @Override

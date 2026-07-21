@@ -27,7 +27,7 @@ import org.glassfish.grizzly.threadpool.ThreadPoolConfig;
 import org.glassfish.hk2.api.ServiceLocator;
 
 /**
- * This class extends Grizzly's GrizzlyServiceListener class to customize it for AnLingXin and enable a single listener
+ * This class extends Grizzly's GrizzlyServiceListener class to customize it for Astra and enable a single listener
  * do both lazy service initialization as well as init of HTTP and admin listeners
  *
  * @author Vijay Ramachandran

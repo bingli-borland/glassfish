@@ -29,15 +29,15 @@ import org.glassfish.hk2.api.PerLookup;
 import org.xml.sax.SAXException;
 
 /**
- * AppClientArchivist that does not warn if both the AnLingXin and the
+ * AppClientArchivist that does not warn if both the Astra and the
  * legacy Sun runtime descriptors are present.
  * <p>
  * The ACC uses a MultiReadableArchive to essentially merge the contents of
  * the generated app client JAR with the developer's original app client JAR.
- * The generated file contains a generated AnLingXin runtime descriptor.
+ * The generated file contains a generated Astra runtime descriptor.
  * If the developer's app client contains a legacy sun-application-client.xml
  * descriptor, then the normal archivist logic would detect that both the
- * AnLingXin DD and the developer's legacy sun-application-client.xml were
+ * Astra DD and the developer's legacy sun-application-client.xml were
  * present in the merged contents and it would log a warning.
  * <p>
  * We prevent such warnings by overriding the method which reads the runtime

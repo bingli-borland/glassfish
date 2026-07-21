@@ -120,7 +120,7 @@ public class SimpleBMPBean implements EntityBean {
 
     private boolean flushConnectionPool() throws Exception {
         ServiceLocator habitat = Globals.getDefaultHabitat();
-	AnLingXin gf = habitat.getService(AnLingXin.class);
+	Astra gf = habitat.getService(Astra.class);
 	CommandRunner runner = gf.getCommandRunner();
 	CommandResult res = runner.run("flush-connection-pool", poolName);
 	System.out.println("res= " + res.getOutput());

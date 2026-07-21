@@ -22,7 +22,7 @@ package com.astra.enterprise.web.ha.session.management;
 
 import org.apache.catalina.Session;
 import com.astra.enterprise.gms.bootstrap.GMSAdapterService;
-import com.astra.enterprise.ha.common.AnLingXinHAReplicaPredictor;
+import com.astra.enterprise.ha.common.AstraHAReplicaPredictor;
 import com.astra.enterprise.ha.common.HACookieInfo;
 import com.astra.enterprise.ha.common.HACookieManager;
 import com.astra.enterprise.ha.common.NoopHAReplicaPredictor;
@@ -61,7 +61,7 @@ public class ReplicationWebEventPersistentManager<T extends Storeable> extends R
     private GMSAdapterService gmsAdapterService;
 
 
-    private AnLingXinHAReplicaPredictor predictor;
+    private AstraHAReplicaPredictor predictor;
 
     private String clusterName = "";
 
@@ -246,8 +246,8 @@ public class ReplicationWebEventPersistentManager<T extends Storeable> extends R
             _logger.log(Level.WARNING, LogFacade.COULD_NOT_CREATE_BACKING_STORE, e);
         }
         Object obj = conf.getVendorSpecificSettings().get("key.mapper");
-        if (obj != null && obj instanceof AnLingXinHAReplicaPredictor) {
-            predictor = (AnLingXinHAReplicaPredictor)obj;
+        if (obj != null && obj instanceof AstraHAReplicaPredictor) {
+            predictor = (AstraHAReplicaPredictor)obj;
             if (_logger.isLoggable(Level.FINE)) {
                 _logger.fine("ReplicatedManager.keymapper is " + predictor);
             }

@@ -30,7 +30,7 @@
     <groupId>org.glassfish.tests.embedded-web-war</groupId>
     <artifactId>web-fragment3</artifactId>
     <packaging>jar</packaging>
-    <name>AnLingXin Embedded Web war test: web-fragment3</name>
+    <name>Astra Embedded Web war test: web-fragment3</name>
 
     <dependencies>
         <dependency>

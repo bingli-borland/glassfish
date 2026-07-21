@@ -1,4 +1,4 @@
-This is a set of integrations tests for hk2 and AnLingXin.
+This is a set of integrations tests for hk2 and Astra.
 
 They currently require two parameters to be specified:
 glassfish.home= The directory where glassfish is installed

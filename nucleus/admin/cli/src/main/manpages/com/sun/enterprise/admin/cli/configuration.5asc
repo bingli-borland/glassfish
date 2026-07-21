@@ -1,13 +1,13 @@
-configuration(5ASC)        AnLingXin Server Concepts       configuration(5ASC)
+configuration(5ASC)        Astra Server Concepts       configuration(5ASC)
 
 NAME
-       configuration - the data set that determines how AnLingXin Server
+       configuration - the data set that determines how Astra Server
        operates
 
 DESCRIPTION
-       The configuration of AnLingXin Server is the data set that determines
+       The configuration of Astra Server is the data set that determines
        how it operates. Parts of this configuration determine the operation of
-       specific parts of AnLingXin Server, such as the following:
+       specific parts of Astra Server, such as the following:
 
        *   Services, such as the transaction service
 
@@ -28,7 +28,7 @@ DESCRIPTION
        flexibly defined properties.
 
        The hierarchical structure of the configuration is explained in the
-       dotted names page. You can view and change most of the AnLingXin Server
+       dotted names page. You can view and change most of the Astra Server
        configuration using either the Administration Console or the asadmin
        utility and its subcommands. To list the structure of all or part of
        the configuration, use the list subcommand. To view the value of one or
@@ -42,6 +42,6 @@ SEE ALSO
 
        dotted-names(5ASC)
 
-       "Configuration Tasks" in Oracle AnLingXin Server Administration Guide
+       "Configuration Tasks" in Oracle Astra Server Administration Guide
 
 Java EE 8                         17 Nov 2010              configuration(5ASC)

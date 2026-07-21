@@ -90,7 +90,7 @@ public class RemoteSerialContextProviderImpl
 	        if( obj instanceof Reference ) {
 		        Reference ref = (Reference) obj;
                          
-		        if( ref.getFactoryClassName().equals(AnLingXinNamingManagerImpl.IIOPOBJECT_FACTORY) ) {
+		        if( ref.getFactoryClassName().equals(AstraNamingManagerImpl.IIOPOBJECT_FACTORY) ) {
 
                     // Set CCL to this CL so it's guaranteed to be able to find IIOPObjectFactory
                     originalClassLoader = Utility.setContextClassLoader(getClass().getClassLoader());

@@ -100,7 +100,7 @@ import org.glassfish.grizzly.http.util.MessageBytes;
 import org.glassfish.grizzly.http2.Http2Stream;
 import org.glassfish.grizzly.memory.Buffers;
 import org.glassfish.grizzly.utils.Charsets;
-import com.astra.enterprise.web.valve.AnLingXinValve;
+import com.astra.enterprise.web.valve.AstraValve;
 import javax.servlet.http.HttpServletMapping;
 import static com.sun.logging.LogCleanerUtil.getSafeHeaderValue;
 
@@ -378,12 +378,12 @@ public class Request
     // START SJSAS 6346226
     private String jrouteId;
     // END SJSAS 6346226
-    // START AnLingXin 896
+    // START Astra 896
     private SessionTracker sessionTracker = new SessionTracker();
-    // END AnLingXin 896
-    // START AnLingXin 1024
+    // END Astra 896
+    // START Astra 1024
     private boolean isDefaultContext = false;
-    // END AnLingXin 1024
+    // END Astra 1024
     private String requestURI = null;
     /**
      * Coyote request.
@@ -442,7 +442,7 @@ public class Request
     protected Context context = null;
     protected ServletContext servletContext = null;
     // Associated StandardHost valve for error dispatches
-    protected AnLingXinValve hostValve;
+    protected AstraValve hostValve;
 
     /*
      * The components of the request path
@@ -574,9 +574,9 @@ public class Request
         requestedSessionURL = false;
         uriParamsCC.recycle();
 
-        // START AnLingXin 896
+        // START Astra 896
         sessionTracker.reset();
-        // END AnLingXin 896
+        // END Astra 896
 
         /* CR 6309511
         log = null;
@@ -713,12 +713,12 @@ public class Request
                 throw new RuntimeException(e);
             }
         }
-        // START AnLingXin 896
+        // START Astra 896
         initSessionTracker();
-        // END AnLingXin 896
+        // END Astra 896
     }
 
-    // START AnLingXin 1024
+    // START Astra 1024
     /**
      * @param isDefaultContext true if this request was mapped to a context
      * with an empty context root that is backed by the vitual server's
@@ -727,7 +727,7 @@ public class Request
     public void setDefaultContext(boolean isDefaultContext) {
         this.isDefaultContext = isDefaultContext;
     }
-    // END AnLingXin 1024
+    // END Astra 1024
 
     /**
      * Get filter chain associated with the request.
@@ -2632,16 +2632,16 @@ public class Request
             return coyoteRequest.getRequestURI();
         } else {
             if (requestURI == null) {
-                // START AnLingXin 1024
+                // START Astra 1024
                 if (isDefaultContext) {
                     requestURI = getContextPath() +
                         coyoteRequest.getRequestURI();
                 } else {
-                    // END AnLingXin 1024
+                    // END Astra 1024
                     requestURI = coyoteRequest.getRequestURI();
-                    // START AnLingXin 1024
+                    // START Astra 1024
                 }
-                // END AnLingXin 1024
+                // END Astra 1024
             }
             return requestURI;
         }
@@ -3086,7 +3086,7 @@ public class Request
                 ((PersistentManagerBase) manager).removeFromInvalidatedSessions(requestedSessionId);
             }
             // END S1AS8PE 4817642
-            // START AnLingXin 896
+            // START Astra 896
         } else if (sessionTracker.getActiveSessions() > 0) {
             synchronized (sessionTracker) {
                 if (sessionTracker.getActiveSessions() > 0) {
@@ -3097,7 +3097,7 @@ public class Request
                     }
                 }
             }
-            // END AnLingXin 896
+            // END Astra 896
             // START S1AS8PE 4817642
         } else {
             // END S1AS8PE 4817642
@@ -3134,9 +3134,9 @@ public class Request
             }
         }
 
-        // START AnLingXin 896
+        // START Astra 896
         sessionTracker.track(session);
-        // END AnLingXin 896
+        // END Astra 896
 
         // Creating a new session cookie based on the newly created session
         if (session != null && getContext() != null) {
@@ -3165,11 +3165,11 @@ public class Request
         cookie.setHttpOnly(true);
         cookie.setMaxAge(-1);
         String contextPath = null;
-        // START AnLingXin 1024
+        // START Astra 1024
         if (isDefaultContext) {
             cookie.setPath("/");
         } else {
-            // END AnLingXin 1024
+            // END Astra 1024
             if (context != null) {
                 // START OF SJSAS 6231069
                 // contextPath = getContext().getEncodedPath();
@@ -3181,9 +3181,9 @@ public class Request
             } else {
                 cookie.setPath("/");
             }
-            // START AnLingXin 1024
+            // START Astra 1024
         }
-        // END AnLingXin 1024
+        // END Astra 1024
         if (isSecure()) {
             cookie.setSecure(true);
         }
@@ -3234,13 +3234,13 @@ public class Request
         for (int i = 0; i < count; i++) {
             org.glassfish.grizzly.http.Cookie scookie = serverCookies[i];
             try {
-                /* AnLingXin 898
+                /* Astra 898
                 Cookie cookie = new Cookie(scookie.getName().toString(),
                 scookie.getValue().toString());
                  */
-                // START AnLingXin 898
+                // START Astra 898
                 Cookie cookie = makeCookie(scookie);
-                // END AnLingXin 898
+                // END Astra 898
                 cookie.setPath(scookie.getPath());
                 cookie.setVersion(scookie.getVersion());
                 String domain = scookie.getDomain();
@@ -3254,7 +3254,7 @@ public class Request
         }
     }
 
-    // START AnLingXin 898
+    // START Astra 898
     protected Cookie makeCookie(org.glassfish.grizzly.http.Cookie scookie) {
         return makeCookie(scookie, false);
     }
@@ -3276,7 +3276,7 @@ public class Request
 
         return new Cookie(name, value);
     }
-    // END AnLingXin 898
+    // END Astra 898
 
     /**
      * Parse request parameters.
@@ -4415,11 +4415,11 @@ public class Request
     }
     // END SJSAS 6419950
 
-    // START AnLingXin 896
+    // START Astra 896
     private void initSessionTracker() {
         notes.put(Globals.SESSION_TRACKER, sessionTracker);
     }
-    // END AnLingXin 896
+    // END Astra 896
 
     /** 
      * lock the session associated with this request

@@ -20,7 +20,7 @@
 
 <h4><a id="sthref313" name="sthref313"></a>Edit Node</h4>
 <a name="BEGIN" id="BEGIN"></a>
-<p>Use the Edit Node page to update the configuration data of a AnLingXin Server node. You can also use this page to change the type of a node from CONFIG to SSH to enable remote communication for the node.</p>
+<p>Use the Edit Node page to update the configuration data of a Astra Server node. You can also use this page to change the type of a node from CONFIG to SSH to enable remote communication for the node.</p>
 <p>If you change the type of the node from CONFIG to SSH, default values are applied if any of the following fields is left empty:</p>
 <ul>
 <li>
@@ -70,27 +70,27 @@
 </dd>
 <dt>Node Directory</dt>
 <dd>
-<p>The path to the directory that is to contain AnLingXin Server instances that are created on the node. If a relative path is specified, the path is relative to the <i>as-install</i> directory, where <i>as-install</i> is the base installation directory of the AnLingXin Server software on the host.</p>
+<p>The path to the directory that is to contain Astra Server instances that are created on the node. If a relative path is specified, the path is relative to the <i>as-install</i> directory, where <i>as-install</i> is the base installation directory of the Astra Server software on the host.</p>
 <p>If this field is left empty, the configuration of the node is updated as follows:</p>
 <ul>
 <li>
 <p>If the type of the node is CONFIG, no directory for instances is specified for the node in the domain administration server (DAS) configuration. The node directory can be determined when instances that reside on the node are created.</p>
 </li>
 <li>
-<p>If the type of the node is SSH, the node directory is <i>as-install</i><code>/nodes</code>, where <i>as-install</i> is the base installation directory of the AnLingXin Server software on the host.</p>
+<p>If the type of the node is SSH, the node directory is <i>as-install</i><code>/nodes</code>, where <i>as-install</i> is the base installation directory of the Astra Server software on the host.</p>
 </li>
 </ul>
 </dd>
 <dt>Installation Directory</dt>
 <dd>
-<p>The full path to the <i>parent</i> of the base installation directory of the AnLingXin Server software on the host, for example, <code>/export/glassfish3/</code>.</p>
+<p>The full path to the <i>parent</i> of the base installation directory of the Astra Server software on the host, for example, <code>/export/glassfish3/</code>.</p>
 <p>If this field is left empty, the configuration of the node is updated as follows:</p>
 <ul>
 <li>
 <p>If the type of the node is CONFIG, no installation directory is specified for the node in the DAS configuration. The installation directory can be determined when instances that reside on the node are created.</p>
 </li>
 <li>
-<p>If the type of the node is SSH, the installation directory is the parent of the default base installation directory of the AnLingXin Server software for the DAS. This setting is useful only if AnLingXin Server is installed in the same location on all hosts.</p>
+<p>If the type of the node is SSH, the installation directory is the parent of the default base installation directory of the Astra Server software for the DAS. This setting is useful only if Astra Server is installed in the same location on all hosts.</p>
 </li>
 </ul>
 </dd>
@@ -143,11 +143,11 @@
 </dd>
 <dt>Setup SSH</dt>
 <dd>
-<p>If the Enabled option is selected, AnLingXin Server sets up an SSH key on the node host. AnLingXin Server sets up the SSH key by copying existing key files from the DAS host or, if required, by generating the files before copying the files. This option is available only if the SSH User Authentication option is set to Key File.</p>
+<p>If the Enabled option is selected, Astra Server sets up an SSH key on the node host. Astra Server sets up the SSH key by copying existing key files from the DAS host or, if required, by generating the files before copying the files. This option is available only if the SSH User Authentication option is set to Key File.</p>
 </dd>
 <dt>Generate Key</dt>
 <dd>
-<p>If the Enabled option is selected, AnLingXin Server generates the SSH key files before copying the files to the node host if the files do not exist. If the SSH key files exist, AnLingXin Server does not generate the files, even if the Enabled option is selected.</p>
+<p>If the Enabled option is selected, Astra Server generates the SSH key files before copying the files to the node host if the files do not exist. If the SSH key files exist, Astra Server does not generate the files, even if the Enabled option is selected.</p>
 
 <hr>
 <p><b>Note:</b></p>
@@ -166,7 +166,7 @@
 </dd>
 <dt>Public Key File</dt>
 <dd>
-<p>The absolute path to the SSH public key file for user that the SSH User Name option specifies. The content of the public key file is appended to the user's <code>.ssh/authorized_keys</code> file on the node host. If the <code>.ssh/authorized_keys</code> file does not exist on the host, AnLingXin Server creates the file.</p>
+<p>The absolute path to the SSH public key file for user that the SSH User Name option specifies. The content of the public key file is appended to the user's <code>.ssh/authorized_keys</code> file on the node host. If the <code>.ssh/authorized_keys</code> file does not exist on the host, Astra Server creates the file.</p>
 </dd>
 <dt>Key File</dt>
 <dd>
@@ -174,14 +174,14 @@
 
 <hr>
 <p><b>Note:</b></p>
-<p>AnLingXin Server also supports password authentication through the <code>AS_ADMIN_SSHPASSWORD</code> entry in the password file. The password file is specified in the <code>--paswordfile</code> option of the <a href="http://www.oracle.com/pls/topic/lookup?ctx=E26576_01&id=GSRFM00263"><code>asadmin</code>(1)</a> utility.</p>
+<p>Astra Server also supports password authentication through the <code>AS_ADMIN_SSHPASSWORD</code> entry in the password file. The password file is specified in the <code>--paswordfile</code> option of the <a href="http://www.oracle.com/pls/topic/lookup?ctx=E26576_01&id=GSRFM00263"><code>asadmin</code>(1)</a> utility.</p>
 
 <hr>
 
 <p>If the SSH private key file is protected by a passphrase, the password file must contain the <code>AS_ADMIN_SSHKEYPASSPHRASE</code> entry.</p>
 <p>The path to the key file must be reachable by the DAS and the key file must be readable by the DAS.</p>
 <p>The default depends on whether you change the type of the node from CONFIG to SSH to enable SSH communication for the node:</p>
-<p>If you change the type of the node from CONFIG to SSH and leave this field empty, the Key File option is set to a key file in the user's <code>.ssh</code> directory. If multiple key files are found, AnLingXin Server uses the following order of preference:</p>
+<p>If you change the type of the node from CONFIG to SSH and leave this field empty, the Key File option is set to a key file in the user's <code>.ssh</code> directory. If multiple key files are found, Astra Server uses the following order of preference:</p>
 <ol>
 <li>
 <p><code>id_rsa</code></p>

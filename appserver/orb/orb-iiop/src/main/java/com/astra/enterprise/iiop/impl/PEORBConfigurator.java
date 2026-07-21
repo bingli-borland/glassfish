@@ -38,7 +38,7 @@ import java.nio.channels.SocketChannel;
 import java.net.Socket;
 import java.util.List;
 
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 
 import com.sun.corba.ee.impl.naming.cosnaming.TransientNameService;
 
@@ -78,10 +78,10 @@ public class PEORBConfigurator implements ORBConfigurator {
         // TODO tsIdent = new TSIdentificationImpl();
     }
 
-    private AnLingXinORBHelper getHelper() {
+    private AstraORBHelper getHelper() {
         IIOPUtils iiopUtils = IIOPUtils.getInstance();
         return iiopUtils.getHabitat().getService(
-            AnLingXinORBHelper.class);
+            AstraORBHelper.class);
     }
 
     public void configure(DataCollector dc, ORB orb) {
@@ -136,9 +136,9 @@ public class PEORBConfigurator implements ORBConfigurator {
                 // in the ORB's local resolver.
                 new TransientNameService(orb);
             }
-            // Publish the ORB reference back to AnLingXinORBHelper, so that
+            // Publish the ORB reference back to AstraORBHelper, so that
             // subsequent calls from interceptor ORBInitializers can call
-            // AnLingXinORBHelper.getORB() without problems.  This is
+            // AstraORBHelper.getORB() without problems.  This is
             // especially important for code running in the service initializer
             // thread.
             getHelper().setORB(orb);
@@ -164,7 +164,7 @@ public class PEORBConfigurator implements ORBConfigurator {
         cpm.setDefaultId( IIOPConstants.PASS_BY_VALUE_ID ) ;
     }
 
-    // Called from AnLingXinORBManager only when the ORB is running on server side
+    // Called from AstraORBManager only when the ORB is running on server side
     public static void setThreadPoolManager() {
         threadpoolMgr = S1ASThreadPoolManager.getThreadPoolManager();
     }
@@ -284,7 +284,7 @@ public class PEORBConfigurator implements ORBConfigurator {
     }
 
     private static class AcceptorDelegateImpl 
-        implements AnLingXinORBHelper.SelectableChannelDelegate {
+        implements AstraORBHelper.SelectableChannelDelegate {
 
         private Acceptor acceptor;
 

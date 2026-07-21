@@ -15,9 +15,9 @@ package com.astra.enterprise.tests.embedded.cdi_ejb_jpa;
 
 import junit.framework.Assert;
 import com.astra.enterprise.embeddable.Deployer;
-import com.astra.enterprise.embeddable.AnLingXin;
-import com.astra.enterprise.embeddable.AnLingXinProperties;
-import com.astra.enterprise.embeddable.AnLingXinRuntime;
+import com.astra.enterprise.embeddable.Astra;
+import com.astra.enterprise.embeddable.AstraProperties;
+import com.astra.enterprise.embeddable.AstraRuntime;
 import com.astra.enterprise.embeddable.archive.ScatteredArchive;
 import com.astra.enterprise.embeddable.archive.ScatteredEnterpriseArchive;
 import com.astra.enterprise.embeddable.web.HttpListener;
@@ -45,9 +45,9 @@ public class BasicCDITest{
     @Test
     public void test() throws Exception {
 
-        AnLingXinProperties props = new AnLingXinProperties();
+        AstraProperties props = new AstraProperties();
         props.setPort("http-listener", 8080);
-        AnLingXin glassfish = AnLingXinRuntime.bootstrap().newGlassFish(props);
+        Astra glassfish = AstraRuntime.bootstrap().newGlassFish(props);
         glassfish.start();
 
         // Test Scattered Web Archive

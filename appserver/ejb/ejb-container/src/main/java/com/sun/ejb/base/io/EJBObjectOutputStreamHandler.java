@@ -31,11 +31,11 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 import com.astra.enterprise.iiop.api.ProtocolManager;
-import com.astra.enterprise.iiop.api.AnLingXinORBHelper;
+import com.astra.enterprise.iiop.api.AstraORBHelper;
 import com.astra.enterprise.internal.api.Globals;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 
-import com.sun.enterprise.container.common.spi.util.AnLingXinOutputStreamHandler;
+import com.sun.enterprise.container.common.spi.util.AstraOutputStreamHandler;
 import com.sun.enterprise.container.common.spi.util.IndirectlySerializable;
 import com.sun.enterprise.container.common.spi.util.SerializableObjectFactory;
 
@@ -45,7 +45,7 @@ import com.sun.enterprise.container.common.spi.util.SerializableObjectFactory;
  * @author Mahesh Kannan
  */
 public class EJBObjectOutputStreamHandler
-    implements AnLingXinOutputStreamHandler
+    implements AstraOutputStreamHandler
 {
     static JavaEEIOUtils _javaEEIOUtils;
 
@@ -95,7 +95,7 @@ public class EJBObjectOutputStreamHandler
      * this runtime.
      */
     private ProtocolManager getProtocolManager() {
-	AnLingXinORBHelper orbHelper = Globals.getDefaultHabitat().getService(AnLingXinORBHelper.class);
+	AstraORBHelper orbHelper = Globals.getDefaultHabitat().getService(AstraORBHelper.class);
 	return orbHelper.isORBInitialized() ? orbHelper.getProtocolManager() : null;
     }
 
@@ -191,7 +191,7 @@ final class SerializableJNDIContext
             if ((name == null) || (name.length() == 0)) {
                 return new InitialContext();
             } else {
-                return Globals.getDefaultHabitat().<AnLingXinNamingManager>getService(AnLingXinNamingManager.class).restoreJavaCompEnvContext(name);
+                return Globals.getDefaultHabitat().<AstraNamingManager>getService(AstraNamingManager.class).restoreJavaCompEnvContext(name);
             }
         } catch (NamingException namEx) {
             IOException ioe = new IOException();
@@ -245,7 +245,7 @@ abstract class AbstractSerializableS1ASEJBReference
                 returnReference = (java.rmi.Remote)
                         EJBObjectOutputStreamHandler._javaEEIOUtils.deserializeObject(serializedRef, false,
                                              contextClassLoader);
-                AnLingXinORBHelper orbHelper = EjbContainerUtilImpl.getInstance().getORBHelper();
+                AstraORBHelper orbHelper = EjbContainerUtilImpl.getInstance().getORBHelper();
                 ProtocolManager protocolMgr = orbHelper.getProtocolManager();
 
                protocolMgr.connectObject(returnReference); 

@@ -35,7 +35,7 @@ import com.sun.enterprise.deployment.runtime.web.SunWebApp;
 import com.sun.enterprise.security.common.AppservAccessController;
 import com.sun.enterprise.security.jmac.config.HttpServletConstants;
 import com.astra.enterprise.internal.api.Globals;
-import static com.sun.enterprise.security.jmac.config.ALXServerConfigProvider.SOAP;
+import static com.sun.enterprise.security.jmac.config.AstraServerConfigProvider.SOAP;
 //V3:Commented webservices support
 //import com.sun.xml.ws.api.model.wsdl.WSDLPort;
 

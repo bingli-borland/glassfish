@@ -319,12 +319,12 @@ public class Connector
     /**
      * URI encoding.
      */
-    /* AnLingXin Issue 2339
+    /* Astra Issue 2339
     private String uriEncoding = null;
      */
-    // START AnLingXin Issue 2339
+    // START Astra Issue 2339
     private String uriEncoding = "UTF-8";
-    // END AnLingXin Issue 2339
+    // END Astra Issue 2339
 
     // START SJSAS 6331392
     private boolean enabled = true;

@@ -27,7 +27,7 @@
         <relativePath>../../../pom.xml</relativePath>
     </parent>
     <artifactId>alx-embedded-shell</artifactId>
-    <name>Embedded AnLingXin Shell</name>
+    <name>Embedded Astra Shell</name>
 
 
     <properties>

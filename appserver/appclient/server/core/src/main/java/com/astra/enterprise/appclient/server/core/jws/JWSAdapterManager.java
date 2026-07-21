@@ -49,7 +49,7 @@ import com.astra.enterprise.appclient.server.core.jws.servedcontent.AutoSignedCo
 import com.astra.enterprise.appclient.server.core.jws.servedcontent.DynamicContent;
 import com.astra.enterprise.appclient.server.core.jws.servedcontent.SimpleDynamicContentImpl;
 import com.astra.enterprise.appclient.server.core.jws.servedcontent.StaticContent;
-import com.astra.enterprise.iiop.api.AnLingXinORBFactory;
+import com.astra.enterprise.iiop.api.AstraORBFactory;
 import com.astra.enterprise.internal.api.ServerContext;
 
 import org.jvnet.hk2.annotations.Service;
@@ -71,7 +71,7 @@ public class JWSAdapterManager implements PostConstruct {
     
     private final static String DEFAULT_SIGNING_ALIAS = "s1as";
     
-    private final static String MANIFEST_APP_NAME_FOR_SYSTEM_FILES = "AnLingXin";
+    private final static String MANIFEST_APP_NAME_FOR_SYSTEM_FILES = "Astra";
 
     @Inject
     private ServerEnvironment serverEnv;
@@ -92,7 +92,7 @@ public class JWSAdapterManager implements PostConstruct {
     AppClientDeployer appClientDeployer;
 
     @Inject
-    private AnLingXinORBFactory orbFactory;
+    private AstraORBFactory orbFactory;
 
     private static final String LINE_SEP = System.getProperty("line.separator");
 
@@ -208,7 +208,7 @@ public class JWSAdapterManager implements PostConstruct {
     }
     
     /**
-     * Records the need for signed copies of the AnLingXin system JARs for the
+     * Records the need for signed copies of the Astra system JARs for the
      * specified signing alias.
      *
      * @param systemJARRelativeURIs populated with the relative URIs for the added content

@@ -33,7 +33,7 @@ import org.jvnet.hk2.config.UnprocessedChangeEvents;
 
 import com.sun.enterprise.config.serverbeans.MessageSecurityConfig;
 import com.sun.enterprise.config.serverbeans.SecurityService;
-import com.sun.enterprise.security.jmac.config.ALXServerConfigProvider;
+import com.sun.enterprise.security.jmac.config.AstraServerConfigProvider;
 import com.sun.logging.LogDomains;
 
 /**
@@ -63,7 +63,7 @@ public class MessageSecurityConfigEventListenerImpl implements ConfigListener {
         }
 	//Handle only the MessageSecurityConfig.
 	if (instance instanceof MessageSecurityConfig) {
-	    ALXServerConfigProvider.loadConfigContext(service);
+	    AstraServerConfigProvider.loadConfigContext(service);
 	} else {
 	    np = new NotProcessed("unimplemented: unknown instance: " 
 		+ instance.getClass().getName());
@@ -83,7 +83,7 @@ public class MessageSecurityConfigEventListenerImpl implements ConfigListener {
 		"handleDelete called");
         }
 	if (instance instanceof MessageSecurityConfig) {
-	    ALXServerConfigProvider.loadConfigContext(service);
+	    AstraServerConfigProvider.loadConfigContext(service);
 	} else {
 	    np = new NotProcessed("unimplemented: unknown instance: " 
 		+ instance.getClass().getName());
@@ -103,7 +103,7 @@ public class MessageSecurityConfigEventListenerImpl implements ConfigListener {
 		"handleCreate called");
         }
 	if (instance instanceof MessageSecurityConfig) {
-	    ALXServerConfigProvider.loadConfigContext(service);
+	    AstraServerConfigProvider.loadConfigContext(service);
 	} else {
 	    np = new NotProcessed("unimplemented: unknown instance: " 
 		+ instance.getClass().getName());

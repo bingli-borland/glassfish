@@ -29,7 +29,7 @@
 
     <artifactId>installroot-builder</artifactId>
     
-    <name>AnLingXin UberJar InstallRoot Builder Module</name>
+    <name>Astra UberJar InstallRoot Builder Module</name>
 
     <build>
         <plugins>

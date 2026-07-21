@@ -29,7 +29,7 @@
 
   <artifactId>alx-embedded-web</artifactId>
   <version>1.0</version>
-  <name>Embedded AnLingXin Web</name>
+  <name>Embedded Astra Web</name>
       <packaging>jar</packaging>
 
   <build>

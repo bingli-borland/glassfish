@@ -30,22 +30,22 @@ class RespawnInfo {
         args = a;
     }
 
-    void put(Map<String, String> map) throws ALXLauncherException {
+    void put(Map<String, String> map) throws AstraLauncherException {
         validate();
         map.put(PREFIX + "classname", classname);
         map.put(PREFIX + "classpath", classpath);
         putArgs(map);
     }
 
-    private void validate() throws ALXLauncherException {
+    private void validate() throws AstraLauncherException {
         if(!ok(classname))
-            throw new ALXLauncherException("respawninfo.empty", "classname");
+            throw new AstraLauncherException("respawninfo.empty", "classname");
         if(!ok(classpath))
-            throw new ALXLauncherException("respawninfo.empty", "classpath");
+            throw new AstraLauncherException("respawninfo.empty", "classpath");
         // args are idiot-proof
     }
 
-    private void putArgs(Map<String, String> map) throws ALXLauncherException {
+    private void putArgs(Map<String, String> map) throws AstraLauncherException {
         int numArgs = args.length;
         StringBuilder argLine = new StringBuilder();
 
@@ -58,7 +58,7 @@ class RespawnInfo {
             if(arg.indexOf(SEPARATOR) >= 0) {
                 // this should not happen.  Only the ultra-paranoid programmer would
                 // bother checking for it.  I guess that's me!
-                throw new ALXLauncherException("respawninfo.illegalToken", arg, SEPARATOR);
+                throw new AstraLauncherException("respawninfo.illegalToken", arg, SEPARATOR);
             }
             argLine.append(args[i]);
         }

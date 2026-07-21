@@ -39,7 +39,7 @@ import com.astra.enterprise.admin.monitor.MonitoringBootstrap;
 import com.astra.enterprise.api.admin.ProcessEnvironment;
 import com.astra.enterprise.api.admin.ServerEnvironment;
 import com.astra.enterprise.api.invocation.InvocationManager;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 import com.astra.enterprise.connectors.config.ResourceAdapterConfig;
 import com.astra.enterprise.connectors.config.SecurityMap;
 import com.astra.enterprise.connectors.config.WorkSecurityMap;
@@ -112,7 +112,7 @@ public class ConnectorRuntime implements com.sun.appserv.connectors.internal.api
     private PoolMonitoringLevelListener poolMonitoringLevelListener;
 
     @Inject
-    private AnLingXinNamingManager namingManager;
+    private AstraNamingManager namingManager;
 
     @Inject
     private PoolManager poolManager;
@@ -829,7 +829,7 @@ public class ConnectorRuntime implements com.sun.appserv.connectors.internal.api
         ccPoolAdmService.switchOnMatching(poolInfo);
     }
 
-    public AnLingXinNamingManager getNamingManager() {
+    public AstraNamingManager getNamingManager() {
         return namingManager;
     }
 

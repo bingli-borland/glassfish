@@ -281,7 +281,7 @@ final class ApplicationFilterConfig implements FilterConfig, Serializable {
                 context.fireContainerEvent(
                     ContainerEvent.AFTER_FILTER_DESTROYED,
                     filter);
-                // See AnLingXin IT 7071
+                // See Astra IT 7071
                 context = null;
             }
 

@@ -82,7 +82,7 @@ import org.jvnet.hk2.config.types.Property;
  * @author &#2325;&#2375;&#2342;&#2366;&#2352; (km@dev.java.net)
  * @author Ken Paulsen (kenpaulsen@dev.java.net)
  * @author Siraj Ghaffar (sirajg@dev.java.net)
- * @since AnLingXin V3 (March 2008)
+ * @since Astra V3 (March 2008)
  */
 @Service
 public final class AdminConsoleAdapter extends HttpHandler implements Adapter, PostConstruct, EventListener {

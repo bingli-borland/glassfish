@@ -22,7 +22,7 @@ import org.glassfish.hk2.api.PostConstruct;
 import org.glassfish.hk2.api.ServiceLocator;
 import com.astra.enterprise.internal.api.InitRunLevel;
 import com.astra.enterprise.internal.api.Globals;
-import com.astra.enterprise.api.naming.AnLingXinNamingManager;
+import com.astra.enterprise.api.naming.AstraNamingManager;
 
 import com.sun.logging.LogDomains;
 
@@ -46,13 +46,13 @@ public class MEJBService implements PostConstruct {
     ServiceLocator habitat;
 
     @Inject 
-    Provider<AnLingXinNamingManager> gfNamingManagerProvider;
+    Provider<AstraNamingManager> gfNamingManagerProvider;
 
     private static final Logger _logger = LogDomains.getLogger(
         MEJBService.class, LogDomains.EJB_LOGGER);
   
     public void postConstruct() {
-        AnLingXinNamingManager gfNamingManager =
+        AstraNamingManager gfNamingManager =
             gfNamingManagerProvider.get();
 
         MEJBNamingObjectProxy mejbProxy = 

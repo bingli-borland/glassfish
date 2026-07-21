@@ -109,7 +109,7 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
     public String getVersionIdentifier(ReadableArchive archive) {
         String versionIdentifier = null;
         try {
-            ALXApplicationXmlParser gfApplicationXMLParser = new ALXApplicationXmlParser(archive);
+            AstraApplicationXmlParser gfApplicationXMLParser = new AstraApplicationXmlParser(archive);
             versionIdentifier = gfApplicationXMLParser.extractVersionIdentifierValue(archive);
         } catch (XMLStreamException e) {
             _logger.log(Level.SEVERE, e.getMessage());
@@ -293,8 +293,8 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
             // if user does not specify the compatibility property
             // let's see if it's defined in alx-application.xml
             if (compatProp == null) {
-                ALXApplicationXmlParser gfApplicationXmlParser =
-                    new ALXApplicationXmlParser(context.getSource());
+                AstraApplicationXmlParser gfApplicationXmlParser =
+                    new AstraApplicationXmlParser(context.getSource());
                 compatProp = gfApplicationXmlParser.getCompatibilityValue();
                 if (compatProp != null) {
                     context.getAppProps().put(
@@ -582,11 +582,11 @@ public class EarHandler extends AbstractArchiveHandler implements CompositeHandl
         }
     }
 
-    private static class ALXApplicationXmlParser {
+    private static class AstraApplicationXmlParser {
         private XMLStreamReader parser = null;
         private String compatValue = null;
 
-        ALXApplicationXmlParser(ReadableArchive archive) throws XMLStreamException, FileNotFoundException, IOException {
+        AstraApplicationXmlParser(ReadableArchive archive) throws XMLStreamException, FileNotFoundException, IOException {
             InputStream input = null;
             File runtimeAltDDFile = archive.getArchiveMetaData(
                 DeploymentProperties.RUNTIME_ALT_DD, File.class);

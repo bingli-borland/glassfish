@@ -23,7 +23,7 @@ import com.sun.enterprise.deployment.io.ApplicationDeploymentDescriptorFile;
 import com.sun.enterprise.deployment.io.DeploymentDescriptorFile;
 import com.sun.enterprise.deployment.io.ConfigurationDeploymentDescriptorFile;
 import com.sun.enterprise.deployment.io.runtime.ApplicationRuntimeDDFile;
-import com.sun.enterprise.deployment.io.runtime.ALXApplicationRuntimeDDFile;
+import com.sun.enterprise.deployment.io.runtime.AstraApplicationRuntimeDDFile;
 import com.sun.enterprise.deployment.io.runtime.WLSApplicationRuntimeDDFile;
 import com.sun.enterprise.deployment.util.AnnotationDetector;
 import com.sun.enterprise.deployment.util.ApplicationValidator;

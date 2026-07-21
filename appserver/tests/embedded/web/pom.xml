@@ -24,7 +24,7 @@
     <artifactId>web</artifactId>
     <packaging>pom</packaging>
     <version>1.0</version>
-    <name>AnLingXin Web Embedded Tests</name>  
+    <name>Astra Web Embedded Tests</name>  
     <modules>
         <module>web-api</module>
     </modules>

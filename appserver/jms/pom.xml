@@ -27,7 +27,7 @@
     <groupId>com.astra.enterprise.main.jms</groupId>
     <artifactId>jms</artifactId>
     <packaging>pom</packaging>
-    <name>AnLingXin JMS modules</name>
+    <name>Astra JMS modules</name>
     <modules>
         <module>jms-core</module>
         <module>admin</module>

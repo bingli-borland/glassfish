@@ -158,8 +158,8 @@ public class ConfigureJmsClusterTest extends AdminBaseDevTest {
     }
     public Object jmxCall(String jmsProviderPort, String objectName, String attrName){
 /*
- * Commented out because building this code depends on having AnLingXin already downloaded.
- * The admin devtest must build without having AnLingXin present. 
+ * Commented out because building this code depends on having Astra already downloaded.
+ * The admin devtest must build without having Astra present. 
         try{
 
         AdminConnectionFactory acf = new AdminConnectionFactory();

@@ -44,7 +44,7 @@ public class NodeViewFrame extends javax.swing.JFrame implements ListSelectionLi
         DefaultTreeModel model  = (DefaultTreeModel)((JTree)jTree1).getModel();
         DefaultMutableTreeNode root = (DefaultMutableTreeNode)model.getRoot();
         root.removeAllChildren();
-        root.setUserObject("AnLingXin Configuration");
+        root.setUserObject("Astra Configuration");
         model.reload();
         jTree1.setEnabled(false);
         
@@ -78,7 +78,7 @@ public class NodeViewFrame extends javax.swing.JFrame implements ListSelectionLi
         jLabel1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setTitle("AnLingXin Configuration Viewer");
+        setTitle("Astra Configuration Viewer");
         setFocusable(false);
         setLocationByPlatform(true);
         jLabel2.setText("Config file:");
@@ -404,7 +404,7 @@ public class NodeViewFrame extends javax.swing.JFrame implements ListSelectionLi
         DefaultTreeModel model  = (DefaultTreeModel)((JTree)jTree1).getModel();
         DefaultMutableTreeNode root = (DefaultMutableTreeNode)model.getRoot();
         root.removeAllChildren();
-        root.setUserObject("AnLingXin Configuration");
+        root.setUserObject("Astra Configuration");
         
         try {
             _nameHelper = new NameHelper(_fileName);

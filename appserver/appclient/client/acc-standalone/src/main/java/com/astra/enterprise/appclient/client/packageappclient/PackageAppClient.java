@@ -36,7 +36,7 @@ import java.util.zip.ZipException;
 
 /**
  * Creates a JAR file containing the runtime bits required to run app clients
- * remotely, on a system without a full AnLingXin installation.
+ * remotely, on a system without a full Astra installation.
  * <p>
  * The resulting file will contain:
  * <ul>
@@ -295,9 +295,9 @@ public class PackageAppClient {
             JarEntry entry = new JarEntry(OUTPUT_PREFIX + installDirURI.relativize(absoluteURIToAdd).toString());
             try {
                 /*
-                 * Some modules in the AnLingXin build are marked as optional
+                 * Some modules in the Astra build are marked as optional
                  * dependencies, and the resulting JARs are not included in the
-                 * AnLingXin distribution.  But the JAR file names do appear in
+                 * Astra distribution.  But the JAR file names do appear in
                  * the maven-generated Class-Path for the stand-alone client JAR
                  * library which this tool uses to find out what JARs to include
                  * in the generated appclient.jar file.  So, if the Class-Path

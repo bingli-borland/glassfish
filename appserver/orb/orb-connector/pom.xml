@@ -28,7 +28,7 @@
     <artifactId>orb-connector</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>AnLingXin ORB connector implementation</name>
+    <name>Astra ORB connector implementation</name>
 
     <properties>
         <findbugs.exclude>${project.basedir}/exclude.xml</findbugs.exclude>

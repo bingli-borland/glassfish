@@ -25,7 +25,7 @@ import org.jvnet.hk2.annotations.Contract;
  * This class acts as a contract to resolve the
  * </code>javax.xml.ws.WebServiceRef</code> references
  * and also <code>javax.xml.ws.WebServiceContext</code>
- * Whenever a lookup is done from AnLingXinNamingManagerImpl
+ * Whenever a lookup is done from AstraNamingManagerImpl
  * these methods are invoked to resolve the references
  *
  * @author Bhakti Mehta

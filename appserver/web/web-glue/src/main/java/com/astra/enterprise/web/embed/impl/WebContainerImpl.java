@@ -46,7 +46,7 @@ import com.astra.enterprise.embeddable.web.config.SslConfig;
 import com.astra.enterprise.embeddable.web.config.SslType;
 import com.astra.enterprise.internal.embedded.Port;
 import com.astra.enterprise.internal.embedded.Ports;
-import com.astra.enterprise.embeddable.AnLingXinException;
+import com.astra.enterprise.embeddable.AstraException;
 import com.astra.enterprise.embeddable.web.ConfigException;
 import com.astra.enterprise.embeddable.web.Context;
 import com.astra.enterprise.embeddable.web.WebContainer;
@@ -323,7 +323,7 @@ public class WebContainerImpl implements WebContainer {
     }
 
     private void addWebListener(WebListener webListener, String vsId)
-            throws ConfigException, AnLingXinException {
+            throws ConfigException, AstraException {
 
         if (!initialized) {
             init();
@@ -640,11 +640,11 @@ public class WebContainerImpl implements WebContainer {
      *
      * @throws com.astra.enterprise.embeddable.web.ConfigException if a <tt>Context</tt> already exists
      * at the given context root on <tt>VirtualServer</tt>
-     * @throws AnLingXinException if the given <tt>context</tt> fails
+     * @throws AstraException if the given <tt>context</tt> fails
      * to be started
      */
     public void addContext(Context context, String contextRoot)
-            throws ConfigException, AnLingXinException {
+            throws ConfigException, AstraException {
 
         if (contextRoot==null) {
             throw new ConfigException("Context root cannot be NULL");
@@ -672,11 +672,11 @@ public class WebContainerImpl implements WebContainer {
      *
      * @param context the <tt>Context</tt> to be stopped and removed
      *
-     * @throws AnLingXinException if an error occurs during the stopping
+     * @throws AstraException if an error occurs during the stopping
      * or removal of the given <tt>context</tt>
      */
     public void removeContext(Context context)
-            throws ConfigException, AnLingXinException {
+            throws ConfigException, AstraException {
 
         String contextRoot = context.getPath();
         for (VirtualServer vs : getVirtualServers()) {
@@ -688,7 +688,7 @@ public class WebContainerImpl implements WebContainer {
                                 " from virtual server " + vs.getID());
                     }
                 } else {
-                    throw new AnLingXinException("Context with context path " +
+                    throw new AstraException("Context with context path " +
                             context.getPath() + " does not exist on virtual server " + vs.getID());
                 }
             }
@@ -760,11 +760,11 @@ public class WebContainerImpl implements WebContainer {
      * @throws ConfigException if a <tt>WebListener</tt> with the
      * same id has already been registered with this
      * <tt>WebContainer</tt>
-     * @throws AnLingXinException if the given <tt>webListener</tt> fails
+     * @throws AstraException if the given <tt>webListener</tt> fails
      * to be started
      */
     public void addWebListener(WebListener webListener)
-            throws ConfigException, AnLingXinException {
+            throws ConfigException, AstraException {
 
         if (!initialized) {
             init();
@@ -831,16 +831,16 @@ public class WebContainerImpl implements WebContainer {
      * @param webListener the <tt>WebListener</tt> to be stopped
      * and removed
      *
-     * @throws AnLingXinException if an error occurs during the stopping
+     * @throws AstraException if an error occurs during the stopping
      * or removal of the given <tt>webListener</tt>
      */
     public void removeWebListener(WebListener webListener)
-        throws AnLingXinException {
+        throws AstraException {
 
         if (listeners.contains(webListener)) {
             listeners.remove(webListener);
         } else {
-            throw new AnLingXinException(new ConfigException(
+            throw new AstraException(new ConfigException(
                     "Connector with name '" + webListener.getId()+"' does not exsits"));
         }
 
@@ -897,11 +897,11 @@ public class WebContainerImpl implements WebContainer {
      * @throws ConfigException if a <tt>VirtualServer</tt> with the
      * same id has already been registered with this
      * <tt>WebContainer</tt>
-     * @throws AnLingXinException if the given <tt>virtualServer</tt> fails
+     * @throws AstraException if the given <tt>virtualServer</tt> fails
      * to be started
      */
     public void addVirtualServer(VirtualServer virtualServer)
-        throws ConfigException, AnLingXinException {
+        throws ConfigException, AstraException {
 
         if (!initialized) {
             init();
@@ -975,7 +975,7 @@ public class WebContainerImpl implements WebContainer {
                 }
             }, httpService);
         } catch (Exception ex) {
-            throw new AnLingXinException(ex);
+            throw new AstraException(ex);
         }
 
         if ((webListeners != null) && (!webListeners.isEmpty())) {
@@ -998,7 +998,7 @@ public class WebContainerImpl implements WebContainer {
             vs.setNetworkListenerNames(names.toArray(new String[names.size()]));
         } else {
             log.severe("Could not add virtual server "+id);
-            throw new AnLingXinException(
+            throw new AstraException(
                     new Exception("Cannot add virtual server " + id));
 
         }
@@ -1055,11 +1055,11 @@ public class WebContainerImpl implements WebContainer {
      * @param virtualServer the <tt>VirtualServer</tt> to be stopped
      * and removed
      *
-     * @throws AnLingXinException if an error occurs during the stopping
+     * @throws AstraException if an error occurs during the stopping
      * or removal of the given <tt>virtualServer</tt>
      */
     public void removeVirtualServer(VirtualServer virtualServer) 
-            throws AnLingXinException {
+            throws AstraException {
 
         if (!initialized) {
             init();

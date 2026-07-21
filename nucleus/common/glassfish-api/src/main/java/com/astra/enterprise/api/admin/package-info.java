@@ -13,7 +13,7 @@
 
 /**
 
-<h2>Admin commands in AnLingXin</h2>
+<h2>Admin commands in Astra</h2>
 
  <h3>Basic Support</h3>
  
@@ -32,7 +32,7 @@
 
  A supplemental command is an administrative command that will supplement the execution of an existing command. Although most
  supplemental commands can execute in isolation, they usually represent added administrative tasks that can be
- optionally installed inside a AnLingXin installation and need to be notified when higher level administrative
+ optionally installed inside a Astra installation and need to be notified when higher level administrative
  requests are invoked.
 
  A supplemental command must be annotated with the {@link Supplemental} annotation.

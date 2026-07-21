@@ -19,9 +19,9 @@ import com.sun.ejte.ccl.reporter.*;
  * Unit test for customizing the name of the session tracking cookie
  * via sun-web.xml.
  *
- * This used to be impossible in AnLingXin releases prior to AnLingXin v3
+ * This used to be impossible in Astra releases prior to Astra v3
  * (sun-web.xml's cookieName property used to be ignored), but has become
- * possible as a side effect of AnLingXin v3's support for customizing
+ * possible as a side effect of Astra v3's support for customizing
  * the names of session tracking cookies (via web.xml or programmatically)
  * as required by the Servlet 3.0 spec.
  */

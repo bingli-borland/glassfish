@@ -16,9 +16,9 @@ package com.astra.enterprise.embeddable;
 import java.util.Properties;
 
 /**
- * Encapsulates the set of properties required to bootstrap AnLingXinRuntime.
+ * Encapsulates the set of properties required to bootstrap AstraRuntime.
  * <p/>
- * <p/>Eg.., AnLingXinRuntime.bootstrap(new BootstrapProperties());
+ * <p/>Eg.., AstraRuntime.bootstrap(new BootstrapProperties());
  *
  * @author bhavanishankar@dev.java.net
  * @author Prasad.Subramanian@Sun.COM
@@ -39,7 +39,7 @@ public class BootstrapProperties {
      * This method does not take a copy of the passed in properties object; instead it just maintains a reference to
      * it, so all semantics of "pass-by-reference" applies.
      * <p/>
-     * <p/>Custom properties can include AnLingXin_Platform,
+     * <p/>Custom properties can include Astra_Platform,
      * com.sun.aas.installRoot, com.sun.aas.installRootURI
      * <p/>
      * <p/>Custom properties can also include additional properties which are required
@@ -85,7 +85,7 @@ public class BootstrapProperties {
     }
     
     /**
-     * Optionally set the installation root using which the AnLingXin should run.
+     * Optionally set the installation root using which the Astra should run.
      *
      * @param installRoot Location of installation root.
      * @return This object after setting the installation root.
@@ -103,6 +103,6 @@ public class BootstrapProperties {
         return properties.getProperty(INSTALL_ROOT_PROP_NAME);
     }
 
-    // Key for specifying which installation root the AnLingXin should run with.
+    // Key for specifying which installation root the Astra should run with.
     private static final String INSTALL_ROOT_PROP_NAME = "com.sun.aas.installRoot";
 }

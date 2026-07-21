@@ -27,7 +27,7 @@
     <artifactId>ha-shoal-cache-bootstrap</artifactId>
     <packaging>glassfish-jar</packaging>
     
-    <name>AnLingXin ha-shoal-cache-bootstrap</name>
+    <name>Astra ha-shoal-cache-bootstrap</name>
 
     <developers>
         <developer>

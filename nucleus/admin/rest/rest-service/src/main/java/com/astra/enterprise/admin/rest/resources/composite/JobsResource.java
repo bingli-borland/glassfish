@@ -63,7 +63,7 @@ public class JobsResource extends CompositeResource {
 
     /**
      * The GET method on this resource returns a list of Job entities that represent
-     * each recent or current job known to this AnLingXin instance.
+     * each recent or current job known to this Astra instance.
      * <p>
      * Roles: PaasAdmin, TenantAdmin
      * <p>

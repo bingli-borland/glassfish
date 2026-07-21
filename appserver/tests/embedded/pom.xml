@@ -24,7 +24,7 @@
     <artifactId>embedded</artifactId>
     <version>1.0</version>
     <packaging>pom</packaging>
-    <name>AnLingXin Embedded Tests</name>  
+    <name>Astra Embedded Tests</name>  
 
     <modules>
     	<module>basic</module>

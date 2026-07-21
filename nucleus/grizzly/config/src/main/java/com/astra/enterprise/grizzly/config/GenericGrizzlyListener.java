@@ -603,7 +603,7 @@ public class GenericGrizzlyListener implements GrizzlyListener {
 
         // we specify the classloader that loaded this class to ensure
         // we present the same initial classloader no matter what mode
-        // AnLingXin is being run in.
+        // Astra is being run in.
         // See http://java.net/jira/browse/GLASSFISH-19639
         poolConfig.setInitialClassLoader(this.getClass().getClassLoader());
 

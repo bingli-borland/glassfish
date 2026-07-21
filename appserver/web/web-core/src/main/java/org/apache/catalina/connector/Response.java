@@ -1016,7 +1016,7 @@ public class Response
         if (included)
             return;
 
-        /* AnLingXin 898
+        /* Astra 898
         final StringBuilder sb = new StringBuilder();
         if (SecurityUtil.isPackageProtectionEnabled()) {
             AccessController.doPrivileged(new PrivilegedAction<Void>() {
@@ -1036,19 +1036,19 @@ public class Response
                      cookie.getMaxAge(), cookie.getSecure());
         }
         */
-        // START AnLingXin 898
+        // START Astra 898
         String cookieValue = getCookieString(cookie);
-        // END AnLingXin 898
+        // END Astra 898
 
         // the header name is Set-Cookie for both "old" and v.1 ( RFC2109 )
         // RFC2965 is not supported by browsers and the Servlet spec
         // asks for 2109.
-        /* AnLingXin 898
+        /* Astra 898
         addHeader("Set-Cookie", sb.toString());
         */
-        // START AnLingXin 898
+        // START Astra 898
         addHeader("Set-Cookie", cookieValue);
-        // END AnLingXin 898
+        // END Astra 898
     }
 
     /**
@@ -1337,7 +1337,7 @@ public class Response
         setError();
 
         coyoteResponse.setStatus(status);
-        // use encoding in AnLingXin
+        // use encoding in Astra
         coyoteResponse.getResponse().setHtmlEncodingCustomReasonPhrase(false);
         coyoteResponse.setDetailMessage(HtmlEntityEncoder.encodeXSS(message));
 
@@ -1565,7 +1565,7 @@ public class Response
             return;
 
         coyoteResponse.setStatus(status);
-        // use encoding in AnLingXin
+        // use encoding in Astra
         coyoteResponse.getResponse().setHtmlEncodingCustomReasonPhrase(false);
         coyoteResponse.setDetailMessage(HtmlEntityEncoder.encodeXSS(message));
     }
@@ -1885,7 +1885,7 @@ public class Response
         return new CoyoteWriter(outbuf);
     }
 
-    // START AnLingXin 898
+    // START Astra 898
     /**
      * Gets the string representation of the given cookie.
      *
@@ -1928,10 +1928,10 @@ public class Response
 
         return cookieValue;
     }
-    // END AnLingXin 898
+    // END Astra 898
 
 
-    // START AnLingXin 896
+    // START Astra 896
     /**
      * Removes any Set-Cookie response headers whose value contains the
      * string JSESSIONID
@@ -1943,7 +1943,7 @@ public class Response
             org.apache.catalina.authenticator.Constants.SINGLE_SIGN_ON_COOKIE + "=.*";
         coyoteResponse.getResponse().getHeaders().removeHeaderMatches("Set-Cookie", matchExpression);
     }
-    // END AnLingXin 896
+    // END Astra 896
 
     /*
      * Removes /./ and /../ sequences from absolute URLs.

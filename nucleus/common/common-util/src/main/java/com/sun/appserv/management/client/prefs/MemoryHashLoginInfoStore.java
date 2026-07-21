@@ -14,8 +14,8 @@
 package com.sun.appserv.management.client.prefs;
 
 import com.sun.enterprise.security.store.AsadminSecurityUtil;
-import com.sun.enterprise.universal.ALXBase64Decoder;
-import com.sun.enterprise.universal.ALXBase64Encoder;
+import com.sun.enterprise.universal.AstraBase64Decoder;
+import com.sun.enterprise.universal.AstraBase64Encoder;
 import com.sun.enterprise.util.Utility;
 
 import java.io.*;
@@ -33,8 +33,8 @@ public class MemoryHashLoginInfoStore implements LoginInfoStore {
 
     public static final String DEFAULT_STORE_NAME = "pass";
 
-    private static final ALXBase64Encoder encoder = new ALXBase64Encoder();
-    private static final ALXBase64Decoder decoder = new ALXBase64Decoder();
+    private static final AstraBase64Encoder encoder = new AstraBase64Encoder();
+    private static final AstraBase64Decoder decoder = new AstraBase64Decoder();
 
     private Map<HostPortKey, LoginInfo> state;
     private final File store;

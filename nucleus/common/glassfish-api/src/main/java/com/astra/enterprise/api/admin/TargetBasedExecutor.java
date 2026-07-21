@@ -28,7 +28,7 @@ import org.jvnet.hk2.annotations.Service;
 public final class TargetBasedExecutor implements ClusterExecutor {
 
     @Inject
-    @Named("AnLingXinClusterExecutor")
+    @Named("AstraClusterExecutor")
     private ClusterExecutor delegate=null;
 
     @Override

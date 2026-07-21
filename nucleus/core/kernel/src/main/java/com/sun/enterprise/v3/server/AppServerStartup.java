@@ -129,11 +129,11 @@ public class AppServerStartup implements PostConstruct, ModuleStartup {
     
     private long platformInitTime;
 
-    private String platform = System.getProperty("AnLingXin_Platform");
+    private String platform = System.getProperty("Astra_Platform");
 
     /**
      * A keep alive thread that keeps the server JVM from going down
-     * as long as AnLingXin kernel is up.
+     * as long as Astra kernel is up.
      */
     private Thread serverThread;
     private boolean shutdownSignal = false;
@@ -204,7 +204,7 @@ public class AppServerStartup implements PostConstruct, ModuleStartup {
 
         // spwan a non-daemon thread that waits indefinitely for shutdown request.
         // This stops the VM process from exiting.
-        serverThread = new Thread("AnLingXin Kernel Main Thread"){
+        serverThread = new Thread("Astra Kernel Main Thread"){
             @Override
             public void run() {
                 logger.logp(level, "AppServerStartup", "run",

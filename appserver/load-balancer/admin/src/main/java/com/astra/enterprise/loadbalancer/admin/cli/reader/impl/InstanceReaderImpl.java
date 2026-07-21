@@ -33,7 +33,7 @@ import com.astra.enterprise.grizzly.config.dom.Protocol;
 import com.astra.enterprise.grizzly.config.dom.Protocols;
 import java.net.InetAddress;
 import java.util.Iterator;
-import com.astra.enterprise.config.support.AnLingXinConfigBean;
+import com.astra.enterprise.config.support.AstraConfigBean;
 import com.astra.enterprise.config.support.PropertyResolver;
 import com.astra.enterprise.loadbalancer.admin.cli.LbLogUtil;
 import com.astra.enterprise.loadbalancer.admin.cli.reader.api.LoadbalancerReader;
@@ -126,7 +126,7 @@ public class InstanceReaderImpl implements InstanceReader {
         PropertyResolver resolver = new PropertyResolver(_domain, _server.getName());
         while (listenerIter.hasNext()) {
             NetworkListener listener = listenerIter.next();
-            NetworkListener rawListener = AnLingXinConfigBean.getRawView(listener);
+            NetworkListener rawListener = AstraConfigBean.getRawView(listener);
             if (rawListener.getName().equals(ADMIN_LISTENER)) {
                 continue;
             }
