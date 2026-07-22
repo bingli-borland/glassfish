@@ -62,6 +62,9 @@ public final class DistributionCleaner {
     private static final List<String> ORIGINAL_PACKAGES =
             Collections.unmodifiableList(Arrays.asList(
                     "org.glassfish",
+                    "org.apache.catalina",
+                    "org.apache.coyote",
+                    "org.apache.tomcat",
                     "com.sun.enterprise",
                     "com.sun.appserv"));
     private static final List<String> COM_SUN_ENTERPRISE_RELOCATION_EXCLUDES =
@@ -366,10 +369,24 @@ public final class DistributionCleaner {
                     : "com.sun.appserv".equals(originalPackage)
                     ? COM_SUN_APPSERV_RELOCATION_EXCLUDES
                     : Collections.<String>emptyList();
-            relocators.add(new SimpleRelocator(originalPackage, RELOCATED_PACKAGE,
+            relocators.add(new SimpleRelocator(originalPackage,
+                    relocationTarget(originalPackage),
                     Collections.<String>emptyList(), excludes));
         }
         return relocators;
+    }
+
+    private static String relocationTarget(String originalPackage) {
+        if ("org.apache.catalina".equals(originalPackage)) {
+            return "com.astra.enterprise.catalina";
+        }
+        if ("org.apache.coyote".equals(originalPackage)) {
+            return "com.astra.enterprise.coyote";
+        }
+        if ("org.apache.tomcat".equals(originalPackage)) {
+            return "com.astra.enterprise.appserver";
+        }
+        return RELOCATED_PACKAGE;
     }
 
     private static List<ResourceTransformer> createResourceTransformers() {
@@ -413,9 +430,12 @@ public final class DistributionCleaner {
                 || normalized.endsWith(".bnd")
                 || normalized.endsWith(".cfg")
                 || normalized.endsWith(".config")
+                || normalized.endsWith(".html")
                 || normalized.endsWith(".properties")
                 || normalized.endsWith(".txt")
-                || normalized.endsWith(".xml");
+                || normalized.endsWith(".xml")
+                || normalized.matches(".*\\.\\d+")
+                || normalized.equals("skip-annotation-class-list");
     }
 
     private static boolean isRelocatableDistributionTextEntry(String entryName) {
@@ -912,9 +932,10 @@ public final class DistributionCleaner {
             relocated = relocated.replace(slashedPackage, slashedPlaceholder);
         }
         for (String originalPackage : ORIGINAL_PACKAGES) {
-            relocated = relocated.replace(originalPackage, RELOCATED_PACKAGE);
+            String targetPackage = relocationTarget(originalPackage);
+            relocated = relocated.replace(originalPackage, targetPackage);
             relocated = relocated.replace(originalPackage.replace('.', '/'),
-                    RELOCATED_PACKAGE.replace('.', '/'));
+                    targetPackage.replace('.', '/'));
         }
         for (Map.Entry<String, String> protectedValue : protectedValues.entrySet()) {
             relocated = relocated.replace(protectedValue.getKey(), protectedValue.getValue());
@@ -1009,9 +1030,12 @@ public final class DistributionCleaner {
                     || normalized.endsWith(".bnd")
                     || normalized.endsWith(".cfg")
                     || normalized.endsWith(".config")
+                    || normalized.endsWith(".html")
                     || normalized.endsWith(".properties")
                     || normalized.endsWith(".txt")
-                    || normalized.endsWith(".xml");
+                    || normalized.endsWith(".xml")
+                    || normalized.matches(".*\\.\\d+")
+                    || normalized.equals("skip-annotation-class-list");
         }
 
         @Override
